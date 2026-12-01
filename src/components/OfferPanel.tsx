@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { Layers, Timer, BookMarked, Target, Lightbulb, CloudUpload, Check, type LucideIcon } from 'lucide-react';
 import GradientIcon, { type GradientName } from '@/components/GradientIcon';
@@ -76,6 +76,36 @@ export default function OfferPanel({
   const [selected, setSelected] = useState<PaidPlan>('lifetime');
   const [prices, setPrices] = useState<Record<PaidPlan, string>>(FALLBACK_PRICES);
   const onSale = saleActive();
+  // The value-stack reveal plays once, when the list scrolls into view; switching plans afterwards
+  // just pops the new price
+  const revealDone = useRef(false);
+  const stackRef = useRef<HTMLDivElement>(null);
+  const [inView, setInView] = useState(false);
+  useEffect(() => {
+    const el = stackRef.current;
+    const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    if (!el || reduce || typeof IntersectionObserver === 'undefined') {
+      setInView(true);
+      revealDone.current = true;
+      return;
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          setInView(true);
+          io.disconnect();
+        }
+      },
+      { threshold: 0.35 },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+  useEffect(() => {
+    if (!inView) return;
+    const t = setTimeout(() => { revealDone.current = true; }, 2200);
+    return () => clearTimeout(t);
+  }, [inView]);
   const lifetimeDiscounted = isDiscounted(prices.lifetime);
   const [busy, setBusy] = useState<'buy' | 'restore' | null>(null);
 
@@ -156,12 +186,12 @@ export default function OfferPanel({
       </div>
 
       {/* Value stack */}
-      <div className="bg-white rounded-[24px] divide-y divide-slate-100 overflow-hidden" style={{ boxShadow: '0 10px 30px -18px rgba(14,23,38,0.35)' }}>
-        {VALUE_STACK.map((v) => (
-          <div key={v.label} className="flex items-center gap-3 px-4 py-3">
+      <div ref={stackRef} className="bg-white rounded-[24px] divide-y divide-slate-100 overflow-hidden" style={{ boxShadow: '0 10px 30px -18px rgba(14,23,38,0.35)' }}>
+        {VALUE_STACK.map((v, i) => (
+          <div key={v.label} className={cn('flex items-center gap-3 px-4 py-3', inView ? 'anim-row-in' : 'opacity-0')} style={{ animationDelay: `${i * 110}ms` }}>
             <GradientIcon icon={v.icon} gradient={v.gradient} size={36} />
             <span className="flex-1 text-[14.5px] font-bold text-ink leading-tight">{v.label}</span>
-            <span className="text-[14px] font-semibold text-slate-400 line-through">${v.value}</span>
+            <span className={cn('text-[14px] font-semibold text-slate-400 strike-reveal', !inView && 'strike-wait')} style={{ animationDelay: `${300 + i * 140}ms` }}>${v.value}</span>
           </div>
         ))}
       </div>
@@ -180,7 +210,7 @@ export default function OfferPanel({
       {/* Price */}
       <div className="mt-4 rounded-[24px] p-5" style={{ background: 'linear-gradient(135deg, #0E1726 0%, #1B2A44 100%)', boxShadow: '0 14px 30px -16px rgba(14,23,38,0.65)' }}>
         <p className="text-[14px] text-slate-400">
-          Total value <span className="line-through">${TOTAL_VALUE}</span>
+          Total value <span className={cn('strike-reveal', !inView && 'strike-wait')} style={{ animationDelay: `${420 + VALUE_STACK.length * 140}ms` }}>${TOTAL_VALUE}</span>
         </p>
         <div className="flex items-end justify-between gap-3 mt-1">
           <p className="text-[30px] font-extrabold text-white leading-none tracking-tight">
@@ -188,7 +218,7 @@ export default function OfferPanel({
             {selected === 'lifetime' && lifetimeDiscounted && (
               <span className="text-[18px] font-bold text-slate-400 line-through mr-1">${REGULAR_LIFETIME_USD}</span>
             )}
-            <span style={{ color: '#4fd49a' }}>{selected === 'lifetime' ? prices.lifetime : prices.monthly}</span>
+            <span key={selected} className={inView ? 'anim-price-pop' : 'opacity-0'} style={{ color: '#4fd49a', animationDelay: revealDone.current ? '0ms' : `${620 + VALUE_STACK.length * 140}ms` }}>{selected === 'lifetime' ? prices.lifetime : prices.monthly}</span>
           </p>
           <span className="shrink-0 px-3 py-1.5 rounded-full text-[12px] font-extrabold uppercase tracking-wider text-ink" style={{ backgroundColor: '#4fd49a' }}>
             {selected === 'lifetime' ? 'One-time' : 'Per month'}

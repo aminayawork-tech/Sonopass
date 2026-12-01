@@ -9,6 +9,9 @@ import HeartsSheet from '@/components/HeartsSheet';
 import { highlightKeywords } from '@/lib/highlightKeywords';
 import { timeLimitSeconds, formatClock, formatDuration, loadExamSession, saveExamSession, clearExamSession } from '@/lib/examSession';
 import { ExamStartScreen, QuestionGridSheet, SubmitSheet } from '@/components/ExamTools';
+import { useCountUp } from '@/hooks/useCountUp';
+import { hapticCorrect, hapticWrong } from '@/lib/haptics';
+import ScoreRing from '@/components/ScoreRing';
 
 interface Option {
   letter: string;
@@ -111,6 +114,11 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
   const [furthestIndex, setFurthestIndex] = useState(0);
   // Guards against a fast double tap counting one answer twice (two hearts) and a double submit
   const recordedRef = useRef<Set<string>>(new Set());
+  // The answer just given (drives the pop / shake / glow); cleared when the question changes
+  const [justAnswered, setJustAnswered] = useState<{ id: string; correct: boolean } | null>(null);
+  // Heart that just broke or was just earned (index into the 5 hearts)
+  const [heartAnim, setHeartAnim] = useState<{ index: number; kind: 'lose' | 'gain'; key: number } | null>(null);
+  const prevHearts = useRef<number | null>(null);
   const finishedRef = useRef(false);
 
   useEffect(() => {
@@ -192,6 +200,25 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
 
   const score = answeredCount > 0 ? Math.round((correctAnswers / answeredCount) * 100) : 0;
   const modalityStats = stats ? getCurrentModalityStats(stats) : null;
+  const xpDisplay = useCountUp(modalityStats?.xp ?? 0);
+
+  // Animate the heart that was just lost or earned
+  useEffect(() => {
+    const now = stats?.hearts;
+    if (now === undefined) return;
+    const before = prevHearts.current;
+    prevHearts.current = now;
+    if (before === null || before === now) return;
+    if (now < before) setHeartAnim({ index: now, kind: 'lose', key: Date.now() });
+    else setHeartAnim({ index: now - 1, kind: 'gain', key: Date.now() });
+    const t = setTimeout(() => setHeartAnim(null), 700);
+    return () => clearTimeout(t);
+  }, [stats?.hearts]);
+
+  // Answer animations only play for the answer just given, not when revisiting a question
+  useEffect(() => {
+    setJustAnswered(null);
+  }, [currentIndex]);
 
   const showXpFlash = useCallback((amount: number, correct: boolean) => {
     setXpFlash({ amount, correct });
@@ -218,6 +245,9 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
     if (mode === 'practice') {
       onAnswer?.(currentQuestion.id, letter);
       const isCorrect = currentQuestion.correctAnswer === letter;
+      setJustAnswered({ id: currentQuestion.id, correct: isCorrect });
+      if (isCorrect) void hapticCorrect();
+      else void hapticWrong();
       const heartsBefore = stats?.hearts ?? 0;
       const result = recordAnswer(isCorrect, currentQuestion.category, modality);
       setStats(result.stats);
@@ -382,9 +412,7 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
               <Clock className="w-3.5 h-3.5" /> Time ran out
             </p>
           )}
-          <div className="text-6xl font-extrabold mb-1" style={{ color: resultScore >= 70 ? '#3abc83' : '#ef4444' }}>
-            {resultScore}%
-          </div>
+          <ScoreRing score={resultScore} />
           <p className="text-[15px] font-bold text-gray-700 mb-6">
             {correctAnswers} / {isExam ? questions.length : answeredCount} Correct
           </p>
@@ -501,7 +529,7 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
               {stats && (
                 <>
                   <span className="flex items-center gap-1 px-2.5 py-1 rounded-xl bg-amber-50 text-[12px] font-extrabold text-amber-600 shrink-0">
-                    <Zap className="w-3 h-3" />{modalityStats?.xp ?? 0} XP
+                    <Zap className="w-3 h-3" /><span className="tabular-nums">{xpDisplay}</span> XP
                   </span>
                   <span className="flex items-center gap-1 px-2.5 py-1 rounded-xl bg-orange-50 text-[12px] font-extrabold text-orange-500 shrink-0">
                     {stats.streak ?? 0}d streak
@@ -511,9 +539,21 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
                     aria-label="Hearts"
                     className="flex items-center gap-0.5 shrink-0 py-1 active:scale-95 transition-transform"
                   >
-                    {Array.from({ length: 5 }).map((_, i) => (
-                      <Heart key={i} className={cn("w-3.5 h-3.5", i < (stats?.hearts ?? 0) ? "text-red-500 fill-red-500" : "text-gray-200 fill-gray-200")} />
-                    ))}
+                    {Array.from({ length: 5 }).map((_, i) => {
+                      const full = i < (stats?.hearts ?? 0);
+                      const anim = heartAnim && heartAnim.index === i ? heartAnim : null;
+                      return (
+                        <span key={i} className="relative inline-flex">
+                          <Heart
+                            key={anim?.kind === 'gain' ? anim.key : undefined}
+                            className={cn("w-3.5 h-3.5", full ? "text-red-500 fill-red-500" : "text-gray-200 fill-gray-200", anim?.kind === 'gain' && 'anim-heart-gain')}
+                          />
+                          {anim?.kind === 'lose' && (
+                            <Heart key={anim.key} aria-hidden className="absolute inset-0 w-3.5 h-3.5 text-red-500 fill-red-500 anim-heart-lose" />
+                          )}
+                        </span>
+                      );
+                    })}
                   </button>
                 </>
               )}
@@ -561,7 +601,7 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
       {/* XP Flash notification */}
       {xpFlash && (
         <div className={cn(
-          "fixed top-16 sm:top-20 right-3 sm:right-6 z-50 px-3 sm:px-4 py-1.5 sm:py-2 rounded-lg shadow-lg font-bold text-sm sm:text-lg animate-bounce",
+          "fixed top-16 sm:top-20 left-4 z-50 px-3 py-1.5 rounded-xl shadow-lg font-extrabold text-sm pointer-events-none anim-float-up",
           xpFlash.correct
             ? "bg-emerald-500 text-white"
             : "bg-red-500 text-white"
@@ -742,6 +782,7 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
               const isSelected = answers[currentQuestion.id] === option.letter;
               const isCorrect = currentQuestion.correctAnswer === option.letter;
               const showCorrectness = (showAnswer && mode === 'practice') || reviewing;
+              const fresh = !!justAnswered && justAnswered.id === currentQuestion.id && showCorrectness;
 
               let bg = 'bg-white';
               let border = 'border-slate-200';
@@ -781,6 +822,8 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
                     "w-full px-3.5 py-3.5 rounded-2xl border-[1.5px] text-left transition-all",
                     bg, border,
                     showCorrectness ? 'cursor-default' : 'active:scale-[0.98]',
+                    fresh && isSelected && (justAnswered!.correct ? 'anim-pop' : 'anim-shake'),
+                    fresh && !justAnswered!.correct && isCorrect && 'anim-glow',
                   )}
                 >
                   <div className="flex items-center justify-between gap-2">
@@ -796,7 +839,7 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
                       </span>
                     </div>
                     <div className="shrink-0">
-                      {showCorrectness && isCorrect && <Check className="w-4 h-4 text-[#3abc83]" />}
+                      {showCorrectness && isCorrect && <Check className={cn("w-4 h-4 text-[#3abc83]", fresh && 'anim-check')} strokeWidth={3} />}
                       {showCorrectness && isSelected && !isCorrect && <X className="w-4 h-4 text-red-500" />}
                     </div>
                   </div>
