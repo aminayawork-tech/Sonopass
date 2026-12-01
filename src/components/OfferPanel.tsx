@@ -9,6 +9,7 @@ import { buy, restore, getStorePrices, storeAvailable, FALLBACK_PRICES, type Pai
 import { cn } from '@/lib/utils';
 import { storePlatform } from '@/lib/platform';
 import { styleFor } from '@/components/ModalitySelector';
+import { celebratePro } from '@/components/ProCelebrationHost';
 import modalitiesData from '@/data/modalities.json';
 
 // Value stack: what each part of Pro would be worth on its own
@@ -119,8 +120,7 @@ export default function OfferPanel({
     setBusy(null);
     if (result.ok) {
       await refreshPro();
-      notify('Welcome to SonoPass Pro! Everything is unlocked.');
-      onPurchased?.();
+      celebratePro(false, onPurchased);
     } else if (!result.cancelled) {
       notify(result.message);
     }
@@ -136,8 +136,7 @@ export default function OfferPanel({
     await refreshPro();
     setBusy(null);
     if (plan) {
-      notify('Purchases restored. Pro is unlocked.');
-      onPurchased?.();
+      celebratePro(true, onPurchased);
     } else {
       notify('No previous purchases were found for this account.');
     }

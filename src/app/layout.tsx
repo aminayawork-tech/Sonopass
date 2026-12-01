@@ -14,6 +14,7 @@ import AppInitializer from "@/components/AppInitializer";
 import { AuthProvider } from "@/contexts/AuthContext";
 import AccessGuard from "@/components/AccessGuard";
 import WebAnalytics from "@/components/WebAnalytics";
+import ProCelebrationHost from "@/components/ProCelebrationHost";
 
 export const metadata: Metadata = {
   title: "SonoPass - Ultrasound Registry Exam Prep",
@@ -72,6 +73,7 @@ export default function RootLayout({
               <AppInitializer>
                 <AccessGuard>{children}</AccessGuard>
               </AppInitializer>
+              <ProCelebrationHost />
             </AuthProvider>
           </ModalityProvider>
         </div>
