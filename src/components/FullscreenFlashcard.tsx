@@ -15,17 +15,25 @@ interface Props {
   accentColor?: string;
 }
 
-const SWIPE_THRESHOLD = 50;
+const SWIPE_DISTANCE = 90; // px past which a released card flies off
 const TAP_MOVE_LIMIT = 10;
+const FLY_MS = 260;
+
+function prefersReducedMotion() {
+  return typeof window !== 'undefined' && !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+}
 
 export default function FullscreenFlashcard({ cards, initialIndex = 0, onClose, accentColor = '#3abc83' }: Props) {
   const [index, setIndex] = useState(initialIndex);
   const [flipped, setFlipped] = useState(false);
-  const [animDir, setAnimDir] = useState<'left' | 'right' | null>(null);
+  const [flipCount, setFlipCount] = useState(0);
+  // Live drag offset while a finger (or mouse) is on the card
+  const [drag, setDrag] = useState<{ dx: number; dy: number } | null>(null);
+  // Card flying off the screen after a swipe
+  const [flying, setFlying] = useState<'left' | 'right' | null>(null);
+  const [risenKey, setRisenKey] = useState(0);
 
-  const touchStartX = useRef(0);
-  const touchStartY = useRef(0);
-  const touchMovedX = useRef(0);
+  const start = useRef<{ x: number; y: number; id: number } | null>(null);
   const lastTouchTime = useRef(0);
 
   // Lock body scroll while open
@@ -34,51 +42,86 @@ export default function FullscreenFlashcard({ cards, initialIndex = 0, onClose, 
     return () => { document.body.style.overflow = ''; };
   }, []);
 
+  const flip = () => {
+    setFlipped((f) => !f);
+    setFlipCount((c) => c + 1);
+  };
+
+  // dir 'left' = next card, 'right' = previous card
   const goTo = (next: number, dir: 'left' | 'right') => {
-    if (next < 0 || next >= cards.length) return;
-    setAnimDir(dir);
-    setFlipped(false);
+    if (next < 0 || next >= cards.length || flying) return;
+    if (prefersReducedMotion()) {
+      setIndex(next);
+      setFlipped(false);
+      setDrag(null);
+      return;
+    }
+    setFlying(dir);
     setTimeout(() => {
       setIndex(next);
-      setAnimDir(null);
-    }, 180);
+      setFlipped(false);
+      setFlying(null);
+      setDrag(null);
+      setRisenKey((k) => k + 1);
+    }, FLY_MS);
   };
 
-  const onTouchStart = (e: React.TouchEvent) => {
-    touchStartX.current = e.touches[0].clientX;
-    touchStartY.current = e.touches[0].clientY;
-    touchMovedX.current = 0;
+  const onPointerDown = (e: React.PointerEvent) => {
+    if (flying) return;
+    start.current = { x: e.clientX, y: e.clientY, id: e.pointerId };
+    (e.currentTarget as HTMLElement).setPointerCapture?.(e.pointerId);
+    setDrag({ dx: 0, dy: 0 });
   };
 
-  const onTouchMove = (e: React.TouchEvent) => {
-    touchMovedX.current = e.touches[0].clientX - touchStartX.current;
+  const onPointerMove = (e: React.PointerEvent) => {
+    if (!start.current || start.current.id !== e.pointerId) return;
+    setDrag({ dx: e.clientX - start.current.x, dy: e.clientY - start.current.y });
   };
 
-  const onTouchEnd = (e: React.TouchEvent) => {
-    lastTouchTime.current = Date.now();
-    const dx = touchMovedX.current;
-    const dy = e.changedTouches[0].clientY - touchStartY.current;
+  const onPointerUp = (e: React.PointerEvent) => {
+    if (!start.current || start.current.id !== e.pointerId) return;
+    const dx = e.clientX - start.current.x;
+    const dy = e.clientY - start.current.y;
+    start.current = null;
+    if (e.pointerType === 'touch') lastTouchTime.current = Date.now();
 
     if (Math.abs(dx) < TAP_MOVE_LIMIT && Math.abs(dy) < TAP_MOVE_LIMIT) {
-      setFlipped(f => !f);
-    } else if (Math.abs(dx) > SWIPE_THRESHOLD && Math.abs(dx) > Math.abs(dy)) {
-      if (dx < 0) goTo(index + 1, 'left');
-      else goTo(index - 1, 'right');
+      setDrag(null);
+      flip();
+      return;
     }
-  };
-
-  const handleCardClick = () => {
-    // Ignore the ghost click the browser fires ~300ms after a touch event
-    if (Date.now() - lastTouchTime.current < 600) return;
-    setFlipped(f => !f);
+    if (Math.abs(dx) > SWIPE_DISTANCE && Math.abs(dx) > Math.abs(dy)) {
+      const dir = dx < 0 ? 'left' : 'right';
+      const next = dir === 'left' ? index + 1 : index - 1;
+      if (next >= 0 && next < cards.length) {
+        goTo(next, dir);
+        return;
+      }
+    }
+    setDrag(null); // spring back
   };
 
   const card = cards[index];
-  const slideClass = animDir === 'left'
-    ? 'translate-x-[-8%] opacity-0'
-    : animDir === 'right'
-    ? 'translate-x-[8%] opacity-0'
-    : 'translate-x-0 opacity-100';
+  const reduce = prefersReducedMotion();
+  const dx = drag?.dx ?? 0;
+  const pull = Math.min(Math.abs(dx) / 160, 1); // 0..1, how far the next card has risen
+
+  // Top card position: follows the finger, flies off, or springs back
+  let cardTransform = 'translateX(0) rotate(0deg)';
+  let cardTransition = reduce ? 'none' : `transform 420ms cubic-bezier(0.34, 1.56, 0.64, 1)`;
+  if (flying) {
+    const sign = flying === 'left' ? -1 : 1;
+    cardTransform = `translateX(${sign * 135}%) rotate(${sign * 16}deg)`;
+    cardTransition = `transform ${FLY_MS}ms ease-in, opacity ${FLY_MS}ms ease-in`;
+  } else if (drag && !reduce) {
+    cardTransform = `translateX(${dx}px) rotate(${dx * 0.05}deg)`;
+    cardTransition = 'none';
+  }
+
+  const hasNext = index < cards.length - 1;
+  const hasPrev = index > 0;
+  const hint = dx < -20 && hasNext ? 'next' : dx > 20 && hasPrev ? 'prev' : null;
+  const hintOpacity = Math.min(Math.abs(dx) / 110, 1);
 
   return (
     <div className="fixed inset-0 z-[100] flex flex-col" style={{ backgroundColor: '#F5F7FA' }}>
@@ -96,7 +139,7 @@ export default function FullscreenFlashcard({ cards, initialIndex = 0, onClose, 
         </span>
 
         <button
-          onClick={() => setFlipped(f => !f)}
+          onClick={flip}
           className="w-9 h-9 flex items-center justify-center rounded-xl bg-white shadow-sm border border-gray-100 active:bg-gray-50"
         >
           <RotateCcw size={16} className="text-gray-600" />
@@ -116,47 +159,84 @@ export default function FullscreenFlashcard({ cards, initialIndex = 0, onClose, 
         {flipped ? 'Tap to flip back · swipe to navigate' : 'Tap to flip · swipe to navigate'}
       </p>
 
-      {/* Card area */}
-      <div
-        className="flex-1 mx-4 mb-4"
-        onTouchStart={onTouchStart}
-        onTouchMove={onTouchMove}
-        onTouchEnd={onTouchEnd}
-        onClick={handleCardClick}
-        style={{ cursor: 'pointer' }}
-      >
-        <div
-          className={`w-full h-full transition-all duration-200 ${slideClass}`}
-          style={{ transformStyle: 'preserve-3d', perspective: '1200px' }}
-        >
+      {/* Card area: a small deck, with the top card draggable */}
+      <div className="flex-1 mx-4 mb-6 relative select-none" style={{ touchAction: 'pan-y' }}>
+        {/* Cards waiting underneath (visual only) */}
+        {cards.length - index > 2 && (
           <div
-            className="w-full h-full relative"
-            style={{
-              transformStyle: 'preserve-3d',
-              transform: flipped ? 'rotateY(180deg)' : 'rotateY(0deg)',
-              transition: 'transform 0.45s cubic-bezier(0.4, 0, 0.2, 1)',
-            }}
-          >
-            {/* Front */}
-            <div
-              className="absolute inset-0 rounded-3xl flex items-center justify-center p-6 overflow-y-auto bg-white shadow-sm border border-gray-100"
-              style={{ backfaceVisibility: 'hidden' }}
-            >
-              {card?.front}
-            </div>
+            aria-hidden
+            className="absolute inset-0 rounded-3xl bg-white border border-gray-100"
+            style={{ transform: `translateY(${26 - pull * 12}px) scale(${0.88 + pull * 0.05})`, transition: drag ? 'none' : 'transform 300ms ease-out', opacity: 0.6 }}
+          />
+        )}
+        {cards.length - index > 1 && (
+          <div
+            aria-hidden
+            className="absolute inset-0 rounded-3xl bg-white border border-gray-100 shadow-sm"
+            style={{ transform: `translateY(${13 - pull * 13}px) scale(${0.94 + pull * 0.06})`, transition: drag ? 'none' : 'transform 300ms ease-out' }}
+          />
+        )}
 
-            {/* Back */}
+        {/* Swipe hints */}
+        {hint && (
+          <span
+            className={`absolute top-4 z-20 px-3 py-1.5 rounded-full text-[12px] font-extrabold text-white pointer-events-none ${hint === 'next' ? 'right-4' : 'left-4'}`}
+            style={{ backgroundColor: accentColor, opacity: hintOpacity }}
+          >
+            {hint === 'next' ? 'Next →' : '← Previous'}
+          </span>
+        )}
+
+        {/* Top card */}
+        <div
+          key={risenKey}
+          className={`absolute inset-0 z-10 ${risenKey > 0 && !reduce ? 'card-rise' : ''}`}
+          style={{ transform: cardTransform, transition: cardTransition, cursor: 'grab', touchAction: 'pan-y' }}
+          onPointerDown={onPointerDown}
+          onPointerMove={onPointerMove}
+          onPointerUp={onPointerUp}
+          onPointerCancel={() => { start.current = null; setDrag(null); }}
+          onClick={(e) => {
+            // Taps are handled on pointer-up; ignore the click that follows
+            e.preventDefault();
+          }}
+        >
+          <div className="w-full h-full" style={{ perspective: '1200px' }}>
             <div
-              className="absolute inset-0 rounded-3xl flex items-start p-6 overflow-y-auto shadow-sm"
-              style={{
-                backfaceVisibility: 'hidden',
-                transform: 'rotateY(180deg)',
-                backgroundColor: '#fff',
-                borderTop: `4px solid ${accentColor}`,
-                border: `1px solid ${accentColor}40`,
-              }}
+              key={flipCount}
+              className={`w-full h-full ${flipCount > 0 && !reduce ? 'card-lift' : ''}`}
             >
-              {card?.back}
+              <div
+                className="w-full h-full relative"
+                style={{
+                  transformStyle: 'preserve-3d',
+                  transform: flipped ? 'rotateY(180deg)' : 'rotateY(0deg)',
+                  transition: reduce ? 'none' : 'transform 560ms cubic-bezier(0.34, 1.35, 0.64, 1)',
+                }}
+              >
+                {/* Front */}
+                <div
+                  className="absolute inset-0 rounded-3xl flex items-center justify-center p-6 overflow-y-auto bg-white border border-gray-100"
+                  style={{ backfaceVisibility: 'hidden', boxShadow: '0 14px 34px -18px rgba(14,23,38,0.35)' }}
+                >
+                  {card?.front}
+                </div>
+
+                {/* Back */}
+                <div
+                  className="absolute inset-0 rounded-3xl flex items-start p-6 overflow-y-auto"
+                  style={{
+                    backfaceVisibility: 'hidden',
+                    transform: 'rotateY(180deg)',
+                    backgroundColor: '#fff',
+                    border: `1px solid ${accentColor}40`,
+                    borderTop: `4px solid ${accentColor}`,
+                    boxShadow: '0 14px 34px -18px rgba(14,23,38,0.35)',
+                  }}
+                >
+                  {card?.back}
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -166,7 +246,7 @@ export default function FullscreenFlashcard({ cards, initialIndex = 0, onClose, 
       <div className="flex items-center justify-between px-5 pb-8 shrink-0 gap-4">
         <button
           onClick={() => goTo(index - 1, 'right')}
-          disabled={index === 0}
+          disabled={!hasPrev}
           className="flex-1 h-12 rounded-2xl flex items-center justify-center gap-2 bg-white border border-gray-200 shadow-sm disabled:opacity-30 active:bg-gray-50 transition-colors"
         >
           <ChevronLeft size={18} className="text-gray-600" />
@@ -175,7 +255,7 @@ export default function FullscreenFlashcard({ cards, initialIndex = 0, onClose, 
 
         <button
           onClick={() => goTo(index + 1, 'left')}
-          disabled={index === cards.length - 1}
+          disabled={!hasNext}
           className="flex-1 h-12 rounded-2xl flex items-center justify-center gap-2 shadow-sm active:opacity-80 transition-opacity disabled:opacity-30"
           style={{ backgroundColor: accentColor }}
         >
