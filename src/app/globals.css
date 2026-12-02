@@ -615,29 +615,49 @@ html.native-app .app-frame {
 /* ── Pro unlock celebration ── */
 @keyframes proBackdropIn { from { opacity: 0; } to { opacity: 1; } }
 @keyframes proLockIn {
-  0% { transform: scale(0.4); opacity: 0; }
-  60% { transform: scale(1.08); opacity: 1; }
-  100% { transform: scale(1); opacity: 1; }
+  0% { transform: translateY(-40px) scale(0.6); opacity: 0; }
+  60% { transform: translateY(4px) scale(1.04); opacity: 1; }
+  100% { transform: translateY(0) scale(1); opacity: 1; }
 }
-@keyframes proLockShake {
+/* Small wiggle while the key turns, then a squash just before it pops */
+@keyframes proLockTurn {
   0%, 100% { transform: rotate(0); }
-  20% { transform: rotate(-8deg); }
-  40% { transform: rotate(7deg); }
-  60% { transform: rotate(-5deg); }
-  80% { transform: rotate(3deg); }
+  30% { transform: rotate(-4deg); }
+  65% { transform: rotate(3deg); }
 }
-@keyframes proShackleOpen {
-  0% { transform: translateY(0) rotate(0); }
-  40% { transform: translateY(-6px) rotate(0); }
-  100% { transform: translateY(-6px) rotate(-38deg); }
+@keyframes proBodySquash {
+  0%, 100% { transform: scale(1, 1); }
+  45% { transform: scale(1.06, 0.9); }
+  75% { transform: scale(0.98, 1.04); }
+}
+@keyframes proKeyTurn {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(90deg); }
+}
+@keyframes proShackleLift {
+  0% { transform: translateY(0); }
+  55% { transform: translateY(-10px); }
+  100% { transform: translateY(-7px); }
+}
+@keyframes proShackleSwing {
+  0% { transform: rotate(0); }
+  60% { transform: rotate(-46deg); }
+  80% { transform: rotate(-30deg); }
+  100% { transform: rotate(-36deg); }
+}
+@keyframes proBodyGreen { from { opacity: 0; } to { opacity: 1; } }
+@keyframes proSparkle {
+  0% { transform: var(--r) translateY(0) scaleY(0.2); opacity: 0; }
+  25% { opacity: 1; }
+  100% { transform: var(--r) translateY(-12px) scaleY(1); opacity: 0; }
 }
 @keyframes proRingBurst {
-  0% { transform: scale(0.6); opacity: 0; }
+  0% { transform: scale(0.55); opacity: 0; }
   20% { opacity: 1; }
-  100% { transform: scale(1.6); opacity: 0; }
+  100% { transform: scale(1.7); opacity: 0; }
 }
 @keyframes proHalo {
-  0% { transform: scale(0.6); opacity: 0; }
+  0% { transform: scale(0.5); opacity: 0; }
   100% { transform: scale(1); opacity: 1; }
 }
 @keyframes proFadeUp {
@@ -645,14 +665,28 @@ html.native-app .app-frame {
   to { transform: translateY(0); opacity: 1; }
 }
 .pro-celebrate-backdrop { animation: proBackdropIn 250ms ease-out both; }
-.pro-lock { animation: proLockIn 450ms cubic-bezier(0.34, 1.56, 0.64, 1) 150ms both, proLockShake 380ms ease-in-out 700ms; }
-.pro-shackle { transform-box: view-box; transform-origin: 42px 29px; animation: proShackleOpen 420ms cubic-bezier(0.34, 1.56, 0.64, 1) 1100ms both; }
-.pro-ring { animation: proRingBurst 900ms ease-out 1150ms both; }
-.pro-halo { animation: proHalo 700ms ease-out 1150ms both; }
+.pro-lock {
+  transform-origin: 50% 80%;
+  animation:
+    proLockIn 520ms cubic-bezier(0.34, 1.56, 0.64, 1) 150ms both,
+    proLockTurn 380ms ease-in-out 680ms;
+}
+.pro-body { transform-box: view-box; transform-origin: 32px 56px; animation: proBodySquash 320ms ease-in-out 1000ms; }
+.pro-keyhole { transform-box: view-box; transform-origin: 32px 42px; animation: proKeyTurn 320ms cubic-bezier(0.65, 0, 0.35, 1) 680ms both; }
+.pro-body-green { animation: proBodyGreen 260ms ease-out 1180ms both; }
+.pro-shackle-lift { transform-box: view-box; animation: proShackleLift 260ms cubic-bezier(0.34, 1.56, 0.64, 1) 1080ms both; }
+.pro-shackle { transform-box: view-box; transform-origin: 42px 29px; animation: proShackleSwing 650ms cubic-bezier(0.34, 1.2, 0.64, 1) 1230ms both; }
+.pro-sparkle { transform-box: view-box; transform-origin: 22px 22px; opacity: 0; animation: proSparkle 600ms ease-out both; }
+.pro-ring { animation: proRingBurst 950ms ease-out 1230ms both; }
+.pro-ring-2 { animation-delay: 1380ms; }
+.pro-halo { animation: proHalo 700ms ease-out 1230ms both; }
 .pro-fade { animation: proFadeUp 420ms ease-out both; }
 
 @media (prefers-reduced-motion: reduce) {
-  .pro-celebrate-backdrop, .pro-lock, .pro-halo, .pro-fade { animation: none !important; }
-  .pro-shackle { animation: none !important; transform: translateY(-6px) rotate(-38deg); }
-  .pro-ring { animation: none !important; opacity: 0; }
+  .pro-celebrate-backdrop, .pro-lock, .pro-body, .pro-halo, .pro-fade { animation: none !important; }
+  .pro-keyhole { animation: none !important; transform: rotate(90deg); }
+  .pro-body-green { animation: none !important; opacity: 1; }
+  .pro-shackle-lift { animation: none !important; transform: translateY(-7px); }
+  .pro-shackle { animation: none !important; transform: rotate(-36deg); }
+  .pro-ring, .pro-sparkle { animation: none !important; opacity: 0; }
 }
