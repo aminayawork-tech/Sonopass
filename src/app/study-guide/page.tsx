@@ -7,6 +7,8 @@ import AppLayout from '@/components/layout/AppLayout';
 import GradientIcon, { gradientCss, gradientFor, type GradientName } from '@/components/GradientIcon';
 import { useModality } from '@/contexts/ModalityContext';
 import { markLocalProgressChanged } from '@/lib/progressSync';
+import { hapticCorrect } from '@/lib/haptics';
+import { cn } from '@/lib/utils';
 import {
   Brain, Activity, AlertTriangle, ClipboardList, Zap,
   BookOpen, ChevronRight, Check, ArrowLeft,
@@ -185,10 +187,24 @@ export default function StudyGuidePage() {
   const [returnStack, setReturnStack] = useState<TopicRef[]>([]);
   const [termSheet, setTermSheet] = useState<{ term: string; targets: TopicRef[] } | null>(null);
   const cardScrollRef = useRef<HTMLElement>(null);
+  // Got it / Again feedback: the card flies off with a stamp, the next one rises, the segment pops
+  const [flyOut, setFlyOut] = useState<'know' | 'review' | null>(null);
+  const [riseKey, setRiseKey] = useState(0);
+  const [lastRated, setLastRated] = useState<{ index: number; key: number } | null>(null);
+  const [deckDone, setDeckDone] = useState(false);
+  // After "Review the Again cards": only visit cards still marked Again, then show the summary again
+  const [reviewOnly, setReviewOnly] = useState(false);
 
   useEffect(() => {
     cardScrollRef.current?.scrollTo({ top: 0 });
   }, [currentCardIndex, selectedCategory]);
+
+  // A new deck starts fresh
+  useEffect(() => {
+    setDeckDone(false);
+    setLastRated(null);
+    setReviewOnly(false);
+  }, [selectedCategory]);
 
   const goToTopic = (target: TopicRef) => {
     if (target.category.id !== selectedCategory?.id) {
@@ -232,6 +248,15 @@ export default function StudyGuidePage() {
       setCompletedTopics(new Set(JSON.parse(saved)));
     }
   }, []);
+
+  const markTopicComplete = (topicId: string) => {
+    if (completedTopics.has(topicId)) return;
+    const newCompleted = new Set(completedTopics);
+    newCompleted.add(topicId);
+    setCompletedTopics(newCompleted);
+    localStorage.setItem('completedTopics', JSON.stringify(Array.from(newCompleted)));
+    markLocalProgressChanged();
+  };
 
   const toggleTopicComplete = (topicId: string) => {
     const newCompleted = new Set(completedTopics);
@@ -290,28 +315,76 @@ export default function StudyGuidePage() {
       }
     };
 
-    const handleKnow = () => {
-      const newKnown = new Set(knownTopics);
-      newKnown.add(currentCardIndex);
-      setKnownTopics(newKnown);
-      unknownTopics.delete(currentCardIndex);
-      toggleTopicComplete(currentTopic.id);
-      handleNext();
+    const reduceMotion = typeof window !== 'undefined' && !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+
+    // Records the rating, then plays the fly-off before moving on (or showing "Deck complete")
+    const rate = (kind: 'know' | 'review') => {
+      if (flyOut || deckDone) return;
+      const idx = currentCardIndex;
+      const topicId = currentTopic.id;
+      void hapticCorrect();
+      // Where to go after this card
+      const againAfter = new Set(unknownTopics);
+      if (kind === 'know') againAfter.delete(idx);
+      else againAfter.add(idx);
+      const nextIndex = reviewOnly
+        ? Array.from(againAfter).filter((i) => i > idx).sort((a, b) => a - b)[0]
+        : idx < topics.length - 1 ? idx + 1 : undefined;
+
+      const apply = () => {
+        if (kind === 'know') {
+          setKnownTopics((prev) => new Set(prev).add(idx));
+          setUnknownTopics((prev) => { const n = new Set(prev); n.delete(idx); return n; });
+          markTopicComplete(topicId);
+        } else {
+          setUnknownTopics((prev) => new Set(prev).add(idx));
+          setKnownTopics((prev) => { const n = new Set(prev); n.delete(idx); return n; });
+        }
+        setLastRated({ index: idx, key: Date.now() });
+        setSwipeDelta(0);
+        if (nextIndex === undefined) {
+          setDeckDone(true);
+          setReviewOnly(false);
+        } else {
+          setCurrentCardIndex(nextIndex);
+          setIsFlipped(false);
+          setRiseKey((k) => k + 1);
+        }
+        cardScrollRef.current?.scrollTo({ top: 0 });
+      };
+
+      if (reduceMotion) {
+        apply();
+        return;
+      }
+      setFlyOut(kind);
+      setTimeout(() => {
+        apply();
+        setFlyOut(null);
+      }, 480);
     };
 
-    const handleDontKnow = () => {
-      const newUnknown = new Set(unknownTopics);
-      newUnknown.add(currentCardIndex);
-      setUnknownTopics(newUnknown);
-      knownTopics.delete(currentCardIndex);
-      handleNext();
-    };
+    const handleKnow = () => rate('know');
+    const handleDontKnow = () => rate('review');
 
     const handleShuffle = () => {
       setKnownTopics(new Set());
       setUnknownTopics(new Set());
       setCurrentCardIndex(0);
       setIsFlipped(false);
+      setDeckDone(false);
+      setReviewOnly(false);
+      setRiseKey((k) => k + 1);
+    };
+
+    // Go through the cards marked "Again" (the first one; the rest follow in order)
+    const reviewAgainCards = () => {
+      const first = Array.from(unknownTopics).sort((a, b) => a - b)[0];
+      setDeckDone(false);
+      setReviewOnly(true);
+      setIsFlipped(false);
+      setCurrentCardIndex(first ?? 0);
+      setRiseKey((k) => k + 1);
     };
 
     const SWIPE_THRESHOLD = 60;
@@ -343,7 +416,7 @@ export default function StudyGuidePage() {
       setSwipeDelta(0);
     };
 
-    const swipeIntent = swipeDelta > SWIPE_THRESHOLD
+    const swipeIntent = flyOut ? flyOut : swipeDelta > SWIPE_THRESHOLD
       ? (isFlipped ? 'know' : 'prev')
       : swipeDelta < -SWIPE_THRESHOLD
         ? (isFlipped ? 'review' : 'next')
@@ -375,8 +448,10 @@ export default function StudyGuidePage() {
             <div className="flex-1 min-w-0">
               <p className="text-[15px] font-bold text-ink truncate leading-tight tracking-[-0.01em]">{selectedCategory.title}</p>
               <p className="text-[12px] text-slate-400 font-medium mt-0.5">
-                Card {currentCardIndex + 1} of {topics.length}
-                {knownTopics.size > 0 && <span style={{ color: '#2ea873' }}> · {knownTopics.size} mastered</span>}
+                {deckDone ? `All ${topics.length} cards done` : `Card ${currentCardIndex + 1} of ${topics.length}`}
+                {knownTopics.size > 0 && (
+                  <span key={knownTopics.size} className="inline-block count-bump" style={{ color: '#2ea873' }}> · {knownTopics.size} mastered</span>
+                )}
               </p>
             </div>
             <button
@@ -405,10 +480,34 @@ export default function StudyGuidePage() {
                   : i === currentCardIndex
                     ? '#0E1726'
                     : '#E4E7EC';
-              return <div key={i} className="h-1 flex-1 rounded-full transition-colors duration-300" style={{ backgroundColor: color }} />;
+              const popped = lastRated && lastRated.index === i;
+              return (
+                <div
+                  key={popped ? `${i}-${lastRated!.key}` : i}
+                  className={cn('h-1 flex-1 rounded-full transition-colors duration-300', popped && 'seg-pop')}
+                  style={{ backgroundColor: color }}
+                />
+              );
             })}
           </div>
         </header>
+
+        {/* Got it / Again stamp, centred on screen so it's visible even on long cards */}
+        {flyOut && (
+          <div className="fixed inset-0 z-50 flex items-center justify-center pointer-events-none">
+            <span
+              className="stamp-in inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl text-[22px] font-extrabold text-white"
+              style={{
+                backgroundColor: flyOut === 'know' ? '#2ea873' : '#E08E0B',
+                boxShadow: '0 12px 30px -10px rgba(14,23,38,0.45)',
+                ['--stamp-rot' as string]: `${flyOut === 'know' ? -8 : 8}deg`,
+              } as React.CSSProperties}
+            >
+              {flyOut === 'know' ? <Check size={22} strokeWidth={3} /> : <RotateCw size={20} strokeWidth={3} />}
+              {flyOut === 'know' ? 'Got it' : 'Again'}
+            </span>
+          </div>
+        )}
 
         {/* Card area */}
         <main ref={cardScrollRef} className="flex-1 overflow-y-auto overscroll-contain">
@@ -423,13 +522,30 @@ export default function StudyGuidePage() {
                   <span className="truncate">Back to {previousCard.category.topics[previousCard.index].title}</span>
                 </button>
               )}
+              {deckDone ? (
+                <DeckComplete
+                  known={knownTopics.size}
+                  again={unknownTopics.size}
+                  total={topics.length}
+                  onReviewAgain={reviewAgainCards}
+                  onRestart={handleShuffle}
+                  onBack={exitFlashcards}
+                />
+              ) : (
               <div
+                key={riseKey}
+                className={cn(riseKey > 0 && !flyOut && 'card-rise')}
                 onTouchStart={onTouchStart}
                 onTouchMove={onTouchMove}
                 onTouchEnd={onTouchEnd}
                 style={{
-                  transform: `translateX(${swipeDelta}px) rotate(${swipeDelta * 0.025}deg)`,
-                  transition: swipeDelta === 0 ? 'transform 0.3s cubic-bezier(.2,.8,.2,1)' : 'none',
+                  transform: flyOut
+                    ? `translateX(${flyOut === 'know' ? 130 : -130}%) rotate(${flyOut === 'know' ? 14 : -14}deg)`
+                    : `translateX(${swipeDelta}px) rotate(${swipeDelta * 0.025}deg)`,
+                  transition: flyOut
+                    ? 'transform 320ms cubic-bezier(0.4, 0, 1, 1) 140ms, opacity 320ms ease-in 140ms'
+                    : swipeDelta === 0 ? 'transform 0.3s cubic-bezier(.2,.8,.2,1)' : 'none',
+                  opacity: flyOut ? 0.4 : 1,
                   position: 'relative',
                   willChange: 'transform',
                 }}
@@ -443,7 +559,7 @@ export default function StudyGuidePage() {
                     }}
                   >
                     <span
-                      className="px-3.5 py-1.5 rounded-full text-[13px] font-bold text-white"
+                      className={cn('px-3.5 py-1.5 rounded-full text-[13px] font-bold text-white', flyOut && 'invisible')}
                       style={{ backgroundColor: swipeIntent === 'know' ? '#2ea873' : swipeIntent === 'review' ? '#E08E0B' : '#0E1726' }}
                     >
                       {swipeIntent === 'know' ? 'Got it' : swipeIntent === 'review' ? 'Again' : swipeIntent === 'next' ? 'Next card' : 'Previous card'}
@@ -579,15 +695,19 @@ export default function StudyGuidePage() {
                   </div>
                 )}
               </div>
+              )}
 
-              <p className="text-center text-[12px] text-slate-400 font-medium mt-4">
-                {isFlipped ? 'Swipe right if you got it, left to see it again' : 'Swipe to move between cards'}
-              </p>
+              {!deckDone && (
+                <p className="text-center text-[12px] text-slate-400 font-medium mt-4">
+                  {isFlipped ? 'Swipe right if you got it, left to see it again' : 'Swipe to move between cards'}
+                </p>
+              )}
             </div>
           </div>
         </main>
 
         {/* Action bar */}
+        {!deckDone && (
         <footer
           className="shrink-0 bg-white border-t border-slate-900/5 px-4 pt-3"
           style={{ paddingBottom: 'max(12px, env(safe-area-inset-bottom))' }}
@@ -638,6 +758,7 @@ export default function StudyGuidePage() {
             </button>
           </div>
         </footer>
+        )}
 
         {termSheet && (
           <div className="fixed inset-0 z-50 flex items-end justify-center" onClick={() => setTermSheet(null)}>
@@ -852,3 +973,65 @@ export default function StudyGuidePage() {
   );
 }
 
+// End-of-deck summary, so finishing the last card clearly does something
+function DeckComplete({
+  known,
+  again,
+  total,
+  onReviewAgain,
+  onRestart,
+  onBack,
+}: {
+  known: number;
+  again: number;
+  total: number;
+  onReviewAgain: () => void;
+  onRestart: () => void;
+  onBack: () => void;
+}) {
+  useEffect(() => {
+    if (again > 0 || known === 0) return;
+    let cancelled = false;
+    (async () => {
+      const confetti = (await import('canvas-confetti')).default;
+      if (cancelled) return;
+      confetti({ particleCount: 80, spread: 80, startVelocity: 38, origin: { x: 0.5, y: 0.35 }, colors: ['#3abc83', '#4fd49a', '#2ea873', '#f59e0b', '#ffffff'], disableForReducedMotion: true });
+    })();
+    return () => { cancelled = true; };
+  }, [again, known]);
+
+  return (
+    <div className="surface rounded-[28px] px-6 pt-8 pb-6 text-center card-rise">
+      <div className="w-14 h-14 rounded-2xl mx-auto flex items-center justify-center" style={{ backgroundColor: '#e8f8f2' }}>
+        <CheckCircle2 size={28} style={{ color: '#2ea873' }} />
+      </div>
+      <h2 className="text-[24px] font-extrabold text-ink mt-4 tracking-[-0.02em]">Deck complete</h2>
+      <p className="text-[14.5px] text-slate-500 mt-1">
+        {again === 0 ? `You got all ${total} cards.` : `You went through all ${total} cards.`}
+      </p>
+      <div className="grid grid-cols-2 gap-3 mt-5">
+        <div className="rounded-2xl p-4" style={{ backgroundColor: '#e8f8f2' }}>
+          <p className="text-[26px] font-extrabold" style={{ color: '#2ea873' }}>{known}</p>
+          <p className="text-[12px] font-semibold text-slate-500">Got it</p>
+        </div>
+        <div className="rounded-2xl p-4" style={{ backgroundColor: '#FEF3E2' }}>
+          <p className="text-[26px] font-extrabold" style={{ color: '#E08E0B' }}>{again}</p>
+          <p className="text-[12px] font-semibold text-slate-500">To review</p>
+        </div>
+      </div>
+      <div className="flex flex-col gap-2.5 mt-6">
+        {again > 0 && (
+          <button onClick={onReviewAgain} className="btn-primary h-12 rounded-2xl text-[15px] font-bold active:scale-[0.98] transition-transform">
+            Review the {again} “Again” {again === 1 ? 'card' : 'cards'}
+          </button>
+        )}
+        <button onClick={onRestart} className={cn('h-12 rounded-2xl text-[15px] font-bold active:scale-[0.98] transition-transform', again > 0 ? 'btn-secondary' : 'btn-primary')}>
+          Restart deck
+        </button>
+        <button onClick={onBack} className="h-11 rounded-2xl text-[14px] font-semibold text-slate-500">
+          Back to topics
+        </button>
+      </div>
+    </div>
+  );
+}
