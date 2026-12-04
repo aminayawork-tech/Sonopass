@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { ARDMS_DISCLAIMER } from '@/components/Disclaimer';
+import SonoBuddyFooterLine from '@/components/SonoBuddyFooterLine';
 
 import { DOWNLOAD_URL } from '@/lib/storeLinks';
 
@@ -31,6 +32,7 @@ export function BlogShell({ children }: { children: ReactNode }) {
             <Link href="/support" className="hover:text-gray-900">Support</Link>
           </div>
         </div>
+        <SonoBuddyFooterLine />
         <p className="max-w-3xl mx-auto mt-5 text-center text-gray-400 text-[11px] leading-relaxed">{ARDMS_DISCLAIMER}</p>
       </footer>
     </div>

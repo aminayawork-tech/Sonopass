@@ -25,6 +25,7 @@ import MenuModal from '@/components/layout/MenuModal';
 import { ModalitySelectorDropdown } from '@/components/ModalitySelector';
 import GradientIcon, { type GradientName } from '@/components/GradientIcon';
 import AppFooter from '@/components/Disclaimer';
+import SonoBuddyPromo from '@/components/SonoBuddyPromo';
 import { useAuth } from '@/contexts/AuthContext';
 import { getOnboarding, saveOnboarding, daysUntil } from '@/lib/onboarding';
 import { quickTenAccess } from '@/lib/freeQuota';
@@ -211,6 +212,8 @@ export default function DashboardPage() {
             </button>
           </div>
         </div>
+
+        <SonoBuddyPromo />
 
         <AppFooter />
       </div>

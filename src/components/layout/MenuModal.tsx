@@ -1,8 +1,9 @@
 'use client';
 
-import { X, Info, Shield, FileText, HelpCircle, CreditCard, User } from 'lucide-react';
+import { X, Info, Shield, FileText, HelpCircle, CreditCard, User, ScanLine, ArrowUpRight } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
+import { sonoBuddyLink } from '@/components/SonoBuddyPromo';
 import { isNativeApp } from '@/lib/platform';
 
 interface MenuModalProps {
@@ -24,6 +25,10 @@ const menuItems = [
 
 export default function MenuModal({ isOpen, onClose }: MenuModalProps) {
   const [version, setVersion] = useState('v1.0');
+  const [buddyLink, setBuddyLink] = useState<string | null>(null);
+  useEffect(() => {
+    setBuddyLink(sonoBuddyLink());
+  }, []);
 
   // Store app: show the real version and build number (helps confirm which TestFlight build is installed)
   useEffect(() => {
@@ -120,6 +125,29 @@ export default function MenuModal({ isOpen, onClose }: MenuModalProps) {
                   );
                 })}
               </div>
+
+              {/* Sister app */}
+              {buddyLink && (
+                <div className="mt-4 pt-4 border-t border-gray-200">
+                  <h3 className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-2 px-4">From the makers of SonoPass</h3>
+                  <a
+                    href={buddyLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-4 p-4 rounded-xl hover:bg-gray-50 transition-colors active:scale-[0.98]"
+                    onClick={onClose}
+                  >
+                    <div className="flex items-center justify-center w-10 h-10 bg-blue-50 rounded-xl">
+                      <ScanLine className="w-5 h-5 text-blue-600" />
+                    </div>
+                    <span className="flex-1 min-w-0">
+                      <span className="block text-base font-semibold text-gray-900">Get SonoBuddy</span>
+                      <span className="block text-[12.5px] text-gray-500">Pocket sonographer reference</span>
+                    </span>
+                    <ArrowUpRight className="w-4 h-4 text-gray-400" />
+                  </a>
+                </div>
+              )}
             </div>
           </div>
 

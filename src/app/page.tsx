@@ -8,6 +8,7 @@ import {
   Star, Zap, ShieldCheck,
 } from 'lucide-react';
 import { ARDMS_DISCLAIMER } from '@/components/Disclaimer';
+import SonoBuddyFooterLine from '@/components/SonoBuddyFooterLine';
 import { useAuth } from '@/contexts/AuthContext';
 
 import { APP_STORE_URL, PLAY_STORE_URL, DOWNLOAD_URL } from '@/lib/storeLinks';
@@ -365,6 +366,7 @@ export default function LandingPage() {
             © {new Date().getFullYear()} SonoPass · For educational use only.
           </p>
         </div>
+        <SonoBuddyFooterLine />
         <p className="max-w-3xl mx-auto mt-5 text-center text-gray-400 text-[11px] leading-relaxed">{ARDMS_DISCLAIMER}</p>
       </footer>
 
