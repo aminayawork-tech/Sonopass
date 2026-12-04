@@ -13,7 +13,7 @@
 timed like the real thing. Try a free Quick 10 every day.
 **Button:** Get SonoPass
 **Links:**
-- App Store: https://apps.apple.com/app/id6832092029
+- App Store: https://apps.apple.com/us/app/sonopass-ultrasound-exam-prep/id6832092029
 - Google Play: https://play.google.com/store/apps/details?id=com.sonopass.app
 - Web: https://sonopass.com
 

@@ -1,6 +1,6 @@
 // Store pages for the SonoPass apps
 export const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.sonopass.app';
-export const APP_STORE_URL: string | null = 'https://apps.apple.com/app/id6832092029';
+export const APP_STORE_URL: string | null = 'https://apps.apple.com/us/app/sonopass-ultrasound-exam-prep/id6832092029';
 
 // Where "Download App" buttons go: the download badges on the home page
 export const DOWNLOAD_URL = '/#download';
