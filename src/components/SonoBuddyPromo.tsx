@@ -8,6 +8,24 @@ import { storePlatform } from '@/lib/platform';
 
 const HIDE_KEY = 'sonopass_hide_sonobuddy';
 
+// SonoBuddy's real app icon, or a generic icon if the image can't load
+export function SonoBuddyIcon({ size }: { size: number }) {
+  const [failed, setFailed] = useState(false);
+  if (failed) return <GradientIcon icon={ScanLine} gradient="blue" size={size} />;
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={SONOBUDDY.icon}
+      alt="SonoBuddy"
+      width={size}
+      height={size}
+      onError={() => setFailed(true)}
+      className="shrink-0 object-cover"
+      style={{ width: size, height: size, borderRadius: size * 0.225, boxShadow: '0 4px 10px -4px rgba(14,23,38,0.35)' }}
+    />
+  );
+}
+
 // The SonoBuddy store page for this device: App Store on iPhone, Google Play on Android.
 // On the website it prefers the App Store when it's known. Returns null if there's no link to show.
 export function sonoBuddyLink(): string | null {
@@ -54,7 +72,7 @@ export default function SonoBuddyPromo() {
         </button>
         <p className="eyebrow">From the makers of SonoPass</p>
         <div className="flex items-center gap-3 mt-2.5">
-          <GradientIcon icon={ScanLine} gradient="blue" size={44} />
+          <SonoBuddyIcon size={44} />
           <div className="min-w-0">
             <p className="text-[16px] font-extrabold text-ink leading-tight">{SONOBUDDY.name}</p>
             <p className="text-[13px] text-slate-500 mt-0.5 leading-snug">{SONOBUDDY.tagline}, for clinicals and the scan room.</p>

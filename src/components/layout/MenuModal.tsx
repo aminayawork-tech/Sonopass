@@ -1,9 +1,9 @@
 'use client';
 
-import { X, Info, Shield, FileText, HelpCircle, CreditCard, User, ScanLine, ArrowUpRight } from 'lucide-react';
+import { X, Info, Shield, FileText, HelpCircle, CreditCard, User, ArrowUpRight } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { sonoBuddyLink } from '@/components/SonoBuddyPromo';
+import { sonoBuddyLink, SonoBuddyIcon } from '@/components/SonoBuddyPromo';
 import { isNativeApp } from '@/lib/platform';
 
 interface MenuModalProps {
@@ -137,9 +137,7 @@ export default function MenuModal({ isOpen, onClose }: MenuModalProps) {
                     className="flex items-center gap-4 p-4 rounded-xl hover:bg-gray-50 transition-colors active:scale-[0.98]"
                     onClick={onClose}
                   >
-                    <div className="flex items-center justify-center w-10 h-10 bg-blue-50 rounded-xl">
-                      <ScanLine className="w-5 h-5 text-blue-600" />
-                    </div>
+                    <SonoBuddyIcon size={40} />
                     <span className="flex-1 min-w-0">
                       <span className="block text-base font-semibold text-gray-900">Get SonoBuddy</span>
                       <span className="block text-[12.5px] text-gray-500">Pocket sonographer reference</span>

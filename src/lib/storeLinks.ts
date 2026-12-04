@@ -11,6 +11,8 @@ export const DOWNLOAD_URL = '/#download';
 export const SONOBUDDY = {
   name: 'SonoBuddy',
   tagline: 'Your pocket sonographer reference',
+  // SonoBuddy's app icon (square PNG). Until the file exists the promo falls back to a generic icon.
+  icon: '/images/sonobuddy-icon.png',
   appStore: null as string | null,
   playStore: 'https://play.google.com/store/apps/details?id=com.sonobuddy.app',
 };
