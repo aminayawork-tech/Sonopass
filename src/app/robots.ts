@@ -4,7 +4,7 @@ export const dynamic = 'force-static';
 
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: [{ userAgent: '*', allow: '/', disallow: ['/dashboard', '/exam/', '/account', '/subscription', '/onboarding', '/login', '/signup'] }],
+    rules: [{ userAgent: '*', allow: '/', disallow: ['/admin', '/dashboard', '/exam/', '/account', '/subscription', '/onboarding', '/login', '/signup'] }],
     sitemap: 'https://sonopass.com/sitemap.xml',
   };
 }

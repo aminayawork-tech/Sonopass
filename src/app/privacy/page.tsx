@@ -23,7 +23,7 @@ export default function PrivacyPage() {
             We collect information you provide directly to us, such as your study progress, quiz results, and account preferences.
           </p>
           <p className="text-gray-600 mb-4">
-            On the sonopass.com website only, we use Vercel Web Analytics to count page views and see which pages are used. It does not use cookies and does not track you across other websites. The SonoPass iPhone and Android apps do not include analytics or advertising.
+            To improve SonoPass, the website and the iPhone and Android apps record anonymous usage: which screens are opened and where on the screen people tap (positions only, never anything you type), along with in-app purchases (product and price). This is stored with a random install ID and is not linked to your account, name or email. On the website we also use Vercel Web Analytics to count page views; it does not use cookies. SonoPass does not track you across other apps or websites and does not show ads.
           </p>
 
           <h3 className="text-lg font-bold text-gray-900 mb-2">How We Use Your Information</h3>

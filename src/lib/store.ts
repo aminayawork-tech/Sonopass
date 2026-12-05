@@ -1,6 +1,7 @@
 // In-app purchases through Apple (StoreKit 2) and Google Play Billing, with no third-party service.
 // Prices come from App Store Connect / Play Console, already localized for each user.
 import { isNativeApp } from '@/lib/platform';
+import { logPurchase } from '@/lib/analytics';
 
 export type PaidPlan = 'monthly' | 'lifetime';
 
@@ -36,6 +37,7 @@ export async function buyHearts(): Promise<BuyResult> {
       isConsumable: true,   // consumed right away so it can be bought again
       quantity: 1,
     });
+    void recordPurchase(HEARTS_PRODUCT_ID, 'inapp');
     return { ok: true };
   } catch (err) {
     const message = (err as Error)?.message ?? 'Purchase failed';
@@ -48,6 +50,21 @@ export async function buyHearts(): Promise<BuyResult> {
 export const FALLBACK_PRICES: Record<PaidPlan, string> = { monthly: '$9.99', lifetime: '$49.99' };
 
 const CACHE_KEY = 'sonopass_store_pro';
+
+// Records a completed purchase (with its store price) for the admin dashboard. Never throws.
+async function recordPurchase(productId: string, kind: 'subs' | 'inapp') {
+  try {
+    const { NativePurchases, PURCHASE_TYPE } = await plugin();
+    const { products } = await NativePurchases.getProducts({
+      productIdentifiers: [productId],
+      productType: kind === 'subs' ? PURCHASE_TYPE.SUBS : PURCHASE_TYPE.INAPP,
+    });
+    const p = products.find((x) => x.identifier === productId) as { price?: number; currencyCode?: string } | undefined;
+    await logPurchase(productId, typeof p?.price === 'number' ? p.price : null, p?.currencyCode ?? null);
+  } catch {
+    await logPurchase(productId, null, null);
+  }
+}
 
 async function plugin() {
   const mod = await import('@capgo/native-purchases');
@@ -134,6 +151,7 @@ export async function buy(plan: PaidPlan): Promise<BuyResult> {
     });
     const owned = await getStorePlan();
     if (!owned) return { ok: false, cancelled: false, message: 'The purchase is pending. Pro unlocks as soon as it completes.' };
+    void recordPurchase(PRODUCT_IDS[plan], plan === 'monthly' ? 'subs' : 'inapp');
     return { ok: true };
   } catch (err) {
     const message = (err as Error)?.message ?? 'Purchase failed';

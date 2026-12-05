@@ -1,5 +1,6 @@
 import UIKit
 import Capacitor
+import WebKit
 
 class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     var window: UIWindow?
@@ -32,6 +33,18 @@ class SonoPassViewController: CAPBridgeViewController {
 
     override func capacitorDidLoad() {
         super.capacitorDidLoad()
+        // Marks TestFlight and Xcode builds so their analytics and purchases count as test data
+        let receipt = Bundle.main.appStoreReceiptURL?.lastPathComponent
+        #if DEBUG
+        let isTestBuild = true
+        #else
+        let isTestBuild = receipt == "sandboxReceipt"
+        #endif
+        if isTestBuild {
+            let script = WKUserScript(source: "window.__sonopassEnv = 'test';", injectionTime: .atDocumentStart, forMainFrameOnly: true)
+            webView?.configuration.userContentController.addUserScript(script)
+        }
+
         guard let scrollView = webView?.scrollView else { return }
         scrollView.showsVerticalScrollIndicator = false
         scrollView.showsHorizontalScrollIndicator = false

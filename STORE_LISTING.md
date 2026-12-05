@@ -126,7 +126,15 @@ Data collected, all **linked to the user**, **not used for tracking**:
 | Identifiers → Device ID | App Functionality (2-device limit; an ID the app generates, not the advertising ID) |
 | Usage Data → Product Interaction | App Functionality (study progress, streak, stats synced to the account) |
 
-No analytics, advertising or third-party tracking SDKs are included.
+Also collected, **not linked to the user** (anonymous install ID), **not used for tracking**, from
+version 2.3 (tap analytics, see `src/lib/analytics.ts`):
+| Data type | Purpose |
+|---|---|
+| Usage Data → Product Interaction | Analytics (which screens are opened and where people tap) |
+| Purchases → Purchase History | Analytics (product and price of in-app purchases, for revenue reporting) |
+
+No advertising or third-party tracking SDKs are included. The data never leaves SonoPass's own Supabase
+database.
 
 ### Screenshots
 
@@ -158,8 +166,9 @@ description, so it helps that it naturally repeats ultrasound, sonography, regis
 and flashcards.
 
 **Data safety form:** the same data as the App Privacy table above. Collected: email, name, user
-IDs, app interactions. Encrypted in transit: yes. Users can request deletion: yes (in-app
-Account → Delete account). Shared with third parties: no.
+IDs, app interactions (App functionality **and Analytics**), purchase history (Analytics). Encrypted in
+transit: yes. Users can request deletion: yes (in-app Account → Delete account). Shared with third
+parties: no.
 
 **Graphics:** app icon 512 × 512 (`assets/icon-only.png` resized), feature graphic 1024 × 500, and at
 least 2 phone screenshots (the same 6 as iOS work).

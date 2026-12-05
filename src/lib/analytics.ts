@@ -1,0 +1,218 @@
+// Anonymous tap analytics for the admin heatmap (/admin/heatmap).
+// Records which screens are opened and where people tap (positions only, never what they type), with a
+// random install ID that is not linked to their account. Events queue on the device and upload in small
+// batches, so taps made offline appear once the app reconnects.
+import { getSupabase } from '@/lib/supabase/client';
+import { storePlatform } from '@/lib/platform';
+
+export type AnalyticsPlatform = 'web' | 'ios' | 'android';
+type Env = 'prod' | 'test';
+
+type EventRow = {
+  platform: AnalyticsPlatform;
+  env: Env;
+  install_id: string;
+  session_id: string;
+  screen: string;
+  kind: 'view' | 'tap';
+  x?: number;
+  y?: number;
+  layer?: 'content' | 'fixed';
+  vw?: number;
+  vh?: number;
+  created_at: string;
+  day: string;
+};
+
+const QUEUE_KEY = 'sonopass_analytics_queue';
+const INSTALL_KEY = 'sonopass_analytics_install';
+const SESSION_KEY = 'sonopass_analytics_session';
+const MAX_QUEUE = 800;
+const FLUSH_MS = 10000;
+const SESSION_IDLE_MS = 30 * 60 * 1000;
+
+let started = false;
+let queue: EventRow[] = [];
+let flushing = false;
+let currentScreen = '/';
+
+function randomId() {
+  return Math.random().toString(36).slice(2) + Date.now().toString(36);
+}
+
+function safeGet(key: string): string | null {
+  try { return localStorage.getItem(key); } catch { return null; }
+}
+function safeSet(key: string, value: string) {
+  try { localStorage.setItem(key, value); } catch { /* ignore */ }
+}
+
+function installId(): string {
+  let id = safeGet(INSTALL_KEY);
+  if (!id) {
+    id = randomId();
+    safeSet(INSTALL_KEY, id);
+  }
+  return id;
+}
+
+// A new session after 30 minutes without activity
+function sessionId(): string {
+  const now = Date.now();
+  try {
+    const saved = JSON.parse(sessionStorage.getItem(SESSION_KEY) || 'null') as { id: string; at: number } | null;
+    if (saved && now - saved.at < SESSION_IDLE_MS) {
+      sessionStorage.setItem(SESSION_KEY, JSON.stringify({ id: saved.id, at: now }));
+      return saved.id;
+    }
+    const id = randomId();
+    sessionStorage.setItem(SESSION_KEY, JSON.stringify({ id, at: now }));
+    return id;
+  } catch {
+    return 'nosession';
+  }
+}
+
+export function analyticsPlatform(): AnalyticsPlatform {
+  return storePlatform() ?? 'web';
+}
+
+// Test data: TestFlight / Xcode builds (flag set by the iOS app), local development, previews
+function analyticsEnv(): Env {
+  if (typeof window === 'undefined') return 'prod';
+  const w = window as unknown as { __sonopassEnv?: string };
+  if (w.__sonopassEnv === 'test') return 'test';
+  const host = window.location.hostname;
+  if (host === 'localhost' || host === '127.0.0.1' || host.endsWith('.vercel.app')) return 'test';
+  return 'prod';
+}
+
+export function normalizeScreen(pathname: string): string {
+  return (pathname || '/').replace(/\.html$/, '').replace(/\/$/, '') || '/';
+}
+
+function excluded(screen: string) {
+  if (screen.startsWith('/admin')) return true;
+  if (typeof window === 'undefined') return true;
+  // The admin heatmap preview loads screens in a frame; never count those
+  if (window.self !== window.top) return true;
+  return false;
+}
+
+// The element that scrolls the page: <main> on screens with the bottom bar, #app-scroll in the store
+// app, otherwise the document. Shared with the heatmap overlay so positions line up.
+export function pageScroller(): HTMLElement {
+  const main = document.querySelector('main');
+  if (main && main.scrollHeight > main.clientHeight + 1 && getComputedStyle(main).overflowY !== 'visible') return main;
+  const app = document.getElementById('app-scroll');
+  if (app && app.scrollHeight > app.clientHeight + 1 && getComputedStyle(app).overflowY !== 'visible') return app;
+  return (document.scrollingElement as HTMLElement) || document.documentElement;
+}
+
+function insideFixed(el: Element | null): boolean {
+  for (let n = el; n && n !== document.body; n = n.parentElement) {
+    const pos = getComputedStyle(n).position;
+    if (pos === 'fixed' || pos === 'sticky') return true;
+  }
+  return false;
+}
+
+function push(row: Omit<EventRow, 'platform' | 'env' | 'install_id' | 'session_id' | 'created_at' | 'day'>) {
+  const now = new Date();
+  queue.push({
+    platform: analyticsPlatform(),
+    env: analyticsEnv(),
+    install_id: installId(),
+    session_id: sessionId(),
+    created_at: now.toISOString(),
+    day: now.toISOString().slice(0, 10),
+    ...row,
+  });
+  if (queue.length > MAX_QUEUE) queue = queue.slice(-MAX_QUEUE);
+  safeSet(QUEUE_KEY, JSON.stringify(queue));
+}
+
+export function trackScreen(pathname: string) {
+  const screen = normalizeScreen(pathname);
+  currentScreen = screen;
+  if (!started || excluded(screen)) return;
+  push({ screen, kind: 'view' });
+}
+
+function onTap(e: MouseEvent) {
+  const screen = currentScreen;
+  if (excluded(screen)) return;
+  const vw = window.innerWidth;
+  const vh = window.innerHeight;
+  const x = Math.round((e.clientX / Math.max(1, vw)) * 1000) / 1000;
+  if (insideFixed(e.target as Element)) {
+    // Fixed bars: measure from whichever screen edge is closer (bottom bars stay at the bottom)
+    const y = e.clientY > vh / 2 ? e.clientY - vh : e.clientY;
+    push({ screen, kind: 'tap', x, y: Math.round(y), layer: 'fixed', vw, vh });
+    return;
+  }
+  const scroller = pageScroller();
+  const isDoc = scroller === document.scrollingElement || scroller === document.documentElement;
+  const top = isDoc ? 0 : scroller.getBoundingClientRect().top;
+  const y = e.clientY - top + (isDoc ? window.scrollY : scroller.scrollTop);
+  push({ screen, kind: 'tap', x, y: Math.round(y), layer: 'content', vw, vh });
+}
+
+async function flush() {
+  if (flushing || queue.length === 0) return;
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
+  const supabase = getSupabase();
+  if (!supabase) return;
+  flushing = true;
+  const batch = queue.slice(0, 200);
+  try {
+    const { error } = await supabase.from('analytics_events').insert(batch);
+    if (!error) {
+      queue = queue.slice(batch.length);
+      safeSet(QUEUE_KEY, JSON.stringify(queue));
+    }
+  } catch {
+    // offline or blocked: keep the queue and try again later
+  } finally {
+    flushing = false;
+  }
+}
+
+export function startAnalytics() {
+  if (started || typeof window === 'undefined') return;
+  if (window.self !== window.top) return; // heatmap preview frame
+  started = true;
+  try {
+    const saved = JSON.parse(safeGet(QUEUE_KEY) || '[]');
+    if (Array.isArray(saved)) queue = saved.slice(-MAX_QUEUE);
+  } catch {
+    queue = [];
+  }
+  document.addEventListener('click', onTap, { capture: true, passive: true });
+  window.setInterval(() => void flush(), FLUSH_MS);
+  window.addEventListener('online', () => void flush());
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') void flush();
+  });
+  void flush();
+}
+
+// Purchases for the dashboard's revenue numbers (price before Apple's / Google's cut)
+export async function logPurchase(productId: string, price: number | null, currency: string | null) {
+  const platform = analyticsPlatform();
+  if (platform === 'web') return;
+  const supabase = getSupabase();
+  if (!supabase) return;
+  try {
+    await supabase.from('purchases').insert({
+      platform,
+      env: analyticsEnv(),
+      install_id: installId(),
+      product_id: productId,
+      price,
+      currency,
+    });
+  } catch {
+    // Never let analytics get in the way of a purchase
+  }
+}
