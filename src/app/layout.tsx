@@ -1,8 +1,19 @@
 import type { Metadata, Viewport } from "next";
+import localFont from "next/font/local";
 import "./globals.css";
+
+// Plus Jakarta Sans (SIL Open Font License), bundled so builds don't depend on Google Fonts
+const sans = localFont({
+  src: "./fonts/PlusJakartaSans-latin.woff2",
+  weight: "200 800",
+  variable: "--font-sans",
+  display: "swap",
+});
 import { ModalityProvider } from "@/contexts/ModalityContext";
 import AppInitializer from "@/components/AppInitializer";
-import SessionProvider from "@/components/providers/SessionProvider";
+import { AuthProvider } from "@/contexts/AuthContext";
+import AccessGuard from "@/components/AccessGuard";
+import WebAnalytics from "@/components/WebAnalytics";
 
 export const metadata: Metadata = {
   title: "SonoPass - Ultrasound Registry Exam Prep",
@@ -34,7 +45,7 @@ export const viewport: Viewport = {
   maximumScale: 1,
   userScalable: false,
   viewportFit: "cover",
-  themeColor: "#10B981",
+  themeColor: "#FFFFFF",
 };
 
 export default function RootLayout({
@@ -43,15 +54,28 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={sans.variable}>
+      <head>
+        {/* Store app: mark <html> for the status-bar spacing in globals.css; skip the website home page; and since a
+            reload of e.g. /account is answered with the home page file, load account.html instead */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){if(!/SonoPassApp/.test(navigator.userAgent))return;document.documentElement.classList.add('native-app');var l=location,p=l.pathname;if(p==='/'||p==='/index.html'){l.replace('/dashboard.html');return}if(p.split('/').pop().indexOf('.')<0){l.replace(p.replace(/\\/$/,'')+'.html'+l.search+l.hash)}})()`,
+          }}
+        />
+      </head>
       <body className="font-sans antialiased">
-        <SessionProvider>
-          <AppInitializer>
-            <ModalityProvider>
-              {children}
-            </ModalityProvider>
-          </AppInitializer>
-        </SessionProvider>
+        {/* In the store app every screen scrolls inside this box (see globals.css); on the web it's a plain wrapper */}
+        <div id="app-scroll">
+          <ModalityProvider>
+            <AuthProvider>
+              <AppInitializer>
+                <AccessGuard>{children}</AccessGuard>
+              </AppInitializer>
+            </AuthProvider>
+          </ModalityProvider>
+        </div>
+        <WebAnalytics />
       </body>
     </html>
   );

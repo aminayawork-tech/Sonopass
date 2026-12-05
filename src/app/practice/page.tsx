@@ -1,312 +1,145 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import Link from 'next/link';
-import { Card } from '@/components/ui/card';
-import { Button } from '@/components/ui/button';
+import { useRouter } from 'next/navigation';
 import { useModality } from '@/contexts/ModalityContext';
-import { getStats, getCurrentModalityStats } from '@/lib/userStats';
 import {
-  BookOpen, GraduationCap, Library, Users, ChevronRight,
-  Zap, Target, Search, TrendingUp, CheckCircle, Heart, Brain,
-  Activity, BarChart3, AlertTriangle, Stethoscope, Waves, Sparkles
+  ChevronRight, Zap, Target, Heart, Brain,
+  Activity, AlertTriangle, Stethoscope, Waves,
 } from 'lucide-react';
 import AppLayout from '@/components/layout/AppLayout';
+import { allQuestions } from '@/lib/questions';
+import AppFooter from '@/components/Disclaimer';
 
-type TabType = 'topics' | 'study-guide' | 'glossary';
+const CARD_GRADIENTS = [
+  'linear-gradient(135deg, #7c3aed 0%, #a855f7 100%)',
+  'linear-gradient(135deg, #2563eb 0%, #3b82f6 100%)',
+  'linear-gradient(135deg, #059669 0%, #10b981 100%)',
+  'linear-gradient(135deg, #d97706 0%, #f59e0b 100%)',
+  'linear-gradient(135deg, #e11d48 0%, #f43f5e 100%)',
+  'linear-gradient(135deg, #0891b2 0%, #06b6d4 100%)',
+  'linear-gradient(135deg, #4f46e5 0%, #6366f1 100%)',
+  'linear-gradient(135deg, #b45309 0%, #d97706 100%)',
+];
+
+// Maps generic icon keys (fallback path)
+const ICON_MAP: { [key: string]: any } = {
+  'heart': Heart, 'brain': Brain, 'activity': Activity,
+  'alert-triangle': AlertTriangle, 'zap': Zap, 'waves': Waves,
+  'target': Target, 'shield': Stethoscope, 'default': Stethoscope,
+};
+
+// Maps category name → icon component
+const CATEGORY_ICONS: { [key: string]: any } = {
+  'Cerebrovascular': Brain,
+  'Cerebrovascular System': Brain,
+  'Arterial Anatomy': Heart,
+  'Arterial Hemodynamics': Activity,
+  'Arterial Disease': AlertTriangle,
+  'Arterial Testing': Target,
+  'Venous Anatomy': Waves,
+  'Venous Hemodynamics': Activity,
+  'Venous Disease': AlertTriangle,
+  'Venous Testing': Target,
+  'Physics & Instrumentation': Zap,
+  'General & Other': Stethoscope,
+  'Vascular': Stethoscope,
+  'Ultrasound Physics': Waves,
+  'Transducers': Zap,
+  'Image Optimization': Target,
+  'Artifacts': AlertTriangle,
+  'Doppler': Activity,
+  'Bioeffects': Heart,
+};
 
 export default function StudyModePage() {
-  const { currentModality } = useModality();
-  const [stats, setStats] = useState<any>(null);
-  const [activeTab, setActiveTab] = useState<TabType>('topics');
-  const [categories, setCategories] = useState<any[]>([]);
+  const router = useRouter();
+  const { currentModality, loadQuestions } = useModality();
+  const [categories, setCategories] = useState<{ name: string; total: number; icon: string }[]>([]);
 
-  useEffect(() => {
-    setStats(getStats());
-  }, []);
-
-  // Load categories dynamically based on modality
   useEffect(() => {
     const loadCategories = async () => {
       if (!currentModality) return;
-
       try {
-        const response = await fetch(`/study-guides/${currentModality.id}/categories.json`);
-        if (response.ok) {
-          const data = await response.json();
-
-          // Map categories with icon components and progress data
-          const mappedCategories = Array.isArray(data) ? data.map((cat: any, idx: number) => ({
-            id: cat.id,
-            name: cat.title,
-            icon: cat.icon, // We'll handle icon mapping in the render
-            progress: 0, // TODO: Calculate actual progress from stats
-            completed: 0,
-            total: cat.questionCount || 0,
-          })) : [];
-
-          setCategories(mappedCategories);
-        }
-      } catch (error) {
-        console.error('Failed to load categories:', error);
-        // Fallback to empty array
+        const questionsData = await loadQuestions();
+        const map = new Map<string, number>();
+        allQuestions<any>(questionsData).forEach((q) => {
+          map.set(q.category, (map.get(q.category) || 0) + 1);
+        });
+        const sorted = Array.from(map.entries())
+          .sort((a, b) => b[1] - a[1])
+          .map(([name, total]) => ({ name, total, icon: 'default' }));
+        setCategories(sorted);
+      } catch {
         setCategories([]);
       }
     };
-
     loadCategories();
-  }, [currentModality]);
-
-  const modalityStats = stats ? getCurrentModalityStats(stats) : null;
-  const accuracy = modalityStats && modalityStats.totalAnswered > 0
-    ? Math.round((modalityStats.totalCorrect / modalityStats.totalAnswered) * 100)
-    : 0;
-
-  // Map emoji/icon names to lucide-react icons
-  const getIconComponent = (iconName: string) => {
-    const iconMap: { [key: string]: any } = {
-      '🫀': Heart,
-      'heart': Heart,
-      '📖': BookOpen,
-      'book': BookOpen,
-      '🧠': Brain,
-      'brain': Brain,
-      '❤️': Heart,
-      '📊': BarChart3,
-      'activity': Activity,
-      '⚠️': AlertTriangle,
-      'alert-triangle': AlertTriangle,
-      '⚡': Zap,
-      'zap': Zap,
-      '🔊': Waves,
-      'waves': Waves,
-      '🎯': Target,
-      'target': Target,
-      '🛡️': Stethoscope,
-      'shield': Stethoscope,
-      'default': BookOpen,
-    };
-    return iconMap[iconName] || iconMap['default'];
-  };
+  }, [currentModality, loadQuestions]);
 
   return (
     <AppLayout>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-6 space-y-5 sm:space-y-6">
+      <div className="min-h-screen pb-nav" style={{ backgroundColor: '#F5F7FA' }}>
+
         {/* Page Header */}
-        <div>
-          <h1 className="text-2xl sm:text-3xl font-bold text-sono-gray-900">Study Mode</h1>
-          <p className="text-sm sm:text-base text-sono-gray-600 mt-1">
-            Your unified learning hub — topics, guides, glossary, and study groups
-          </p>
+        <div className="px-5 pt-14 pb-5">
+          <h1 className="text-3xl font-extrabold tracking-tight text-gray-900">Study Mode</h1>
+          <p className="text-gray-500 text-[14px] mt-0.5">Practice by topic and category</p>
         </div>
 
-        {/* Tab Navigation */}
-        <div className="bg-white rounded-2xl p-1 shadow-sm border border-sono-gray-300 flex gap-1 overflow-x-auto no-scrollbar">
-          <button
-            onClick={() => setActiveTab('topics')}
-            className={`flex-1 min-w-[110px] px-4 py-3 rounded-xl font-medium text-sm transition-all duration-200 whitespace-nowrap ${
-              activeTab === 'topics'
-                ? 'bg-sono-green-ultrasound text-white shadow-md'
-                : 'text-sono-gray-600 hover:bg-sono-gray-100'
-            }`}
-          >
-            <BookOpen className="w-4 h-4 inline-block mr-1.5" />
-            Topics
-          </button>
-          <button
-            onClick={() => setActiveTab('study-guide')}
-            className={`flex-1 min-w-[140px] px-4 py-3 rounded-xl font-medium text-sm transition-all duration-200 whitespace-nowrap ${
-              activeTab === 'study-guide'
-                ? 'bg-sono-green-ultrasound text-white shadow-md'
-                : 'text-sono-gray-600 hover:bg-sono-gray-100'
-            }`}
-          >
-            <GraduationCap className="w-4 h-4 inline-block mr-1.5" />
-            Study Guide
-          </button>
-          <button
-            onClick={() => setActiveTab('glossary')}
-            className={`flex-1 min-w-[115px] px-4 py-3 rounded-xl font-medium text-sm transition-all duration-200 whitespace-nowrap ${
-              activeTab === 'glossary'
-                ? 'bg-sono-green-ultrasound text-white shadow-md'
-                : 'text-sono-gray-600 hover:bg-sono-gray-100'
-            }`}
-          >
-            <Library className="w-4 h-4 inline-block mr-1.5" />
-            Glossary
-          </button>
+        {/* Quick Actions */}
+        <div className="px-5 mb-7">
+          <p className="eyebrow mb-3">Quick Start</p>
+          <div className="flex flex-col gap-2.5">
+            <button
+              onClick={() => router.push('/exam/quick-10')}
+              className="bg-white rounded-2xl px-4 py-3.5 flex items-center gap-4 text-left active:scale-[0.98] transition-all surface"
+            >
+              <div className="w-9 h-9 rounded-xl flex items-center justify-center shrink-0" style={{ backgroundColor: '#e8f8f2' }}>
+                <Zap size={17} style={{ color: '#3abc83' }} strokeWidth={1.75} />
+              </div>
+              <div className="flex-1 min-w-0">
+                <p className="text-[14px] font-bold text-gray-900">Quick 10</p>
+                <p className="text-[11px] text-gray-400 leading-snug">10 random questions · ~5 minutes</p>
+              </div>
+              <ChevronRight size={16} className="text-gray-300 shrink-0" />
+            </button>
+
+          </div>
         </div>
 
-        {/* Universal Search */}
-        <div className="relative">
-          <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-sono-gray-500" />
-          <input
-            type="text"
-            placeholder={`Search ${activeTab === 'topics' ? 'topics' : activeTab === 'study-guide' ? 'study materials' : 'terms'}...`}
-            className="w-full pl-12 pr-4 py-4 bg-white border border-sono-gray-300 rounded-2xl text-sono-gray-900 placeholder-sono-gray-500 focus:outline-none focus:ring-2 focus:ring-sono-green-ultrasound transition-all shadow-sm"
-          />
-        </div>
+        {/* Topic Categories — colorful grid */}
+        <div className="px-5 mb-7">
+          <p className="eyebrow mb-3">Topic Categories</p>
 
-        {/* Content Area */}
-        {activeTab === 'topics' && (
-          <div className="space-y-4">
-            <div className="flex items-center justify-between">
-              <h2 className="text-lg sm:text-xl font-bold text-sono-gray-900">Topic Categories</h2>
-              <Link href="/exam/study">
-                <Button variant="link" className="text-sono-green-ultrasound text-sm">
-                  Start Quiz →
-                </Button>
-              </Link>
+          {categories.length === 0 ? (
+            <div className="bg-white rounded-2xl px-4 py-6 text-center surface">
+              <p className="text-[13px] text-gray-400">Loading categories…</p>
             </div>
-
-            {/* Category List */}
-            <div className="space-y-3">
-              {categories.map((category) => {
-                const IconComponent = getIconComponent(category.icon);
+          ) : (
+            <div className="grid grid-cols-2 gap-3">
+              {categories.map((cat, idx) => {
+                const IconComponent = CATEGORY_ICONS[cat.name] || ICON_MAP[cat.icon] || Stethoscope;
+                const gradient = CARD_GRADIENTS[idx % CARD_GRADIENTS.length];
                 return (
-                  <Link key={category.id} href={`/exam/study?category=${encodeURIComponent(category.name)}`}>
-                    <Card className="p-5 sm:p-6 bg-white border border-sono-gray-300 shadow-sm hover:shadow-lg transition-all active:scale-[0.99] cursor-pointer rounded-2xl">
-                      <div className="flex flex-col sm:flex-row sm:items-center gap-4">
-                        {/* Icon & Title */}
-                        <div className="flex items-center gap-4 flex-1 min-w-0">
-                          <div className="flex-shrink-0 w-10 h-10 sm:w-12 sm:h-12 bg-[#39b981]/10 rounded-xl flex items-center justify-center">
-                            <IconComponent className="w-5 h-5 sm:w-6 sm:h-6 text-[#39b981]" />
-                          </div>
-                          <div className="flex-1 min-w-0">
-                            <h3 className="font-bold text-sono-gray-900 text-base sm:text-lg mb-1">
-                              {category.name}
-                            </h3>
-                            <p className="text-xs sm:text-sm text-sono-gray-600">
-                              {category.completed}/{category.total} questions
-                            </p>
-                          </div>
-                        </div>
-
-                        {/* Progress */}
-                        <div className="flex items-center gap-4 sm:gap-6">
-                          <div className="flex-1 sm:w-40">
-                            <div className="flex items-center justify-between mb-1.5">
-                              <span className="text-xs font-medium text-sono-gray-600">Progress</span>
-                              <span className="text-sm font-bold text-sono-gray-900">{category.progress}%</span>
-                            </div>
-                            <div className="h-2 bg-sono-gray-200 rounded-full overflow-hidden">
-                              <div
-                                className="h-full transition-all duration-500 rounded-full"
-                                style={{ width: `${category.progress}%`, backgroundColor: '#39b981' }}
-                              />
-                            </div>
-                          </div>
-
-                          {/* CTA */}
-                          <Button
-                            size="sm"
-                            className="flex-shrink-0 text-white hover:opacity-90"
-                            style={{ backgroundColor: '#39b981' }}
-                          >
-                            {category.progress >= 90 ? (
-                              <>
-                                <CheckCircle className="w-4 h-4 mr-1" />
-                                Review
-                              </>
-                            ) : category.progress > 0 ? (
-                              'Continue →'
-                            ) : (
-                              'Start →'
-                            )}
-                          </Button>
-                        </div>
-                      </div>
-                    </Card>
-                  </Link>
+                  <button
+                    key={cat.name}
+                    onClick={() => router.push(`/exam/study?category=${encodeURIComponent(cat.name)}&direct=1`)}
+                    className="rounded-2xl p-4 flex flex-col items-center text-center active:scale-[0.97] transition-all shadow-md"
+                    style={{ background: gradient }}
+                  >
+                    <IconComponent size={28} className="text-white mb-2 opacity-90" strokeWidth={1.75} />
+                    <p className="text-[13px] font-extrabold text-white leading-snug mb-1">{cat.name}</p>
+                    <p className="text-[22px] font-extrabold text-white leading-none">{cat.total}</p>
+                    <p className="text-[11px] text-white/80 font-semibold">Questions</p>
+                  </button>
                 );
               })}
             </div>
+          )}
+        </div>
 
-            {/* Quick Actions */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-4">
-              <Link href="/exam/quick-10">
-                <Card className="p-5 bg-gradient-to-br from-sono-green-ultrasound to-sono-green-soft text-sono-gray-900 hover:shadow-lg transition-all cursor-pointer rounded-2xl">
-                  <div className="flex items-center gap-3 mb-2">
-                    <Zap className="w-6 h-6" />
-                    <h3 className="font-bold text-lg">Quick 10</h3>
-                  </div>
-                  <p className="text-sm opacity-90">10 random questions for daily practice</p>
-                </Card>
-              </Link>
-
-              <Link href="/progress">
-                <Card className="p-5 bg-gradient-to-br from-sono-blue-soft to-sono-blue-light text-white hover:shadow-lg transition-all cursor-pointer rounded-2xl">
-                  <div className="flex items-center gap-3 mb-2">
-                    <TrendingUp className="w-6 h-6" />
-                    <h3 className="font-bold text-lg">View Progress</h3>
-                  </div>
-                  <p className="text-sm opacity-90">See detailed analytics and weak areas</p>
-                </Card>
-              </Link>
-            </div>
-          </div>
-        )}
-
-        {activeTab === 'study-guide' && (
-          <div className="space-y-4">
-            <h2 className="text-lg sm:text-xl font-bold text-sono-gray-900">Study Guide</h2>
-            <Link href="/study-guide">
-              <Card className="p-6 bg-white border border-sono-gray-300 shadow-sm hover:shadow-lg transition-all active:scale-[0.99] cursor-pointer rounded-2xl">
-                <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-4 flex-1">
-                    <div className="p-4 bg-sono-green-ultrasound/10 rounded-xl">
-                      <GraduationCap className="w-8 h-8 text-sono-green-ultrasound" />
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-sono-gray-900 text-lg mb-1">View Full Study Guide</h3>
-                      <p className="text-sm text-sono-gray-600">Comprehensive theory, anatomy & protocols</p>
-                    </div>
-                  </div>
-                  <ChevronRight className="w-6 h-6 text-sono-gray-400" />
-                </div>
-              </Card>
-            </Link>
-          </div>
-        )}
-
-        {activeTab === 'glossary' && (
-          <div className="space-y-4">
-            <h2 className="text-lg sm:text-xl font-bold text-sono-gray-900">Glossary</h2>
-            <Link href="/glossary">
-              <Card className="p-6 bg-white border border-sono-gray-300 shadow-sm hover:shadow-lg transition-all active:scale-[0.99] cursor-pointer rounded-2xl">
-                <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-4 flex-1">
-                    <div className="p-4 bg-sono-blue-soft/10 rounded-xl">
-                      <Library className="w-8 h-8 text-sono-blue-soft" />
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-sono-gray-900 text-lg mb-1">View Full Glossary</h3>
-                      <p className="text-sm text-sono-gray-600">Essential medical terms & definitions</p>
-                    </div>
-                  </div>
-                  <ChevronRight className="w-6 h-6 text-sono-gray-400" />
-                </div>
-              </Card>
-            </Link>
-          </div>
-        )}
-
-        {/* Performance Insight */}
-        {accuracy > 0 && accuracy < 75 && (
-          <Card className="p-5 sm:p-6 bg-gradient-to-r from-sono-green-ultrasound/5 to-sono-blue-soft/5 border border-sono-green-ultrasound/20 rounded-2xl">
-            <div className="flex items-start gap-4">
-              <div className="p-3 bg-sono-green-ultrasound/10 rounded-xl flex-shrink-0">
-                <Target className="w-6 h-6 text-sono-green-ultrasound" />
-              </div>
-              <div className="flex-1">
-                <h3 className="font-bold text-sono-gray-900 mb-1">Boost Your Registry Readiness</h3>
-                <p className="text-sm text-sono-gray-600">
-                  Master these topics to improve your accuracy from {accuracy}% to {Math.min(100, accuracy + 15)}%
-                </p>
-              </div>
-            </div>
-          </Card>
-        )}
+        <AppFooter />
       </div>
     </AppLayout>
   );

@@ -2,24 +2,29 @@
   "modality": "vascular",
   "categories": [
     "Cerebrovascular",
-    "Arterial Anatomy",
-    "Arterial Hemodynamics",
     "Physics & Instrumentation",
-    "Arterial Disease",
+    "Arterial Anatomy",
     "General & Other",
+    "Treatment & Procedures",
+    "Clinical Applications",
     "Venous Anatomy",
     "Venous Hemodynamics",
     "Venous Disease",
-    "Treatment & Procedures",
-    "Clinical Applications"
+    "Arterial Hemodynamics",
+    "Arterial Disease"
   ],
   "categoryTotals": {
-    "Cerebrovascular": 53,
-    "Arterial Anatomy": 30,
-    "Arterial Hemodynamics": 28,
-    "Physics & Instrumentation": 18,
-    "Arterial Disease": 16,
-    "General & Other": 62
+    "Cerebrovascular": 84,
+    "Physics & Instrumentation": 39,
+    "Arterial Anatomy": 22,
+    "General & Other": 34,
+    "Treatment & Procedures": 22,
+    "Clinical Applications": 77,
+    "Venous Anatomy": 30,
+    "Venous Hemodynamics": 25,
+    "Venous Disease": 74,
+    "Arterial Hemodynamics": 52,
+    "Arterial Disease": 51
   },
   "examModes": [
     {
@@ -41,8 +46,8 @@
     {
       "id": "mock-1",
       "name": "Mock Exam 1",
-      "description": "Full practice exam (72 questions)",
-      "questionCount": 72,
+      "description": "Full-length exam: 170 questions, 3 hours",
+      "questionCount": 170,
       "shuffle": true,
       "showAnswers": false,
       "timed": false
@@ -50,13 +55,22 @@
     {
       "id": "mock-2",
       "name": "Mock Exam 2",
-      "description": "Full practice exam (72 questions)",
-      "questionCount": 72,
+      "description": "Full-length exam: 170 questions, 3 hours",
+      "questionCount": 170,
+      "shuffle": true,
+      "showAnswers": false,
+      "timed": false
+    },
+    {
+      "id": "mock-3",
+      "name": "Mock Exam 3",
+      "description": "Full-length exam: 170 questions, 3 hours",
+      "questionCount": 170,
       "shuffle": true,
       "showAnswers": false,
       "timed": false
     }
   ],
-  "totalQuestions": 200,
+  "totalQuestions": 510,
   "passingScore": 75
 }

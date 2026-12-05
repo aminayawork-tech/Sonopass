@@ -1,0 +1,52 @@
+{
+  "categories": [
+    "Anatomy & Physiology",
+    "Measurements & Hemodynamics",
+    "Valvular Stenosis",
+    "Valvular Regurgitation & Prosthetic Valves",
+    "Cardiomyopathies & Ventricular Function",
+    "Coronary Artery Disease",
+    "Pericardial Disease & Masses",
+    "Adult Congenital & Aortic Disease",
+    "Instrumentation, TEE & Contrast"
+  ],
+  "categoryTotals": {
+    "Anatomy & Physiology": 38,
+    "Measurements & Hemodynamics": 39,
+    "Valvular Stenosis": 39,
+    "Valvular Regurgitation & Prosthetic Valves": 39,
+    "Cardiomyopathies & Ventricular Function": 39,
+    "Coronary Artery Disease": 38,
+    "Pericardial Disease & Masses": 36,
+    "Adult Congenital & Aortic Disease": 36,
+    "Instrumentation, TEE & Contrast": 36
+  },
+  "examModes": [
+    {
+      "id": "quick-10",
+      "name": "Quick 10",
+      "description": "10 random AE questions",
+      "route": "/exam/quick-10"
+    },
+    {
+      "id": "study",
+      "name": "Study Mode",
+      "description": "Practice by category with instant feedback",
+      "route": "/exam/study"
+    },
+    {
+      "id": "mock-1",
+      "name": "Mock Exam 1",
+      "description": "Full-length exam: 170 questions, 3 hours",
+      "route": "/exam/mock-1"
+    },
+    {
+      "id": "mock-2",
+      "name": "Mock Exam 2",
+      "description": "Full-length exam: 170 questions, 3 hours",
+      "route": "/exam/mock-2"
+    }
+  ],
+  "totalQuestions": 340,
+  "passingScore": 555
+}

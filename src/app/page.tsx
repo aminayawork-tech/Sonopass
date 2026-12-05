@@ -5,18 +5,19 @@ import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import {
   Brain, BookOpen, TrendingUp, ClipboardList,
-  Star, Zap, ShieldCheck, ArrowRight,
+  Star, Zap, ShieldCheck,
 } from 'lucide-react';
+import { ARDMS_DISCLAIMER } from '@/components/Disclaimer';
+import { useAuth } from '@/contexts/AuthContext';
 
-const APP_STORE_URL = 'https://apps.apple.com/app/sonopass';
-const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.sonopass';
+import { APP_STORE_URL, PLAY_STORE_URL, DOWNLOAD_URL } from '@/lib/storeLinks';
 
 const FEATURES = [
   {
     Icon: Brain,
     color: 'bg-emerald-50 text-emerald-600',
     title: 'Practice Questions',
-    desc: '1000+ exam-style questions with detailed explanations — practice by topic or take full mock exams.',
+    desc: '3,200+ exam-style questions with detailed explanations — practice by topic or take full mock exams.',
   },
   {
     Icon: ClipboardList,
@@ -66,6 +67,23 @@ const TESTIMONIALS = [
 ];
 
 function AppStoreBadge() {
+  // Until Apple approves the app there is no App Store page to link to
+  if (!APP_STORE_URL) {
+    return (
+      <div
+        className="inline-flex items-center gap-2.5 bg-black/60 text-white px-5 py-3 rounded-xl cursor-default"
+        aria-label="Coming soon to the App Store"
+      >
+        <svg viewBox="0 0 24 24" className="w-5 h-5 fill-white shrink-0">
+          <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.940 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.980l-.09.06c-.22.14-2.19 1.28-2.17 3.81.03 3.02 2.65 4.03 2.68 4.04l-.06.17zM13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.830 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+        </svg>
+        <div className="text-left">
+          <div className="text-[10px] text-gray-300 leading-none mb-0.5">Coming soon to the</div>
+          <div className="text-[15px] font-semibold leading-none">App Store</div>
+        </div>
+      </div>
+    );
+  }
   return (
     <a
       href={APP_STORE_URL}
@@ -101,7 +119,9 @@ function PlayStoreBadge() {
 
 export default function LandingPage() {
   const router = useRouter();
-  const [isStandalone, setIsStandalone] = useState<boolean | null>(null);
+  const { user } = useAuth();
+  // Render the page right away (search engines and first paint); only installed web-app users get redirected
+  const [isStandalone, setIsStandalone] = useState(false);
 
   useEffect(() => {
     const standalone =
@@ -112,7 +132,7 @@ export default function LandingPage() {
     if (standalone) router.replace('/dashboard');
   }, [router]);
 
-  if (isStandalone === null || isStandalone) {
+  if (isStandalone) {
     return <div className="min-h-screen bg-white" />;
   }
 
@@ -126,20 +146,40 @@ export default function LandingPage() {
             <span className="text-gray-900">Sono</span>
             <span style={{ color: '#3abc83' }}>Pass</span>
           </span>
-          <div className="flex items-center gap-3">
-            <Link
-              href="/app"
-              className="text-sm text-gray-500 hover:text-gray-900 transition-colors hidden sm:block"
-            >
-              Open App
-            </Link>
-            <a
-              href={APP_STORE_URL}
-              className="inline-flex items-center gap-2 text-white px-4 py-2 rounded-xl transition-opacity hover:opacity-90 text-sm font-semibold"
-              style={{ backgroundColor: '#3abc83' }}
-            >
-              Download App
-            </a>
+          <div className="flex items-center gap-2 sm:gap-3">
+            {user ? (
+              <Link
+                href="/dashboard"
+                className="inline-flex items-center text-white px-4 py-2 rounded-xl transition-opacity hover:opacity-90 text-sm font-semibold"
+                style={{ backgroundColor: '#3abc83' }}
+              >
+                Open App
+              </Link>
+            ) : (
+              <>
+                <Link
+                  href="/blog"
+                  className="hidden sm:block text-sm font-semibold text-gray-600 hover:text-gray-900 px-3 py-2 transition-colors"
+                >
+                  Blog
+                </Link>
+                <Link
+                  href="/login?next=/dashboard"
+                  className="text-sm font-semibold text-gray-600 hover:text-gray-900 px-3 py-2 transition-colors"
+                >
+                  Log in
+                </Link>
+              </>
+            )}
+            {!user && (
+              <a
+                href={DOWNLOAD_URL}
+                className="inline-flex items-center text-white px-4 py-2 rounded-xl transition-opacity hover:opacity-90 text-sm font-semibold"
+                style={{ backgroundColor: '#3abc83' }}
+              >
+                Download App
+              </a>
+            )}
           </div>
         </div>
       </header>
@@ -164,25 +204,24 @@ export default function LandingPage() {
                 <AppStoreBadge />
                 <PlayStoreBadge />
               </div>
-              <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mt-6">
-                <Link
-                  href="/app"
-                  className="inline-flex items-center gap-2 text-sm font-semibold transition-opacity hover:opacity-80"
-                  style={{ color: '#3abc83' }}
-                >
-                  Try the web app <ArrowRight size={14} />
-                </Link>
-                <div className="flex items-center gap-4">
-                  <div className="flex items-center gap-1">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} size={13} className="text-amber-400 fill-amber-400" />
-                    ))}
-                  </div>
-                  <span className="text-gray-400 text-sm">Loved by students</span>
-                  <div className="flex items-center gap-1.5">
-                    <ShieldCheck size={13} className="text-emerald-500" />
-                    <span className="text-gray-400 text-sm">Exam-accurate</span>
-                  </div>
+              {user && (
+                <p className="mt-4 text-sm text-gray-500">
+                  Or{' '}
+                  <Link href="/dashboard" className="font-semibold hover:underline" style={{ color: '#2a9d6f' }}>
+                    open SonoPass on the web →
+                  </Link>
+                </p>
+              )}
+              <div className="flex items-center justify-center lg:justify-start gap-5 mt-6">
+                <div className="flex items-center gap-1">
+                  {[...Array(5)].map((_, i) => (
+                    <Star key={i} size={13} className="text-amber-400 fill-amber-400" />
+                  ))}
+                </div>
+                <span className="text-gray-400 text-sm">Loved by students</span>
+                <div className="flex items-center gap-1.5">
+                  <ShieldCheck size={13} className="text-emerald-500" />
+                  <span className="text-gray-400 text-sm">Exam-accurate</span>
                 </div>
               </div>
             </div>
@@ -191,42 +230,18 @@ export default function LandingPage() {
             <div className="flex-1 flex justify-center lg:justify-end">
               <div className="relative w-[260px] sm:w-[300px]">
                 <div className="absolute inset-0 rounded-full blur-3xl scale-110 opacity-30" style={{ backgroundColor: '#3abc83' }} />
-                <div className="relative rounded-[38px] bg-black shadow-2xl overflow-hidden border-[3px] border-gray-800">
-                  <div className="bg-gray-900 px-5 pt-10 pb-6">
-                    <div className="text-2xl font-black mb-1">
-                      <span className="text-white">Sono</span>
-                      <span style={{ color: '#3abc83' }}>Pass</span>
-                    </div>
-                    <p className="text-gray-400 text-xs mb-5">Your registry exam prep companion</p>
-                    <div className="space-y-2.5">
-                      {['Quick 10 · 5 min', 'Study Mode', 'Mock Exams', 'Study Guide'].map((item, i) => (
-                        <div key={item} className="bg-white/10 rounded-xl px-4 py-3 flex items-center gap-3">
-                          <div className="w-7 h-7 rounded-lg flex items-center justify-center" style={{ backgroundColor: '#3abc8330' }}>
-                            <div className="w-2 h-2 rounded-full" style={{ backgroundColor: '#3abc83' }} />
-                          </div>
-                          <span className="text-white text-xs font-semibold">{item}</span>
-                        </div>
-                      ))}
-                    </div>
-                    <div className="mt-5 grid grid-cols-3 gap-2">
-                      {[['0', 'Streak'], ['0%', 'Accuracy'], ['0', 'Done']].map(([val, label]) => (
-                        <div key={label} className="bg-white/10 rounded-xl p-2.5 text-center">
-                          <div className="text-sm font-black text-white">{val}</div>
-                          <div className="text-[9px] text-gray-400 mt-0.5">{label}</div>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                  <div className="bg-black flex items-center justify-around px-2 pt-2 pb-1.5">
-                    {['Home', 'Study', 'Exams', 'Guide', 'Progress'].map((label, i) => (
-                      <div key={label} className="flex flex-col items-center gap-0.5">
-                        <div className="w-3.5 h-3.5 rounded-sm" style={{ backgroundColor: i === 0 ? '#3abc83' : '#ffffff40' }} />
-                        <span className="text-[7px]" style={{ color: i === 0 ? '#3abc83' : '#ffffff70' }}>{label}</span>
-                      </div>
-                    ))}
-                  </div>
-                  <div className="bg-black flex items-center justify-center pb-2 pt-1">
-                    <div className="w-16 h-[3px] bg-white/20 rounded-full" />
+                <div className="relative rounded-[46px] bg-black p-[10px] shadow-2xl ring-1 ring-gray-800">
+                  <div className="relative rounded-[36px] overflow-hidden bg-[#F4F5F7]">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src="/screenshots/app-home.webp"
+                      alt="SonoPass Home screen with Quick 10, Study Mode, Mock Exams, Study Guide and progress stats"
+                      width={390}
+                      height={844}
+                      className="block w-full h-auto"
+                    />
+                    {/* Dynamic Island */}
+                    <div className="absolute top-[10px] left-1/2 -translate-x-1/2 w-[28%] h-[24px] rounded-full bg-black" />
                   </div>
                 </div>
               </div>
@@ -323,18 +338,12 @@ export default function LandingPage() {
             Your registry exam starts here.
           </h2>
           <p className="text-emerald-100 mb-8 leading-relaxed">
-            Download SonoPass on iOS and Android, or open the web app and start studying today.
+            Download SonoPass on iPhone and Android and start studying today.
           </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-4">
+          <div id="download" className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-4 scroll-mt-24">
             <AppStoreBadge />
             <PlayStoreBadge />
           </div>
-          <Link
-            href="/app"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-100 hover:text-white transition-colors"
-          >
-            Or open the web app <ArrowRight size={14} />
-          </Link>
           <p className="text-emerald-200 text-xs mt-4">Free practice questions · No credit card required</p>
         </div>
       </section>
@@ -347,7 +356,8 @@ export default function LandingPage() {
             <span style={{ color: '#3abc83' }}>Pass</span>
           </span>
           <div className="flex items-center gap-5">
-            <Link href="/app" className="text-gray-400 hover:text-gray-900 text-sm transition-colors">Web App</Link>
+            <Link href="/login?next=/dashboard" className="text-gray-400 hover:text-gray-900 text-sm transition-colors">Log in</Link>
+            <Link href="/blog" className="text-gray-400 hover:text-gray-900 text-sm transition-colors">Blog</Link>
             <Link href="/privacy" className="text-gray-400 hover:text-gray-900 text-sm transition-colors">Privacy</Link>
             <Link href="/support" className="text-gray-400 hover:text-gray-900 text-sm transition-colors">Support</Link>
           </div>
@@ -355,6 +365,7 @@ export default function LandingPage() {
             © {new Date().getFullYear()} SonoPass · For educational use only.
           </p>
         </div>
+        <p className="max-w-3xl mx-auto mt-5 text-center text-gray-400 text-[11px] leading-relaxed">{ARDMS_DISCLAIMER}</p>
       </footer>
 
     </div>

@@ -155,6 +155,44 @@ body.focus-mode-active::before {
   }
 }
 
+/* Premium surface system */
+@layer components {
+  .surface {
+    background: #fff;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    box-shadow:
+      0 1px 2px rgba(15, 23, 42, 0.04),
+      0 8px 24px -12px rgba(15, 23, 42, 0.12);
+  }
+
+  .eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #8a94a6;
+  }
+
+  .text-ink {
+    color: #0e1726;
+  }
+
+  .btn-primary {
+    background: linear-gradient(180deg, #3fc48a 0%, #2ea873 100%);
+    color: #fff;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.25),
+      0 6px 16px -6px rgba(46, 168, 115, 0.55);
+  }
+
+  .btn-secondary {
+    background: #fff;
+    color: #0e1726;
+    border: 1px solid rgba(15, 23, 42, 0.1);
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  }
+}
+
 /* Mobile optimizations */
 @layer utilities {
   /* Touch-friendly minimum sizes */
@@ -372,4 +410,117 @@ body.focus-mode-active::before {
   50% {
     opacity: 0.5;
   }
+}
+
+/* Store app (iOS / Android): the web view runs edge to edge, so keep content out from under the
+   status bar. Bottom areas already use env(safe-area-inset-bottom). */
+html.native-app,
+html.native-app body {
+  background-color: #F4F5F7;
+}
+html.native-app body {
+  padding-top: env(safe-area-inset-top);
+}
+/* Store app: the outer web view never scrolls (iOS could leave it shifted up by the status-bar
+   height, cutting off the top of the screen). Each screen scrolls inside #app-scroll, a normal
+   scroll area that starts below the status bar (iOS won't reliably scroll <body> itself). */
+html.native-app,
+html.native-app body {
+  height: 100%;
+  overflow: hidden;
+}
+html.native-app #app-scroll {
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+}
+html.native-app .h-\[100dvh\] {
+  height: calc(100dvh - env(safe-area-inset-top));
+}
+html.native-app .min-h-screen {
+  min-height: calc(100vh - env(safe-area-inset-top));
+}
+html.native-app .min-h-\[100dvh\] {
+  min-height: calc(100dvh - env(safe-area-inset-top));
+}
+html.native-app .fixed.inset-0,
+html.native-app .fixed.top-0 {
+  top: env(safe-area-inset-top);
+}
+html.native-app .fixed.top-3 {
+  top: calc(0.75rem + env(safe-area-inset-top));
+}
+html.native-app .fixed.top-16 {
+  top: calc(4rem + env(safe-area-inset-top));
+}
+html.native-app .fixed.top-20 {
+  top: calc(5rem + env(safe-area-inset-top));
+}
+html.native-app main .pt-14 {
+  padding-top: 1.75rem;
+}
+
+/* iOS date inputs ignore width:100% unless the native appearance is removed */
+input.date-input {
+  -webkit-appearance: none;
+  appearance: none;
+  display: block;
+}
+input.date-input::-webkit-date-and-time-value {
+  text-align: left;
+  margin: 0;
+}
+/* Store app: headers pinned while scrolling stop below the status bar, and the status-bar strip
+   gets a solid background so scrolled content never shows behind the clock */
+
+html.native-app body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: env(safe-area-inset-top);
+  background: #F4F5F7;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+/* Blog article typography */
+.blog-content { color: #374151; font-size: 1.0625rem; line-height: 1.75; }
+.blog-content > * + * { margin-top: 1.1em; }
+.blog-content h2 { font-size: 1.6rem; font-weight: 900; letter-spacing: -0.02em; color: #111827; line-height: 1.25; margin-top: 2.2em; }
+.blog-content h3 { font-size: 1.2rem; font-weight: 800; color: #111827; line-height: 1.35; margin-top: 1.8em; }
+.blog-content p { margin-top: 1em; }
+.blog-content a { color: #2a9d6f; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.blog-content strong { color: #111827; font-weight: 700; }
+.blog-content ul, .blog-content ol { padding-left: 1.4em; }
+.blog-content ul { list-style: disc; }
+.blog-content ol { list-style: decimal; }
+.blog-content li { margin-top: 0.4em; }
+.blog-content li::marker { color: #3abc83; }
+.blog-content blockquote { border-left: 4px solid #3abc83; background: #f0fdf6; padding: 0.8em 1.1em; border-radius: 0 12px 12px 0; color: #1f2937; }
+.blog-content table { width: 100%; border-collapse: collapse; font-size: 0.95rem; display: block; overflow-x: auto; }
+.blog-content th, .blog-content td { border: 1px solid #e5e7eb; padding: 0.6em 0.8em; text-align: left; vertical-align: top; }
+.blog-content th { background: #f9fafb; font-weight: 700; color: #111827; }
+.blog-content hr { border: 0; border-top: 1px solid #e5e7eb; margin: 2.2em 0; }
+
+/* App: hide scroll bars everywhere, keep scrolling */
+html.native-app *,
+html.native-app {
+  scrollbar-width: none;
+}
+html.native-app *::-webkit-scrollbar,
+html.native-app::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; width: 0; height: 0; }
+
+/* Store app: screens with the bottom bar fill the scroll area exactly, so it never scrolls by itself
+   (only <main> inside it scrolls) */
+html.native-app .app-frame {
+  height: 100%;
 }

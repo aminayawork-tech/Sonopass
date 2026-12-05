@@ -1,7 +1,9 @@
 'use client';
 
-import { X, Info, Shield, FileText, HelpCircle, CreditCard, BookOpen, Brain, Users } from 'lucide-react';
-import { useEffect } from 'react';
+import { X, Info, Shield, FileText, HelpCircle, CreditCard, User } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
+import { isNativeApp } from '@/lib/platform';
 
 interface MenuModalProps {
   isOpen: boolean;
@@ -9,8 +11,7 @@ interface MenuModalProps {
 }
 
 const quickAccessItems = [
-  { id: 'study-guide', label: 'Study Guide', icon: BookOpen, href: '/study-guide' },
-  { id: 'mock-exams', label: 'Mock Exams', icon: Brain, href: '/exam/mock-exams' },
+  { id: 'account', label: 'Account', icon: User, href: '/account' },
 ];
 
 const menuItems = [
@@ -22,21 +23,31 @@ const menuItems = [
 ];
 
 export default function MenuModal({ isOpen, onClose }: MenuModalProps) {
-  useEffect(() => {
-    if (isOpen) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = 'unset';
-    }
+  const [version, setVersion] = useState('v1.0');
 
+  // Store app: show the real version and build number (helps confirm which TestFlight build is installed)
+  useEffect(() => {
+    if (!isOpen || !isNativeApp()) return;
+    import('@capacitor/app')
+      .then(({ App }) => App.getInfo())
+      .then((info) => setVersion(`v${info.version} (${info.build})`))
+      .catch(() => {});
+  }, [isOpen]);
+
+  useEffect(() => {
+    // Clear the inline style afterwards ('' rather than 'unset') so the app's own scroll settings
+    // in globals.css apply again; 'unset' overrode them and could stop screens from scrolling.
+    if (!isOpen) return;
+    document.body.style.overflow = 'hidden';
     return () => {
-      document.body.style.overflow = 'unset';
+      document.body.style.overflow = '';
     };
   }, [isOpen]);
 
   if (!isOpen) return null;
 
-  return (
+  // Rendered at the top level of the page so nothing on the screen (like the bottom bar) can sit on top of it
+  return createPortal(
     <>
       {/* Backdrop */}
       <div
@@ -63,7 +74,7 @@ export default function MenuModal({ isOpen, onClose }: MenuModalProps) {
             <div className="p-4 space-y-1">
               {/* Quick Access Section */}
               <div className="mb-4">
-                <h3 className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-2 px-4">Quick Access</h3>
+                <h3 className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-2 px-4">Your Account</h3>
                 {quickAccessItems.map((item) => {
                   const Icon = item.icon;
                   return (
@@ -113,13 +124,14 @@ export default function MenuModal({ isOpen, onClose }: MenuModalProps) {
           </div>
 
           {/* Footer */}
-          <div className="p-4 border-t">
+          <div className="p-4 border-t" style={{ paddingBottom: 'max(16px, env(safe-area-inset-bottom))' }}>
             <div className="text-sm text-gray-500 text-center">
-              SonoPass v1.0
+              SonoPass {version}
             </div>
           </div>
         </div>
       </div>
-    </>
+    </>,
+    document.body,
   );
 }

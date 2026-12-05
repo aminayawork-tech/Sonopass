@@ -1,29 +1,71 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import Link from 'next/link';
-import { Card } from '@/components/ui/card';
-import { Button } from '@/components/ui/button';
-import { Progress } from '@/components/ui/progress';
-import { getStats, getCurrentModalityStats, getBadgeInfo, type UserStats } from '@/lib/userStats';
+import { useRouter } from 'next/navigation';
+import {
+  getStats, getCurrentModalityStats, getRegistryReadiness, BADGES, type UserStats,
+} from '@/lib/userStats';
 import { useModality } from '@/contexts/ModalityContext';
 import {
-  TrendingUp,
-  Target,
-  Award,
-  Flame,
-  Star,
-  CheckCircle,
-  Brain,
-  Clock,
-  Trophy,
-  ChevronRight,
-  AlertCircle,
+  Flame, Target, ListChecks, Star, ChevronRight, ArrowUpRight, Brain, HeartPulse, GitBranch,
+  AlertTriangle, ScanLine, Waves, Droplets, AudioWaveform, Stethoscope, Zap, Gem, Mountain,
+  Award, ClipboardCheck, FileText, Trophy, Lock, type LucideIcon,
 } from 'lucide-react';
 import AppLayout from '@/components/layout/AppLayout';
-import RegistryReadinessWidget from '@/components/RegistryReadinessWidget';
+import GradientIcon, { gradientCss, gradientFor, type GradientName } from '@/components/GradientIcon';
+import AppFooter from '@/components/Disclaimer';
+
+const CATEGORY_STYLE: Record<string, { icon: LucideIcon; gradient: GradientName }> = {
+  'Cerebrovascular': { icon: Brain, gradient: 'violet' },
+  'Arterial Hemodynamics': { icon: HeartPulse, gradient: 'rose' },
+  'Arterial Anatomy': { icon: GitBranch, gradient: 'orange' },
+  'Arterial Disease': { icon: AlertTriangle, gradient: 'amber' },
+  'Arterial Testing': { icon: ScanLine, gradient: 'rose' },
+  'Venous Hemodynamics': { icon: Waves, gradient: 'blue' },
+  'Venous Anatomy': { icon: Droplets, gradient: 'cyan' },
+  'Venous Disease': { icon: AlertTriangle, gradient: 'blue' },
+  'Venous Testing': { icon: ScanLine, gradient: 'indigo' },
+  'Physics & Instrumentation': { icon: AudioWaveform, gradient: 'emerald' },
+};
+
+const BADGE_STYLE: Record<string, { icon: LucideIcon; gradient: GradientName }> = {
+  first_answer: { icon: Target, gradient: 'emerald' },
+  streak_3: { icon: Flame, gradient: 'orange' },
+  streak_7: { icon: Zap, gradient: 'amber' },
+  perfect_10: { icon: Gem, gradient: 'cyan' },
+  halfway: { icon: Mountain, gradient: 'blue' },
+  centurion: { icon: Award, gradient: 'indigo' },
+  cerebrovascular_master: { icon: Brain, gradient: 'violet' },
+  physics_master: { icon: AudioWaveform, gradient: 'emerald' },
+  exam1_complete: { icon: ClipboardCheck, gradient: 'blue' },
+  exam2_complete: { icon: FileText, gradient: 'indigo' },
+  level_5: { icon: Star, gradient: 'amber' },
+  level_10: { icon: Trophy, gradient: 'rose' },
+};
+
+function badgeStyle(id: string, modalityId?: string) {
+  const key = modalityId && id.startsWith(`${modalityId}_`) ? id.slice(modalityId.length + 1) : id;
+  return BADGE_STYLE[key] ?? { icon: Award, gradient: 'indigo' as GradientName };
+}
+
+function accuracyColor(pct: number) {
+  if (pct >= 80) return '#2ea873';
+  if (pct >= 65) return '#2563eb';
+  if (pct >= 50) return '#d97706';
+  return '#e11d48';
+}
+
+function readinessMessage(readiness: number, answered: number) {
+  if (answered === 0) return 'Answer a few questions to see where you stand.';
+  if (readiness >= 90) return "You're registry-ready. Keep it sharp.";
+  if (readiness >= 75) return 'Almost there. Keep going.';
+  if (readiness >= 60) return "You're making great progress.";
+  if (readiness >= 40) return "Keep studying, you've got this.";
+  return "You're just getting started.";
+}
 
 export default function ProgressPage() {
+  const router = useRouter();
   const [stats, setStats] = useState<UserStats | null>(null);
   const { currentModality } = useModality();
 
@@ -32,273 +74,213 @@ export default function ProgressPage() {
   }, []);
 
   const modalityStats = stats ? getCurrentModalityStats(stats) : null;
-
-  const accuracy = modalityStats && modalityStats.totalAnswered > 0
-    ? Math.round((modalityStats.totalCorrect / modalityStats.totalAnswered) * 100)
+  const answered = modalityStats?.totalAnswered ?? 0;
+  const accuracy = modalityStats && answered > 0
+    ? Math.round((modalityStats.totalCorrect / answered) * 100)
     : 0;
-  const xpToNext = modalityStats ? (modalityStats.level * 500) - modalityStats.xp : 500;
-  const xpProgress = modalityStats ? ((modalityStats.xp % 500) / 500) * 100 : 0;
-  const completionRate = currentModality && modalityStats
-    ? Math.round((modalityStats.totalAnswered / currentModality.questionCount) * 100)
-    : 0;
+  const readiness = stats ? getRegistryReadiness(stats) : 0;
+  const bankTotal = currentModality?.questionCount ?? 0;
+  const completionRate = bankTotal > 0 ? Math.min(100, Math.round((answered / bankTotal) * 100)) : 0;
 
-  // Mock category performance data - replace with real data when available
-  const categoryPerformance = [
-    { name: 'Anatomy & Physiology', correct: 45, total: 60, percentage: 75 },
-    { name: 'Hemodynamics', correct: 32, total: 40, percentage: 80 },
-    { name: 'Vascular Protocols', correct: 28, total: 45, percentage: 62 },
-    { name: 'Disease States', correct: 38, total: 50, percentage: 76 },
-    { name: 'Instrumentation', correct: 22, total: 30, percentage: 73 },
+  const categories = Object.entries(modalityStats?.categoryStats ?? {})
+    .filter(([, c]) => c.answered > 0)
+    .map(([name, c]) => ({ name, answered: c.answered, correct: c.correct, pct: Math.round((c.correct / c.answered) * 100) }))
+    .sort((a, b) => a.pct - b.pct);
+
+  const weakest = categories.find((c) => c.answered >= 5 && c.pct < 75);
+
+  const availableBadges = BADGES.filter((b) => b.scope === 'global' || b.modality === currentModality?.id);
+  const earned = new Set(stats?.badges ?? []);
+
+  const ringSize = 128;
+  const ringStroke = 11;
+  const ringRadius = (ringSize - ringStroke) / 2;
+  const ringCircumference = 2 * Math.PI * ringRadius;
+
+  const statTiles: { label: string; value: string; icon: LucideIcon; gradient: GradientName }[] = [
+    { label: 'Day streak', value: String(stats?.streak ?? 0), icon: Flame, gradient: 'orange' },
+    { label: 'Accuracy', value: `${accuracy}%`, icon: Target, gradient: 'emerald' },
+    { label: 'Answered', value: String(answered), icon: ListChecks, gradient: 'indigo' },
+    { label: `${modalityStats?.xp ?? 0} XP`, value: `Level ${modalityStats?.level ?? 1}`, icon: Star, gradient: 'amber' },
   ];
-
-  const weakestCategory = categoryPerformance.reduce((min, cat) =>
-    cat.percentage < min.percentage ? cat : min
-  );
 
   return (
     <AppLayout>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-6 space-y-5 sm:space-y-6">
-        {/* Page Header */}
-        <div className="flex items-center justify-between">
-          <div>
-            <h1 className="text-2xl sm:text-3xl font-bold text-sono-gray-900">Progress</h1>
-            <p className="text-sm sm:text-base text-sono-gray-600 mt-1">
-              Track your learning journey and identify areas for improvement
-            </p>
-          </div>
+      <div className="min-h-screen" style={{ backgroundColor: '#F4F5F7' }}>
+
+        {/* Header */}
+        <div className="px-5 pt-14 pb-5">
+          <h1 className="text-[30px] font-extrabold tracking-[-0.03em] text-ink leading-tight">Progress</h1>
+          <p className="text-slate-500 text-[15px] mt-1">Your road to the registry</p>
         </div>
 
-        {/* Registry Readiness - Hero Section */}
-        <Card className="p-6 sm:p-8 bg-gradient-to-br from-sono-green-ultrasound/5 to-sono-blue-soft/5 border border-sono-green-ultrasound/20 shadow-md rounded-2xl">
-          <div className="flex flex-col items-center">
-            <RegistryReadinessWidget size="large" showLabel={true} />
-          </div>
-        </Card>
-
-        {/* Overall Stats Grid */}
-        <div className="grid grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-4">
-          <Card className="p-4 sm:p-5 bg-white border border-sono-gray-300 rounded-2xl shadow-sm">
-            <div className="flex items-center gap-3 mb-2">
-              <div className="p-2 bg-sono-green-ultrasound/10 rounded-xl">
-                <CheckCircle className="w-5 h-5 text-sono-green-soft" />
-              </div>
-              <div>
-                <div className="text-xl sm:text-2xl font-bold text-sono-gray-900">
-                  {modalityStats?.totalAnswered ?? 0}
-                </div>
-                <div className="text-xs text-sono-gray-600">Questions Done</div>
-              </div>
-            </div>
-          </Card>
-
-          <Card className="p-4 sm:p-5 bg-white border border-sono-gray-300 rounded-2xl shadow-sm">
-            <div className="flex items-center gap-3 mb-2">
-              <div className="p-2 bg-sono-blue-soft/10 rounded-xl">
-                <Target className="w-5 h-5 text-sono-blue-soft" />
-              </div>
-              <div>
-                <div className="text-xl sm:text-2xl font-bold text-sono-blue-soft">{accuracy}%</div>
-                <div className="text-xs text-sono-gray-600">Accuracy</div>
-              </div>
-            </div>
-          </Card>
-
-          <Card className="p-4 sm:p-5 bg-white border border-sono-gray-300 rounded-2xl shadow-sm">
-            <div className="flex items-center gap-3 mb-2">
-              <div className="p-2 bg-sono-orange/10 rounded-xl">
-                <Flame className="w-5 h-5 text-sono-orange" />
-              </div>
-              <div>
-                <div className="text-xl sm:text-2xl font-bold text-sono-orange">
-                  {stats?.streak ?? 0}
-                </div>
-                <div className="text-xs text-sono-gray-600">Day Streak</div>
-              </div>
-            </div>
-          </Card>
-
-          <Card className="p-4 sm:p-5 bg-white border border-sono-gray-300 rounded-2xl shadow-sm">
-            <div className="flex items-center gap-3 mb-2">
-              <div className="p-2 bg-sono-amber/10 rounded-xl">
-                <Star className="w-5 h-5 text-sono-amber" />
-              </div>
-              <div>
-                <div className="text-xl sm:text-2xl font-bold text-sono-amber">
-                  Level {modalityStats?.level ?? 1}
-                </div>
-                <div className="text-xs text-sono-gray-600">{modalityStats?.xp ?? 0} XP</div>
-              </div>
-            </div>
-          </Card>
-
-          <Card className="p-4 sm:p-5 bg-white border border-sono-gray-300 rounded-2xl shadow-sm">
-            <div className="flex items-center gap-3 mb-2">
-              <div className="p-2 bg-sono-purple/10 rounded-xl">
-                <Trophy className="w-5 h-5 text-sono-purple" />
-              </div>
-              <div>
-                <div className="text-xl sm:text-2xl font-bold text-sono-purple">
-                  {stats?.badges?.length ?? 0}
-                </div>
-                <div className="text-xs text-sono-gray-600">Badges</div>
-              </div>
-            </div>
-          </Card>
-        </div>
-
-        {/* Level Progress */}
-        <Card className="p-5 sm:p-6 bg-gradient-to-r from-amber-50 to-orange-50 border border-sono-amber/30 rounded-2xl shadow-sm">
-          <div className="flex items-center justify-between mb-3">
-            <div>
-              <h3 className="text-base sm:text-lg font-bold text-sono-gray-900">Level Progress</h3>
-              <p className="text-xs sm:text-sm text-sono-gray-600">
-                {xpToNext} XP to reach Level {(modalityStats?.level ?? 1) + 1}
-              </p>
-            </div>
-            <Star className="w-7 h-7 sm:w-8 sm:h-8 text-sono-amber" />
-          </div>
-          <Progress value={xpProgress} className="h-3 sm:h-4 bg-amber-100" />
-        </Card>
-
-        {/* Completion Progress */}
-        <Card className="p-5 sm:p-6 bg-white border border-sono-gray-300 rounded-2xl shadow-sm">
-          <div className="flex items-center justify-between mb-3">
-            <div>
-              <h3 className="text-base sm:text-lg font-bold text-sono-gray-900">Question Bank Progress</h3>
-              <p className="text-xs sm:text-sm text-sono-gray-600">
-                {modalityStats?.totalAnswered ?? 0} of {currentModality?.questionCount ?? 0} questions completed
-              </p>
-            </div>
-            <div className="text-2xl sm:text-3xl font-bold text-sono-green-soft">{completionRate}%</div>
-          </div>
-          <Progress value={completionRate} className="h-3 sm:h-4 bg-gray-100" />
-        </Card>
-
-        {/* Performance by Category */}
-        <Card className="p-5 sm:p-6 bg-white border border-sono-gray-300 rounded-2xl shadow-sm">
-          <div className="flex items-center justify-between mb-4">
-            <h3 className="text-base sm:text-lg font-bold text-sono-gray-900">Performance by Category</h3>
-            <Link href="/practice">
-              <Button variant="link" className="text-sono-green-ultrasound text-sm">
-                Study Now →
-              </Button>
-            </Link>
-          </div>
-          <div className="space-y-4">
-            {categoryPerformance.map((category) => (
-              <div key={category.name}>
-                <div className="flex items-center justify-between mb-2">
-                  <div className="flex-1">
-                    <div className="font-semibold text-sono-gray-900">{category.name}</div>
-                    <div className="text-xs sm:text-sm text-sono-gray-600">
-                      {category.correct} / {category.total} correct
-                    </div>
-                  </div>
-                  <div className={`text-xl sm:text-2xl font-bold ${
-                    category.percentage >= 80 ? 'text-sono-green-soft' :
-                    category.percentage >= 70 ? 'text-sono-blue-soft' :
-                    category.percentage >= 60 ? 'text-sono-orange' :
-                    'text-sono-red'
-                  }`}>
-                    {category.percentage}%
-                  </div>
-                </div>
-                <Progress
-                  value={category.percentage}
-                  className={`h-2 ${
-                    category.percentage >= 80 ? 'bg-sono-green-ultrasound/20' :
-                    category.percentage >= 70 ? 'bg-sono-blue-soft/20' :
-                    category.percentage >= 60 ? 'bg-sono-orange/20' :
-                    'bg-sono-red/20'
-                  }`}
+        {/* Readiness hero */}
+        <div className="px-5 mb-6">
+          <div
+            className="rounded-[26px] p-6 flex items-center gap-5"
+            style={{ background: 'linear-gradient(135deg, #0E1726 0%, #1B2A44 100%)', boxShadow: '0 16px 32px -18px rgba(14,23,38,0.7)' }}
+          >
+            <div className="relative shrink-0" style={{ width: ringSize, height: ringSize }}>
+              <svg width={ringSize} height={ringSize} className="-rotate-90">
+                <defs>
+                  <linearGradient id="readinessRing" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stopColor="#10b981" />
+                    <stop offset="100%" stopColor="#6ee7b7" />
+                  </linearGradient>
+                </defs>
+                <circle cx={ringSize / 2} cy={ringSize / 2} r={ringRadius} fill="none" stroke="rgba(255,255,255,0.09)" strokeWidth={ringStroke} />
+                <circle
+                  cx={ringSize / 2} cy={ringSize / 2} r={ringRadius} fill="none"
+                  stroke="url(#readinessRing)" strokeWidth={ringStroke} strokeLinecap="round"
+                  strokeDasharray={ringCircumference}
+                  strokeDashoffset={ringCircumference * (1 - readiness / 100)}
+                  style={{ transition: 'stroke-dashoffset 1s cubic-bezier(.2,.8,.2,1)' }}
                 />
+              </svg>
+              <div className="absolute inset-0 flex flex-col items-center justify-center">
+                <span className="text-[32px] font-extrabold text-white leading-none tracking-tight">{readiness}%</span>
+                <span className="text-[10px] font-semibold text-slate-400 mt-1 uppercase tracking-[0.1em]">Ready</span>
+              </div>
+            </div>
+            <div className="min-w-0">
+              <p className="eyebrow mb-2" style={{ color: '#4fd49a' }}>Registry readiness</p>
+              <p className="text-[16px] font-bold text-white leading-snug">{readinessMessage(readiness, answered)}</p>
+              {answered > 0 && readiness < 75 && (
+                <p className="text-[13px] text-slate-400 mt-1.5">{75 - readiness} points to registry-ready</p>
+              )}
+            </div>
+          </div>
+        </div>
+
+        {/* Stat tiles */}
+        <div className="px-5 mb-7">
+          <div className="grid grid-cols-2 gap-3">
+            {statTiles.map(({ label, value, icon, gradient }) => (
+              <div key={label} className="surface rounded-[22px] p-4 flex items-center gap-3">
+                <GradientIcon icon={icon} gradient={gradient} size={40} />
+                <div className="min-w-0">
+                  <div className="text-[19px] font-extrabold text-ink leading-none tracking-tight truncate">{value}</div>
+                  <div className="text-[11.5px] text-slate-400 font-medium mt-1 truncate">{label}</div>
+                </div>
               </div>
             ))}
           </div>
-        </Card>
+        </div>
 
-        {/* Weak Areas Focus */}
-        {weakestCategory.percentage < 75 && (
-          <Card className="p-5 sm:p-6 bg-gradient-to-r from-sono-green-ultrasound/5 to-sono-blue-soft/5 border border-sono-green-ultrasound/20 rounded-2xl shadow-sm">
-            <div className="flex items-start gap-4">
-              <div className="p-3 bg-sono-green-ultrasound/10 rounded-xl flex-shrink-0">
-                <AlertCircle className="w-6 h-6 text-sono-green-ultrasound" />
+        {/* Question bank */}
+        <div className="px-5 mb-7">
+          <p className="eyebrow mb-3">Question bank</p>
+          <div className="surface rounded-[22px] p-5">
+            <div className="flex items-end justify-between mb-3">
+              <div>
+                <span className="text-[26px] font-extrabold text-ink leading-none tracking-tight">{answered}</span>
+                <span className="text-[14px] font-semibold text-slate-400"> / {bankTotal}</span>
               </div>
-              <div className="flex-1">
-                <h3 className="text-base sm:text-lg font-bold text-sono-gray-900 mb-1">Focus Area Detected</h3>
-                <p className="text-sm sm:text-base text-sono-gray-700 mb-4">
-                  Your weakest category is <strong>{weakestCategory.name}</strong> at {weakestCategory.percentage}%.
-                  Focus your practice here to improve your overall score!
-                </p>
-                <Link href="/practice">
-                  <Button className="bg-sono-green-ultrasound hover:bg-sono-green-soft text-white rounded-xl h-11">
-                    <Target className="w-4 h-4 mr-2" />
-                    Practice This Category
-                  </Button>
-                </Link>
-              </div>
+              <span className="text-[13px] font-bold" style={{ color: '#2ea873' }}>{completionRate}% covered</span>
             </div>
-          </Card>
+            <div className="h-2 bg-slate-100 rounded-full overflow-hidden">
+              <div className="h-full rounded-full transition-all" style={{ width: `${completionRate}%`, background: gradientCss('emerald') }} />
+            </div>
+          </div>
+        </div>
+
+        {/* Focus area */}
+        {weakest && (
+          <div className="px-5 mb-7">
+            <button
+              onClick={() => router.push('/practice')}
+              className="w-full text-left rounded-[22px] p-5 relative overflow-hidden active:scale-[0.98] transition-transform"
+              style={{ background: gradientCss((CATEGORY_STYLE[weakest.name]?.gradient) ?? 'rose') }}
+            >
+              <div className="absolute -right-8 -top-10 w-36 h-36 rounded-full bg-white/10" />
+              <p className="eyebrow relative" style={{ color: 'rgba(255,255,255,0.8)' }}>Focus area</p>
+              <p className="relative text-[18px] font-extrabold text-white leading-snug mt-2">{weakest.name}</p>
+              <p className="relative text-[13.5px] text-white/85 leading-relaxed mt-1">
+                {weakest.pct}% correct so far. This is your biggest opportunity to raise your readiness.
+              </p>
+              <span className="relative inline-flex items-center gap-1.5 mt-4 px-3.5 py-2 rounded-full bg-white text-[13px] font-bold text-ink">
+                Practice now <ArrowUpRight size={14} />
+              </span>
+            </button>
+          </div>
         )}
 
-        {/* Badges Section */}
-        {stats && stats.badges && stats.badges.length > 0 && (
-          <Card className="p-5 sm:p-6 bg-white border border-sono-gray-300 rounded-2xl shadow-sm">
-            <h3 className="text-base sm:text-lg font-bold text-sono-gray-900 mb-4">Badges Earned</h3>
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3 sm:gap-4">
-              {stats.badges.map((badgeId, index) => {
-                const badgeInfo = getBadgeInfo(badgeId);
+        {/* By category */}
+        <div className="px-5 mb-7">
+          <p className="eyebrow mb-3">By category</p>
+          {categories.length === 0 ? (
+            <div className="surface rounded-[22px] p-6 text-center">
+              <p className="text-[15px] font-bold text-ink">No category data yet</p>
+              <p className="text-[13px] text-slate-500 mt-1">Your strengths and weak spots will show up here as you answer questions.</p>
+              <button
+                onClick={() => router.push('/practice')}
+                className="btn-primary mt-4 h-11 px-5 rounded-2xl text-[14px] font-bold active:scale-[0.98] transition-transform"
+              >
+                Start studying
+              </button>
+            </div>
+          ) : (
+            <div className="surface rounded-[22px] divide-y divide-slate-100">
+              {categories.map((cat) => {
+                const style = CATEGORY_STYLE[cat.name] ?? { icon: Stethoscope, gradient: gradientFor(cat.name) };
+                const color = accuracyColor(cat.pct);
                 return (
-                  <div
-                    key={badgeId || index}
-                    className="flex flex-col items-center p-4 bg-gradient-to-br from-amber-50 to-orange-50 rounded-xl border border-sono-amber/30"
+                  <button
+                    key={cat.name}
+                    onClick={() => router.push(`/exam/study?category=${encodeURIComponent(cat.name)}&direct=1`)}
+                    className="w-full px-4 py-3.5 flex items-center gap-3.5 text-left active:bg-slate-50 transition-colors first:rounded-t-[22px] last:rounded-b-[22px]"
                   >
-                    <div className="text-3xl mb-2">{badgeInfo?.icon || '🏆'}</div>
-                    <div className="text-xs sm:text-sm font-semibold text-center text-sono-gray-900">
-                      {badgeInfo?.name || badgeId}
-                    </div>
-                    {badgeInfo?.description && (
-                      <div className="text-[10px] sm:text-xs text-sono-gray-600 text-center mt-1">
-                        {badgeInfo.description}
+                    <GradientIcon icon={style.icon} gradient={style.gradient} size={38} />
+                    <div className="flex-1 min-w-0">
+                      <div className="flex items-center justify-between gap-2">
+                        <p className="text-[14.5px] font-bold text-ink truncate">{cat.name}</p>
+                        <p className="text-[14px] font-extrabold shrink-0" style={{ color }}>{cat.pct}%</p>
                       </div>
-                    )}
-                  </div>
+                      <div className="flex items-center gap-2.5 mt-1.5">
+                        <div className="flex-1 h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                          <div className="h-full rounded-full" style={{ width: `${cat.pct}%`, backgroundColor: color }} />
+                        </div>
+                        <span className="text-[11px] font-semibold text-slate-400 shrink-0">{cat.correct}/{cat.answered}</span>
+                      </div>
+                    </div>
+                    <ChevronRight size={16} className="text-slate-300 shrink-0" />
+                  </button>
                 );
               })}
             </div>
-          </Card>
-        )}
+          )}
+        </div>
 
-        {/* Study Recommendations */}
-        <Card className="p-5 sm:p-6 bg-gradient-to-r from-sono-green-ultrasound/5 to-sono-green-soft/5 border border-sono-green-soft/30 rounded-2xl shadow-sm">
-          <h3 className="text-base sm:text-lg font-bold text-sono-gray-900 mb-4">📚 Study Recommendations</h3>
-          <div className="space-y-3">
-            {accuracy < 70 && (
-              <div className="flex items-start gap-3">
-                <Brain className="w-5 h-5 text-sono-green-soft flex-shrink-0 mt-0.5" />
-                <p className="text-sm sm:text-base text-sono-gray-700">
-                  <strong>Use Study Mode:</strong> Your accuracy is below 70%. Try Study Mode for instant feedback and better understanding.
-                </p>
-              </div>
-            )}
-            {completionRate < 50 && (
-              <div className="flex items-start gap-3">
-                <Target className="w-5 h-5 text-sono-green-soft flex-shrink-0 mt-0.5" />
-                <p className="text-sm sm:text-base text-sono-gray-700">
-                  <strong>Keep Practicing:</strong> You&apos;ve completed {completionRate}% of the question bank. More practice will improve your confidence!
-                </p>
-              </div>
-            )}
-            {accuracy >= 80 && completionRate >= 60 && (
-              <div className="flex items-start gap-3">
-                <Trophy className="w-5 h-5 text-sono-green-soft flex-shrink-0 mt-0.5" />
-                <p className="text-sm sm:text-base text-sono-gray-700">
-                  <strong>Ready for Mock Exams:</strong> Your performance is strong! Time to test yourself with full-length mock exams.
-                </p>
-              </div>
-            )}
+        {/* Achievements */}
+        <div className="px-5 mb-7">
+          <div className="flex items-center justify-between mb-3">
+            <p className="eyebrow">Achievements</p>
+            <p className="text-[12px] font-semibold text-slate-400">
+              {availableBadges.filter((b) => earned.has(b.id)).length}/{availableBadges.length}
+            </p>
           </div>
-        </Card>
+          <div className="grid grid-cols-3 gap-3">
+            {availableBadges.map((badge) => {
+              const isEarned = earned.has(badge.id);
+              const style = badgeStyle(badge.id, currentModality?.id);
+              return (
+                <div key={badge.id} className="surface rounded-[20px] px-2 py-4 flex flex-col items-center text-center">
+                  {isEarned ? (
+                    <GradientIcon icon={style.icon} gradient={style.gradient} size={42} />
+                  ) : (
+                    <div className="w-[42px] h-[42px] rounded-[13px] bg-slate-100 flex items-center justify-center">
+                      <Lock size={16} className="text-slate-300" />
+                    </div>
+                  )}
+                  <p className={`text-[12px] font-bold leading-tight mt-2.5 ${isEarned ? 'text-ink' : 'text-slate-400'}`}>{badge.name}</p>
+                  <p className="text-[10.5px] text-slate-400 leading-snug mt-1">{badge.description}</p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+
+        <AppFooter />
       </div>
     </AppLayout>
   );

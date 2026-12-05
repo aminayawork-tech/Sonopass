@@ -1,15 +1,18 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import Link from 'next/link';
-import { Card } from '@/components/ui/card';
-import { Button } from '@/components/ui/button';
-import { Brain, CheckCircle2, Clock, ArrowRight, Zap, Target } from 'lucide-react';
+import { useRouter } from 'next/navigation';
+import { CheckCircle2, Clock, Zap, ChevronRight, ArrowRight } from 'lucide-react';
 import { useModality } from '@/contexts/ModalityContext';
 import { getStats, getCurrentModalityStats, type UserStats } from '@/lib/userStats';
 import AppLayout from '@/components/layout/AppLayout';
+import { gradientCss, GRADIENTS, type GradientName } from '@/components/GradientIcon';
+import AppFooter from '@/components/Disclaimer';
+
+const EXAM_GRADIENTS: GradientName[] = ['violet', 'blue', 'cyan', 'rose', 'indigo', 'amber'];
 
 export default function MockExamsPage() {
+  const router = useRouter();
   const { currentModality } = useModality();
   const [stats, setStats] = useState<UserStats | null>(null);
 
@@ -19,184 +22,163 @@ export default function MockExamsPage() {
 
   const modalityStats = stats ? getCurrentModalityStats(stats) : null;
 
-  // Get mock exams from current modality
   const mockExams = currentModality?.examModes.filter(mode =>
     mode.id.startsWith('mock-')
   ) || [];
 
-  // Get exam stats from examScores array
   const getExamStats = (examId: string) => {
-    if (!modalityStats) {
-      return { completed: false, bestScore: 0, attempts: 0 };
-    }
-
+    if (!modalityStats) return { completed: false, bestScore: 0, attempts: 0 };
     const examScores = modalityStats.examScores.filter(e => e.exam === examId);
     const attempts = examScores.length;
-    const completed = attempts > 0;
-    const bestScore = examScores.length > 0
+    const bestScore = attempts > 0
       ? Math.max(...examScores.map(e => Math.round((e.score / e.total) * 100)))
       : 0;
-
-    return { completed, bestScore, attempts };
+    return { completed: attempts > 0, bestScore, attempts };
   };
+
+  const completedCount = mockExams.filter(e => getExamStats(e.id).completed).length;
+  const accuracy = modalityStats && modalityStats.totalAnswered > 0
+    ? Math.round((modalityStats.totalCorrect / modalityStats.totalAnswered) * 100)
+    : 0;
 
   return (
     <AppLayout>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-6 space-y-5 sm:space-y-6">
-        {/* Page Header */}
-        <div>
-          <div className="flex items-center gap-4 mb-4">
-            <div className="w-12 h-12 sm:w-16 sm:h-16 rounded-2xl bg-sono-purple/10 flex items-center justify-center">
-              <Brain className="w-6 h-6 sm:w-8 sm:h-8 text-sono-purple" />
-            </div>
-            <div>
-              <h1 className="text-2xl sm:text-3xl font-bold text-sono-gray-900">Mock Exams</h1>
-              <p className="text-sm sm:text-base text-sono-gray-600 mt-1">
-                Full-length practice exams to test your knowledge
-              </p>
-            </div>
-          </div>
+      <div className="min-h-screen" style={{ backgroundColor: '#F4F5F7' }}>
 
-          {/* Stats Summary */}
-          <div className="grid grid-cols-3 gap-3 sm:gap-4">
-            <Card className="bg-white border border-sono-gray-300 rounded-2xl p-4 sm:p-5">
-              <div className="text-2xl sm:text-3xl font-bold text-sono-gray-900">
-                {mockExams.filter(e => getExamStats(e.id).completed).length}/{mockExams.length}
+        {/* Header */}
+        <div className="px-5 pt-14 pb-5">
+          <h1 className="text-[30px] font-extrabold tracking-[-0.03em] text-ink leading-tight">Mock Exams</h1>
+          <p className="text-slate-500 text-[15px] mt-1">Practice under real registry conditions</p>
+        </div>
+
+        {/* Readiness summary */}
+        <div className="px-5 mb-6">
+          <div
+            className="rounded-[24px] p-5"
+            style={{ background: 'linear-gradient(135deg, #0E1726 0%, #1B2A44 100%)', boxShadow: '0 14px 30px -16px rgba(14,23,38,0.65)' }}
+          >
+            <p className="eyebrow mb-4" style={{ color: '#4fd49a' }}>Exam readiness</p>
+            <div className="grid grid-cols-3 divide-x divide-white/10">
+              <div className="pr-3">
+                <div className="text-[26px] font-extrabold text-white leading-none tracking-tight">
+                  {completedCount}<span className="text-slate-500 text-[18px]">/{mockExams.length}</span>
+                </div>
+                <div className="text-[11px] text-slate-400 font-medium mt-1.5">Exams done</div>
               </div>
-              <div className="text-xs sm:text-sm text-sono-gray-600 mt-1">Completed</div>
-            </Card>
-            <Card className="bg-white border border-sono-gray-300 rounded-2xl p-4 sm:p-5">
-              <div className="text-2xl sm:text-3xl font-bold text-sono-green-soft">
-                {Math.round(mockExams.reduce((acc, e) => acc + getExamStats(e.id).bestScore, 0) / mockExams.length) || 0}%
+              <div className="px-3">
+                <div className="text-[26px] font-extrabold leading-none tracking-tight" style={{ color: '#4fd49a' }}>{accuracy}%</div>
+                <div className="text-[11px] text-slate-400 font-medium mt-1.5">Accuracy</div>
               </div>
-              <div className="text-xs sm:text-sm text-sono-gray-600 mt-1">Avg Score</div>
-            </Card>
-            <Card className="bg-white border border-sono-gray-300 rounded-2xl p-4 sm:p-5">
-              <div className="text-2xl sm:text-3xl font-bold text-sono-blue-soft">
-                {mockExams.reduce((acc, e) => acc + getExamStats(e.id).attempts, 0)}
+              <div className="pl-3">
+                <div className="text-[26px] font-extrabold text-white leading-none tracking-tight">{stats?.streak ?? 0}</div>
+                <div className="text-[11px] text-slate-400 font-medium mt-1.5">Day streak</div>
               </div>
-              <div className="text-xs sm:text-sm text-sono-gray-600 mt-1">Total Attempts</div>
-            </Card>
+            </div>
+            {mockExams.length > 0 && (
+              <div className="mt-5 h-1.5 rounded-full bg-white/10 overflow-hidden">
+                <div
+                  className="h-full rounded-full transition-all"
+                  style={{ width: `${(completedCount / mockExams.length) * 100}%`, backgroundColor: '#4fd49a' }}
+                />
+              </div>
+            )}
           </div>
         </div>
 
-        {/* Quick Practice Options */}
-        <div>
-          <h2 className="text-lg sm:text-xl font-bold text-sono-gray-900 mb-3 sm:mb-4">Quick Practice</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
-            <Link href="/exam/quick-10">
-              <Card className="p-5 sm:p-6 bg-gradient-to-br from-sono-green-soft to-sono-green-ultrasound text-white hover:shadow-lg transition-all active:scale-[0.99] cursor-pointer rounded-2xl">
-                <div className="flex items-center gap-3 mb-2">
-                  <Zap className="w-6 h-6" />
-                  <h3 className="font-bold text-lg">Quick 10</h3>
-                </div>
-                <p className="text-sm opacity-90">10 random questions • ~5 minutes</p>
-              </Card>
-            </Link>
-
-            <Link href="/exam/study">
-              <Card className="p-5 sm:p-6 bg-gradient-to-br from-sono-blue-soft to-sono-blue-light text-white hover:shadow-lg transition-all active:scale-[0.99] cursor-pointer rounded-2xl">
-                <div className="flex items-center gap-3 mb-2">
-                  <Target className="w-6 h-6" />
-                  <h3 className="font-bold text-lg">Study Mode</h3>
-                </div>
-                <p className="text-sm opacity-90">Practice by category with feedback</p>
-              </Card>
-            </Link>
-          </div>
+        {/* Quick 10 banner */}
+        <div className="px-5 mb-7">
+          <button
+            onClick={() => router.push('/exam/quick-10')}
+            className="w-full rounded-[22px] p-5 flex items-center gap-4 text-left active:scale-[0.98] transition-transform relative overflow-hidden"
+            style={{ background: gradientCss('emerald'), boxShadow: `0 12px 26px -14px ${GRADIENTS.emerald[0]}` }}
+          >
+            <div className="absolute -right-6 -top-8 w-32 h-32 rounded-full bg-white/10" />
+            <div className="absolute right-10 -bottom-12 w-24 h-24 rounded-full bg-white/10" />
+            <div className="w-12 h-12 rounded-2xl bg-white/20 flex items-center justify-center shrink-0 relative">
+              <Zap size={22} className="text-white" strokeWidth={2.2} />
+            </div>
+            <div className="flex-1 min-w-0 relative">
+              <p className="text-[17px] font-extrabold text-white leading-tight">Quick 10</p>
+              <p className="text-[13px] text-white/80 font-medium mt-0.5">10 random questions · ~5 min</p>
+            </div>
+            <div className="w-9 h-9 rounded-full bg-white flex items-center justify-center shrink-0 relative">
+              <ArrowRight size={16} style={{ color: GRADIENTS.emerald[0] }} strokeWidth={2.5} />
+            </div>
+          </button>
         </div>
 
-        {/* Mock Exams Grid */}
-        <div>
-          <h2 className="text-lg sm:text-xl font-bold text-sono-gray-900 mb-3 sm:mb-4">Full-Length Mock Exams</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+        {/* Full-length exams */}
+        <div className="px-5 mb-7">
+          <p className="eyebrow mb-3">Full-length exams</p>
+          <div className="flex flex-col gap-3">
+            {mockExams.length === 0 && (
+              <div className="surface rounded-[22px] px-4 py-6 text-center">
+                <p className="text-[13px] text-slate-400">No exams available for this modality yet</p>
+              </div>
+            )}
             {mockExams.map((exam, index) => {
               const examStats = getExamStats(exam.id);
-              const colors = [
-                { bg: 'bg-sono-purple/10', text: 'text-sono-purple', border: 'border-sono-purple/30', btnBg: 'bg-sono-purple' },
-                { bg: 'bg-sono-green-ultrasound/10', text: 'text-sono-green-ultrasound', border: 'border-sono-green-ultrasound/30', btnBg: 'bg-sono-green-ultrasound' },
-                { bg: 'bg-sono-blue-soft/10', text: 'text-sono-blue-soft', border: 'border-sono-blue-soft/30', btnBg: 'bg-sono-blue-soft' },
-                { bg: 'bg-sono-amber/10', text: 'text-sono-amber', border: 'border-sono-amber/30', btnBg: 'bg-sono-amber' },
-              ];
-              const color = colors[index % colors.length];
-
+              const gradient = EXAM_GRADIENTS[index % EXAM_GRADIENTS.length];
+              const questionCount = exam.description?.match(/(\d+)\s*questions/)?.[1];
               return (
-                <Card
+                <button
                   key={exam.id}
-                  className={`p-6 sm:p-8 bg-white border-2 ${color.border} hover:shadow-lg transition-all relative overflow-hidden rounded-2xl`}
+                  onClick={() => router.push(exam.route)}
+                  className="surface rounded-[22px] p-4 flex items-center gap-4 text-left active:scale-[0.98] transition-transform"
                 >
-                  {examStats.completed && (
-                    <div className="absolute top-4 right-4">
-                      <div className="w-8 h-8 rounded-full bg-sono-green-ultrasound flex items-center justify-center">
-                        <CheckCircle2 className="w-5 h-5 text-sono-gray-900" />
-                      </div>
+                  <div
+                    className="w-12 h-12 rounded-2xl flex items-center justify-center shrink-0"
+                    style={{
+                      background: gradientCss(gradient),
+                      boxShadow: `inset 0 1px 0 rgba(255,255,255,0.28), 0 6px 14px -6px ${GRADIENTS[gradient][0]}99`,
+                    }}
+                  >
+                    <span className="text-[18px] font-extrabold text-white">{index + 1}</span>
+                  </div>
+                  <div className="flex-1 min-w-0">
+                    <p className="text-[15px] font-bold text-ink leading-tight">{exam.name}</p>
+                    <div className="flex items-center gap-1.5 mt-1.5 flex-wrap">
+                      {questionCount && (
+                        <span className="px-2 py-0.5 rounded-full bg-slate-100 text-[11px] font-semibold text-slate-500">
+                          {questionCount} questions
+                        </span>
+                      )}
+                      {examStats.completed ? (
+                        <span className="px-2 py-0.5 rounded-full text-[11px] font-semibold" style={{ backgroundColor: '#e8f8f2', color: '#2ea873' }}>
+                          Best {examStats.bestScore}%
+                        </span>
+                      ) : (
+                        <span className="px-2 py-0.5 rounded-full bg-slate-100 text-[11px] font-semibold text-slate-500">
+                          Not started
+                        </span>
+                      )}
                     </div>
-                  )}
-
-                  <div className={`w-12 h-12 sm:w-16 sm:h-16 rounded-2xl ${color.bg} flex items-center justify-center mb-4`}>
-                    <Brain className={`w-6 h-6 sm:w-8 sm:h-8 ${color.text}`} />
                   </div>
-
-                  <h3 className="text-xl sm:text-2xl font-bold text-sono-gray-900 mb-2">
-                    {exam.name}
-                  </h3>
-                  <p className="text-sm sm:text-base text-sono-gray-600 mb-4">
-                    {exam.description}
-                  </p>
-
-                  {/* Stats */}
-                  <div className="space-y-2 mb-6">
-                    {examStats.bestScore > 0 && (
-                      <div className="flex items-center justify-between text-sm">
-                        <span className="text-sono-gray-600">Best Score:</span>
-                        <span className="font-semibold text-sono-green-soft">{examStats.bestScore}%</span>
-                      </div>
-                    )}
-                    {examStats.attempts > 0 && (
-                      <div className="flex items-center justify-between text-sm">
-                        <span className="text-sono-gray-600">Attempts:</span>
-                        <span className="font-semibold text-sono-gray-900">{examStats.attempts}</span>
-                      </div>
-                    )}
-                  </div>
-
-                  <Link href={exam.route}>
-                    <Button className={`w-full text-white ${color.btnBg} hover:opacity-90 rounded-xl h-12`}>
-                      {examStats.completed ? 'Retake Exam' : 'Start Exam'}
-                      <ArrowRight className="w-4 h-4 ml-2" />
-                    </Button>
-                  </Link>
-                </Card>
+                  {examStats.completed
+                    ? <CheckCircle2 size={18} style={{ color: '#2ea873' }} className="shrink-0" />
+                    : <ChevronRight size={18} className="text-slate-300 shrink-0" />}
+                </button>
               );
             })}
           </div>
         </div>
 
-        {/* Tips Section */}
-        <Card className="p-6 sm:p-8 bg-gradient-to-r from-sono-green-ultrasound/5 to-sono-blue-soft/5 border border-sono-green-ultrasound/20 rounded-2xl">
-          <h3 className="text-xl font-bold text-sono-gray-900 mb-4 flex items-center gap-2">
-            <Clock className="w-5 h-5 text-sono-green-ultrasound" />
-            Exam Tips
-          </h3>
-          <ul className="space-y-3 text-sm sm:text-base text-sono-gray-700">
-            <li className="flex items-start gap-3">
-              <span className="text-sono-green-ultrasound mt-1 font-bold">•</span>
-              <span>Set aside uninterrupted time to complete each mock exam</span>
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="text-sono-green-ultrasound mt-1 font-bold">•</span>
-              <span>Use Lock Mode to minimize distractions and simulate real exam conditions</span>
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="text-sono-green-ultrasound mt-1 font-bold">•</span>
-              <span>Review all questions after completing to understand your mistakes</span>
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="text-sono-green-ultrasound mt-1 font-bold">•</span>
-              <span>Retake exams to track your improvement over time</span>
-            </li>
-          </ul>
-        </Card>
+        {/* Tip */}
+        <div className="px-5 mb-7">
+          <div className="surface rounded-[22px] p-5 flex gap-4">
+            <div className="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center shrink-0">
+              <Clock size={17} className="text-ink" />
+            </div>
+            <div>
+              <p className="text-[15px] font-bold text-ink leading-snug">Simulate the real thing</p>
+              <p className="text-[13.5px] text-slate-500 leading-relaxed mt-1">
+                Set aside uninterrupted time and finish each exam start to end before reviewing answers.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <AppFooter />
       </div>
     </AppLayout>
   );

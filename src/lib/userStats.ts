@@ -1,3 +1,4 @@
+import { markLocalProgressChanged } from './progressSync';
 import { performMigrationIfNeeded, getDefaultStats as getDefaultStatsFromMigration, getDefaultModalityStats, type NewUserStats } from './migration';
 
 const STORAGE_KEY = 'sonopass_stats';
@@ -63,6 +64,9 @@ export function getStats(): UserStats {
       stats.modalities = { vascular: getDefaultModalityStats() };
     }
 
+    // Hearts refill on the clock, not only when the next question is answered
+    if (refreshHearts(stats)) saveStats(stats);
+
     return stats;
   } catch {
     return getDefaultStatsFromMigration();
@@ -72,18 +76,37 @@ export function getStats(): UserStats {
 /**
  * Get stats for the current modality
  */
-export function getCurrentModalityStats(stats: UserStats): ModalityStats {
-  const modalityId = stats.currentModality || 'vascular';
-  if (!stats.modalities[modalityId]) {
-    stats.modalities[modalityId] = getDefaultModalityStats();
-    saveStats(stats);
+// Weighted: 70% accuracy, 20% coverage of 500 questions, +5 for a 7+ day streak
+export function getRegistryReadiness(stats: UserStats): number {
+  const modalityStats = getCurrentModalityStats(stats);
+  if (modalityStats.totalAnswered === 0) return 0;
+  const accuracy = (modalityStats.totalCorrect / modalityStats.totalAnswered) * 100;
+  const coverage = (modalityStats.totalAnswered / 500) * 100;
+  const consistencyBonus = stats.streak > 7 ? 5 : 0;
+  return Math.min(100, Math.round(accuracy * 0.7 + coverage * 0.2 + consistencyBonus));
+}
+
+// The registry picked in the app (ModalityContext stores it here); stats are kept per registry
+function selectedModalityId(stats: UserStats): string {
+  try {
+    const id = typeof window !== 'undefined' ? localStorage.getItem('sonopass_selected_modality') : null;
+    if (id) return id;
+  } catch {
+    // storage unavailable
   }
-  return stats.modalities[modalityId];
+  return stats.currentModality || 'vascular';
+}
+
+export function getCurrentModalityStats(stats: UserStats, modalityId?: string): ModalityStats {
+  const id = modalityId || selectedModalityId(stats);
+  // A registry you haven't studied yet starts empty (not saved until you answer something)
+  return stats.modalities[id] ?? (stats.modalities[id] = getDefaultModalityStats());
 }
 
 export function saveStats(stats: UserStats): void {
   if (typeof window === 'undefined') return;
   localStorage.setItem(STORAGE_KEY, JSON.stringify(stats));
+  markLocalProgressChanged();
 }
 
 function getToday(): string {
@@ -114,14 +137,78 @@ function updateStreak(stats: UserStats): void {
   modalityStats.lastStudyDate = today;
 }
 
-function refreshHearts(stats: UserStats): void {
-  const now = Date.now();
+export const MAX_HEARTS = 5;
+export const HEART_REFILL_MS = 6 * 60 * 60 * 1000;
+export const STREAK_HEART_EVERY = 5;
+export const SHARE_HEART_REWARD = 2;
+
+// Returns true when the hearts were refilled
+function refreshHearts(stats: UserStats): boolean {
+  if (typeof stats.hearts !== 'number' || Number.isNaN(stats.hearts)) stats.hearts = MAX_HEARTS;
+  if (stats.hearts >= MAX_HEARTS) return false;
   const lastRefill = new Date(stats.lastHeartRefill).getTime();
-  const sixHours = 6 * 60 * 60 * 1000;
-  if (now - lastRefill >= sixHours && stats.hearts < 5) {
-    stats.hearts = 5;
+  // A missing or unreadable timestamp would otherwise block refills forever
+  if (!Number.isFinite(lastRefill) || Date.now() - lastRefill >= HEART_REFILL_MS) {
+    stats.hearts = MAX_HEARTS;
     stats.lastHeartRefill = new Date().toISOString();
+    return true;
   }
+  return false;
+}
+
+// The refill clock starts when you first drop below full, not at the last refill.
+function loseHeart(stats: UserStats): void {
+  if (stats.hearts <= 0) return;
+  if (stats.hearts >= MAX_HEARTS) stats.lastHeartRefill = new Date().toISOString();
+  stats.hearts -= 1;
+}
+
+function gainHearts(stats: UserStats, amount: number): number {
+  const before = stats.hearts;
+  stats.hearts = Math.min(MAX_HEARTS, stats.hearts + amount);
+  return stats.hearts - before;
+}
+
+export function getHeartRefillAt(stats: UserStats): number | null {
+  if (stats.hearts >= MAX_HEARTS) return null;
+  const last = new Date(stats.lastHeartRefill).getTime();
+  return Number.isFinite(last) ? last + HEART_REFILL_MS : Date.now();
+}
+
+export function spendHintHeart(): UserStats | null {
+  const stats = getStats();
+  refreshHearts(stats);
+  if (stats.hearts <= 0) {
+    saveStats(stats);
+    return null;
+  }
+  loseHeart(stats);
+  saveStats(stats);
+  return stats;
+}
+
+// In-app purchase: fill hearts back up to MAX_HEARTS
+export function refillHeartsFromPurchase(): UserStats {
+  const stats = getStats();
+  refreshHearts(stats);
+  stats.hearts = MAX_HEARTS;
+  stats.lastHeartRefill = new Date().toISOString();
+  saveStats(stats);
+  return stats;
+}
+
+export function canClaimShareReward(stats: UserStats): boolean {
+  return stats.hearts < MAX_HEARTS && stats.lastShareReward !== getToday();
+}
+
+export function claimShareReward(): { stats: UserStats; gained: number } {
+  const stats = getStats();
+  refreshHearts(stats);
+  if (!canClaimShareReward(stats)) return { stats, gained: 0 };
+  const gained = gainHearts(stats, SHARE_HEART_REWARD);
+  stats.lastShareReward = getToday();
+  saveStats(stats);
+  return { stats, gained };
 }
 
 export function addXP(amount: number, modality?: string): { stats: UserStats; leveledUp: boolean } {
@@ -140,8 +227,10 @@ export function addXP(amount: number, modality?: string): { stats: UserStats; le
 export function recordAnswer(
   correct: boolean,
   category: string,
-  modality?: string
-): { stats: UserStats; xpGained: number; newBadges: string[] } {
+  modality?: string,
+  options: { hearts?: boolean } = {}
+): { stats: UserStats; xpGained: number; newBadges: string[]; heartEarned: boolean } {
+  const useHearts = options.hearts !== false;
   const stats = getStats();
   const modalityId = modality || stats.currentModality || 'vascular';
 
@@ -165,6 +254,7 @@ export function recordAnswer(
   modalityStats.categoryStats[category].answered += 1;
 
   let xpGained = 0;
+  let heartEarned = false;
 
   if (correct) {
     modalityStats.totalCorrect += 1;
@@ -174,16 +264,17 @@ export function recordAnswer(
     xpGained = modalityStats.correctStreak >= 3 ? 15 : 10;
     modalityStats.xp += xpGained;
     modalityStats.level = Math.floor(modalityStats.xp / 500) + 1;
+    if (useHearts && modalityStats.correctStreak % STREAK_HEART_EVERY === 0) {
+      heartEarned = gainHearts(stats, 1) > 0;
+    }
   } else {
     modalityStats.correctStreak = 0;
-    if (stats.hearts > 0) {
-      stats.hearts -= 1;
-    }
+    if (useHearts) loseHeart(stats);
   }
 
   const newBadges = checkBadges(stats, modalityId);
   saveStats(stats);
-  return { stats, xpGained, newBadges };
+  return { stats, xpGained, newBadges, heartEarned };
 }
 
 export function recordExamComplete(
@@ -208,8 +299,8 @@ export function recordExamComplete(
     total,
     date: new Date().toISOString(),
   });
-  // Exam completion bonus
-  const xpGained = 50;
+  // Completion bonus only for a passing score (70%+), so finishing with wrong answers earns nothing extra
+  const xpGained = total > 0 && score / total >= 0.7 ? 50 : 0;
   modalityStats.xp += xpGained;
   modalityStats.level = Math.floor(modalityStats.xp / 500) + 1;
 
