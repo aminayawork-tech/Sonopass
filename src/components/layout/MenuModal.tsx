@@ -39,29 +39,60 @@ export default function MenuModal({ isOpen, onClose }: MenuModalProps) {
       .catch(() => {});
   }, [isOpen]);
 
+  // Stays mounted while it slides out, so closing animates too
+  const [rendered, setRendered] = useState(isOpen);
+  const [shown, setShown] = useState(false);
+  useEffect(() => {
+    if (isOpen) {
+      setRendered(true);
+      // Next frame: start from off-screen, then slide in
+      const raf = requestAnimationFrame(() => requestAnimationFrame(() => setShown(true)));
+      return () => cancelAnimationFrame(raf);
+    }
+    setShown(false);
+    const t = setTimeout(() => setRendered(false), 320);
+    return () => clearTimeout(t);
+  }, [isOpen]);
+
   useEffect(() => {
     // Clear the inline style afterwards ('' rather than 'unset') so the app's own scroll settings
     // in globals.css apply again; 'unset' overrode them and could stop screens from scrolling.
-    if (!isOpen) return;
+    if (!rendered) return;
     document.body.style.overflow = 'hidden';
     return () => {
       document.body.style.overflow = '';
     };
-  }, [isOpen]);
+  }, [rendered]);
 
-  if (!isOpen) return null;
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [isOpen, onClose]);
+
+  if (!rendered) return null;
+
+  // Rows fade up one after another as the panel arrives
+  let row = 0;
+  const rowStyle = () => ({ transitionDelay: shown ? `${80 + row++ * 35}ms` : '0ms' });
 
   // Rendered at the top level of the page so nothing on the screen (like the bottom bar) can sit on top of it
   return createPortal(
     <>
       {/* Backdrop */}
       <div
-        className="fixed inset-0 bg-black/50 z-[100] transition-opacity duration-300"
+        className={`fixed inset-0 z-[100] menu-backdrop ${shown ? 'is-shown' : ''}`}
         onClick={onClose}
       />
 
       {/* Modal */}
-      <div className="fixed top-0 right-0 bottom-0 z-[101] w-full sm:w-96 bg-white shadow-2xl transform transition-transform duration-300 ease-out">
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-label="Menu"
+        className={`fixed top-0 right-0 bottom-0 z-[101] w-full sm:w-96 bg-white shadow-2xl menu-panel ${shown ? 'is-shown' : ''}`}
+      >
         <div className="flex flex-col h-full">
           {/* Header */}
           <div className="flex items-center justify-between p-4 border-b">
@@ -86,7 +117,8 @@ export default function MenuModal({ isOpen, onClose }: MenuModalProps) {
                     <a
                       key={item.id}
                       href={item.href}
-                      className="flex items-center gap-4 p-4 rounded-xl hover:bg-gray-50 transition-colors active:scale-[0.98] group"
+                      style={rowStyle()}
+                      className="menu-row flex items-center gap-4 p-4 rounded-xl hover:bg-gray-50 transition-colors active:scale-[0.98] group"
                       onClick={onClose}
                     >
                       <div className="flex items-center justify-center w-11 h-11 bg-emerald-100 rounded-xl group-hover:bg-emerald-200 transition-colors">
@@ -112,7 +144,8 @@ export default function MenuModal({ isOpen, onClose }: MenuModalProps) {
                     <a
                       key={item.id}
                       href={item.href}
-                      className="flex items-center gap-4 p-4 rounded-xl hover:bg-gray-50 transition-colors active:scale-[0.98] group"
+                      style={rowStyle()}
+                      className="menu-row flex items-center gap-4 p-4 rounded-xl hover:bg-gray-50 transition-colors active:scale-[0.98] group"
                       onClick={onClose}
                     >
                       <div className="flex items-center justify-center w-10 h-10 bg-gray-100 rounded-xl group-hover:bg-gray-200 transition-colors">
@@ -132,9 +165,10 @@ export default function MenuModal({ isOpen, onClose }: MenuModalProps) {
                   <h3 className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-2 px-4">From the makers of SonoPass</h3>
                   <a
                     href={buddyLink}
+                    style={rowStyle()}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-4 p-4 rounded-xl hover:bg-gray-50 transition-colors active:scale-[0.98]"
+                    className="menu-row flex items-center gap-4 p-4 rounded-xl hover:bg-gray-50 transition-colors active:scale-[0.98]"
                     onClick={onClose}
                   >
                     <SonoBuddyIcon size={40} />
