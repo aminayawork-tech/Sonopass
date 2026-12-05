@@ -140,7 +140,7 @@ export default function MenuModal({ isOpen, onClose }: MenuModalProps) {
                     <SonoBuddyIcon size={40} />
                     <span className="flex-1 min-w-0">
                       <span className="block text-base font-semibold text-gray-900">Get SonoBuddy</span>
-                      <span className="block text-[12.5px] text-gray-500">Pocket sonographer reference</span>
+                      <span className="block text-[12.5px] text-gray-500">Normal values, protocols &amp; calculators</span>
                     </span>
                     <ArrowUpRight className="w-4 h-4 text-gray-400" />
                   </a>

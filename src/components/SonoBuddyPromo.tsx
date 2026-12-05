@@ -75,7 +75,7 @@ export default function SonoBuddyPromo() {
           <SonoBuddyIcon size={44} />
           <div className="min-w-0">
             <p className="text-[16px] font-extrabold text-ink leading-tight">{SONOBUDDY.name}</p>
-            <p className="text-[13px] text-slate-500 mt-0.5 leading-snug">{SONOBUDDY.tagline}, for clinicals and the scan room.</p>
+            <p className="text-[13px] text-slate-500 mt-0.5 leading-snug">Ultrasound reference for clinicals: normal values, exam protocols and calculators.</p>
           </div>
         </div>
         <a

@@ -4,8 +4,9 @@
 - **Home:** dismissible "From the makers of SonoPass" card → Get SonoBuddy.
 - **Menu:** "Get SonoBuddy · Pocket sonographer reference" row.
 - **Website + blog footers:** "Also from the makers of SonoPass: SonoBuddy…" with store links.
-- Links live in `src/lib/storeLinks.ts` (`SONOBUDDY`). Add SonoBuddy's App Store link there
-  (`https://apps.apple.com/app/id<SonoBuddy Apple ID>`) so iPhone users see it too.
+- Links live in `src/lib/storeLinks.ts` (`SONOBUDDY`): App Store
+  https://apps.apple.com/us/app/sonobuddy-ultrasound-reference/id6761020726 and Google Play
+  https://play.google.com/store/apps/details?id=com.sonobuddy.app
 
 ## Add to SonoBuddy (copy to paste)
 **Card / banner title:** Studying for your registry?
@@ -22,14 +23,14 @@ Good places in SonoBuddy: settings/menu ("More from us"), an empty-state or end-
 
 ## Store listings
 - **SonoPass description:** add a line near the end:
-  "From the makers of SonoBuddy, the pocket sonographer reference."
+  "From the makers of SonoBuddy, the ultrasound reference with normal values, protocols and calculators."
 - **SonoBuddy description:** add:
   "Studying for your registry? Try SonoPass, from the makers of SonoBuddy."
 - **App Store Connect:** both apps are on the same developer account, so the App Store already shows
   "More by Sonobuddy LLC" on each product page.
 
 ## Social
-- TikTok/Instagram bio: "Pass your registry: SonoPass · Scan-room reference: SonoBuddy" + link page.
+- TikTok/Instagram bio: "Pass your registry: SonoPass · Normal values & protocols: SonoBuddy" + link page.
 - One video per week bridging them: "Clinical tomorrow? SonoBuddy. Registry next month? SonoPass."
 
 ## Rules
