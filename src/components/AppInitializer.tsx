@@ -5,7 +5,7 @@ import { usePathname } from 'next/navigation';
 import { useAuth } from '@/contexts/AuthContext';
 
 // Public marketing pages render immediately (and fully in the HTML, for search engines)
-const NO_SPLASH = ['/', '/privacy', '/terms', '/support', '/how-it-works'];
+const NO_SPLASH = ['/', '/privacy', '/terms', '/support', '/how-it-works', '/get'];
 function isPublicPage(pathname: string | null) {
   const p = (pathname ?? '/').replace(/\.html$/, '').replace(/\/$/, '') || '/';
   return NO_SPLASH.includes(p) || p === '/blog' || p.startsWith('/blog/');

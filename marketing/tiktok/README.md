@@ -11,11 +11,11 @@ Post in order as a photo carousel. Text stays clear of TikTok's right-side butto
 ## Caption
 Studying for the SPI, RVT or your specialty registry? SonoPass has 3,200+ practice questions with
 explanations, 20 full-length timed mock exams and flashcards for all 9 registries, in one app.
-Try a free Quick 10 every day 📲 Search "SonoPass" on the App Store or Google Play.
+Try a free Quick 10 every day 📲 Link in bio: sonopass.com/get
 
 #sonography #sonographystudent #ultrasoundtech #SPIexam #ARDMS #RVT #registryexam #studytok
 
 ## Tips
 - Add a trending sound at low volume; photo-mode carousels get extra reach from swipes.
-- Put the link (sonopass.com/#download) in your bio.
+- Put sonopass.com/get in your bio: it opens the App Store on iPhone and Google Play on Android.
 - Pin it to your profile as the intro post.

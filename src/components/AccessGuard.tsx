@@ -54,7 +54,7 @@ export function ProPaywall({ title = 'Unlock SonoPass Pro', message }: { title?:
 
 // Website pages anyone can open without an account. Everything else on the website needs sign-in
 // (Apple or Google); the store apps keep guest mode.
-const PUBLIC_WEB_PATHS = ['/', '/login', '/signup', '/auth/callback', '/forgot-password', '/reset-password', '/verify-email', '/privacy', '/terms', '/support', '/how-it-works'];
+const PUBLIC_WEB_PATHS = ['/', '/login', '/signup', '/auth/callback', '/forgot-password', '/reset-password', '/verify-email', '/privacy', '/terms', '/support', '/how-it-works', '/get'];
 
 export default function AccessGuard({ children }: { children: ReactNode }) {
   const pathname = usePathname();
