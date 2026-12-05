@@ -9,6 +9,7 @@ import { useModality } from '@/contexts/ModalityContext';
 import { markLocalProgressChanged } from '@/lib/progressSync';
 import { hapticCorrect } from '@/lib/haptics';
 import { cn } from '@/lib/utils';
+import { maybeAskForRating, noteSessionDone } from '@/lib/rating';
 import {
   Brain, Activity, AlertTriangle, ClipboardList, Zap,
   BookOpen, ChevronRight, Check, ArrowLeft,
@@ -344,6 +345,10 @@ export default function StudyGuidePage() {
         setSwipeDelta(0);
         if (nextIndex === undefined) {
           setDeckDone(true);
+          noteSessionDone();
+          // Rating: a finished deck where most cards were "Got it"
+          const known = kind === 'know' ? knownTopics.size + 1 : knownTopics.size;
+          if (topics.length >= 3 && known / topics.length >= 0.8) maybeAskForRating('deck-complete', 2600);
           setReviewOnly(false);
         } else {
           setCurrentCardIndex(nextIndex);

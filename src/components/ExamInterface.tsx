@@ -12,6 +12,7 @@ import { ExamStartScreen, QuestionGridSheet, SubmitSheet } from '@/components/Ex
 import { useCountUp } from '@/hooks/useCountUp';
 import { hapticCorrect, hapticWrong } from '@/lib/haptics';
 import ScoreRing from '@/components/ScoreRing';
+import { maybeAskForRating, noteSessionDone } from '@/lib/rating';
 
 interface Option {
   letter: string;
@@ -325,6 +326,12 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
     }
     setCompleted(true);
     onComplete?.();
+
+    // Rating: only after a strong finish (80%+ on at least 10 answered questions), after the confetti
+    noteSessionDone();
+    const answered = Object.keys(answers).length;
+    const pct = answered > 0 ? correctAnswers / (isExam ? questions.length : answered) : 0;
+    if (!timedOut && answered >= 10 && pct >= 0.8) maybeAskForRating('great-score', 3200);
   };
 
   // Time warnings and auto-submit

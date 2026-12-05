@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import ProCelebration from '@/components/ProCelebration';
+import { maybeAskForRating } from '@/lib/rating';
 
 type Request = { restored: boolean; onDone?: () => void };
 const EVENT = 'sonopass:pro-celebrate';
@@ -28,6 +29,8 @@ export default function ProCelebrationHost() {
     <ProCelebration
       restored={request.restored}
       onDone={() => {
+        // Rating: right after a new Pro purchase is celebrated (not after a restore)
+        if (!request.restored) maybeAskForRating('pro-unlocked', 900);
         setRequest(null);
         const done = pendingDone;
         pendingDone = undefined;
