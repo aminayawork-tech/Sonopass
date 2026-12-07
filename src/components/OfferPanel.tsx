@@ -10,6 +10,7 @@ import { cn } from '@/lib/utils';
 import { storePlatform } from '@/lib/platform';
 import { styleFor } from '@/components/ModalitySelector';
 import { celebratePro } from '@/components/ProCelebrationHost';
+import { trackEvent } from '@/lib/analytics';
 import modalitiesData from '@/data/modalities.json';
 
 // Value stack: what each part of Pro would be worth on its own
@@ -110,16 +111,31 @@ export default function OfferPanel({
   const lifetimeDiscounted = isDiscounted(prices.lifetime);
   const [busy, setBusy] = useState<'buy' | 'restore' | null>(null);
 
+  // Paywall funnel for the admin dashboard: seen → tapped unlock → bought, or left without buying
+  const paywallFrom = useRef('');
+  const purchased = useRef(false);
+  useEffect(() => {
+    const from = (window.location.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/').replace(/^\//, '') || 'home';
+    paywallFrom.current = from;
+    trackEvent('paywall_view', from);
+    return () => {
+      if (!purchased.current) trackEvent('paywall_dismiss', from);
+    };
+  }, []);
+
   useEffect(() => {
     getStorePrices().then((p) => setPrices((cur) => ({ ...cur, ...p })));
   }, []);
 
   const handleBuy = async () => {
     setBusy('buy');
+    trackEvent('paywall_unlock', `${paywallFrom.current}:${selected}`);
     const result = await buy(selected);
     setBusy(null);
     if (result.ok) {
       await refreshPro();
+      purchased.current = true;
+      trackEvent('paywall_purchase', `${paywallFrom.current}:${selected}`);
       celebratePro(false, onPurchased);
     } else if (!result.cancelled) {
       notify(result.message);

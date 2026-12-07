@@ -345,7 +345,7 @@ export default function StudyGuidePage() {
         setSwipeDelta(0);
         if (nextIndex === undefined) {
           setDeckDone(true);
-          noteSessionDone();
+          noteSessionDone('Flashcard deck');
           // Rating: a finished deck where most cards were "Got it"
           const known = kind === 'know' ? knownTopics.size + 1 : knownTopics.size;
           if (topics.length >= 3 && known / topics.length >= 0.8) maybeAskForRating('deck-complete', 2600);

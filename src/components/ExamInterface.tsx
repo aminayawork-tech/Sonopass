@@ -328,7 +328,7 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
     onComplete?.();
 
     // Rating: only after a strong finish (80%+ on at least 10 answered questions), after the confetti
-    noteSessionDone();
+    noteSessionDone(isExam ? 'Mock exam' : typeof window !== 'undefined' && window.location.pathname.includes('quick-10') ? 'Quick 10' : 'Study Mode');
     const answered = Object.keys(answers).length;
     const pct = answered > 0 ? correctAnswers / (isExam ? questions.length : answered) : 0;
     if (!timedOut && answered >= 10 && pct >= 0.8) maybeAskForRating('great-score', 3200);

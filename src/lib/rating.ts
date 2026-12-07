@@ -2,6 +2,7 @@
 // Apple shows its pop-up at most 3 times a year per person and Google applies its own quota, and either
 // may decide not to show it, so these rules decide when it is *worth asking*, not when it appears.
 import { isNativeApp } from '@/lib/platform';
+import { trackEvent } from '@/lib/analytics';
 
 export type RatingMoment = 'great-score' | 'deck-complete' | 'pro-unlocked' | 'streak';
 
@@ -36,8 +37,9 @@ function save(s: State) {
 const DAY = 24 * 60 * 60 * 1000;
 
 // Call when a study session finishes (Quick 10, Study Mode, a mock exam or a flashcard deck)
-export function noteSessionDone() {
+export function noteSessionDone(what?: string) {
   if (typeof window === 'undefined') return;
+  trackEvent('session_done', what);
   const s = load();
   s.sessionsDone += 1;
   save(s);

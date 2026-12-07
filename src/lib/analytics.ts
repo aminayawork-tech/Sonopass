@@ -14,7 +14,10 @@ type EventRow = {
   install_id: string;
   session_id: string;
   screen: string;
-  kind: 'view' | 'tap';
+  kind: 'view' | 'tap' | 'event';
+  name?: string;
+  detail?: string;
+  ref?: string;
   x?: number;
   y?: number;
   layer?: 'content' | 'fixed';
@@ -132,11 +135,43 @@ function push(row: Omit<EventRow, 'platform' | 'env' | 'install_id' | 'session_i
   safeSet(QUEUE_KEY, JSON.stringify(queue));
 }
 
+// Website only: where this visit came from (another site's domain, a ?utm_source= tag, or "direct").
+// Recorded once, on the first screen of each visit. Only the domain is kept, never the full address.
+const REF_KEY = 'sonopass_analytics_ref_done';
+function visitSource(): string | undefined {
+  if (analyticsPlatform() !== 'web') return undefined;
+  try {
+    if (sessionStorage.getItem(REF_KEY)) return undefined;
+    sessionStorage.setItem(REF_KEY, '1');
+  } catch {
+    return undefined;
+  }
+  const utm = new URLSearchParams(window.location.search).get('utm_source');
+  if (utm) return utm.toLowerCase().slice(0, 40);
+  try {
+    const host = new URL(document.referrer).hostname.replace(/^www\./, '');
+    if (host && host !== window.location.hostname.replace(/^www\./, '')) return host.slice(0, 60);
+  } catch {
+    // no referrer
+  }
+  return 'direct';
+}
+
 export function trackScreen(pathname: string) {
   const screen = normalizeScreen(pathname);
   currentScreen = screen;
   if (!started || excluded(screen)) return;
-  push({ screen, kind: 'view' });
+  const ref = visitSource();
+  push({ screen, kind: 'view', ...(ref ? { ref } : {}) });
+}
+
+// Named moments for the dashboard: paywall funnel (paywall_view / _unlock / _purchase / _dismiss) and
+// finished study sessions (session_done). `detail` is a screen path or a short label, never user text.
+export function trackEvent(name: string, detail?: string) {
+  if (typeof window === 'undefined') return;
+  const screen = currentScreen || normalizeScreen(window.location.pathname);
+  if (!started || excluded(screen)) return;
+  push({ screen, kind: 'event', name, ...(detail ? { detail: detail.slice(0, 80) } : {}) });
 }
 
 function onTap(e: MouseEvent) {
@@ -166,7 +201,14 @@ async function flush() {
   flushing = true;
   const batch = queue.slice(0, 200);
   try {
-    const { error } = await supabase.from('analytics_events').insert(batch);
+    let { error } = await supabase.from('analytics_events').insert(batch);
+    if (error) {
+      // Database not updated yet for named events / sources: keep sending views and taps without them
+      const basic = batch
+        .filter((e) => e.kind !== 'event')
+        .map(({ name: _n, detail: _d, ref: _r, ...rest }) => rest);
+      ({ error } = basic.length ? await supabase.from('analytics_events').insert(basic) : { error: null });
+    }
     if (!error) {
       queue = queue.slice(batch.length);
       safeSet(QUEUE_KEY, JSON.stringify(queue));
