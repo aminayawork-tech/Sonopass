@@ -46,6 +46,11 @@ export interface ExamSession {
   endsAt: number | null;
   currentIndex: number;
   furthestIndex?: number;
+  // Times the student left the app mid-exam, and how long they were away in total
+  leaves?: number;
+  awayMs?: number;
+  // Set while the app is in the background, so a closed app still counts the time away
+  leftAt?: number | null;
 }
 
 const key = (modality?: string, examId?: string) => `sonopass_exam_session_${modality ?? 'default'}_${examId ?? 'exam'}`;

@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import { CheckCircle2, Clock, Zap, ChevronRight, ArrowRight } from 'lucide-react';
 import { useModality } from '@/contexts/ModalityContext';
+import { loadExamSession } from '@/lib/examSession';
 import { subscribeStats, getStats, getCurrentModalityStats, type UserStats } from '@/lib/userStats';
 import AppLayout from '@/components/layout/AppLayout';
 import { gradientCss, GRADIENTS, type GradientName } from '@/components/GradientIcon';
@@ -14,6 +15,9 @@ const EXAM_GRADIENTS: GradientName[] = ['violet', 'blue', 'cyan', 'rose', 'indig
 export default function MockExamsPage() {
   const router = useRouter();
   const { currentModality } = useModality();
+  // Saved exams live on this device; read them after the first render
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
   const [stats, setStats] = useState<UserStats | null>(null);
 
   useEffect(() => {
@@ -120,6 +124,7 @@ export default function MockExamsPage() {
             )}
             {mockExams.map((exam, index) => {
               const examStats = getExamStats(exam.id);
+              const inProgress = mounted && !!currentModality && !!loadExamSession(currentModality.id, exam.id);
               const gradient = EXAM_GRADIENTS[index % EXAM_GRADIENTS.length];
               const questionCount = exam.description?.match(/(\d+)\s*questions/)?.[1];
               return (
@@ -145,11 +150,16 @@ export default function MockExamsPage() {
                           {questionCount} questions
                         </span>
                       )}
+                      {inProgress && (
+                        <span className="px-2 py-0.5 rounded-full text-[11px] font-bold text-white" style={{ backgroundColor: '#F59E0B' }}>
+                          In progress · resume
+                        </span>
+                      )}
                       {examStats.completed ? (
                         <span className="px-2 py-0.5 rounded-full text-[11px] font-semibold" style={{ backgroundColor: '#e8f8f2', color: '#2ea873' }}>
                           Best {examStats.bestScore}%
                         </span>
-                      ) : (
+                      ) : !inProgress && (
                         <span className="px-2 py-0.5 rounded-full bg-slate-100 text-[11px] font-semibold text-slate-500">
                           Not started
                         </span>

@@ -1,18 +1,26 @@
 'use client';
 
 import { useState, useEffect, useCallback, useRef } from 'react';
-import { Check, X, Home, Info, Heart, Zap, Trophy, ChevronLeft, ChevronRight, Lightbulb, Flag, LayoutGrid, Clock } from 'lucide-react';
+import { Check, X, Home, LogOut, Info, Heart, Zap, Trophy, ChevronLeft, ChevronRight, Lightbulb, Flag, LayoutGrid, Clock } from 'lucide-react';
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
+import ExamExitSheet from '@/components/ExamExitSheet';
+import { isNativeApp } from '@/lib/platform';
 import { cn } from '@/lib/utils';
 import { subscribeStats, getStats, recordAnswer, recordExamComplete, getBadgeInfo, getCurrentModalityStats, spendHintHeart, STREAK_HEART_EVERY, type UserStats } from '@/lib/userStats';
 import HeartsSheet from '@/components/HeartsSheet';
 import { highlightKeywords } from '@/lib/highlightKeywords';
-import { timeLimitSeconds, formatClock, formatDuration, loadExamSession, saveExamSession, clearExamSession } from '@/lib/examSession';
+import { timeLimitSeconds, formatClock, formatDuration, loadExamSession, saveExamSession, clearExamSession, type ExamSession } from '@/lib/examSession';
 import { ExamStartScreen, QuestionGridSheet, SubmitSheet } from '@/components/ExamTools';
 import { useCountUp } from '@/hooks/useCountUp';
 import { hapticCorrect, hapticWrong } from '@/lib/haptics';
 import ScoreRing from '@/components/ScoreRing';
 import { maybeAskForRating, noteSessionDone } from '@/lib/rating';
+
+// "45 sec" for short absences, "12 min" / "1 h 5 min" for longer ones
+function awayText(ms: number) {
+  return ms < 60000 ? `${Math.max(1, Math.round(ms / 1000))} sec` : formatDuration(Math.round(ms / 1000));
+}
 
 interface Option {
   letter: string;
@@ -113,6 +121,15 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
   const [reviewing, setReviewing] = useState(false);
   const warned = useRef<Set<number>>(new Set());
   const [furthestIndex, setFurthestIndex] = useState(0);
+  // Exam focus mode: exit sheet, and times the student left the app mid-exam
+  const router = useRouter();
+  const [exitOpen, setExitOpen] = useState(false);
+  const [leaves, setLeaves] = useState(0);
+  const [awayMs, setAwayMs] = useState(0);
+  const [awayToast, setAwayToast] = useState<string | null>(null);
+  const leftAtRef = useRef<number | null>(null);
+  const discardedRef = useRef(false);
+  const lastSavedRef = useRef<ExamSession | null>(null);
   // Guards against a fast double tap counting one answer twice (two hearts) and a double submit
   const recordedRef = useRef<Set<string>>(new Set());
   // The answer just given (drives the pop / shake / glow); cleared when the question changes
@@ -147,6 +164,16 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
     setEndsAt(saved.endsAt);
     setCurrentIndex(Math.min(saved.currentIndex, ordered.length - 1));
     setFurthestIndex(Math.min(saved.furthestIndex ?? saved.currentIndex, ordered.length - 1));
+    // The app was closed (or the student tapped Save & exit) while away from the exam: count that time
+    let leftCount = saved.leaves ?? 0;
+    let away = saved.awayMs ?? 0;
+    if (saved.leftAt && Date.now() - saved.leftAt > 3000) {
+      leftCount += 1;
+      away += Date.now() - saved.leftAt;
+      setAwayToast(`You were away for ${awayText(Date.now() - saved.leftAt)}. The clock kept running.`);
+    }
+    setLeaves(leftCount);
+    setAwayMs(away);
     setNow(Date.now());
     setPhase('running');
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -161,13 +188,105 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
   }, [examLive]);
 
   useEffect(() => {
-    if (!examLive || startedAt === null) return;
-    saveExamSession(
-      { order: questions.map((q) => q.id), answers, flagged: Array.from(flagged), timed, startedAt, endsAt, currentIndex, furthestIndex },
-      modality,
-      examId,
-    );
-  }, [examLive, questions, answers, flagged, timed, startedAt, endsAt, currentIndex, furthestIndex, modality, examId]);
+    if (!examLive || startedAt === null || discardedRef.current) return;
+    const session: ExamSession = {
+      order: questions.map((q) => q.id), answers, flagged: Array.from(flagged), timed, startedAt, endsAt, currentIndex, furthestIndex,
+      leaves, awayMs, leftAt: null,
+    };
+    lastSavedRef.current = session;
+    saveExamSession(session, modality, examId);
+  }, [examLive, questions, answers, flagged, timed, startedAt, endsAt, currentIndex, furthestIndex, leaves, awayMs, modality, examId]);
+
+  // Leaving the app mid-exam: the clock keeps running; count it and say so on return
+  useEffect(() => {
+    if (!examLive) return;
+    const goneAway = () => {
+      if (leftAtRef.current !== null) return;
+      leftAtRef.current = Date.now();
+      if (lastSavedRef.current && !discardedRef.current) saveExamSession({ ...lastSavedRef.current, leftAt: leftAtRef.current }, modality, examId);
+    };
+    const cameBack = () => {
+      const at = leftAtRef.current;
+      leftAtRef.current = null;
+      if (at === null) return;
+      const ms = Date.now() - at;
+      setNow(Date.now());
+      if (ms < 3000) return; // a quick glance at a notification doesn't count
+      setLeaves((n) => n + 1);
+      setAwayMs((t) => t + ms);
+      setAwayToast(`You left the exam for ${awayText(ms)}. The clock kept running.`);
+    };
+    const onVisibility = () => (document.visibilityState === 'hidden' ? goneAway() : cameBack());
+    document.addEventListener('visibilitychange', onVisibility);
+    let appListener: { remove: () => Promise<void> } | null = null;
+    let disposed = false;
+    if (isNativeApp()) {
+      import('@capacitor/app').then(async ({ App }) => {
+        const h = await App.addListener('appStateChange', ({ isActive }) => (isActive ? cameBack() : goneAway()));
+        if (disposed) void h.remove();
+        else appListener = h;
+      }).catch(() => {});
+    }
+    return () => {
+      disposed = true;
+      document.removeEventListener('visibilitychange', onVisibility);
+      void appListener?.remove();
+    };
+  }, [examLive, modality, examId]);
+
+  useEffect(() => {
+    if (!awayToast) return;
+    const t = setTimeout(() => setAwayToast(null), 4500);
+    return () => clearTimeout(t);
+  }, [awayToast]);
+
+  // Keep the screen on during the exam (store app)
+  useEffect(() => {
+    if (!examLive || !isNativeApp()) return;
+    let active = true;
+    import('@capacitor-community/keep-awake').then(({ KeepAwake }) => { if (active) void KeepAwake.keepAwake(); }).catch(() => {});
+    return () => {
+      active = false;
+      import('@capacitor-community/keep-awake').then(({ KeepAwake }) => void KeepAwake.allowSleep()).catch(() => {});
+    };
+  }, [examLive]);
+
+  // Back button / back swipe opens the exit choices instead of leaving the exam
+  useEffect(() => {
+    if (!examLive) return;
+    window.history.pushState({ sonopassExam: true }, '');
+    const onPop = () => {
+      window.history.pushState({ sonopassExam: true }, '');
+      setExitOpen(true);
+    };
+    window.addEventListener('popstate', onPop);
+    let backListener: { remove: () => Promise<void> } | null = null;
+    let disposed = false;
+    if (isNativeApp()) {
+      import('@capacitor/app').then(async ({ App }) => {
+        const h = await App.addListener('backButton', () => setExitOpen(true));
+        if (disposed) void h.remove();
+        else backListener = h;
+      }).catch(() => {});
+    }
+    return () => {
+      disposed = true;
+      window.removeEventListener('popstate', onPop);
+      void backListener?.remove();
+    };
+  }, [examLive]);
+
+  const saveAndExit = () => {
+    setExitOpen(false);
+    if (lastSavedRef.current) saveExamSession({ ...lastSavedRef.current, leftAt: Date.now() }, modality, examId);
+    router.push('/exam/mock-exams');
+  };
+  const discardExam = () => {
+    discardedRef.current = true;
+    setExitOpen(false);
+    clearExamSession(modality, examId);
+    router.push('/exam/mock-exams');
+  };
 
   useEffect(() => {
     if (examLive) setFurthestIndex((f) => Math.max(f, currentIndex));
@@ -443,6 +562,12 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
             </div>
           )}
 
+          {isExam && leaves > 0 && (
+            <p className="mb-5 text-[13px] text-slate-500">
+              You left the exam {leaves === 1 ? 'once' : `${leaves} times`} ({awayText(awayMs)} away). On exam day, stay in the room for the whole test.
+            </p>
+          )}
+
           {modalityStats && (
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-amber-50 border border-amber-100 mb-6">
               <Zap className="w-4 h-4 text-amber-500" />
@@ -585,11 +710,21 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
                 Results
               </button>
             )}
-            <Link href="/dashboard">
-              <button className="w-9 h-9 rounded-xl flex items-center justify-center surface bg-white active:bg-gray-50 shrink-0">
-                <Home className="w-4 h-4 text-gray-600" />
+            {examLive ? (
+              <button
+                onClick={() => setExitOpen(true)}
+                aria-label="Exit exam"
+                className="h-9 pl-2.5 pr-3 rounded-xl flex items-center gap-1.5 surface bg-white active:bg-gray-50 shrink-0 text-[13px] font-bold text-slate-700"
+              >
+                <LogOut className="w-4 h-4" /> Exit
               </button>
-            </Link>
+            ) : (
+              <Link href="/dashboard">
+                <button className="w-9 h-9 rounded-xl flex items-center justify-center surface bg-white active:bg-gray-50 shrink-0">
+                  <Home className="w-4 h-4 text-gray-600" />
+                </button>
+              </Link>
+            )}
           </div>
 
           {/* Progress and Score */}
@@ -648,6 +783,25 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
           onSubmit={() => { setGridOpen(false); if (reviewing) setReviewing(false); else setSubmitOpen(true); }}
           onClose={() => setGridOpen(false)}
         />
+      )}
+
+      {exitOpen && examLive && (
+        <ExamExitSheet
+          remaining={remaining}
+          answered={answeredCount}
+          total={questions.length}
+          timed={timed}
+          onSaveExit={saveAndExit}
+          onSubmit={() => { setExitOpen(false); finishExam(false); }}
+          onDiscard={discardExam}
+          onClose={() => setExitOpen(false)}
+        />
+      )}
+
+      {awayToast && examLive && (
+        <div className="fixed top-20 left-1/2 -translate-x-1/2 z-50 w-[calc(100%-2rem)] max-w-sm px-4 py-3 rounded-2xl text-white shadow-xl slide-down text-[13.5px] font-semibold leading-snug" style={{ backgroundColor: '#0E1726' }}>
+          {awayToast}
+        </div>
       )}
 
       {submitOpen && (
