@@ -370,13 +370,9 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
       setJustAnswered({ id: currentQuestion.id, correct: isCorrect });
       if (isCorrect) void hapticCorrect();
       else void hapticWrong();
-      const heartsBefore = stats?.hearts ?? 0;
       const result = recordAnswer(isCorrect, currentQuestion.category, modality);
       setStats(result.stats);
-      if (isCorrect || heartsBefore > 0) showXpFlash(result.xpGained, isCorrect);
-      if (heartsBefore > 0 && result.stats.hearts === 0) {
-        setTimeout(() => setHeartsOpen(true), 1200);
-      }
+      if (isCorrect) showXpFlash(result.xpGained, true);
       if (result.heartEarned) {
         setHeartToast(true);
         setTimeout(() => setHeartToast(false), 2200);
@@ -750,7 +746,7 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
             ? "bg-emerald-500 text-white"
             : "bg-red-500 text-white"
         )}>
-          {xpFlash.correct ? `+${xpFlash.amount} XP` : '-1 Heart'}
+          {`+${xpFlash.amount} XP`}
         </div>
       )}
 

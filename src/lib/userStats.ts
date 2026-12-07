@@ -269,8 +269,8 @@ export function recordAnswer(
       heartEarned = gainHearts(stats, 1) > 0;
     }
   } else {
+    // Wrong answers never cost a heart; hearts are only spent on hints
     modalityStats.correctStreak = 0;
-    if (useHearts) loseHeart(stats);
   }
 
   const newBadges = checkBadges(stats, modalityId);

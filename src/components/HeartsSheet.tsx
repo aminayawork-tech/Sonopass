@@ -133,7 +133,7 @@ export default function HeartsSheet({
           </p>
           <p className="text-[13px] text-slate-500 mt-1">
             {isFull
-              ? "You're full. Hints cost 1 heart, and so do wrong answers."
+              ? "You're full. Each hint costs 1 heart. Wrong answers are free."
               : refillAt && `Full refill in ${formatDuration(refillAt - now)}`}
           </p>
         </div>
