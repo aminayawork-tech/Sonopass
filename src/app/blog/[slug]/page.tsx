@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { getAllPosts, getPost, formatPostDate } from '@/lib/blog';
 import { DOWNLOAD_URL } from '@/lib/storeLinks';
 import { BlogShell } from '../BlogShell';
+import BlogBody from '@/components/BlogBody';
 
 export const dynamicParams = false;
 
@@ -56,7 +57,9 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
         <Link href="/blog" className="text-sm font-semibold" style={{ color: '#2a9d6f' }}>← All articles</Link>
         <h1 className="text-3xl sm:text-[40px] font-black tracking-tight text-gray-900 leading-tight mt-4">{post.title}</h1>
         <p className="text-sm text-gray-400 mt-3">{formatPostDate(post.date)} · {post.readMinutes} min read</p>
-        <div className="blog-content mt-8" dangerouslySetInnerHTML={{ __html: post.html }} />
+        <div className="mt-8">
+          <BlogBody parts={post.parts} slug={post.slug} />
+        </div>
 
         {post.faqs.length > 0 && (
           <section className="mt-12">

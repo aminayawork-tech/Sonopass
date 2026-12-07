@@ -5,6 +5,17 @@ import path from 'path';
 import { marked } from 'marked';
 
 export interface BlogFaq { q: string; a: string }
+export interface QuizQuestion {
+  id: string;
+  question: string;
+  options: { letter: string; text: string }[];
+  correctAnswer: string;
+  explanation: string;
+  hint?: string;
+  category?: string;
+}
+// A post body is HTML, with optional interactive quizzes in between
+export type BlogPart = { type: 'html'; html: string } | { type: 'quiz'; questions: QuizQuestion[] };
 export interface BlogPost {
   slug: string;
   title: string;
@@ -14,7 +25,48 @@ export interface BlogPost {
   date: string;
   readMinutes: number;
   html: string;
+  parts: BlogPart[];
   faqs: BlogFaq[];
+}
+
+// Questions for ```quiz <registry> blocks come from the app's own question bank
+const bankCache = new Map<string, Map<string, QuizQuestion>>();
+function questionBank(registry: string): Map<string, QuizQuestion> {
+  let bank = bankCache.get(registry);
+  if (bank) return bank;
+  bank = new Map();
+  const file = path.join(process.cwd(), 'src/data', registry, 'questions.json');
+  const data = JSON.parse(fs.readFileSync(file, 'utf8')) as Record<string, QuizQuestion[]>;
+  for (const list of Object.values(data)) if (Array.isArray(list)) for (const q of list) bank.set(q.id, q);
+  bankCache.set(registry, bank);
+  return bank;
+}
+
+// ```quiz spi
+// spi-mock23-015
+// ```
+function splitParts(markdown: string, file: string): BlogPart[] {
+  const parts: BlogPart[] = [];
+  const re = /```quiz\s+([a-z-]+)\n([\s\S]*?)```/g;
+  let last = 0;
+  let m: RegExpExecArray | null;
+  const pushHtml = (md: string) => {
+    if (md.trim()) parts.push({ type: 'html', html: marked.parse(md.trim(), { async: false }) as string });
+  };
+  while ((m = re.exec(markdown))) {
+    pushHtml(markdown.slice(last, m.index));
+    const bank = questionBank(m[1]);
+    const questions = m[2].split('\n').map((l) => l.trim()).filter(Boolean).map((id) => {
+      const q = bank.get(id);
+      if (!q) throw new Error(`${file}: quiz question ${id} not found in ${m![1]}`);
+      const { question, options, correctAnswer, explanation, hint, category } = q;
+      return { id, question, options, correctAnswer, explanation, hint, category };
+    });
+    parts.push({ type: 'quiz', questions });
+    last = m.index + m[0].length;
+  }
+  pushHtml(markdown.slice(last));
+  return parts;
 }
 
 const DIR = path.join(process.cwd(), 'src/content/blog');
@@ -46,7 +98,8 @@ function parse(file: string): BlogPost {
     keyword: meta.keyword ?? '',
     date: meta.date,
     readMinutes: Number(meta.readMinutes) || 6,
-    html: marked.parse(body.trim(), { async: false }) as string,
+    html: marked.parse(body.trim().replace(/```quiz[\s\S]*?```/g, ''), { async: false }) as string,
+    parts: splitParts(body, file),
     faqs,
   };
 }
