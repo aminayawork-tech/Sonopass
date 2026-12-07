@@ -685,7 +685,7 @@ export default function AnalyticsDashboard() {
           <div className="mt-5"><LinkBuilder /></div>
           <p className="text-[12.5px] text-slate-500 mt-4 leading-relaxed">
             Links to sonopass.com/get pass the tags on to the stores too: Google Play shows them in Play Console → Acquisition reports,
-            and the App Store shows them in App Store Connect → Analytics → Acquisition once your App Store provider token is added.
+            and the App Store shows the campaign name in App Store Connect → Analytics → Acquisition → Campaigns.
           </p>
         </Modal>
       )}

@@ -5,7 +5,7 @@ export const APP_STORE_URL: string | null = 'https://apps.apple.com/us/app/sonop
 // App Store Connect "provider token" (App Store Connect → Analytics → Acquisition → Campaigns → Generate
 // Campaign Link: the number after pt=). With it, App Store links from sonopass.com/get carry the campaign so
 // App Store Connect can show downloads per campaign. Leave null until you have it.
-export const APPLE_PROVIDER_TOKEN: string | null = null;
+export const APPLE_PROVIDER_TOKEN: string | null = '129638353';
 
 // Store links that carry a campaign: Google Play shows utm_* in Play Console (Acquisition reports),
 // the App Store shows ct= in App Store Connect (needs the provider token above).
@@ -18,7 +18,7 @@ export function storeLinkWithCampaign(store: 'ios' | 'android', utm: { utm_sourc
   }
   if (!APP_STORE_URL) return null;
   if (!has || !APPLE_PROVIDER_TOKEN) return APP_STORE_URL;
-  const ct = [utm.utm_source, utm.utm_campaign].filter(Boolean).join('-').slice(0, 40);
+  const ct = (utm.utm_campaign || utm.utm_source || '').slice(0, 40);
   return `${APP_STORE_URL}?pt=${encodeURIComponent(APPLE_PROVIDER_TOKEN)}&ct=${encodeURIComponent(ct)}&mt=8`;
 }
 
