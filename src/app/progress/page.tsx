@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
-import {
+import { subscribeStats,
   getStats, getCurrentModalityStats, getRegistryReadiness, BADGES, type UserStats,
 } from '@/lib/userStats';
 import { useModality } from '@/contexts/ModalityContext';
@@ -71,6 +71,8 @@ export default function ProgressPage() {
 
   useEffect(() => {
     setStats(getStats());
+    // Stay current: hearts refill on the clock, other screens and devices change them
+    return subscribeStats(() => setStats(getStats()));
   }, []);
 
   const modalityStats = stats ? getCurrentModalityStats(stats) : null;

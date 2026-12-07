@@ -22,10 +22,19 @@ export function readLocalProgress(): ProgressData {
   }
 }
 
+// Fired when progress is replaced from the account (another device), so open screens refresh.
+// Separate from PROGRESS_CHANGED_EVENT, which uploads local changes.
+export const PROGRESS_REPLACED_EVENT = 'sonopass:progress-replaced';
+
 export function writeLocalProgress(data: ProgressData) {
   if (data.stats) localStorage.setItem(STATS_KEY, JSON.stringify(data.stats));
   else localStorage.removeItem(STATS_KEY);
   localStorage.setItem(TOPICS_KEY, JSON.stringify(data.completedTopics ?? []));
+  try {
+    window.dispatchEvent(new Event(PROGRESS_REPLACED_EVENT));
+  } catch {
+    // not in a browser
+  }
 }
 
 // Called whenever the app saves progress, so signed-in users get it pushed to their account.

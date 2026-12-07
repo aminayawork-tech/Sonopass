@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
-import { getStats, getCurrentModalityStats, type UserStats } from '@/lib/userStats';
+import { subscribeStats, getStats, getCurrentModalityStats, type UserStats } from '@/lib/userStats';
 import { useModality } from '@/contexts/ModalityContext';
 import {
   Zap,
@@ -53,6 +53,9 @@ export default function DashboardPage() {
   const { currentModality } = useModality();
   const { ready, syncing, user, isPro } = useAuth();
   const [quickTenFree, setQuickTenFree] = useState<boolean | null>(null);
+
+  // Keep hearts, XP and streak current (app resumed, refill due, other screens or devices)
+  useEffect(() => subscribeStats(() => setStats(getStats())), []);
 
   useEffect(() => {
     if (!ready || syncing) return;

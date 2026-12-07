@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import AppLayout from '@/components/layout/AppLayout';
 import HeartsSheet from '@/components/HeartsSheet';
-import { getStats, type UserStats } from '@/lib/userStats';
+import { subscribeStats, getStats, type UserStats } from '@/lib/userStats';
 
 // Opened from the website's "Open SonoPass app" link (com.sonopass.app://open?path=/hearts)
 export default function HeartsPage() {
@@ -13,6 +13,8 @@ export default function HeartsPage() {
 
   useEffect(() => {
     setStats(getStats());
+    // Stay current: hearts refill on the clock, other screens and devices change them
+    return subscribeStats(() => setStats(getStats()));
   }, []);
 
   return (

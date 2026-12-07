@@ -4,7 +4,7 @@ import { useState, useEffect, useCallback, useRef } from 'react';
 import { Check, X, Home, Info, Heart, Zap, Trophy, ChevronLeft, ChevronRight, Lightbulb, Flag, LayoutGrid, Clock } from 'lucide-react';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
-import { getStats, recordAnswer, recordExamComplete, getBadgeInfo, getCurrentModalityStats, spendHintHeart, STREAK_HEART_EVERY, type UserStats } from '@/lib/userStats';
+import { subscribeStats, getStats, recordAnswer, recordExamComplete, getBadgeInfo, getCurrentModalityStats, spendHintHeart, STREAK_HEART_EVERY, type UserStats } from '@/lib/userStats';
 import HeartsSheet from '@/components/HeartsSheet';
 import { highlightKeywords } from '@/lib/highlightKeywords';
 import { timeLimitSeconds, formatClock, formatDuration, loadExamSession, saveExamSession, clearExamSession } from '@/lib/examSession';
@@ -124,6 +124,8 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
 
   useEffect(() => {
     setStats(getStats());
+    // Stay current: hearts refill on the clock, other screens and devices change them
+    return subscribeStats(() => setStats(getStats()));
   }, []);
 
   // Resume an exam in progress (survives refreshes; the clock keeps running)

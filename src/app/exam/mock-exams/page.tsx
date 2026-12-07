@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import { CheckCircle2, Clock, Zap, ChevronRight, ArrowRight } from 'lucide-react';
 import { useModality } from '@/contexts/ModalityContext';
-import { getStats, getCurrentModalityStats, type UserStats } from '@/lib/userStats';
+import { subscribeStats, getStats, getCurrentModalityStats, type UserStats } from '@/lib/userStats';
 import AppLayout from '@/components/layout/AppLayout';
 import { gradientCss, GRADIENTS, type GradientName } from '@/components/GradientIcon';
 import AppFooter from '@/components/Disclaimer';
@@ -18,6 +18,8 @@ export default function MockExamsPage() {
 
   useEffect(() => {
     setStats(getStats());
+    // Stay current: hearts refill on the clock, other screens and devices change them
+    return subscribeStats(() => setStats(getStats()));
   }, []);
 
   const modalityStats = stats ? getCurrentModalityStats(stats) : null;

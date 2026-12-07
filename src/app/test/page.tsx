@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { useModality } from '@/contexts/ModalityContext';
-import { getStats, getCurrentModalityStats } from '@/lib/userStats';
+import { subscribeStats, getStats, getCurrentModalityStats } from '@/lib/userStats';
 import { Brain, Clock, CheckCircle, Target, TrendingUp, ChevronRight, AlertCircle } from 'lucide-react';
 import AppLayout from '@/components/layout/AppLayout';
 
@@ -15,6 +15,8 @@ export default function TestPage() {
 
   useEffect(() => {
     setStats(getStats());
+    // Stay current: hearts refill on the clock, other screens and devices change them
+    return subscribeStats(() => setStats(getStats()));
   }, []);
 
   const modalityStats = stats ? getCurrentModalityStats(stats) : null;

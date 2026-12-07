@@ -1,4 +1,5 @@
-import { markLocalProgressChanged } from './progressSync';
+import { markLocalProgressChanged, PROGRESS_CHANGED_EVENT, PROGRESS_REPLACED_EVENT } from './progressSync';
+import { isNativeApp } from './platform';
 import { performMigrationIfNeeded, getDefaultStats as getDefaultStatsFromMigration, getDefaultModalityStats, type NewUserStats } from './migration';
 
 const STORAGE_KEY = 'sonopass_stats';
@@ -358,4 +359,59 @@ function checkBadges(stats: UserStats, modalityId: string): string[] {
 
 export function getBadgeInfo(id: string): Badge | undefined {
   return BADGES.find((b) => b.id === id);
+}
+
+// Keeps a screen's copy of the stats (hearts, XP, streak) current. Calls `onChange` whenever stats
+// may have changed: saved on another screen, synced from another device, the app coming back to the
+// foreground (phones resume the same screen, they don't reload it), and when the next heart refill is
+// due while the screen stays open. Returns a function that stops listening.
+export function subscribeStats(onChange: () => void): () => void {
+  if (typeof window === 'undefined') return () => {};
+  let refillTimer: number | undefined;
+  const scheduleRefill = () => {
+    window.clearTimeout(refillTimer);
+    const at = getHeartRefillAt(getStats());
+    if (at === null) return;
+    // Fire a moment after the refill time (capped so long waits still re-check now and then)
+    const wait = Math.min(Math.max(at - Date.now() + 500, 500), 60 * 60 * 1000);
+    refillTimer = window.setTimeout(() => {
+      onChange();
+      scheduleRefill();
+    }, wait);
+  };
+  const refresh = () => {
+    onChange();
+    scheduleRefill();
+  };
+  const onVisible = () => {
+    if (document.visibilityState === 'visible') refresh();
+  };
+  window.addEventListener(PROGRESS_CHANGED_EVENT, refresh);
+  window.addEventListener(PROGRESS_REPLACED_EVENT, refresh);
+  window.addEventListener('focus', refresh);
+  window.addEventListener('pageshow', refresh);
+  document.addEventListener('visibilitychange', onVisible);
+  // Store app: coming back from the background
+  let appListener: { remove: () => Promise<void> } | null = null;
+  let disposed = false;
+  if (isNativeApp()) {
+    import('@capacitor/app')
+      .then(async ({ App }) => {
+        const h = await App.addListener('appStateChange', ({ isActive }) => { if (isActive) refresh(); });
+        if (disposed) void h.remove();
+        else appListener = h;
+      })
+      .catch(() => {});
+  }
+  scheduleRefill();
+  return () => {
+    disposed = true;
+    window.clearTimeout(refillTimer);
+    window.removeEventListener(PROGRESS_CHANGED_EVENT, refresh);
+    window.removeEventListener(PROGRESS_REPLACED_EVENT, refresh);
+    window.removeEventListener('focus', refresh);
+    window.removeEventListener('pageshow', refresh);
+    document.removeEventListener('visibilitychange', onVisible);
+    void appListener?.remove();
+  };
 }
