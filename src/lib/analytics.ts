@@ -18,6 +18,10 @@ type EventRow = {
   name?: string;
   detail?: string;
   ref?: string;
+  utm_source?: string;
+  utm_medium?: string;
+  utm_campaign?: string;
+  utm_content?: string;
   x?: number;
   y?: number;
   layer?: 'content' | 'fixed';
@@ -138,7 +142,22 @@ function push(row: Omit<EventRow, 'platform' | 'env' | 'install_id' | 'session_i
 // Website only: where this visit came from (another site's domain, a ?utm_source= tag, or "direct").
 // Recorded once, on the first screen of each visit. Only the domain is kept, never the full address.
 const REF_KEY = 'sonopass_analytics_ref_done';
-function visitSource(): string | undefined {
+export type Utm = { utm_source?: string; utm_medium?: string; utm_campaign?: string; utm_content?: string };
+const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'] as const;
+
+// UTM tags on the current address, cleaned up (lowercase, short, safe characters)
+export function currentUtm(): Utm {
+  const out: Utm = {};
+  if (typeof window === 'undefined') return out;
+  const params = new URLSearchParams(window.location.search);
+  for (const k of UTM_KEYS) {
+    const v = params.get(k);
+    if (v) out[k] = v.toLowerCase().replace(/[^a-z0-9._\-+ ]/g, '').trim().slice(0, 60) || undefined;
+  }
+  return out;
+}
+
+function visitSource(): { ref: string; utm: Utm } | undefined {
   if (analyticsPlatform() !== 'web') return undefined;
   try {
     if (sessionStorage.getItem(REF_KEY)) return undefined;
@@ -146,8 +165,12 @@ function visitSource(): string | undefined {
   } catch {
     return undefined;
   }
-  const utm = new URLSearchParams(window.location.search).get('utm_source');
-  if (utm) return utm.toLowerCase().slice(0, 40);
+  const utm = currentUtm();
+  if (utm.utm_source) return { ref: utm.utm_source, utm };
+  return { ref: referrerHost(), utm };
+}
+
+function referrerHost(): string {
   try {
     const host = new URL(document.referrer).hostname.replace(/^www\./, '');
     if (host && host !== window.location.hostname.replace(/^www\./, '')) return host.slice(0, 60);
@@ -161,8 +184,8 @@ export function trackScreen(pathname: string) {
   const screen = normalizeScreen(pathname);
   currentScreen = screen;
   if (!started || excluded(screen)) return;
-  const ref = visitSource();
-  push({ screen, kind: 'view', ...(ref ? { ref } : {}) });
+  const src = visitSource();
+  push({ screen, kind: 'view', ...(src ? { ref: src.ref, ...src.utm } : {}) });
 }
 
 // Named moments for the dashboard: paywall funnel (paywall_view / _unlock / _purchase / _dismiss) and
@@ -193,6 +216,11 @@ function onTap(e: MouseEvent) {
   push({ screen, kind: 'tap', x, y: Math.round(y), layer: 'content', vw, vh });
 }
 
+// Sends queued events now (used right before leaving the site, e.g. sonopass.com/get → App Store)
+export async function flushNow(timeoutMs = 1200) {
+  await Promise.race([flush(), new Promise((r) => setTimeout(r, timeoutMs))]);
+}
+
 async function flush() {
   if (flushing || queue.length === 0) return;
   if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
@@ -203,11 +231,13 @@ async function flush() {
   try {
     let { error } = await supabase.from('analytics_events').insert(batch);
     if (error) {
-      // Database not updated yet for named events / sources: keep sending views and taps without them
-      const basic = batch
-        .filter((e) => e.kind !== 'event')
-        .map(({ name: _n, detail: _d, ref: _r, ...rest }) => rest);
-      ({ error } = basic.length ? await supabase.from('analytics_events').insert(basic) : { error: null });
+      // Database not fully updated yet: retry without UTM columns, then with views and taps only
+      const noUtm = batch.map(({ utm_source: _a, utm_medium: _b, utm_campaign: _c, utm_content: _e, ...rest }) => rest);
+      ({ error } = await supabase.from('analytics_events').insert(noUtm));
+      if (error) {
+        const basic = noUtm.filter((e) => e.kind !== 'event').map(({ name: _n, detail: _d, ref: _r, ...rest }) => rest);
+        ({ error } = basic.length ? await supabase.from('analytics_events').insert(basic) : { error: null });
+      }
     }
     if (!error) {
       queue = queue.slice(batch.length);

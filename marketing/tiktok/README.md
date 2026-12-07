@@ -17,5 +17,8 @@ Try a free Quick 10 every day 📲 Link in bio: sonopass.com/get
 
 ## Tips
 - Add a trending sound at low volume; photo-mode carousels get extra reach from swipes.
-- Put sonopass.com/get in your bio: it opens the App Store on iPhone and Google Play on Android.
+- Put this in your bio (it opens the App Store on iPhone and Google Play on Android, and is tracked as TikTok):
+  `sonopass.com/get?utm_source=tiktok&utm_medium=bio`
+- For a specific post, add a campaign, e.g. `sonopass.com/get?utm_source=tiktok&utm_medium=video&utm_campaign=intro-carousel`
+  (build links in the dashboard: sonopass.com/admin → UTM campaigns → Build a tracked link).
 - Pin it to your profile as the intro post.

@@ -50,7 +50,120 @@ type DayData = {
   journeys: string[][];
 };
 
-type Detail = 'purchases' | 'sessions' | 'views' | 'paywall' | 'sources' | 'pages' | 'heatmap' | 'journeys' | 'activity' | null;
+type Campaign = {
+  utm_source: string | null; utm_medium: string | null; utm_campaign: string | null; utm_content: string | null;
+  visits: number; store_clicks: number; ios_clicks: number; android_clicks: number; paywall_views: number;
+};
+
+type Detail = 'purchases' | 'sessions' | 'views' | 'paywall' | 'sources' | 'pages' | 'heatmap' | 'journeys' | 'activity' | 'campaigns' | null;
+
+const pct = (a: number, b: number) => (b > 0 ? `${Math.round((a / b) * 100)}%` : '—');
+
+function CampaignTable({ rows, limit }: { rows: Campaign[]; limit?: number }) {
+  const shown = limit ? rows.slice(0, limit) : rows;
+  if (rows.length === 0) {
+    return <p className="text-[14px] text-slate-500">No tagged visits in the last 30 days. Build a link below and share it.</p>;
+  }
+  return (
+    <div className="overflow-x-auto -mx-1">
+      <table className="w-full text-[13px]">
+        <thead>
+          <tr className="text-left text-[11px] uppercase tracking-wider text-slate-400">
+            <th className="font-bold px-1 py-2">Source</th>
+            <th className="font-bold px-1 py-2">Medium</th>
+            <th className="font-bold px-1 py-2">Campaign</th>
+            <th className="font-bold px-1 py-2">Content</th>
+            <th className="font-bold px-1 py-2 text-right">Visits</th>
+            <th className="font-bold px-1 py-2 text-right">Store clicks</th>
+            <th className="font-bold px-1 py-2 text-right">Click rate</th>
+            <th className="font-bold px-1 py-2 text-right">iOS / Android</th>
+          </tr>
+        </thead>
+        <tbody className="divide-y divide-slate-100">
+          {shown.map((c, i) => (
+            <tr key={i}>
+              <td className="px-1 py-2.5 font-semibold">{c.utm_source}</td>
+              <td className="px-1 py-2.5 text-slate-600">{c.utm_medium ?? '—'}</td>
+              <td className="px-1 py-2.5 text-slate-600">{c.utm_campaign ?? '—'}</td>
+              <td className="px-1 py-2.5 text-slate-600">{c.utm_content ?? '—'}</td>
+              <td className="px-1 py-2.5 text-right font-bold tabular-nums">{c.visits}</td>
+              <td className="px-1 py-2.5 text-right font-bold tabular-nums">{c.store_clicks}</td>
+              <td className="px-1 py-2.5 text-right tabular-nums">{pct(Number(c.store_clicks), Number(c.visits))}</td>
+              <td className="px-1 py-2.5 text-right tabular-nums text-slate-500">{c.ios_clicks} / {c.android_clicks}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+const DESTINATIONS = [
+  { label: 'Download link (sonopass.com/get)', url: 'https://sonopass.com/get' },
+  { label: 'Homepage', url: 'https://sonopass.com/' },
+  { label: 'Blog', url: 'https://sonopass.com/blog' },
+];
+const SOURCE_PRESETS = ['tiktok', 'instagram', 'youtube', 'facebook', 'reddit', 'email', 'sonobuddy'];
+const MEDIUM_PRESETS = ['social', 'bio', 'video', 'paid', 'email', 'referral', 'qr'];
+const slug = (v: string) => v.toLowerCase().trim().replace(/\s+/g, '-').replace(/[^a-z0-9._\-+]/g, '');
+
+function LinkBuilder() {
+  const [dest, setDest] = useState(DESTINATIONS[0].url);
+  const [source, setSource] = useState('tiktok');
+  const [medium, setMedium] = useState('bio');
+  const [campaign, setCampaign] = useState('');
+  const [content, setContent] = useState('');
+  const [copied, setCopied] = useState(false);
+  const params = new URLSearchParams();
+  if (slug(source)) params.set('utm_source', slug(source));
+  if (slug(medium)) params.set('utm_medium', slug(medium));
+  if (slug(campaign)) params.set('utm_campaign', slug(campaign));
+  if (slug(content)) params.set('utm_content', slug(content));
+  const link = `${dest}${params.toString() ? `?${params.toString()}` : ''}`;
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(link);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1500);
+    } catch {
+      // ignore
+    }
+  };
+  const field = 'h-10 w-full px-3 rounded-xl border border-slate-200 bg-white text-[14px]';
+  return (
+    <div className="rounded-2xl bg-slate-50 p-4">
+      <p className="text-[12px] font-extrabold uppercase tracking-widest text-slate-500">Build a tracked link</p>
+      <div className="grid gap-3 mt-3 sm:grid-cols-2">
+        <label className="text-[12px] font-semibold text-slate-500">Goes to
+          <select className={field} value={dest} onChange={(e) => setDest(e.target.value)}>
+            {DESTINATIONS.map((d) => <option key={d.url} value={d.url}>{d.label}</option>)}
+          </select>
+        </label>
+        <label className="text-[12px] font-semibold text-slate-500">Source (where it&apos;s posted)
+          <input className={field} list="utm-sources" value={source} onChange={(e) => setSource(e.target.value)} placeholder="tiktok" />
+        </label>
+        <label className="text-[12px] font-semibold text-slate-500">Medium (type of link)
+          <input className={field} list="utm-mediums" value={medium} onChange={(e) => setMedium(e.target.value)} placeholder="bio" />
+        </label>
+        <label className="text-[12px] font-semibold text-slate-500">Campaign
+          <input className={field} value={campaign} onChange={(e) => setCampaign(e.target.value)} placeholder="intro-carousel" />
+        </label>
+        <label className="text-[12px] font-semibold text-slate-500 sm:col-span-2">Content (optional: which post or version)
+          <input className={field} value={content} onChange={(e) => setContent(e.target.value)} placeholder="video-13-microseconds" />
+        </label>
+      </div>
+      <datalist id="utm-sources">{SOURCE_PRESETS.map((v) => <option key={v} value={v} />)}</datalist>
+      <datalist id="utm-mediums">{MEDIUM_PRESETS.map((v) => <option key={v} value={v} />)}</datalist>
+      <div className="mt-4 flex items-center gap-2">
+        <code className="flex-1 min-w-0 truncate rounded-xl bg-white border border-slate-200 px-3 py-2.5 text-[13px]">{link}</code>
+        <button onClick={() => void copy()} className="shrink-0 h-10 px-4 rounded-xl text-[13px] font-bold text-white" style={{ backgroundColor: ACCENT }}>
+          {copied ? 'Copied' : 'Copy'}
+        </button>
+      </div>
+      <p className="text-[12px] text-slate-500 mt-2">Use lowercase and the same spelling every time (tiktok, not TikTok) so results group together.</p>
+    </div>
+  );
+}
 
 const money = (n: number) => `$${n.toFixed(2)}`;
 const todayStr = () => new Date().toISOString().slice(0, 10);
@@ -188,6 +301,8 @@ export default function AnalyticsDashboard() {
   const [points, setPoints] = useState<HeatPoint[]>([]);
   const [showHeat, setShowHeat] = useState(true);
   const [detail, setDetail] = useState<Detail>(null);
+  const [campaigns, setCampaigns] = useState<Campaign[]>([]);
+  const [campaignNote, setCampaignNote] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const frameRef = useRef<HTMLIFrameElement>(null);
@@ -229,6 +344,16 @@ export default function AnalyticsDashboard() {
         purchaseRows = (data ?? []) as Purchase[];
       }
       setPurchases(purchaseRows);
+
+      // UTM campaigns (website). Loaded on its own so a missing SQL step doesn't break the rest
+      if (src.platform === 'web') {
+        const { data: cData, error: cErr } = await supabase.rpc('analytics_campaigns', { ...args, p_days: 30 });
+        setCampaigns(cErr ? [] : ((cData ?? []) as Campaign[]));
+        setCampaignNote(cErr ? 'Run supabase/migrations/20261208000000_utm_campaigns.sql in Supabase → SQL Editor to see campaigns.' : null);
+      } else {
+        setCampaigns([]);
+        setCampaignNote(null);
+      }
     } catch (err) {
       const msg = (err as Error).message || '';
       setError(/function|does not exist|schema cache/i.test(msg)
@@ -412,6 +537,20 @@ export default function AnalyticsDashboard() {
           </Card>
         </div>
 
+        <div className="mt-4">
+          <Card title="UTM campaigns · 30 days" sub="Visits from tagged links and how many went on to the App Store or Google Play" onOpen={() => setDetail('campaigns')}>
+            {src.platform === 'web' ? (
+              campaignNote ? <p className="text-[14px] text-amber-700">{campaignNote}</p> : <CampaignTable rows={campaigns} limit={6} />
+            ) : (
+              <p className="text-[14.5px] text-slate-500 leading-relaxed">
+                Campaigns are tracked on the website (sonopass.com/get and every page), where tagged links land. Switch to{' '}
+                <button className="font-bold text-slate-800 hover:underline" onClick={(e) => { e.stopPropagation(); setSource('web'); }}>Website</button>.
+                Installs per campaign also appear in {src.platform === 'android' ? 'Play Console → Acquisition reports' : 'App Store Connect → Analytics → Acquisition'}.
+              </p>
+            )}
+          </Card>
+        </div>
+
         {/* Day */}
         <div className="flex flex-wrap items-end justify-between gap-4 mt-12">
           <div>
@@ -537,6 +676,17 @@ export default function AnalyticsDashboard() {
         <Modal title="Traffic sources · 30 days" onClose={() => setDetail(null)}>
           <p className="text-[13px] text-slate-500 mb-4">Visits to sonopass.com by where they came from. Add ?utm_source=tiktok to links you share to see them here by name.</p>
           <ListBars rows={(ov?.sources ?? []).map((r) => ({ label: r.source, value: r.sessions }))} empty="No visits recorded yet." />
+        </Modal>
+      )}
+
+      {detail === 'campaigns' && (
+        <Modal title="UTM campaigns · 30 days" onClose={() => setDetail(null)} wide>
+          {campaignNote ? <p className="text-[14px] text-amber-700 mb-4">{campaignNote}</p> : src.platform === 'web' && <CampaignTable rows={campaigns} />}
+          <div className="mt-5"><LinkBuilder /></div>
+          <p className="text-[12.5px] text-slate-500 mt-4 leading-relaxed">
+            Links to sonopass.com/get pass the tags on to the stores too: Google Play shows them in Play Console → Acquisition reports,
+            and the App Store shows them in App Store Connect → Analytics → Acquisition once your App Store provider token is added.
+          </p>
         </Modal>
       )}
 
