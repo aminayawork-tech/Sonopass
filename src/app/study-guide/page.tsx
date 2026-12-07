@@ -9,6 +9,7 @@ import { useModality } from '@/contexts/ModalityContext';
 import { markLocalProgressChanged } from '@/lib/progressSync';
 import { hapticCorrect } from '@/lib/haptics';
 import { cn } from '@/lib/utils';
+import ReadableText from '@/components/ReadableText';
 import { maybeAskForRating, noteSessionDone } from '@/lib/rating';
 import {
   Brain, Activity, AlertTriangle, ClipboardList, Zap,
@@ -622,12 +623,12 @@ export default function StudyGuidePage() {
                     <div>
                       {currentTopic.corePiece && (
                         <CardSection label="Core concept" accent="#2ea873">
-                          <p className="text-[15.5px] text-slate-700 leading-[1.65]">{currentTopic.corePiece}</p>
+                          <ReadableText text={currentTopic.corePiece} />
                         </CardSection>
                       )}
                       {currentTopic.whyLock && (
                         <CardSection label="Why it matters" accent="#3B6FE0">
-                          <p className="text-[15.5px] text-slate-700 leading-[1.65]">{currentTopic.whyLock}</p>
+                          <ReadableText text={currentTopic.whyLock} />
                         </CardSection>
                       )}
                       {currentTopic.connectionEdges && currentTopic.connectionEdges.length > 0 && (
@@ -644,17 +645,17 @@ export default function StudyGuidePage() {
                       )}
                       {currentTopic.registryApplication && (
                         <CardSection label="On the registry" accent="#D98A0B">
-                          <p className="text-[15.5px] text-slate-700 leading-[1.65]">{currentTopic.registryApplication}</p>
+                          <ReadableText text={currentTopic.registryApplication} />
                         </CardSection>
                       )}
                       {currentTopic.checkpoint && (
                         <CardSection label="Checkpoint" accent="#0E1726">
                           {typeof currentTopic.checkpoint === 'string' ? (
-                            <p className="text-[15.5px] text-slate-700 leading-[1.65]">{currentTopic.checkpoint}</p>
+                            <ReadableText text={currentTopic.checkpoint} />
                           ) : (
                             <>
                               {currentTopic.checkpoint.pearl && (
-                                <p className="text-[15.5px] text-slate-700 leading-[1.65]">{currentTopic.checkpoint.pearl}</p>
+                                <ReadableText text={currentTopic.checkpoint.pearl} />
                               )}
                               {currentTopic.checkpoint.reflection && (
                                 <p className="mt-3 pl-3 border-l-2 border-slate-200 text-[14.5px] text-slate-500 italic leading-relaxed">
