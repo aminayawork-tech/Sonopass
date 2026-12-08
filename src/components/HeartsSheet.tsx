@@ -114,7 +114,7 @@ export default function HeartsSheet({
       <div className="absolute inset-0 bg-slate-900/40" />
       <div
         className="relative w-full max-w-lg bg-white rounded-t-[28px] px-5 pt-3 slide-up"
-        style={{ paddingBottom: 'max(20px, env(safe-area-inset-bottom))' }}
+        style={{ paddingBottom: 'max(20px, var(--sp-safe-bottom, env(safe-area-inset-bottom)))' }}
         onClick={(e) => e.stopPropagation()}
       >
         <div className="w-10 h-1 rounded-full bg-slate-200 mx-auto mb-5" />

@@ -18,7 +18,7 @@ export default function BottomNav() {
   return (
     <nav
       className="fixed bottom-0 left-0 right-0 z-40 px-3 lg:hidden pointer-events-none"
-      style={{ paddingBottom: 'max(10px, env(safe-area-inset-bottom))' }}
+      style={{ paddingBottom: 'max(10px, var(--sp-safe-bottom, env(safe-area-inset-bottom)))' }}
     >
       <div
         className="pointer-events-auto max-w-md mx-auto flex items-stretch rounded-[26px] p-1.5"

@@ -29,7 +29,9 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 // no way to swipe it back. Scroll bars are hidden; scrolling inside the page still works.
 class SonoPassViewController: CAPBridgeViewController {
     private var offsetObservation: NSKeyValueObservation?
+    private var loadingObservation: NSKeyValueObservation?
     private var keyboardVisible = false
+    private var lastInsets: UIEdgeInsets?
 
     override func capacitorDidLoad() {
         super.capacitorDidLoad()
@@ -43,6 +45,18 @@ class SonoPassViewController: CAPBridgeViewController {
         if isTestBuild {
             let script = WKUserScript(source: "window.__sonopassEnv = 'test';", injectionTime: .atDocumentStart, forMainFrameOnly: true)
             webView?.configuration.userContentController.addUserScript(script)
+        }
+
+        // The page normally reads the status-bar and home-bar heights from CSS env(safe-area-inset-*).
+        // After an app update iOS could report 0 there, pushing the header under the clock. Send the
+        // real values as CSS variables instead, and keep them for the next screen loaded.
+        let restore = WKUserScript(source: """
+            try{var t=localStorage.getItem('sp-safe-top'),b=localStorage.getItem('sp-safe-bottom'),s=document.documentElement.style;
+            if(t)s.setProperty('--sp-safe-top',t+'px');if(b)s.setProperty('--sp-safe-bottom',b+'px')}catch(e){}
+            """, injectionTime: .atDocumentStart, forMainFrameOnly: true)
+        webView?.configuration.userContentController.addUserScript(restore)
+        loadingObservation = webView?.observe(\.isLoading, options: [.new]) { [weak self] view, _ in
+            if !view.isLoading { self?.sendSafeArea(force: true) }
         }
 
         guard let scrollView = webView?.scrollView else { return }
@@ -62,6 +76,31 @@ class SonoPassViewController: CAPBridgeViewController {
                 view.setContentOffset(.zero, animated: false)
             }
         }
+    }
+
+    override func viewDidLayoutSubviews() {
+        super.viewDidLayoutSubviews()
+        sendSafeArea(force: false)
+    }
+
+    override func viewSafeAreaInsetsDidChange() {
+        super.viewSafeAreaInsetsDidChange()
+        sendSafeArea(force: false)
+    }
+
+    private func sendSafeArea(force: Bool) {
+        guard let webView = webView else { return }
+        let window = view.window
+        let statusBar = window?.windowScene?.statusBarManager?.statusBarFrame.height ?? 0
+        let top = max(view.safeAreaInsets.top, window?.safeAreaInsets.top ?? 0, statusBar)
+        let bottom = max(view.safeAreaInsets.bottom, window?.safeAreaInsets.bottom ?? 0)
+        let insets = UIEdgeInsets(top: top, left: 0, bottom: bottom, right: 0)
+        if top <= 0 { return }
+        if !force && insets == lastInsets { return }
+        lastInsets = insets
+        let t = Int(top.rounded()), b = Int(bottom.rounded())
+        let js = "try{var s=document.documentElement.style;s.setProperty('--sp-safe-top','\(t)px');s.setProperty('--sp-safe-bottom','\(b)px');localStorage.setItem('sp-safe-top','\(t)');localStorage.setItem('sp-safe-bottom','\(b)')}catch(e){}"
+        webView.evaluateJavaScript(js, completionHandler: nil)
     }
 
     @objc private func keyboardWillShow() {

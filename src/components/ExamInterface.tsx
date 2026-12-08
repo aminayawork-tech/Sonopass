@@ -1038,7 +1038,7 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
         {/* Navigation */}
         <div
           className="sticky bottom-0 z-10 -mx-4 px-4 pt-3 flex items-center justify-between gap-3 border-t border-slate-900/5"
-          style={{ backgroundColor: '#F4F5F7', paddingBottom: 'max(12px, env(safe-area-inset-bottom))' }}
+          style={{ backgroundColor: '#F4F5F7', paddingBottom: 'max(12px, var(--sp-safe-bottom, env(safe-area-inset-bottom)))' }}
         >
           <button
             onClick={handlePrevious}

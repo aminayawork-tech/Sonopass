@@ -260,7 +260,7 @@ export default function OnboardingPage() {
 
       {/* Bottom action (the offer step has its own buttons) */}
       {step !== 'offer' && (
-        <div className="px-5 pt-3 bg-white border-t border-slate-900/5" style={{ paddingBottom: 'max(16px, env(safe-area-inset-bottom))' }}>
+        <div className="px-5 pt-3 bg-white border-t border-slate-900/5" style={{ paddingBottom: 'max(16px, var(--sp-safe-bottom, env(safe-area-inset-bottom)))' }}>
           <div className="max-w-lg mx-auto">
             {step === 'account' ? (
               <button onClick={() => goTo(undefined)} className="block w-full text-center text-[15px] font-semibold text-slate-500 py-3">Maybe later</button>

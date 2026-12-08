@@ -214,7 +214,7 @@ body.focus-mode-active::before {
 
   /* Safe area bottom padding for bottom navigation */
   .safe-bottom {
-    padding-bottom: max(env(safe-area-inset-bottom), 0px);
+    padding-bottom: max(var(--sp-safe-bottom, env(safe-area-inset-bottom)), 0px);
   }
 
   /* Smooth scrolling for mobile */
@@ -413,13 +413,13 @@ body.focus-mode-active::before {
 }
 
 /* Store app (iOS / Android): the web view runs edge to edge, so keep content out from under the
-   status bar. Bottom areas already use env(safe-area-inset-bottom). */
+   status bar. Bottom areas already use var(--sp-safe-bottom, env(safe-area-inset-bottom)). */
 html.native-app,
 html.native-app body {
   background-color: #F4F5F7;
 }
 html.native-app body {
-  padding-top: env(safe-area-inset-top);
+  padding-top: var(--sp-safe-top, env(safe-area-inset-top));
 }
 /* Store app: the outer web view never scrolls (iOS could leave it shifted up by the status-bar
    height, cutting off the top of the screen). Each screen scrolls inside #app-scroll, a normal
@@ -436,26 +436,26 @@ html.native-app #app-scroll {
   overscroll-behavior-y: contain;
 }
 html.native-app .h-\[100dvh\] {
-  height: calc(100dvh - env(safe-area-inset-top));
+  height: calc(100dvh - var(--sp-safe-top, env(safe-area-inset-top)));
 }
 html.native-app .min-h-screen {
-  min-height: calc(100vh - env(safe-area-inset-top));
+  min-height: calc(100vh - var(--sp-safe-top, env(safe-area-inset-top)));
 }
 html.native-app .min-h-\[100dvh\] {
-  min-height: calc(100dvh - env(safe-area-inset-top));
+  min-height: calc(100dvh - var(--sp-safe-top, env(safe-area-inset-top)));
 }
 html.native-app .fixed.inset-0,
 html.native-app .fixed.top-0 {
-  top: env(safe-area-inset-top);
+  top: var(--sp-safe-top, env(safe-area-inset-top));
 }
 html.native-app .fixed.top-3 {
-  top: calc(0.75rem + env(safe-area-inset-top));
+  top: calc(0.75rem + var(--sp-safe-top, env(safe-area-inset-top)));
 }
 html.native-app .fixed.top-16 {
-  top: calc(4rem + env(safe-area-inset-top));
+  top: calc(4rem + var(--sp-safe-top, env(safe-area-inset-top)));
 }
 html.native-app .fixed.top-20 {
-  top: calc(5rem + env(safe-area-inset-top));
+  top: calc(5rem + var(--sp-safe-top, env(safe-area-inset-top)));
 }
 html.native-app main .pt-14 {
   padding-top: 1.75rem;
@@ -480,7 +480,7 @@ html.native-app body::before {
   top: 0;
   left: 0;
   right: 0;
-  height: env(safe-area-inset-top);
+  height: var(--sp-safe-top, env(safe-area-inset-top));
   background: #F4F5F7;
   z-index: 9999;
   pointer-events: none;

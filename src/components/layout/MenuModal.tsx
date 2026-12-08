@@ -184,7 +184,7 @@ export default function MenuModal({ isOpen, onClose }: MenuModalProps) {
           </div>
 
           {/* Footer */}
-          <div className="p-4 border-t" style={{ paddingBottom: 'max(16px, env(safe-area-inset-bottom))' }}>
+          <div className="p-4 border-t" style={{ paddingBottom: 'max(16px, var(--sp-safe-bottom, env(safe-area-inset-bottom)))' }}>
             <div className="text-sm text-gray-500 text-center">
               SonoPass {version}
             </div>

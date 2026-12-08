@@ -98,7 +98,7 @@ export function ExamStartScreen({
         </div>
       </div>
 
-      <div className="px-5 pt-3 bg-white border-t border-slate-900/5" style={{ paddingBottom: 'max(16px, env(safe-area-inset-bottom))' }}>
+      <div className="px-5 pt-3 bg-white border-t border-slate-900/5" style={{ paddingBottom: 'max(16px, var(--sp-safe-bottom, env(safe-area-inset-bottom)))' }}>
         <button
           onClick={onStart}
           className="btn-primary w-full max-w-lg mx-auto block py-4 rounded-2xl text-[16px] font-bold active:scale-[0.98] transition-transform"
@@ -116,7 +116,7 @@ function Sheet({ onClose, children }: { onClose: () => void; children: React.Rea
       <div className="absolute inset-0 bg-slate-900/40" />
       <div
         className="relative w-full max-w-lg bg-white rounded-t-[28px] px-5 pt-3 slide-up"
-        style={{ paddingBottom: 'max(20px, env(safe-area-inset-bottom))' }}
+        style={{ paddingBottom: 'max(20px, var(--sp-safe-bottom, env(safe-area-inset-bottom)))' }}
         onClick={(e) => e.stopPropagation()}
       >
         <div className="w-10 h-1 rounded-full bg-slate-200 mx-auto mb-4" />
