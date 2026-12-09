@@ -90,6 +90,8 @@ function analyticsEnv(): Env {
   if (typeof window === 'undefined') return 'prod';
   const w = window as unknown as { __sonopassEnv?: string };
   if (w.__sonopassEnv === 'test') return 'test';
+  // The store apps load their screens from "localhost" too, so only check the address on the website
+  if (analyticsPlatform() !== 'web') return 'prod';
   const host = window.location.hostname;
   if (host === 'localhost' || host === '127.0.0.1' || host.endsWith('.vercel.app')) return 'test';
   return 'prod';
