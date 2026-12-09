@@ -34,6 +34,7 @@ type EventRow = {
 const QUEUE_KEY = 'sonopass_analytics_queue';
 const INSTALL_KEY = 'sonopass_analytics_install';
 const SESSION_KEY = 'sonopass_analytics_session';
+const ERROR_KEY = 'sonopass_analytics_error';
 const MAX_QUEUE = 800;
 const FLUSH_MS = 10000;
 const SESSION_IDLE_MS = 30 * 60 * 1000;
@@ -242,6 +243,10 @@ async function flush() {
     if (!error) {
       queue = queue.slice(batch.length);
       safeSet(QUEUE_KEY, JSON.stringify(queue));
+      try { localStorage.removeItem(ERROR_KEY); } catch { /* ignore */ }
+    } else {
+      // Shown on /admin/heatmap so a refused upload is visible instead of silently showing 0
+      safeSet(ERROR_KEY, JSON.stringify({ at: new Date().toISOString(), message: error.message || String(error) }));
     }
   } catch {
     // offline or blocked: keep the queue and try again later
@@ -267,6 +272,15 @@ export function startAnalytics() {
     if (document.visibilityState === 'hidden') void flush();
   });
   void flush();
+}
+
+// For the dashboard: why this browser's uploads are failing (if they are) and how many events wait
+export function uploadStatus(): { waiting: number; error: { at: string; message: string } | null } {
+  let error = null;
+  let waiting = 0;
+  try { error = JSON.parse(safeGet(ERROR_KEY) || 'null'); } catch { /* ignore */ }
+  try { waiting = (JSON.parse(safeGet(QUEUE_KEY) || '[]') as unknown[]).length; } catch { /* ignore */ }
+  return { waiting, error };
 }
 
 // Purchases for the dashboard's revenue numbers (price before Apple's / Google's cut)

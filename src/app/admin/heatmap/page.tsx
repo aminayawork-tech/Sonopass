@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { ArrowUpRight, X } from 'lucide-react';
 import { getSupabase } from '@/lib/supabase/client';
+import { uploadStatus } from '@/lib/analytics';
 import type { HeatPoint } from '@/components/HeatmapOverlay';
 
 // Admin-only analytics (AccessGuard lets only admin accounts open /admin pages), laid out like the
@@ -305,6 +306,7 @@ export default function AnalyticsDashboard() {
   const [campaignNote, setCampaignNote] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [upload, setUpload] = useState<ReturnType<typeof uploadStatus> | null>(null);
   const frameRef = useRef<HTMLIFrameElement>(null);
 
   const src = SOURCES.find((s) => s.key === source)!;
@@ -366,6 +368,7 @@ export default function AnalyticsDashboard() {
 
   useEffect(() => {
     void load();
+    setUpload(uploadStatus());
   }, [load]);
 
   // Taps for the heatmap screen
@@ -478,6 +481,12 @@ export default function AnalyticsDashboard() {
 
       <main className="max-w-6xl mx-auto px-5 py-10">
         {error && <p className="mb-6 rounded-2xl bg-red-50 text-red-700 text-[14px] px-4 py-3">{error}</p>}
+        {upload?.error && (
+          <p className="mb-6 rounded-2xl bg-amber-50 text-amber-800 text-[14px] px-4 py-3">
+            This browser couldn&apos;t upload its visits ({upload.waiting} waiting). Supabase said: &ldquo;{upload.error.message}&rdquo;.
+            {/permission denied/i.test(upload.error.message) && ' Run supabase/migrations/20261209000000_analytics_grants.sql in Supabase → SQL Editor.'}
+          </p>
+        )}
 
         {/* Overview */}
         <h1 className="text-[30px] font-black tracking-tight">Overview</h1>
