@@ -120,6 +120,16 @@ export async function getStorePlan(): Promise<PaidPlan | null> {
   if (!storeAvailable()) return null;
   try {
     const { NativePurchases } = await plugin();
+    // Google Play: purchases made outside the app (promo codes redeemed in the Play Store) must be
+    // acknowledged by the app within 3 days or Google refunds them. restorePurchases acknowledges any
+    // that aren't yet; it shows nothing to the user on Android.
+    if (isAndroid()) {
+      try {
+        await NativePurchases.restorePurchases();
+      } catch {
+        // checked again next time
+      }
+    }
     const { purchases } = await NativePurchases.getPurchases({ onlyCurrentEntitlements: true });
     const valid = purchases.filter((t) => !t.revocationDate && (!isAndroid() || t.purchaseState === '1'));
     const has = (id: string) => valid.some((t) => t.productIdentifier === id);
