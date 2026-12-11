@@ -1,9 +1,10 @@
 'use client';
 
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { ArrowUpRight, X } from 'lucide-react';
+import { ArrowUpRight, Download, X } from 'lucide-react';
 import { getSupabase } from '@/lib/supabase/client';
 import { uploadStatus } from '@/lib/analytics';
+import { buildAnalyticsReport, downloadMarkdown, type ExportRange } from '@/lib/analyticsExport';
 import type { HeatPoint } from '@/components/HeatmapOverlay';
 
 // Admin-only analytics (AccessGuard lets only admin accounts open /admin pages), laid out like the
@@ -289,6 +290,65 @@ function Modal({ title, onClose, children, wide }: { title: string; onClose: () 
   );
 }
 
+function ExportModal({ supabase, onClose }: { supabase: NonNullable<ReturnType<typeof getSupabase>>; onClose: () => void }) {
+  const [range, setRange] = useState<ExportRange>(30);
+  const [includeTest, setIncludeTest] = useState(true);
+  const [busy, setBusy] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const run = async () => {
+    setError(null);
+    setBusy('Starting…');
+    try {
+      const md = await buildAnalyticsReport(supabase, range, includeTest, setBusy);
+      downloadMarkdown(md, `sonopass-analytics-${range ? `${range}d` : 'all-time'}-${todayStr()}.md`);
+      onClose();
+    } catch (err) {
+      setError((err as Error).message || 'Export failed.');
+    } finally {
+      setBusy(null);
+    }
+  };
+  const ranges: { value: ExportRange; label: string }[] = [
+    { value: 7, label: 'Last 7 days' },
+    { value: 30, label: 'Last 30 days' },
+    { value: 90, label: 'Last 90 days' },
+    { value: 0, label: 'All time' },
+  ];
+  return (
+    <Modal title="Export analytics" onClose={busy ? () => undefined : onClose}>
+      <p className="text-[14px] text-slate-600">
+        Downloads a Markdown (.md) report for every app and the website: daily use, returning devices, screens, journeys,
+        paywall funnel, tap areas, traffic sources and purchases. It contains no names, emails or IDs, so it&apos;s safe to share for review.
+      </p>
+      <p className="text-[12px] font-extrabold uppercase tracking-widest text-slate-500 mt-5 mb-2">Period</p>
+      <div className="grid grid-cols-2 gap-2">
+        {ranges.map((r) => (
+          <button
+            key={r.value}
+            onClick={() => setRange(r.value)}
+            className={`h-10 rounded-xl text-[14px] font-bold border ${range === r.value ? 'bg-[#0E1726] text-white border-[#0E1726]' : 'bg-white text-slate-700 border-slate-200'}`}
+          >
+            {r.label}
+          </button>
+        ))}
+      </div>
+      <label className="flex items-start gap-2.5 mt-4 text-[14px] text-slate-700">
+        <input type="checkbox" className="mt-1" checked={includeTest} onChange={(e) => setIncludeTest(e.target.checked)} />
+        <span>Include test data <span className="text-slate-500">(TestFlight and test builds; until build 31 this also held real app users)</span></span>
+      </label>
+      {error && <p className="mt-4 rounded-xl bg-red-50 text-red-700 text-[13px] px-3 py-2">{error}</p>}
+      <button
+        onClick={() => void run()}
+        disabled={!!busy}
+        className="mt-5 w-full h-11 rounded-full text-[15px] font-bold text-white flex items-center justify-center gap-2 disabled:opacity-70"
+        style={{ backgroundColor: ACCENT }}
+      >
+        <Download size={16} /> {busy ?? 'Download .md'}
+      </button>
+    </Modal>
+  );
+}
+
 export default function AnalyticsDashboard() {
   const supabase = getSupabase();
   const [source, setSource] = useState<SourceKey>('ios');
@@ -307,6 +367,7 @@ export default function AnalyticsDashboard() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [upload, setUpload] = useState<ReturnType<typeof uploadStatus> | null>(null);
+  const [exportOpen, setExportOpen] = useState(false);
   const frameRef = useRef<HTMLIFrameElement>(null);
 
   const src = SOURCES.find((s) => s.key === source)!;
@@ -472,6 +533,9 @@ export default function AnalyticsDashboard() {
             <select value={source} onChange={(e) => setSource(e.target.value as SourceKey)} className="md:hidden h-9 px-2 rounded-xl border border-slate-200 text-[13px] bg-white">
               {SOURCES.map((s) => <option key={s.key} value={s.key}>{s.label}</option>)}
             </select>
+            <button onClick={() => setExportOpen(true)} className="h-10 px-4 rounded-full text-[14px] font-bold text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 flex items-center gap-1.5">
+              <Download size={15} /> <span className="hidden sm:inline">Export</span>
+            </button>
             <button onClick={() => void load()} className="h-10 px-5 rounded-full text-[14px] font-bold text-white" style={{ backgroundColor: ACCENT }}>
               {loading ? 'Loading…' : 'Refresh'}
             </button>
@@ -633,6 +697,7 @@ export default function AnalyticsDashboard() {
       </main>
 
       {/* Details */}
+      {exportOpen && supabase && <ExportModal supabase={supabase} onClose={() => setExportOpen(false)} />}
       {detail === 'purchases' && (
         <Modal title="Purchases by day" onClose={() => setDetail(null)}>
           <p className="text-[13px] text-slate-500 mb-3">
