@@ -64,3 +64,6 @@ prisma/dev.db-journal
 .env.local
 dev.db
 dev.db-journal
+
+# feedback email log (member emails)
+scripts/.feedback-sent.json
