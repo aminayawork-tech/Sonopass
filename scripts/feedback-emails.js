@@ -74,9 +74,9 @@ function activeEmail({ first, exam, pro }) {
     subject: 'Quick question from the SonoPass founder',
     text: `Hi ${first},
 
-I'm ${env('SIGN_AS')}, and I built SonoPass. You're one of our very first members, so thank you for trying it.
+I'm ${env('SIGN_AS')}, the founder of SonoPass. I read every reply myself, and what members tell me decides what I build next.
 
-I'd love 2 minutes of honest feedback. Just hit reply. Short answers are perfect:
+Could you give me 2 minutes of honest feedback? Just hit reply. Short answers are perfect:
 
 ${examLine}
 2. What's the most useful part of SonoPass for you so far?
@@ -84,7 +84,7 @@ ${examLine}
 4. What else have you used or paid for to prep (Pegasus, ESP, URR, a textbook, YouTube...)? What did it cost, and was it worth it?
 
 ${pro
-    ? "You're also one of our first Pro members, which genuinely keeps SonoPass going. Thank you."
+    ? "Thank you for being a Pro member. It genuinely keeps SonoPass going."
     : "As a thank-you, I'll send you a free month of SonoPass Pro."}
 
 Good luck with your studying,
