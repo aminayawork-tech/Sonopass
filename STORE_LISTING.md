@@ -33,7 +33,7 @@ They appear only in the description, used descriptively alongside the "not affil
 ### Promotional text (170) — can be changed any time without a new version
 
 ```
-Launch deal: SonoPass Pro Lifetime at the launch price. 3,200+ practice questions, 20 full-length mock exams and flashcards for all 9 registry exams.
+SonoPass Pro Lifetime: one payment, no subscription. 3,200+ practice questions, 20 full-length mock exams and flashcards for all 9 registry exams.
 ```
 
 ### Description (4,000)
@@ -77,7 +77,7 @@ Create a free account and your stats, streak and flashcards stay in sync on your
 
 FREE & PRO
 Try SonoPass free with one Quick 10 a day. SonoPass Pro unlocks every question, every mock exam, study mode and all the flashcards for all 9 registries:
-• Pro Lifetime: one payment, yours for every registry you take (launch price). No subscription, nothing renews.
+• Pro Lifetime: one payment, yours for every registry you take. No subscription, nothing renews.
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy Policy: https://sonopass.com/privacy
 

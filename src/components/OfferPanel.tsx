@@ -235,9 +235,11 @@ export default function OfferPanel({
             One-time
           </span>
         </div>
-        <p className="text-[12.5px] font-semibold mt-2" style={{ color: '#4fd49a' }}>
-          {onSale ? `${SALE_NAME} sale · ends ${SALE_ENDS_LABEL}` : 'Launch price · goes up after launch'}
-        </p>
+        {onSale && (
+          <p className="text-[12.5px] font-semibold mt-2" style={{ color: '#4fd49a' }}>
+            {`${SALE_NAME} sale · ends ${SALE_ENDS_LABEL}`}
+          </p>
+        )}
       </div>
 
       <button
