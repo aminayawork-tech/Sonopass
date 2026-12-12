@@ -10,6 +10,7 @@ import { markLocalProgressChanged } from '@/lib/progressSync';
 import { hapticCorrect } from '@/lib/haptics';
 import { cn } from '@/lib/utils';
 import ReadableText from '@/components/ReadableText';
+import GuideSearch, { connectionTargets, type GuideCategory } from '@/components/GuideSearch';
 import { maybeAskForRating, noteSessionDone } from '@/lib/rating';
 import {
   Brain, Activity, AlertTriangle, ClipboardList, Zap,
@@ -272,19 +273,7 @@ export default function StudyGuidePage() {
     markLocalProgressChanged();
   };
 
-  const filteredCategories = content?.categories.filter(category => {
-    if (!searchQuery) return true;
-    const query = searchQuery.toLowerCase();
-    return (
-      category.title.toLowerCase().includes(query) ||
-      category.topics.some(topic =>
-        topic.title.toLowerCase().includes(query) ||
-        topic.content?.toLowerCase().includes(query) ||
-        topic.quickSummary?.toLowerCase().includes(query) ||
-        topic.keyTerms.some(term => term.toLowerCase().includes(query))
-      )
-    );
-  });
+  const searching = searchQuery.trim().length >= 2;
 
   if (!content) {
     return (
@@ -634,10 +623,24 @@ export default function StudyGuidePage() {
                       {currentTopic.connectionEdges && currentTopic.connectionEdges.length > 0 && (
                         <CardSection label="Connections" accent="#7C5CE0">
                           <ul className="space-y-2">
-                            {currentTopic.connectionEdges.map((edge: any, i: number) => (
+                            {connectionTargets(content.categories as GuideCategory[], currentTopic).map((edge, i) => (
                               <li key={i} className="text-[15px] text-slate-700 leading-relaxed flex gap-2.5">
                                 <span className="mt-[9px] w-1 h-1 rounded-full bg-slate-300 shrink-0" />
-                                <span>{typeof edge === 'string' ? edge : `${edge.title}: ${edge.link}`}</span>
+                                {edge.ref ? (
+                                  <button
+                                    type="button"
+                                    onClick={(e) => {
+                                      e.stopPropagation();
+                                      jumpToTopic(edge.ref as unknown as TopicRef);
+                                    }}
+                                    className="text-left"
+                                  >
+                                    <span className="font-semibold underline decoration-violet-300 underline-offset-2" style={{ color: '#5b3fc4' }}>{edge.title}</span>
+                                    {edge.link && <span>: {edge.link}</span>}
+                                  </button>
+                                ) : (
+                                  <span>{edge.link ? `${edge.title}: ${edge.link}` : edge.title}</span>
+                                )}
                               </li>
                             ))}
                           </ul>
@@ -895,6 +898,25 @@ export default function StudyGuidePage() {
         </header>
 
         <main className="px-5 pb-24">
+          {content.categories.length > 0 && (
+            <div className="mb-7">
+              <GuideSearch
+                categories={content.categories as GuideCategory[]}
+                query={searchQuery}
+                onQueryChange={setSearchQuery}
+                onOpen={(ref) => {
+                  setReturnStack([]);
+                  setKnownTopics(new Set());
+                  setUnknownTopics(new Set());
+                  setSelectedCategory(ref.category as Category);
+                  setCurrentCardIndex(ref.index);
+                  setIsFlipped(false);
+                  setTermSheet(null);
+                }}
+              />
+            </div>
+          )}
+          {!searching && (<>
           {/* Deck summary */}
           <div className="surface rounded-[24px] p-5 mb-7 flex items-center gap-5">
             <div className="relative w-[64px] h-[64px] shrink-0">
@@ -933,7 +955,7 @@ export default function StudyGuidePage() {
             </div>
           )}
           <div className="flex flex-col gap-3">
-            {filteredCategories?.map((category, idx) => {
+            {content.categories.map((category, idx) => {
               const style = CATEGORY_STYLE[category.id] ?? { icon: iconMap[category.icon] || BookOpen, gradient: gradientFor(idx) };
               const totalTopics = category.topics.length;
               const completedCount = category.topics.filter((t) => completedTopics.has(t.id)).length;
@@ -973,6 +995,7 @@ export default function StudyGuidePage() {
               );
             })}
           </div>
+          </>)}
         </main>
       </div>
     </AppLayout>
