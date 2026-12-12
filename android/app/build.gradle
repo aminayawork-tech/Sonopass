@@ -32,6 +32,9 @@ repositories {
 
 dependencies {
     implementation fileTree(include: ['*.jar'], dir: 'libs')
+    // Keeps every Kotlin library on one version. Google's in-app review library (rating pop-up) pulls in
+    // kotlin-stdlib-jdk7/jdk8 1.6.21, which clash with kotlin-stdlib 1.8.22 ("Duplicate class kotlin...").
+    implementation platform('org.jetbrains.kotlin:kotlin-bom:1.8.22')
     implementation "androidx.appcompat:appcompat:$androidxAppCompatVersion"
     implementation "androidx.coordinatorlayout:coordinatorlayout:$androidxCoordinatorLayoutVersion"
     implementation "androidx.core:core-splashscreen:$coreSplashScreenVersion"
