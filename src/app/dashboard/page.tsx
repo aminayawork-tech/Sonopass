@@ -54,7 +54,7 @@ export default function DashboardPage() {
   const { ready, syncing, user, isPro } = useAuth();
   const [quickTenFree, setQuickTenFree] = useState<boolean | null>(null);
 
-  // Keep hearts, XP and streak current (app resumed, refill due, other screens or devices)
+  // Keep hints, XP and streak current (app resumed, new day, other screens or devices)
   useEffect(() => subscribeStats(() => setStats(getStats())), []);
 
   useEffect(() => {

@@ -1,14 +1,15 @@
 'use client';
 
 import { useState, useEffect, useCallback, useRef } from 'react';
-import { Check, X, Home, LogOut, Info, Heart, Zap, Trophy, ChevronLeft, ChevronRight, Lightbulb, Flag, LayoutGrid, Clock } from 'lucide-react';
+import { Check, X, Home, LogOut, Info, Zap, Trophy, ChevronLeft, ChevronRight, Lightbulb, Flag, LayoutGrid, Clock } from 'lucide-react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import ExamExitSheet from '@/components/ExamExitSheet';
 import { isNativeApp } from '@/lib/platform';
 import { cn } from '@/lib/utils';
-import { subscribeStats, getStats, recordAnswer, recordExamComplete, getBadgeInfo, getCurrentModalityStats, spendHintHeart, STREAK_HEART_EVERY, type UserStats } from '@/lib/userStats';
-import HeartsSheet from '@/components/HeartsSheet';
+import { subscribeStats, getStats, recordAnswer, recordExamComplete, getBadgeInfo, getCurrentModalityStats, spendHint, hintsLeftToday, STREAK_HINT_EVERY, type UserStats } from '@/lib/userStats';
+import HintsSheet from '@/components/HintsSheet';
+import { useAuth } from '@/contexts/AuthContext';
 import { highlightKeywords } from '@/lib/highlightKeywords';
 import { timeLimitSeconds, formatClock, formatDuration, loadExamSession, saveExamSession, clearExamSession, type ExamSession } from '@/lib/examSession';
 import { ExamStartScreen, QuestionGridSheet, SubmitSheet } from '@/components/ExamTools';
@@ -103,8 +104,10 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
   const [xpFlash, setXpFlash] = useState<{ amount: number; correct: boolean } | null>(null);
   const [newBadge, setNewBadge] = useState<string | null>(null);
   const [showHint, setShowHint] = useState<Record<string, boolean>>({});
-  const [heartsOpen, setHeartsOpen] = useState(false);
-  const [heartToast, setHeartToast] = useState(false);
+  const [hintsOpen, setHintsOpen] = useState(false);
+  const [hintToast, setHintToast] = useState(false);
+  // Pro members have unlimited hints; free members get a few each day
+  const { isPro } = useAuth();
 
   // Exam-mode state: timer, flags, review
   const limitSeconds = timeLimitSeconds(initialQuestions.length, modality);
@@ -130,18 +133,18 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
   const leftAtRef = useRef<number | null>(null);
   const discardedRef = useRef(false);
   const lastSavedRef = useRef<ExamSession | null>(null);
-  // Guards against a fast double tap counting one answer twice (two hearts) and a double submit
+  // Guards against a fast double tap counting one answer twice and a double submit
   const recordedRef = useRef<Set<string>>(new Set());
   // The answer just given (drives the pop / shake / glow); cleared when the question changes
   const [justAnswered, setJustAnswered] = useState<{ id: string; correct: boolean } | null>(null);
-  // Heart that just broke or was just earned (index into the 5 hearts)
-  const [heartAnim, setHeartAnim] = useState<{ index: number; kind: 'lose' | 'gain'; key: number } | null>(null);
-  const prevHearts = useRef<number | null>(null);
+  // Bumps the hint counter when a hint is used or earned
+  const [hintBump, setHintBump] = useState(0);
+  const prevHints = useRef<number | null>(null);
   const finishedRef = useRef(false);
 
   useEffect(() => {
     setStats(getStats());
-    // Stay current: hearts refill on the clock, other screens and devices change them
+    // Stay current: hints come back at midnight, other screens and devices change them
     return subscribeStats(() => setStats(getStats()));
   }, []);
 
@@ -297,7 +300,7 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
 
   const currentQuestion = questions[currentIndex];
   // Practice mode: once a question is answered it stays answered. Going back shows the chosen answer,
-  // the correct one and the explanation, but the answer can't be changed (no second chance at XP/hearts).
+  // the correct one and the explanation, but the answer can't be changed (no second chance at XP or hint rewards).
   const showAnswer = !isExam && !!currentQuestion && answers[currentQuestion.id] !== undefined;
   const progress = ((currentIndex + 1) / questions.length) * 100;
   const answeredCount = Object.keys(answers).length;
@@ -324,18 +327,14 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
   const modalityStats = stats ? getCurrentModalityStats(stats) : null;
   const xpDisplay = useCountUp(modalityStats?.xp ?? 0);
 
-  // Animate the heart that was just lost or earned
+  const hintsLeft = stats ? hintsLeftToday(stats) : 0;
+  // Animate the hint counter when it changes
   useEffect(() => {
-    const now = stats?.hearts;
-    if (now === undefined) return;
-    const before = prevHearts.current;
-    prevHearts.current = now;
-    if (before === null || before === now) return;
-    if (now < before) setHeartAnim({ index: now, kind: 'lose', key: Date.now() });
-    else setHeartAnim({ index: now - 1, kind: 'gain', key: Date.now() });
-    const t = setTimeout(() => setHeartAnim(null), 700);
-    return () => clearTimeout(t);
-  }, [stats?.hearts]);
+    if (!stats) return;
+    const before = prevHints.current;
+    prevHints.current = hintsLeft;
+    if (before !== null && before !== hintsLeft) setHintBump(Date.now());
+  }, [stats, hintsLeft]);
 
   // Answer animations only play for the answer just given, not when revisiting a question
   useEffect(() => {
@@ -373,9 +372,9 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
       const result = recordAnswer(isCorrect, currentQuestion.category, modality);
       setStats(result.stats);
       if (isCorrect) showXpFlash(result.xpGained, true);
-      if (result.heartEarned) {
-        setHeartToast(true);
-        setTimeout(() => setHeartToast(false), 2200);
+      if (result.hintEarned && !isPro) {
+        setHintToast(true);
+        setTimeout(() => setHintToast(false), 2200);
       }
       if (result.newBadges.length > 0) {
         showBadgeNotification(result.newBadges[0]);
@@ -384,17 +383,18 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
   };
 
   const handleUseHint = () => {
-    const updated = spendHintHeart();
+    if (isPro) {
+      setShowHint(prev => ({ ...prev, [currentQuestion.id]: true }));
+      return;
+    }
+    const updated = spendHint();
     if (!updated) {
       setStats(getStats());
-      setHeartsOpen(true);
+      setHintsOpen(true);
       return;
     }
     setStats(updated);
     setShowHint(prev => ({ ...prev, [currentQuestion.id]: true }));
-    if (updated.hearts === 0) {
-      setTimeout(() => setHeartsOpen(true), 1500);
-    }
   };
 
   const handleNext = () => {
@@ -420,8 +420,8 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
         const q = questions.find(q => q.id === id);
         if (q) {
           const isCorrect = q.correctAnswer === answer;
-          // Mock exams count toward progress but never cost or earn hearts
-          const result = recordAnswer(isCorrect, q.category, modality, { hearts: false });
+          // Mock exams count toward progress but never earn hints
+          const result = recordAnswer(isCorrect, q.category, modality, { hints: false });
           latestStats = result.stats;
         }
       }
@@ -664,27 +664,23 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
                   <span className="flex items-center gap-1 px-2.5 py-1 rounded-xl bg-orange-50 text-[12px] font-extrabold text-orange-500 shrink-0">
                     {stats.streak ?? 0}d streak
                   </span>
+                  {isPro ? (
+                    <span className="flex items-center gap-1 px-2.5 py-1 rounded-xl bg-emerald-50 text-[12px] font-extrabold text-emerald-700 shrink-0">
+                      PRO · <Lightbulb className="w-3 h-3" /> ∞
+                    </span>
+                  ) : (
                   <button
-                    onClick={() => setHeartsOpen(true)}
-                    aria-label="Hearts"
-                    className="flex items-center gap-0.5 shrink-0 py-1 active:scale-95 transition-transform"
+                    onClick={() => setHintsOpen(true)}
+                    aria-label={`${hintsLeft} hints left today`}
+                    className={cn(
+                      'flex items-center gap-1 px-2.5 py-1 rounded-xl text-[12px] font-extrabold shrink-0 active:scale-95 transition-transform',
+                      hintsLeft > 0 ? 'bg-yellow-50 text-yellow-700' : 'bg-slate-100 text-slate-400',
+                    )}
                   >
-                    {Array.from({ length: 5 }).map((_, i) => {
-                      const full = i < (stats?.hearts ?? 0);
-                      const anim = heartAnim && heartAnim.index === i ? heartAnim : null;
-                      return (
-                        <span key={i} className="relative inline-flex">
-                          <Heart
-                            key={anim?.kind === 'gain' ? anim.key : undefined}
-                            className={cn("w-3.5 h-3.5", full ? "text-red-500 fill-red-500" : "text-gray-200 fill-gray-200", anim?.kind === 'gain' && 'anim-heart-gain')}
-                          />
-                          {anim?.kind === 'lose' && (
-                            <Heart key={anim.key} aria-hidden className="absolute inset-0 w-3.5 h-3.5 text-red-500 fill-red-500 anim-heart-lose" />
-                          )}
-                        </span>
-                      );
-                    })}
+                    <Lightbulb key={hintBump} className={cn('w-3 h-3', hintBump && 'anim-heart-gain')} />
+                    <span className="tabular-nums">{hintsLeft}</span> {hintsLeft === 1 ? 'hint' : 'hints'}
                   </button>
+                  )}
                 </>
               )}
             </div>
@@ -750,15 +746,15 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
         </div>
       )}
 
-      {heartToast && (
+      {hintToast && (
         <div className="fixed top-16 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-white surface flex items-center gap-2 slide-down">
-          <Heart className="w-4 h-4 text-red-500 fill-red-500" />
-          <span className="text-[13px] font-bold text-ink">+1 heart · {STREAK_HEART_EVERY} in a row</span>
+          <Lightbulb className="w-4 h-4 text-yellow-500" />
+          <span className="text-[13px] font-bold text-ink">+1 hint · {STREAK_HINT_EVERY} in a row</span>
         </div>
       )}
 
-      {heartsOpen && stats && (
-        <HeartsSheet stats={stats} onClose={() => setHeartsOpen(false)} onStatsChange={setStats} />
+      {hintsOpen && stats && (
+        <HintsSheet stats={stats} onClose={() => setHintsOpen(false)} onStatsChange={setStats} />
       )}
 
       {timeToast && (
@@ -913,11 +909,13 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
                   className="btn-secondary flex items-center gap-1.5 px-3.5 py-2 rounded-full text-[12.5px] font-semibold disabled:opacity-40"
                 >
                   <Lightbulb className="w-3.5 h-3.5 text-amber-500" />
-                  {stats && stats.hearts > 0 ? 'Use hint' : 'Out of hearts · get more'}
-                  {stats && stats.hearts > 0 && (
-                    <span className="flex items-center gap-0.5 ml-0.5">
-                      <Heart className="w-3 h-3 text-red-500 fill-red-500" />
-                      <span className="text-[11px]">-1</span>
+                  {isPro || hintsLeft > 0 ? 'Use hint' : 'No hints left today'}
+                  {stats && (
+                    <span className={cn(
+                      'ml-0.5 px-2 py-0.5 rounded-full text-[11px] font-bold',
+                      isPro ? 'bg-emerald-50 text-emerald-700' : hintsLeft > 0 ? 'bg-yellow-50 text-yellow-700' : 'bg-slate-100 text-slate-500',
+                    )}>
+                      {isPro ? 'Unlimited' : hintsLeft > 0 ? `${hintsLeft} left today` : 'Get more'}
                     </span>
                   )}
                 </button>

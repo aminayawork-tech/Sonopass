@@ -242,7 +242,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         await handleRevoked();
         return;
       }
-      // Pick up progress saved on another device meanwhile (e.g. hearts bought in the phone app),
+      // Pick up progress saved on another device meanwhile (e.g. progress from the phone app),
       // unless this device has its own changes waiting to upload
       if (pushTimer.current) return;
       const { data: row } = await supabase.from('user_progress').select('data, updated_at').eq('user_id', u.id).maybeSingle();

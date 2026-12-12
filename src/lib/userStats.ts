@@ -65,8 +65,8 @@ export function getStats(): UserStats {
       stats.modalities = { vascular: getDefaultModalityStats() };
     }
 
-    // Hearts refill on the clock, not only when the next question is answered
-    if (refreshHearts(stats)) saveStats(stats);
+    // A new day's hints, not only when the next hint is used
+    if (refreshHints(stats)) saveStats(stats);
 
     return stats;
   } catch {
@@ -138,75 +138,72 @@ function updateStreak(stats: UserStats): void {
   modalityStats.lastStudyDate = today;
 }
 
-export const MAX_HEARTS = 5;
-export const HEART_REFILL_MS = 6 * 60 * 60 * 1000;
-export const STREAK_HEART_EVERY = 5;
-export const SHARE_HEART_REWARD = 2;
+// Hints: free members get FREE_HINTS_PER_DAY each day (back at local midnight); Pro members have
+// unlimited hints and never spend them. Answering STREAK_HINT_EVERY in a row, or sharing SonoPass once
+// a day, adds bonus hints for today. Wrong answers never cost anything.
+export const FREE_HINTS_PER_DAY = 3;
+export const STREAK_HINT_EVERY = 5;
+export const SHARE_HINT_REWARD = 2;
+const MAX_BONUS_HINTS = 10;
 
-// Returns true when the hearts were refilled
-function refreshHearts(stats: UserStats): boolean {
-  if (typeof stats.hearts !== 'number' || Number.isNaN(stats.hearts)) stats.hearts = MAX_HEARTS;
-  if (stats.hearts >= MAX_HEARTS) return false;
-  const lastRefill = new Date(stats.lastHeartRefill).getTime();
-  // A missing or unreadable timestamp would otherwise block refills forever
-  if (!Number.isFinite(lastRefill) || Date.now() - lastRefill >= HEART_REFILL_MS) {
-    stats.hearts = MAX_HEARTS;
-    stats.lastHeartRefill = new Date().toISOString();
+// Local calendar day, so hints come back at the user's own midnight
+function localDay(d = new Date()): string {
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+
+// Starts a new day's hints when the day has changed. Returns true when it did.
+function refreshHints(stats: UserStats): boolean {
+  const today = localDay();
+  if (stats.hintDay !== today || typeof stats.hintsLeft !== 'number' || Number.isNaN(stats.hintsLeft)) {
+    stats.hintDay = today;
+    stats.hintsLeft = FREE_HINTS_PER_DAY;
     return true;
   }
   return false;
 }
 
-// The refill clock starts when you first drop below full, not at the last refill.
-function loseHeart(stats: UserStats): void {
-  if (stats.hearts <= 0) return;
-  if (stats.hearts >= MAX_HEARTS) stats.lastHeartRefill = new Date().toISOString();
-  stats.hearts -= 1;
+function addHints(stats: UserStats, amount: number): number {
+  refreshHints(stats);
+  const before = stats.hintsLeft ?? 0;
+  stats.hintsLeft = Math.min(MAX_BONUS_HINTS, before + amount);
+  return stats.hintsLeft - before;
 }
 
-function gainHearts(stats: UserStats, amount: number): number {
-  const before = stats.hearts;
-  stats.hearts = Math.min(MAX_HEARTS, stats.hearts + amount);
-  return stats.hearts - before;
+// Hints a free member has left today (without saving anything)
+export function hintsLeftToday(stats: UserStats): number {
+  return stats.hintDay === localDay() && typeof stats.hintsLeft === 'number' && !Number.isNaN(stats.hintsLeft)
+    ? stats.hintsLeft
+    : FREE_HINTS_PER_DAY;
 }
 
-export function getHeartRefillAt(stats: UserStats): number | null {
-  if (stats.hearts >= MAX_HEARTS) return null;
-  const last = new Date(stats.lastHeartRefill).getTime();
-  return Number.isFinite(last) ? last + HEART_REFILL_MS : Date.now();
+// When today's hints come back (next local midnight)
+export function nextHintsAt(): number {
+  const d = new Date();
+  d.setHours(24, 0, 0, 0);
+  return d.getTime();
 }
 
-export function spendHintHeart(): UserStats | null {
+// Free members: uses one of today's hints. Returns null when none are left. Pro members don't call this.
+export function spendHint(): UserStats | null {
   const stats = getStats();
-  refreshHearts(stats);
-  if (stats.hearts <= 0) {
+  refreshHints(stats);
+  if ((stats.hintsLeft ?? 0) <= 0) {
     saveStats(stats);
     return null;
   }
-  loseHeart(stats);
-  saveStats(stats);
-  return stats;
-}
-
-// In-app purchase: fill hearts back up to MAX_HEARTS
-export function refillHeartsFromPurchase(): UserStats {
-  const stats = getStats();
-  refreshHearts(stats);
-  stats.hearts = MAX_HEARTS;
-  stats.lastHeartRefill = new Date().toISOString();
+  stats.hintsLeft = (stats.hintsLeft ?? 0) - 1;
   saveStats(stats);
   return stats;
 }
 
 export function canClaimShareReward(stats: UserStats): boolean {
-  return stats.hearts < MAX_HEARTS && stats.lastShareReward !== getToday();
+  return stats.lastShareReward !== getToday();
 }
 
 export function claimShareReward(): { stats: UserStats; gained: number } {
   const stats = getStats();
-  refreshHearts(stats);
   if (!canClaimShareReward(stats)) return { stats, gained: 0 };
-  const gained = gainHearts(stats, SHARE_HEART_REWARD);
+  const gained = addHints(stats, SHARE_HINT_REWARD);
   stats.lastShareReward = getToday();
   saveStats(stats);
   return { stats, gained };
@@ -229,9 +226,9 @@ export function recordAnswer(
   correct: boolean,
   category: string,
   modality?: string,
-  options: { hearts?: boolean } = {}
-): { stats: UserStats; xpGained: number; newBadges: string[]; heartEarned: boolean } {
-  const useHearts = options.hearts !== false;
+  options: { hints?: boolean } = {}
+): { stats: UserStats; xpGained: number; newBadges: string[]; hintEarned: boolean } {
+  const useHints = options.hints !== false;
   const stats = getStats();
   const modalityId = modality || stats.currentModality || 'vascular';
 
@@ -242,7 +239,6 @@ export function recordAnswer(
 
   const modalityStats = stats.modalities[modalityId];
 
-  refreshHearts(stats);
   updateStreak(stats);
 
   // Update modality-specific stats
@@ -255,7 +251,7 @@ export function recordAnswer(
   modalityStats.categoryStats[category].answered += 1;
 
   let xpGained = 0;
-  let heartEarned = false;
+  let hintEarned = false;
 
   if (correct) {
     modalityStats.totalCorrect += 1;
@@ -265,17 +261,17 @@ export function recordAnswer(
     xpGained = modalityStats.correctStreak >= 3 ? 15 : 10;
     modalityStats.xp += xpGained;
     modalityStats.level = Math.floor(modalityStats.xp / 500) + 1;
-    if (useHearts && modalityStats.correctStreak % STREAK_HEART_EVERY === 0) {
-      heartEarned = gainHearts(stats, 1) > 0;
+    if (useHints && modalityStats.correctStreak % STREAK_HINT_EVERY === 0) {
+      hintEarned = addHints(stats, 1) > 0;
     }
   } else {
-    // Wrong answers never cost a heart; hearts are only spent on hints
+    // Wrong answers never cost anything
     modalityStats.correctStreak = 0;
   }
 
   const newBadges = checkBadges(stats, modalityId);
   saveStats(stats);
-  return { stats, xpGained, newBadges, heartEarned };
+  return { stats, xpGained, newBadges, hintEarned };
 }
 
 export function recordExamComplete(
@@ -361,18 +357,17 @@ export function getBadgeInfo(id: string): Badge | undefined {
   return BADGES.find((b) => b.id === id);
 }
 
-// Keeps a screen's copy of the stats (hearts, XP, streak) current. Calls `onChange` whenever stats
+// Keeps a screen's copy of the stats (hints, XP, streak) current. Calls `onChange` whenever stats
 // may have changed: saved on another screen, synced from another device, the app coming back to the
-// foreground (phones resume the same screen, they don't reload it), and when the next heart refill is
-// due while the screen stays open. Returns a function that stops listening.
+// foreground (phones resume the same screen, they don't reload it), and at midnight when the day's
+// hints come back while the screen stays open. Returns a function that stops listening.
 export function subscribeStats(onChange: () => void): () => void {
   if (typeof window === 'undefined') return () => {};
   let refillTimer: number | undefined;
   const scheduleRefill = () => {
     window.clearTimeout(refillTimer);
-    const at = getHeartRefillAt(getStats());
-    if (at === null) return;
-    // Fire a moment after the refill time (capped so long waits still re-check now and then)
+    const at = nextHintsAt();
+    // Fire a moment after today's hints come back (capped so long waits still re-check now and then)
     const wait = Math.min(Math.max(at - Date.now() + 500, 500), 60 * 60 * 1000);
     refillTimer = window.setTimeout(() => {
       onChange();

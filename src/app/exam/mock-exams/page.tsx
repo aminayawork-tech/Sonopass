@@ -22,7 +22,7 @@ export default function MockExamsPage() {
 
   useEffect(() => {
     setStats(getStats());
-    // Stay current: hearts refill on the clock, other screens and devices change them
+    // Stay current: hints come back at midnight, other screens and devices change them
     return subscribeStats(() => setStats(getStats()));
   }, []);
 

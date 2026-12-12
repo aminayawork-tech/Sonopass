@@ -28,6 +28,9 @@ export interface NewUserStats {
   hearts: number;
   lastHeartRefill: string;
   lastShareReward?: string;
+  // Free members' hints for the day (see FREE_HINTS_PER_DAY in userStats.ts). `hearts` above is no longer used.
+  hintDay?: string;
+  hintsLeft?: number;
   badges: string[];
 
   // Per-modality stats

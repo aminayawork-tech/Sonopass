@@ -19,7 +19,7 @@ const VALUE_STACK: { icon: LucideIcon; gradient: GradientName; label: string; va
   { icon: Timer, gradient: 'violet', label: '20 Full-Length Mock Exams', value: 149 },
   { icon: BookMarked, gradient: 'amber', label: 'Flashcards for All 9 Registries', value: 79 },
   { icon: Target, gradient: 'emerald', label: 'Study Mode by Category', value: 59 },
-  { icon: Lightbulb, gradient: 'orange', label: 'Hints & Explanations', value: 49 },
+  { icon: Lightbulb, gradient: 'orange', label: 'Unlimited Hints & Explanations', value: 49 },
   { icon: CloudUpload, gradient: 'cyan', label: 'Progress Synced Everywhere', value: 29 },
 ];
 const TOTAL_VALUE = VALUE_STACK.reduce((sum, v) => sum + v.value, 0);
