@@ -32,7 +32,7 @@ Free resources are great for finding where you stand. They usually aren't enough
 
 | Option | What you get | Listed price (Dec 2026) |
 |---|---|---|
-| **SonoPass Pro** | 370+ SPI questions with hints and explanations, 3 full-length timed SPI mocks (110 questions, 2 hours), Artifact Drill, Study Mode, flashcards, progress tracking, plus all 8 specialty registries | **$49.99 one time** (Pro Lifetime) or $9.99/month |
+| **SonoPass Pro** | 370+ SPI questions with hints and explanations, 3 full-length timed SPI mocks (110 questions, 2 hours), Artifact Drill, Study Mode, flashcards, progress tracking, plus all 8 specialty registries | **$49.99 one time** (Pro Lifetime), no subscription |
 | **ESP Ultrasound X-ZONE** | Physics practice questions, time-limited access | $39 (1 day), $79 (5 days), $109 (15 days) |
 | **Pegasus Lectures Physics ExamSim** | Full-length simulated SPI exams with review | $54 (1 exam), $94 (2), $118 (3); VIP prices lower |
 | **ESP physics registry review** | Live webinar (12 CME credits) with 6 weeks of X-ZONE | $325 |
@@ -45,7 +45,6 @@ Always check each provider's site for current prices.
 Price per item is misleading. What matters is the cost to cover a full 8–12 week study plan with plenty of questions **and** 2–3 timed mocks:
 
 - **SonoPass Pro Lifetime: $49.99 total.** Questions, 3 full-length mocks and category tracking for as long as you need, plus your specialty registry for later.
-- **SonoPass Pro Monthly: $9.99/month.** About $20–30 for a 2–3 month plan if you cancel afterward.
 - **Pegasus ExamSim:** $118 for 3 mock exams, with question practice and a textbook extra.
 - **ESP X-ZONE:** $109 covers 15 days, so a 10-week plan would need several passes or a $325 course.
 
@@ -85,7 +84,7 @@ Comparing specific providers? Read [SonoPass vs Pegasus Lectures](/blog/sonopass
 
 <!-- FAQ -->
 Q: What is the cheapest SPI exam prep?
-A: Free resources like the official ARDMS content outline and free practice tests are the cheapest start. For a complete option with practice questions, 3 full-length timed SPI mocks and progress tracking, SonoPass Pro Lifetime is $49.99 one time, or $9.99/month.
+A: Free resources like the official ARDMS content outline and free practice tests are the cheapest start. For a complete option with practice questions, 3 full-length timed SPI mocks and progress tracking, SonoPass Pro Lifetime is $49.99 one time.
 Q: Can I pass the SPI with free resources only?
 A: Some students do, but most need more practice questions and full-length timed mock exams than free resources provide. Use free tests to find your weak areas, then add a question bank with mocks.
 Q: How many practice questions do I need for the SPI?

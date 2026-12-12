@@ -70,12 +70,8 @@ export default function OfferPanel({
   const { notify, refreshPro } = useAuth();
   const platform = storePlatform();
   const account = platform === 'ios' ? 'Apple ID' : platform === 'android' ? 'Google Play account' : 'Apple ID or Google Play account';
-  const cancelHow = platform === 'ios'
-    ? 'Cancel anytime in your App Store account settings at least 24 hours before the renewal date.'
-    : platform === 'android'
-      ? 'Cancel anytime in Google Play under Payments & subscriptions at least 24 hours before the renewal date.'
-      : 'Cancel anytime in your account settings at least 24 hours before the renewal date.';
-  const [selected, setSelected] = useState<PaidPlan>('lifetime');
+  // Pro is sold as a one-time Lifetime purchase only (Monthly was retired; existing subscribers keep Pro)
+  const selected: PaidPlan = 'lifetime';
   const [prices, setPrices] = useState<Record<PaidPlan, string>>(FALLBACK_PRICES);
   const onSale = saleActive();
   // The value-stack reveal plays once, when the list scrolls into view; switching plans afterwards
@@ -230,46 +226,18 @@ export default function OfferPanel({
         <div className="flex items-end justify-between gap-3 mt-1">
           <p className="text-[30px] font-extrabold text-white leading-none tracking-tight">
             Today:{' '}
-            {selected === 'lifetime' && lifetimeDiscounted && (
+            {lifetimeDiscounted && (
               <span className="text-[18px] font-bold text-slate-400 line-through mr-1">${REGULAR_LIFETIME_USD}</span>
             )}
-            <span key={selected} className={inView ? 'anim-price-pop' : 'opacity-0'} style={{ color: '#4fd49a', animationDelay: revealDone.current ? '0ms' : `${620 + VALUE_STACK.length * 140}ms` }}>{selected === 'lifetime' ? prices.lifetime : prices.monthly}</span>
+            <span key={selected} className={inView ? 'anim-price-pop' : 'opacity-0'} style={{ color: '#4fd49a', animationDelay: revealDone.current ? '0ms' : `${620 + VALUE_STACK.length * 140}ms` }}>{prices.lifetime}</span>
           </p>
           <span className="shrink-0 px-3 py-1.5 rounded-full text-[12px] font-extrabold uppercase tracking-wider text-ink" style={{ backgroundColor: '#4fd49a' }}>
-            {selected === 'lifetime' ? 'One-time' : 'Per month'}
+            One-time
           </span>
         </div>
-        {selected === 'lifetime' && (
-          <p className="text-[12.5px] font-semibold mt-2" style={{ color: '#4fd49a' }}>
-            {onSale ? `${SALE_NAME} sale · ends ${SALE_ENDS_LABEL}` : 'Launch price · goes up after launch'}
-          </p>
-        )}
-      </div>
-
-      {/* Plan choice */}
-      <div className="grid grid-cols-2 gap-2.5 mt-4">
-        {(['lifetime', 'monthly'] as PaidPlan[]).map((p) => {
-          const active = selected === p;
-          return (
-            <button
-              key={p}
-              type="button"
-              onClick={() => setSelected(p)}
-              className={cn('relative text-left rounded-2xl p-3.5 bg-white transition-all', active ? 'ring-2 ring-[#2ea873]' : 'ring-1 ring-slate-200')}
-            >
-              {active && (
-                <span className="absolute top-3 right-3 w-5 h-5 rounded-full flex items-center justify-center" style={{ backgroundColor: '#2ea873' }}>
-                  <Check size={12} strokeWidth={3} className="text-white" />
-                </span>
-              )}
-              <p className="text-[14px] font-extrabold text-ink">{p === 'lifetime' ? 'Lifetime' : 'Monthly'}</p>
-              <p className="text-[13px] text-slate-500 mt-0.5">
-                {p === 'lifetime' ? `${prices.lifetime} once` : `${prices.monthly} / month`}
-              </p>
-              {p === 'lifetime' && <p className="text-[11px] font-bold mt-1" style={{ color: '#2ea873' }}>Best value</p>}
-            </button>
-          );
-        })}
+        <p className="text-[12.5px] font-semibold mt-2" style={{ color: '#4fd49a' }}>
+          {onSale ? `${SALE_NAME} sale · ends ${SALE_ENDS_LABEL}` : 'Launch price · goes up after launch'}
+        </p>
       </div>
 
       <button
@@ -277,7 +245,7 @@ export default function OfferPanel({
         disabled={busy !== null}
         className="btn-primary w-full py-4 rounded-2xl text-[16px] font-bold mt-4 disabled:opacity-60 active:scale-[0.98] transition-transform"
       >
-        {busy === 'buy' ? 'Opening…' : selected === 'lifetime' ? 'Unlock Lifetime Access' : 'Start Pro Monthly'}
+        {busy === 'buy' ? 'Opening…' : 'Unlock Lifetime Access'}
       </button>
 
       {onContinueFree && (
@@ -287,9 +255,7 @@ export default function OfferPanel({
       )}
 
       <p className="text-[11.5px] text-slate-400 text-center mt-4 leading-relaxed">
-        {selected === 'monthly'
-          ? `Pro Monthly is ${prices.monthly} per month and renews automatically until you cancel. Payment is charged to your ${account}. ${cancelHow}`
-          : `Lifetime is a single ${prices.lifetime} payment charged to your ${account}. No subscription.`}
+        {`Lifetime is a single ${prices.lifetime} payment charged to your ${account}. No subscription, nothing renews.`}
       </p>
       <div className="flex items-center justify-center gap-4 mt-2 text-[12px] font-semibold text-slate-400">
         <button onClick={handleRestore} disabled={busy !== null}>{busy === 'restore' ? 'Restoring…' : 'Restore purchases'}</button>

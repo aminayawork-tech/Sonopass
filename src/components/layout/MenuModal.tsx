@@ -20,7 +20,7 @@ const menuItems = [
   { id: 'privacy', label: 'Privacy Policy', icon: Shield, href: '/privacy' },
   { id: 'terms', label: 'Terms of Use', icon: FileText, href: '/terms' },
   { id: 'support', label: 'Contact Support', icon: HelpCircle, href: '/support' },
-  { id: 'subscription', label: 'Manage Subscription', icon: CreditCard, href: '/subscription' },
+  { id: 'subscription', label: 'My Plan', icon: CreditCard, href: '/subscription' },
 ];
 
 export default function MenuModal({ isOpen, onClose }: MenuModalProps) {

@@ -19,7 +19,7 @@ We make SonoPass, so we're not neutral. We've tried to be fair: Pegasus's prices
 | **SPI practice** | 370+ SPI questions, 3 full-length SPI mocks (110 questions, 2 hours), 24-question Artifact Drill | SPI/Physics ExamSim mock exams, sold per exam |
 | **Explanations** | Detailed explanation and a hint on every question | Comprehensive review after each ExamSim exam |
 | **Registries covered** | All 9 in one plan: SPI, Vascular, Abdomen, OB/GYN, Adult Echo, Breast, Pediatric, Fetal Echo, MSK | Sold separately by specialty |
-| **Price** | Free Quick 10 every day. Pro: $9.99/month or $49.99 one time for Pro Lifetime | Physics ExamSim listed at $54 for 1 exam, $94 for 2, $118 for 3 (lower VIP prices); textbooks and courses priced separately |
+| **Price** | Free Quick 10 every day. Pro Lifetime: $49.99 one time, no subscription | Physics ExamSim listed at $54 for 1 exam, $94 for 2, $118 for 3 (lower VIP prices); textbooks and courses priced separately |
 | **Best for** | Daily practice on your phone, multiple registries, budget | Deep textbook study and a classroom-style course |
 
 ## Where Pegasus Lectures is strong
@@ -40,7 +40,7 @@ We make SonoPass, so we're not neutral. We've tried to be fair: Pegasus's prices
 
 For a typical 8–12 week SPI study plan with 2–3 full-length mocks:
 
-- **SonoPass:** $49.99 one time (Pro Lifetime), or $9.99/month. That includes 3 SPI mocks, 370+ SPI questions, and every specialty registry for later.
+- **SonoPass:** $49.99 one time (Pro Lifetime). That includes 3 SPI mocks, 370+ SPI questions, and every specialty registry for later.
 - **Pegasus:** three Physics ExamSim exams are listed at $118 ($108 VIP). A textbook or eCourse is extra if you want one.
 
 Prices change, so check pegasuslectures.com for current pricing before you buy.

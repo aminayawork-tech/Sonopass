@@ -20,7 +20,7 @@ We make SonoPass, so we're not neutral. ESP's prices below are quoted from its o
 | **Instruction** | Self-paced: hints, explanations, flashcards | Live instructor-led webinars on scheduled dates |
 | **CME credits** | No | Yes: ESP lists 12 CME credits for its physics review |
 | **Registries covered** | All 9 in one plan | Courses and products by specialty |
-| **Price** | Free Quick 10 every day. Pro: $9.99/month or $49.99 one time for Pro Lifetime | Physics registry review webinar listed at $325; X-ZONE alone listed at $39 (1 day), $79 (5 days), $109 (15 days) |
+| **Price** | Free Quick 10 every day. Pro Lifetime: $49.99 one time, no subscription | Physics registry review webinar listed at $325; X-ZONE alone listed at $39 (1 day), $79 (5 days), $109 (15 days) |
 | **Best for** | Daily practice on your schedule, multiple registries, budget | Live teaching, CME credits, a structured weekend review |
 
 ## Where ESP Ultrasound is strong
@@ -41,7 +41,7 @@ We make SonoPass, so we're not neutral. ESP's prices below are quoted from its o
 
 Most students study for 8–12 weeks. Here's what that looks like:
 
-- **SonoPass:** $49.99 one time (Pro Lifetime), or $9.99/month, for the whole plan and every registry.
+- **SonoPass:** $49.99 one time (Pro Lifetime), for the whole plan and every registry.
 - **ESP:** the physics review webinar is listed at $325 and includes 6 weeks of X-ZONE. X-ZONE on its own is listed at $109 for 15 days.
 
 Check esp-inc.com for current prices and webinar dates before you buy.

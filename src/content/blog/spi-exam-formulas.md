@@ -176,7 +176,7 @@ Reading this page once won't make the relationships stick. Answering questions w
 
 SonoPass has **370+ SPI practice questions**, each with a **detailed explanation and a hint**. Use **Study Mode** to drill one category, run a **Quick 10** (about 5 minutes) between classes, and review the **SPI flashcard study guide** for quick recall. When your relationships are solid, take one of the **3 full-length SPI mocks** (110 questions, 2 hours) to practice under real timing.
 
-**[Start free](/#download)** with one Quick 10 a day, or go Pro for all 9 registries at $9.99/month or $49.99 one-time for Pro Lifetime (launch price). For the big-picture study plan, read [how to pass the ARDMS SPI exam on your first try](/blog/how-to-pass-ardms-spi-exam-first-try).
+**[Start free](/#download)** with one Quick 10 a day, or go Pro for all 9 registries for $49.99 one-time with Pro Lifetime (launch price). For the big-picture study plan, read [how to pass the ARDMS SPI exam on your first try](/blog/how-to-pass-ardms-spi-exam-first-try).
 
 <!-- FAQ -->
 Q: Do I need a calculator for the SPI exam?

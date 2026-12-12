@@ -156,7 +156,7 @@ SPI artifact questions usually ask you to **name it** from an image or descripti
 
 SonoPass includes a **24-question SPI Artifact Drill**, built to practice exactly this: seeing an artifact, naming it and choosing the fix. Every question comes with a **detailed explanation and a hint**. Once you're consistent, go broader with the **370+ SPI practice questions** in Study Mode and finish with a full-length mock (110 questions, 2 hours).
 
-**[Start free](/#download)** with one Quick 10 a day. Pro unlocks all 9 registries in one plan for $9.99/month or $49.99 one-time (Pro Lifetime, launch price). Want the math behind these artifacts? See [SPI exam formulas](/blog/spi-exam-formulas).
+**[Start free](/#download)** with one Quick 10 a day. Pro unlocks all 9 registries in one plan for $49.99 one-time (Pro Lifetime, launch price). Want the math behind these artifacts? See [SPI exam formulas](/blog/spi-exam-formulas).
 
 <!-- FAQ -->
 Q: What ultrasound artifacts are on the SPI exam?

@@ -134,7 +134,7 @@ SonoPass has **510 Vascular (RVT) practice questions** and **3 full-length RVT m
 - The **vascular flashcard study guide** covers rapid review of criteria and anatomy.
 - **Progress tracking** shows your accuracy, streak and weak categories, and the **exam-date countdown** keeps your plan on schedule.
 
-Pro covers all 9 registries, so the same plan includes **370+ SPI questions** and 3 SPI mocks if you're taking both exams. It's $9.99/month or $49.99 one-time for Pro Lifetime at the launch price. Study on iPhone, Android or sonopass.com, and your progress syncs to your account.
+Pro covers all 9 registries, so the same plan includes **370+ SPI questions** and 3 SPI mocks if you're taking both exams. It's $49.99 one-time for Pro Lifetime at the launch price. Study on iPhone, Android or sonopass.com, and your progress syncs to your account.
 
 **[Download SonoPass](/#download)** and start with a free Quick 10 today. Want help on the day itself? Read our [ARDMS exam day tips](/blog/ardms-exam-day-tips).
 
