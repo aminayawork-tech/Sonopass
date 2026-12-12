@@ -37,7 +37,7 @@ export default function MockExamsPage() {
     const examScores = modalityStats.examScores.filter(e => e.exam === examId);
     const attempts = examScores.length;
     const bestScore = attempts > 0
-      ? Math.max(...examScores.map(e => Math.round((e.score / e.total) * 100)))
+      ? Math.max(...examScores.map(e => (e.total > 0 ? Math.round((e.score / e.total) * 100) : 0)))
       : 0;
     return { completed: attempts > 0, bestScore, attempts };
   };

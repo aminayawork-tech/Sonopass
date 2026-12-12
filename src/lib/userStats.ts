@@ -351,7 +351,7 @@ function checkBadges(stats: UserStats, modalityId: string): string[] {
   for (const es of modalityStats.examScores) {
     if (es.exam === 'mock-1') award(`${prefix}exam1_complete`);
     if (es.exam === 'mock-2') award(`${prefix}exam2_complete`);
-    if (es.exam === 'quick-10' && es.score === es.total) award(`${prefix}perfect_10`);
+    if (es.exam === 'quick-10' && es.total > 0 && es.score === es.total) award(`${prefix}perfect_10`);
   }
 
   return newBadges;
