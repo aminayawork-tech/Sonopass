@@ -348,7 +348,19 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return () => document.removeEventListener('visibilitychange', onVisible);
   }, [refreshPro]);
 
-  const effectivePlan: Plan = plan !== 'free' ? plan : storePlan ?? 'free';
+  const realPlan: Plan = plan !== 'free' ? plan : storePlan ?? 'free';
+
+  // Admin heatmap preview only (a screen shown in a frame with ?heatmap=1&as=free|pro): show the screen
+  // the way a free or a Pro member sees it, whatever the admin's own plan is.
+  const [previewAs, setPreviewAs] = useState<'free' | 'pro' | null>(null);
+  useEffect(() => {
+    if (window.self === window.top) return;
+    const params = new URLSearchParams(window.location.search);
+    const as = params.get('as');
+    if (params.has('heatmap') && (as === 'free' || as === 'pro')) setPreviewAs(as);
+  }, []);
+  const effectivePlan: Plan = previewAs === 'free' ? 'free' : previewAs === 'pro' ? 'lifetime' : realPlan;
+  const effectiveIsPro = previewAs ? previewAs === 'pro' : isAdmin || effectivePlan !== 'free';
 
   // Permanently deletes the account and everything stored with it (required by the App Store)
   const deleteAccount = useCallback(async (): Promise<string | null> => {
@@ -367,7 +379,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   return (
     <AuthContext.Provider value={{
-      configured: isSupabaseConfigured(), ready, syncing, user, plan: effectivePlan, isPro: isAdmin || effectivePlan !== 'free', isAdmin,
+      configured: isSupabaseConfigured(), ready, syncing, user, plan: effectivePlan, isPro: effectiveIsPro, isAdmin,
       proReady, refreshPro, signOut, deleteAccount, notify: setNotice,
     }}>
       {children}

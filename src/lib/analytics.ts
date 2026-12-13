@@ -27,6 +27,7 @@ type EventRow = {
   layer?: 'content' | 'fixed';
   vw?: number;
   vh?: number;
+  pro?: boolean;
   created_at: string;
   day: string;
 };
@@ -43,6 +44,12 @@ let started = false;
 let queue: EventRow[] = [];
 let flushing = false;
 let currentScreen = '/';
+// Whether the person using the app is a Pro member (null until their plan is known)
+let memberPro: boolean | null = null;
+
+export function setAnalyticsMember(pro: boolean | null) {
+  memberPro = pro;
+}
 
 function randomId() {
   return Math.random().toString(36).slice(2) + Date.now().toString(36);
@@ -136,6 +143,7 @@ function push(row: Omit<EventRow, 'platform' | 'env' | 'install_id' | 'session_i
     session_id: sessionId(),
     created_at: now.toISOString(),
     day: now.toISOString().slice(0, 10),
+    ...(memberPro === null ? {} : { pro: memberPro }),
     ...row,
   });
   if (queue.length > MAX_QUEUE) queue = queue.slice(-MAX_QUEUE);
@@ -232,15 +240,14 @@ async function flush() {
   flushing = true;
   const batch = queue.slice(0, 200);
   try {
-    let { error } = await supabase.from('analytics_events').insert(batch);
-    if (error) {
-      // Database not fully updated yet: retry without UTM columns, then with views and taps only
-      const noUtm = batch.map(({ utm_source: _a, utm_medium: _b, utm_campaign: _c, utm_content: _e, ...rest }) => rest);
-      ({ error } = await supabase.from('analytics_events').insert(noUtm));
-      if (error) {
-        const basic = noUtm.filter((e) => e.kind !== 'event').map(({ name: _n, detail: _d, ref: _r, ...rest }) => rest);
-        ({ error } = basic.length ? await supabase.from('analytics_events').insert(basic) : { error: null });
-      }
+    // Newer columns first; if the database hasn't been updated yet, retry without them (oldest last)
+    const withoutPro = batch.map(({ pro: _p, ...rest }) => rest);
+    const noUtm = withoutPro.map(({ utm_source: _a, utm_medium: _b, utm_campaign: _c, utm_content: _e, ...rest }) => rest);
+    const basic = noUtm.filter((e) => e.kind !== 'event').map(({ name: _n, detail: _d, ref: _r, ...rest }) => rest);
+    let error: { message: string } | null = null;
+    for (const rows of [batch, withoutPro, noUtm, basic]) {
+      ({ error } = rows.length ? await supabase.from('analytics_events').insert(rows) : { error: null });
+      if (!error) break;
     }
     if (!error) {
       queue = queue.slice(batch.length);

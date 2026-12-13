@@ -360,6 +360,9 @@ export default function AnalyticsDashboard() {
   const [screens, setScreens] = useState<ScreenRow[]>([]);
   const [selected, setSelected] = useState<string | null>(null);
   const [points, setPoints] = useState<HeatPoint[]>([]);
+  // Heatmap: whose taps to show, and which version of the screen to preview
+  const [member, setMember] = useState<'free' | 'pro' | 'all'>('all');
+  const [memberNote, setMemberNote] = useState<string | null>(null);
   const [showHeat, setShowHeat] = useState(true);
   const [detail, setDetail] = useState<Detail>(null);
   const [campaigns, setCampaigns] = useState<Campaign[]>([]);
@@ -437,15 +440,20 @@ export default function AnalyticsDashboard() {
     if (!supabase || !selected || detail !== 'heatmap') return;
     let cancelled = false;
     (async () => {
-      const { data } = await supabase
+      let q = supabase
         .from('analytics_events')
         .select('x, y, layer')
-        .eq('platform', src.platform).eq('env', env).eq('day', day).eq('screen', selected).eq('kind', 'tap')
-        .limit(4000);
-      if (!cancelled) setPoints(((data ?? []) as HeatPoint[]).filter((p) => p.x != null && p.y != null));
+        .eq('platform', src.platform).eq('env', env).eq('day', day).eq('screen', selected).eq('kind', 'tap');
+      if (member !== 'all') q = q.eq('pro', member === 'pro');
+      const { data, error } = await q.limit(4000);
+      if (cancelled) return;
+      setMemberNote(error && member !== 'all'
+        ? 'Run supabase/migrations/20261213000000_analytics_member.sql in Supabase → SQL Editor to split free and Pro taps.'
+        : null);
+      setPoints(((data ?? []) as HeatPoint[]).filter((p) => p.x != null && p.y != null));
     })();
     return () => { cancelled = true; };
-  }, [supabase, selected, src.platform, env, day, detail]);
+  }, [supabase, selected, src.platform, env, day, detail, member]);
 
   const sendHeat = useCallback(() => {
     frameRef.current?.contentWindow?.postMessage({ type: 'sonopass-heat', points, show: showHeat }, window.location.origin);
@@ -808,12 +816,28 @@ export default function AnalyticsDashboard() {
                   <input type="checkbox" checked={showHeat} onChange={(e) => setShowHeat(e.target.checked)} /> Show heat
                 </label>
               </div>
+              <div className="flex items-center gap-1 p-1 rounded-full bg-slate-100 mt-3 max-w-[402px]">
+                {([['free', 'Free members'], ['pro', 'Pro members'], ['all', 'Everyone']] as const).map(([k, label]) => (
+                  <button
+                    key={k}
+                    onClick={() => setMember(k)}
+                    className={`flex-1 px-3 py-1.5 rounded-full text-[13px] font-bold transition-colors ${member === k ? 'bg-[#0E1726] text-white' : 'text-slate-600 hover:text-slate-900'}`}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
               {selected && (
                 <div className="mt-3 rounded-[30px] overflow-hidden border-[6px] border-[#0E1726] bg-white" style={{ width: 402, height: 856 }}>
-                  <iframe ref={frameRef} key={selected} src={`${selected}?heatmap=1`} title={`Preview of ${selected}`} onLoad={sendHeat} style={{ width: 390, height: 844, border: 0 }} />
+                  <iframe ref={frameRef} key={`${selected}:${member}`} src={`${selected}?heatmap=1&as=${member === 'pro' ? 'pro' : 'free'}`} title={`Preview of ${selected}`} onLoad={sendHeat} style={{ width: 390, height: 844, border: 0 }} />
                 </div>
               )}
-              <p className="text-[12px] text-slate-500 mt-2 max-w-[402px]">{points.length} taps on this screen. Positions are scaled to a phone-sized preview, so spots near the edges are approximate.</p>
+              <p className="text-[12px] text-slate-500 mt-2 max-w-[402px]">
+                {points.length} taps on this screen from {member === 'all' ? 'everyone' : member === 'pro' ? 'Pro members' : 'free members'}, shown on the {member === 'pro' ? 'Pro' : 'free'} version of the screen.
+                {member === 'all' && ' Includes taps from before free and Pro were recorded separately.'}
+                {' '}Positions are scaled to a phone-sized preview, so spots near the edges are approximate.
+              </p>
+              {memberNote && <p className="text-[12px] text-amber-700 bg-amber-50 rounded-xl px-3 py-2 mt-2 max-w-[402px]">{memberNote}</p>}
             </div>
           </div>
         </Modal>
