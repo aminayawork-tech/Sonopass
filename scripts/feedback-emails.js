@@ -8,8 +8,8 @@
 //   SUPABASE_URL               https://zpbsfeozmsnqkqonfhcx.supabase.co
 //   SUPABASE_SERVICE_ROLE_KEY  Supabase → Project Settings → API keys → service_role (secret)
 //   RESEND_API_KEY             Resend → API Keys
-//   FROM                       e.g. "Your Name from SonoPass <support@sonopass.com>" (a verified Resend domain)
-//   REPLY_TO                   the inbox you read, e.g. support@sonopass.com
+//   FROM                       e.g. "Your Name from SonoPass <hello@sonobuddy.com>" (a verified Resend domain)
+//   REPLY_TO                   the inbox you read, e.g. hello@sonobuddy.com
 //   SIGN_AS                    the name you sign with, e.g. "Your Name"
 //
 // Usage (nothing is sent without --send):

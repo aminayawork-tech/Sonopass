@@ -13,7 +13,7 @@ Sign in with Apple / Google sends no email.
    and optionally a DMARC TXT `_dmarc`). Add each one where sonopass.com's DNS is managed
    (Vercel → your project → **Settings → Domains → sonopass.com → DNS records**, or your registrar).
    Copy names and values exactly. **Don't** delete existing records, and don't touch the root MX
-   records that deliver support@sonopass.com.
+   records that deliver hello@sonobuddy.com.
 4. Back in Resend, click **Verify**. It usually turns green within minutes (can take up to a few hours).
 5. **API Keys → Create API key** → name `supabase-smtp`, permission **Sending access**, domain
    `sonopass.com`. Copy it (starts with `re_`); it's shown only once. Never put it in the code.
@@ -53,7 +53,7 @@ Keep `{{ .ConfirmationURL }}` and `{{ .NewEmail }}` exactly as written; Supabase
 
 ## 4. Test
 1. Website → **Admin sign-in** (email) → **Forgot password** with your own email.
-2. The email should arrive from **SonoPass <noreply@sonopass.com>** with the green button.
+2. The email should arrive from **SonoBuddy <noreply@sonopass.com>** with the green button.
 3. Resend → **Emails** shows each message and whether it was delivered.
 
 If nothing arrives: check Resend → Emails (bounced / not sent), that the domain is **Verified**, and
