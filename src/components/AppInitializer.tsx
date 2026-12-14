@@ -48,8 +48,8 @@ export default function AppInitializer({ children }: AppInitializerProps) {
         <div className="flex flex-col items-center splash-in">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/sonopass-logo-clean.png"
-            alt="SonoPass"
+            src="/sonobuddy-prep-logo.png"
+            alt="SonoBuddy"
             width={240}
             height={56}
             className="w-[240px] h-auto select-none"

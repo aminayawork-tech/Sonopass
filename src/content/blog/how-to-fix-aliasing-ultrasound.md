@@ -1,7 +1,7 @@
 ---
 slug: how-to-fix-aliasing-ultrasound
 title: How to Fix Aliasing on Ultrasound, in the Order You'd Actually Try It
-metaTitle: How to Fix Aliasing on Ultrasound | SonoPass
+metaTitle: How to Fix Aliasing on Ultrasound | SonoBuddy
 description: How to fix aliasing on ultrasound: what it looks like in spectral and color Doppler, why it happens (Nyquist = PRF/2), and the fixes in a practical order.
 keyword: how to fix aliasing ultrasound
 date: 2026-11-19
@@ -92,9 +92,9 @@ A quick way to check any answer choice: does it raise PRF, or does it lower the 
 
 Aliasing sits at the center of the Doppler concepts area, one of the largest parts of the SPI under the September 2023 outline. It also overlaps with artifacts and image optimization. You'll want to answer these questions in under a minute.
 
-SonoPass has **370+ SPI practice questions**, each with a **detailed explanation and a hint**, so a miss turns into a lesson instead of a guess. Use **Study Mode** to drill Doppler by itself, and try the **24-question SPI Artifact Drill** when you're ready to mix aliasing with the rest of the artifact list. Then take a **full-length SPI mock** (110 questions, 2 hours) to make sure it holds up under time pressure.
+SonoBuddy has **370+ SPI practice questions**, each with a **detailed explanation and a hint**, so a miss turns into a lesson instead of a guess. Use **Study Mode** to drill Doppler by itself, and try the **24-question SPI Artifact Drill** when you're ready to mix aliasing with the rest of the artifact list. Then take a **full-length SPI mock** (110 questions, 2 hours) to make sure it holds up under time pressure.
 
-**[Download SonoPass](/#download)** and start with one free Quick 10 a day. For the rest of the math behind aliasing, see our guide to [SPI exam formulas](/blog/spi-exam-formulas), and for every other artifact, read [ultrasound artifacts for the SPI](/blog/ultrasound-artifacts-spi-exam).
+**[Download SonoBuddy](/#download)** and start with one free Quick 10 a day. For the rest of the math behind aliasing, see our guide to [SPI exam formulas](/blog/spi-exam-formulas), and for every other artifact, read [ultrasound artifacts for the SPI](/blog/ultrasound-artifacts-spi-exam).
 
 <!-- FAQ -->
 Q: What causes aliasing in ultrasound?

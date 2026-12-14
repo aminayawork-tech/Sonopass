@@ -1,4 +1,4 @@
-// Store pages for the SonoPass apps
+// Store pages for the SonoBuddy apps
 export const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.sonopass.app';
 export const APP_STORE_URL: string | null = 'https://apps.apple.com/us/app/sonopass-ultrasound-exam-prep/id6832092029';
 
@@ -27,7 +27,7 @@ export const DOWNLOAD_URL = '/#download';
 
 // SonoBuddy, our sister app (cross-promotion)
 export const SONOBUDDY = {
-  name: 'SonoBuddy',
+  name: 'SonoBuddy Ultrasound Reference',
   // From its store listing: normal values, exam protocols and calculators
   tagline: 'Ultrasound reference: normal values, exam protocols and calculators',
   shortTagline: 'Normal values, protocols & calculators',

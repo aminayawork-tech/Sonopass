@@ -1,7 +1,7 @@
 ---
 slug: is-the-spi-exam-hard
 title: Is the SPI Exam Hard? An Honest Answer and a Plan to Make It Manageable
-metaTitle: Is the SPI Exam Hard? An Honest Answer | SonoPass
+metaTitle: Is the SPI Exam Hard? An Honest Answer | SonoBuddy
 description: Is the SPI exam hard? Honestly, it's challenging but predictable. Here's what makes it feel hard, who struggles, a 3-signal readiness check and a short plan.
 keyword: is the SPI exam hard
 date: 2026-12-05
@@ -88,9 +88,9 @@ This assumes about an hour a day on weekdays and a longer session on the weekend
 
 Every week, spend about a third of your time learning and two-thirds answering questions and reading explanations. Retrieval is what builds exam-day recall. For more detail, see [how to pass the ARDMS SPI exam on your first try](/blog/how-to-pass-ardms-spi-exam-first-try), and when the date gets close, read our [ARDMS exam day tips](/blog/ardms-exam-day-tips).
 
-## How SonoPass makes the SPI feel less hard
+## How SonoBuddy makes the SPI feel less hard
 
-The fastest way to make the SPI feel easier is to see its question style so often that nothing surprises you. SonoPass is built for that.
+The fastest way to make the SPI feel easier is to see its question style so often that nothing surprises you. SonoBuddy is built for that.
 
 - **370+ SPI practice questions**, each with a **detailed explanation and a hint**.
 - **3 full-length SPI mocks**, each **110 questions in 2 hours**, with a question grid, flagging, a review screen and auto-submit, so you can practice the one-minute pace.

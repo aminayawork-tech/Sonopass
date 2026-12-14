@@ -1,6 +1,6 @@
 {
-  "name": "SonoPass - Ultrasound Registry Exam Prep",
-  "short_name": "SonoPass",
+  "name": "SonoBuddy Registry Prep",
+  "short_name": "SonoBuddy Prep",
   "description": "Master your ultrasound registry exam with comprehensive practice questions and study tools",
   "start_url": "/dashboard",
   "display": "standalone",

@@ -1,7 +1,7 @@
 ---
 slug: ardms-exam-day-tips
 title: "12 ARDMS Exam Day Tips: What to Do the Week Before, the Night Before and in the Testing Room"
-metaTitle: 12 ARDMS Exam Day Tips (2026) | SonoPass
+metaTitle: 12 ARDMS Exam Day Tips (2026) | SonoBuddy
 description: 12 ARDMS exam day tips for the SPI and specialty exams: Pearson VUE check-in, pacing math for each exam, when to change answers, and what happens after.
 keyword: ARDMS board exam study guide online
 date: 2026-11-10
@@ -102,11 +102,11 @@ If you passed, congratulations, and take a real break. If you didn't, it's not t
 
 ## Practice exam day before exam day
 
-The best way to make exam day feel familiar is to rehearse it. SonoPass includes **20 full-length mock exams** timed like the real exams: **SPI mocks are 110 questions in 2 hours**, and **RVT and specialty mocks are 170 questions in 3 hours**. Each one has a question grid, flagging, a review screen and auto-submit when time runs out, so you can practice your pacing checkpoints exactly as you'll use them.
+The best way to make exam day feel familiar is to rehearse it. SonoBuddy includes **20 full-length mock exams** timed like the real exams: **SPI mocks are 110 questions in 2 hours**, and **RVT and specialty mocks are 170 questions in 3 hours**. Each one has a question grid, flagging, a review screen and auto-submit when time runs out, so you can practice your pacing checkpoints exactly as you'll use them.
 
 Every question comes with a **detailed explanation and a hint**, and your progress screen tracks accuracy, streaks and weak categories across all **9 registries**: SPI, Vascular (RVT), Abdomen, OB/GYN, Adult Echo, Breast, Pediatric, Fetal Echo and MSK. That makes it easy to build your final-week review around what you actually need, on iPhone, Android or sonopass.com.
 
-**[Start free](/#download)** with one Quick 10 a day, or unlock every mock exam with **SonoPass Pro**: **$49.99 one-time** for Pro Lifetime.
+**[Start free](/#download)** with one Quick 10 a day, or unlock every mock exam with **SonoBuddy Pro**: **$49.99 one-time** for Pro Lifetime.
 
 Still in the early stages? Start with our guide on [how to pass the ARDMS SPI exam on your first try](/blog/how-to-pass-ardms-spi-exam-first-try).
 

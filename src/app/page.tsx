@@ -5,7 +5,7 @@ import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import {
   Brain, BookOpen, TrendingUp, ClipboardList,
-  Star, Zap, ShieldCheck,
+  Zap, ShieldCheck,
 } from 'lucide-react';
 import { ARDMS_DISCLAIMER } from '@/components/Disclaimer';
 import SonoBuddyFooterLine from '@/components/SonoBuddyFooterLine';
@@ -43,29 +43,9 @@ const FEATURES = [
 const STEPS = [
   { number: '01', title: 'Choose Your Exam', desc: 'Select RVT, SPI, or other ARDMS certification and get content tailored to your specific test.' },
   { number: '02', title: 'Study & Practice', desc: 'Use study guides, flashcards, and practice questions. Track your progress and focus on weak areas.' },
-  { number: '03', title: 'Pass Your Exam', desc: 'Walk in confident and prepared. Join thousands of sonographers who passed with SonoPass.' },
+  { number: '03', title: 'Walk In Prepared', desc: 'Take full timed mock exams, see how ready you are by topic, and walk into your exam knowing where you stand.' },
 ];
 
-const TESTIMONIALS = [
-  {
-    name: 'Maria L.',
-    role: 'RVT Candidate, Vascular',
-    stars: 5,
-    text: 'The mock exams are so close to the real thing. I did every one twice and passed my RVT on the first try.',
-  },
-  {
-    name: 'Derek T.',
-    role: 'New Grad Sonographer',
-    stars: 5,
-    text: 'The study guide explains the WHY behind every concept. As a new grad this made everything click.',
-  },
-  {
-    name: 'Jasmine K.',
-    role: 'SPI Candidate',
-    stars: 5,
-    text: 'I studied for 3 weeks with SonoPass and passed my SPI. The progress tracker kept me focused on weak spots.',
-  },
-];
 
 function AppStoreBadge() {
   // Until Apple approves the app there is no App Store page to link to
@@ -145,7 +125,7 @@ export default function LandingPage() {
         <div className="max-w-5xl mx-auto px-5 h-14 flex items-center justify-between">
           <span className="text-xl font-black tracking-tight">
             <span className="text-gray-900">Sono</span>
-            <span style={{ color: '#3abc83' }}>Pass</span>
+            <span style={{ color: '#3abc83' }}>Buddy</span>
           </span>
           <div className="flex items-center gap-2 sm:gap-3">
             {user ? (
@@ -209,20 +189,18 @@ export default function LandingPage() {
                 <p className="mt-4 text-sm text-gray-500">
                   Or{' '}
                   <Link href="/dashboard" className="font-semibold hover:underline" style={{ color: '#2a9d6f' }}>
-                    open SonoPass on the web →
+                    open SonoBuddy on the web →
                   </Link>
                 </p>
               )}
               <div className="flex items-center justify-center lg:justify-start gap-5 mt-6">
-                <div className="flex items-center gap-1">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} size={13} className="text-amber-400 fill-amber-400" />
-                  ))}
+                <div className="flex items-center gap-1.5">
+                  <Zap size={13} className="text-amber-500" />
+                  <span className="text-gray-400 text-sm">All 9 ARDMS registries</span>
                 </div>
-                <span className="text-gray-400 text-sm">Loved by students</span>
                 <div className="flex items-center gap-1.5">
                   <ShieldCheck size={13} className="text-emerald-500" />
-                  <span className="text-gray-400 text-sm">Exam-accurate</span>
+                  <span className="text-gray-400 text-sm">Mock exams timed like the real one</span>
                 </div>
               </div>
             </div>
@@ -236,7 +214,7 @@ export default function LandingPage() {
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src="/screenshots/app-home.webp"
-                      alt="SonoPass Home screen with Quick 10, Study Mode, Mock Exams, Study Guide and progress stats"
+                      alt="SonoBuddy Home screen with Quick 10, Study Mode, Mock Exams, Study Guide and progress stats"
                       width={390}
                       height={844}
                       className="block w-full h-auto"
@@ -260,7 +238,7 @@ export default function LandingPage() {
               Stop second-guessing.<br />Start passing.
             </h2>
             <p className="text-gray-500 mt-3 max-w-xl mx-auto">
-              SonoPass has everything you need to walk into your registry exam prepared — no cramming, no guessing.
+              SonoBuddy has everything you need to walk into your registry exam prepared — no cramming, no guessing.
             </p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -301,34 +279,6 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* TESTIMONIALS */}
-      <section className="py-20 px-5 border-t border-gray-100">
-        <div className="max-w-5xl mx-auto">
-          <div className="text-center mb-12">
-            <p className="text-sm font-semibold uppercase tracking-widest mb-3" style={{ color: '#3abc83' }}>Real results</p>
-            <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-gray-900">
-              Students pass with SonoPass.
-            </h2>
-          </div>
-          <div className="grid sm:grid-cols-3 gap-5">
-            {TESTIMONIALS.map((t) => (
-              <div key={t.name} className="bg-white border border-gray-200 rounded-2xl p-5 shadow-sm">
-                <div className="flex items-center gap-0.5 mb-3">
-                  {[...Array(t.stars)].map((_, i) => (
-                    <Star key={i} size={13} className="text-amber-400 fill-amber-400" />
-                  ))}
-                </div>
-                <p className="text-gray-600 text-sm leading-relaxed mb-4">&ldquo;{t.text}&rdquo;</p>
-                <div>
-                  <div className="text-gray-900 font-semibold text-sm">{t.name}</div>
-                  <div className="text-gray-400 text-xs">{t.role}</div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* BOTTOM CTA */}
       <section className="py-20 px-5 text-white" style={{ backgroundColor: '#3abc83' }}>
         <div className="max-w-2xl mx-auto text-center">
@@ -339,7 +289,7 @@ export default function LandingPage() {
             Your registry exam starts here.
           </h2>
           <p className="text-emerald-100 mb-8 leading-relaxed">
-            Download SonoPass on iPhone and Android and start studying today.
+            Download SonoBuddy on iPhone and Android and start studying today.
           </p>
           <div id="download" className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-4 scroll-mt-24">
             <AppStoreBadge />
@@ -354,7 +304,7 @@ export default function LandingPage() {
         <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
           <span className="text-xl font-black">
             <span className="text-gray-900">Sono</span>
-            <span style={{ color: '#3abc83' }}>Pass</span>
+            <span style={{ color: '#3abc83' }}>Buddy</span>
           </span>
           <div className="flex items-center gap-5">
             <Link href="/login?next=/dashboard" className="text-gray-400 hover:text-gray-900 text-sm transition-colors">Log in</Link>
@@ -363,7 +313,7 @@ export default function LandingPage() {
             <Link href="/support" className="text-gray-400 hover:text-gray-900 text-sm transition-colors">Support</Link>
           </div>
           <p className="text-gray-400 text-xs">
-            © {new Date().getFullYear()} SonoPass · For educational use only.
+            © {new Date().getFullYear()} SonoBuddy · For educational use only.
           </p>
         </div>
         <SonoBuddyFooterLine />

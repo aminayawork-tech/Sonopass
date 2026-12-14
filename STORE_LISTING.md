@@ -1,4 +1,4 @@
-# SonoPass — App Store & Google Play listing
+# SonoBuddy — App Store & Google Play listing
 
 Copy each field into App Store Connect / Play Console. Character counts are checked against each
 store's limit.
@@ -9,7 +9,7 @@ store's limit.
 
 | Field | Text | Chars / limit |
 |---|---|---|
-| **Name** | `SonoPass: Ultrasound Exam Prep` | 30 / 30 |
+| **Name** | `SonoBuddy: Ultrasound Exam Prep` | 30 / 30 |
 | **Subtitle** | `Sonography Registry Review` | 26 / 30 |
 | **Keywords** | `spi,physics,sonographer,vascular,obgyn,abdomen,echo,cardiac,breast,msk,mock,practice,test,flashcards` | 100 / 100 |
 | **Primary category** | Education | |
@@ -17,7 +17,7 @@ store's limit.
 | **Support URL** | https://sonopass.com/support | |
 | **Marketing URL** | https://sonopass.com | |
 | **Privacy Policy URL** | https://sonopass.com/privacy | |
-| **Copyright** | 2026 SonoPass | |
+| **Copyright** | 2026 SonoBuddy | |
 
 Why these words: Apple searches the name, subtitle and keywords together and combines words across
 them, so nothing is repeated. "ultrasound", "exam", "prep", "sonography", "registry" and "review"
@@ -33,7 +33,7 @@ They appear only in the description, used descriptively alongside the "not affil
 ### Promotional text (170) — can be changed any time without a new version
 
 ```
-SonoPass Pro Lifetime: one payment, no subscription. 3,200+ practice questions, 20 full-length mock exams and flashcards for all 9 registry exams.
+SonoBuddy Pro Lifetime: one payment, no subscription. 3,200+ practice questions, 20 full-length mock exams and flashcards for all 9 registry exams.
 ```
 
 ### Description (4,000)
@@ -41,7 +41,7 @@ SonoPass Pro Lifetime: one payment, no subscription. 3,200+ practice questions, 
 ```
 Pass your ultrasound registry exam with confidence.
 
-SonoPass is the study companion for sonography students and working sonographers preparing for their registry exams. Practice with more than 3,200 exam-style questions, take full-length mock exams timed like the real test, and review every topic with flashcards, all in one app.
+SonoBuddy is the study companion for sonography students and working sonographers preparing for their registry exams. Practice with more than 3,200 exam-style questions, take full-length mock exams timed like the real test, and review every topic with flashcards, all in one app.
 
 9 REGISTRY EXAMS IN ONE APP
 • Sonography Principles & Instrumentation (SPI)
@@ -76,7 +76,7 @@ YOUR PROGRESS ON EVERY DEVICE
 Create a free account and your stats, streak and flashcards stay in sync on your phone and at sonopass.com. Or start studying right away as a guest.
 
 FREE & PRO
-Try SonoPass free with one Quick 10 a day. SonoPass Pro unlocks every question, every mock exam, study mode and all the flashcards for all 9 registries:
+Try SonoBuddy free with one Quick 10 a day. SonoBuddy Pro unlocks every question, every mock exam, study mode and all the flashcards for all 9 registries:
 • Pro Lifetime: one payment, yours for every registry you take. No subscription, nothing renews.
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy Policy: https://sonopass.com/privacy
@@ -85,19 +85,19 @@ Made for students in DMS programs, new graduates and experienced sonographers ad
 
 Questions or feedback? Email us anytime at support@sonopass.com.
 
-SonoPass is an independent study tool and is not affiliated with, endorsed by, or sponsored by the American Registry for Diagnostic Medical Sonography (ARDMS). ARDMS, RDMS, RDCS, RVT and RMSKS are trademarks of their respective owners. Practice questions are original and are not actual exam questions.
+SonoBuddy is an independent study tool and is not affiliated with, endorsed by, or sponsored by the American Registry for Diagnostic Medical Sonography (ARDMS). ARDMS, RDMS, RDCS, RVT and RMSKS are trademarks of their respective owners. Practice questions are original and are not actual exam questions.
 ```
 
 ### What's New (first release)
 
 ```
-Welcome to SonoPass! Practice questions, timed mock exams and flashcards for 9 ultrasound registry exams, with progress that syncs between your phone and the web.
+Welcome to SonoBuddy! Practice questions, timed mock exams and flashcards for 9 ultrasound registry exams, with progress that syncs between your phone and the web.
 ```
 
 ### App Review notes (App Review Information → Notes)
 
 ```
-SonoPass works without an account (guest mode). Students sign in with Sign in with Apple or Google. To review signed-in and Pro features with the demo account below: tap Sign in, then the small "Admin sign-in" link at the bottom, and enter the email and password.
+SonoBuddy works without an account (guest mode). Students sign in with Sign in with Apple or Google. To review signed-in and Pro features with the demo account below: tap Sign in, then the small "Admin sign-in" link at the bottom, and enter the email and password.
 Account deletion: Account > Delete account.
 Sign-in methods: Sign in with Apple and Google (email/password only for the demo account).
 In-app purchases: Pro Lifetime (non-consumable, sonopass_pro_lifetime). Hints: free users get 3 hints a day (light bulb in the question header); Pro has unlimited hints. Free users get one Quick 10 per day; all other study modes open the Pro offer. Restore Purchases is on the offer screen and in Menu > My Plan. Pro Monthly (sonopass_pro_monthly) is no longer offered in the app; it stays active only so existing subscribers keep Pro.
@@ -131,7 +131,7 @@ version 2.3 (tap analytics, see `src/lib/analytics.ts`):
 | Usage Data → Product Interaction | Analytics (which screens are opened and where people tap) |
 | Purchases → Purchase History | Analytics (product and price of in-app purchases, for revenue reporting) |
 
-No advertising or third-party tracking SDKs are included. The data never leaves SonoPass's own Supabase
+No advertising or third-party tracking SDKs are included. The data never leaves SonoBuddy's own Supabase
 database.
 
 ### Screenshots
@@ -151,7 +151,7 @@ Required: **6.9" iPhone** (1320 × 2868 or 1290 × 2796). Take them in the Simul
 
 | Field | Text | Chars / limit |
 |---|---|---|
-| **App name** | `SonoPass: Ultrasound Exam Prep` | 30 / 30 |
+| **App name** | `SonoBuddy: Ultrasound Exam Prep` | 30 / 30 |
 | **Short description** | `Practice questions, timed mock exams & flashcards for your ultrasound registry.` | 79 / 80 |
 | **Category** | Education | |
 | **Tags** | Education, Medical, Test prep (choose what's offered) | |

@@ -1,7 +1,7 @@
 ---
 slug: ob-gyn-registry-exam
 title: OB/GYN Registry Exam - What It Covers and an 8-Week Plan to Pass
-metaTitle: OB/GYN Registry Exam: Topics and 8-Week Plan | SonoPass
+metaTitle: OB/GYN Registry Exam: Topics and 8-Week Plan | SonoBuddy
 description: The ARDMS OB/GYN registry exam explained: format, topic areas from first trimester to gynecology, high-yield values with caveats, and an 8-week plan.
 keyword: OB/GYN registry exam
 date: 2026-12-05
@@ -127,9 +127,9 @@ This plan assumes about an hour a day on weekdays and a longer weekend session.
 
 Split each week about **one-third learning, two-thirds answering questions** and reading explanations. Reading builds familiarity. Answering builds recall. When exam week arrives, read our [ARDMS exam day tips](/blog/ardms-exam-day-tips).
 
-## How SonoPass fits your OB/GYN prep
+## How SonoBuddy fits your OB/GYN prep
 
-SonoPass has **340 OB/GYN practice questions**, each with a **detailed explanation and a hint**, so you can reason toward the answer before revealing it.
+SonoBuddy has **340 OB/GYN practice questions**, each with a **detailed explanation and a hint**, so you can reason toward the answer before revealing it.
 
 - **Study Mode** by category matches the weekly plan above, so week 4 can be all placenta and fluid.
 - **Quick 10** (about 5 minutes) fits between patients or classes.
@@ -138,7 +138,7 @@ SonoPass has **340 OB/GYN practice questions**, each with a **detailed explanati
 
 **Pro includes every registry**, all 9 in one plan. That means your OB/GYN prep and your **370+ SPI questions** with **3 full-length SPI mocks** come together, plus Abdomen if you're also working toward that specialty (see our [ARDMS abdomen exam content breakdown](/blog/ardms-abdomen-exam-content-breakdown)). Pro Lifetime is $49.99 one-time. Study on iPhone, Android or sonopass.com, with progress synced to your account.
 
-**[Download SonoPass](/#download)** and start with a free Quick 10 today.
+**[Download SonoBuddy](/#download)** and start with a free Quick 10 today.
 
 <!-- FAQ -->
 Q: What is the OB/GYN registry exam?

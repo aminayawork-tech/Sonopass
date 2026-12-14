@@ -6,7 +6,7 @@ import type { BlogPart, QuizQuestion } from '@/lib/blog';
 import { trackEvent } from '@/lib/analytics';
 
 // Renders a blog post body: HTML sections with interactive practice questions in between.
-// Questions are real SonoPass questions; readers tap an answer, see the explanation, and get a score.
+// Questions are real SonoBuddy questions; readers tap an answer, see the explanation, and get a score.
 
 function QuizCard({ q, n, chosen, onChoose }: { q: QuizQuestion; n: number; chosen?: string; onChoose: (letter: string) => void }) {
   const [hint, setHint] = useState(false);
@@ -120,7 +120,7 @@ export default function BlogBody({ parts, slug }: { parts: BlogPart[]; slug: str
                   className="mt-5 inline-flex items-center gap-1.5 px-5 py-3 rounded-2xl font-bold text-gray-900"
                   style={{ backgroundColor: '#4fd49a' }}
                 >
-                  Get 370+ SPI questions in SonoPass <ArrowUpRight size={16} />
+                  Get 370+ SPI questions in SonoBuddy <ArrowUpRight size={16} />
                 </a>
                 <p className="mt-3 text-[13px] text-slate-400">Free Quick 10 every day · iPhone and Android</p>
               </div>

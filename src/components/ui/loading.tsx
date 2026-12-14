@@ -82,7 +82,7 @@ export function SplashScreen({ onComplete }: SplashScreenProps) {
       <div className="text-center scale-in">
         <h1 className="text-5xl font-black mb-4">
           <span className="text-white">Sono</span>
-          <span className="text-emerald-100">Pass</span>
+          <span className="text-emerald-100">Buddy</span>
         </h1>
         <LoadingDots className="text-white justify-center" />
       </div>

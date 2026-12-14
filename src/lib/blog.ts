@@ -93,7 +93,7 @@ function parse(file: string): BlogPost {
   return {
     slug: meta.slug || file.replace(/\.md$/, ''),
     title: meta.title,
-    metaTitle: meta.metaTitle || `${meta.title} | SonoPass`,
+    metaTitle: meta.metaTitle || `${meta.title} | SonoBuddy`,
     description: meta.description,
     keyword: meta.keyword ?? '',
     date: meta.date,

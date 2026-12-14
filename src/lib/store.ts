@@ -118,7 +118,7 @@ export type BuyResult = { ok: true } | { ok: false; cancelled: boolean; message:
 
 export async function buy(plan: PaidPlan): Promise<BuyResult> {
   if (!storeAvailable()) {
-    return { ok: false, cancelled: false, message: 'Pro is available in the SonoPass app for iPhone and Android.' };
+    return { ok: false, cancelled: false, message: 'Pro is available in the SonoBuddy app for iPhone and Android.' };
   }
   try {
     const { NativePurchases, PURCHASE_TYPE } = await plugin();

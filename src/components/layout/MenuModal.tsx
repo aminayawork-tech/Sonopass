@@ -162,7 +162,7 @@ export default function MenuModal({ isOpen, onClose }: MenuModalProps) {
               {/* Sister app */}
               {buddyLink && (
                 <div className="mt-4 pt-4 border-t border-gray-200">
-                  <h3 className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-2 px-4">From the makers of SonoPass</h3>
+                  <h3 className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-2 px-4">Also from SonoBuddy</h3>
                   <a
                     href={buddyLink}
                     style={rowStyle()}
@@ -186,7 +186,7 @@ export default function MenuModal({ isOpen, onClose }: MenuModalProps) {
           {/* Footer */}
           <div className="p-4 border-t" style={{ paddingBottom: 'max(16px, var(--sp-safe-bottom, env(safe-area-inset-bottom)))' }}>
             <div className="text-sm text-gray-500 text-center">
-              SonoPass {version}
+              SonoBuddy {version}
             </div>
           </div>
         </div>

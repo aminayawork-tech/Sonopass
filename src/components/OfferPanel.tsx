@@ -140,7 +140,7 @@ export default function OfferPanel({
 
   const handleRestore = async () => {
     if (!storeAvailable()) {
-      notify('Purchases made in the SonoPass app are restored from the app on your phone.');
+      notify('Purchases made in the SonoBuddy app are restored from the app on your phone.');
       return;
     }
     setBusy('restore');

@@ -108,7 +108,7 @@ export default function Sidebar() {
       {!collapsed && (
         <div className="p-4 border-t border-sono-gray-300">
           <div className="text-xs text-sono-gray-600 text-center">
-            SonoPass v1.0
+            SonoBuddy v1.0
             <div className="text-[10px] text-sono-gray-500 mt-1">
               One platform. One goal.
             </div>

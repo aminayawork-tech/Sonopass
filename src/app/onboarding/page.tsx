@@ -21,10 +21,10 @@ const handwriting = localFont({ src: '../fonts/Kalam-latin.woff2', weight: '400'
 const FOUNDER_NOTE = [
   'When I was studying for my registry, prep was either expensive or scattered: a $300 review seminar, a stack of books, and apps charging hundreds for questions that didn’t feel like the real exam.',
   'I wanted one place to practice every day, take real timed mock exams, and see exactly where I was weak, without spending a fortune.',
-  'So I built SonoPass, the prep app I wish I’d had. Every registry is included, every question explains the why, and it costs less than one review book.',
+  'So I built SonoBuddy, the prep app I wish I’d had. Every registry is included, every question explains the why, and it costs less than one review book.',
   'I hope it gets you to that pass.',
 ];
-const FOUNDER_SIGNATURE = '— Founder of SonoPass';
+const FOUNDER_SIGNATURE = '— Founder of SonoBuddy';
 
 type Step = 'fact' | 'welcome' | 'exam' | 'date' | 'founder' | 'offer' | 'account';
 
@@ -92,7 +92,7 @@ export default function OnboardingPage() {
             </button>
           )}
           <p className="text-[20px] font-extrabold tracking-[-0.03em] leading-none shrink-0">
-            <span className="text-ink">Sono</span><Accent>Pass</Accent>
+            <span className="text-ink">Sono</span><Accent>Buddy</Accent>
           </p>
           <div className="flex-1 flex gap-1.5 min-w-0">
             {steps.map((s, i) => (

@@ -46,7 +46,7 @@ export function markFreshSignIn() {
   }
 }
 
-const REVOKED_MESSAGE = 'You were signed out because your account was signed in on 2 other devices. Each SonoPass account can be used on 2 devices.';
+const REVOKED_MESSAGE = 'You were signed out because your account was signed in on 2 other devices. Each SonoBuddy account can be used on 2 devices.';
 
 // Arriving from an email link or OAuth redirect is a deliberate sign-in, even in another browser.
 // Must run before the Supabase client is created, because it signs in from the URL straight away.

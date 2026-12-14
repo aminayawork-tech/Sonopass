@@ -495,7 +495,7 @@ export default function GlossaryPage() {
             <div>
               <h1 className="text-2xl sm:text-4xl font-black">
                 <span className="text-gray-800">Sono</span>
-                <span className="text-emerald-500">Pass</span>
+                <span className="text-emerald-500">Buddy</span>
                 <span className="text-gray-600 ml-2">Glossary</span>
               </h1>
               <p className="text-xs sm:text-sm text-gray-500 mt-0.5 sm:mt-1">

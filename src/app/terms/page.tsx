@@ -16,12 +16,12 @@ export default function TermsPage() {
         <Card className="p-6 rounded-2xl shadow-md prose max-w-none">
           <h2 className="text-xl font-bold text-gray-900 mb-3">Agreement to Terms</h2>
           <p className="text-gray-600 mb-4">
-            By accessing and using SonoPass, you agree to be bound by these Terms of Use and all applicable laws and regulations.
+            By accessing and using SonoBuddy, you agree to be bound by these Terms of Use and all applicable laws and regulations.
           </p>
 
           <h3 className="text-lg font-bold text-gray-900 mb-2">Use License</h3>
           <p className="text-gray-600 mb-4">
-            Permission is granted to temporarily access the materials on SonoPass for personal, non-commercial study purposes only.
+            Permission is granted to temporarily access the materials on SonoBuddy for personal, non-commercial study purposes only.
           </p>
 
           <h3 className="text-lg font-bold text-gray-900 mb-2">User Responsibilities</h3>
@@ -31,7 +31,7 @@ export default function TermsPage() {
 
           <h3 className="text-lg font-bold text-gray-900 mb-2">Disclaimer</h3>
           <p className="text-gray-600">
-            SonoPass is a study tool and does not guarantee exam success. Results may vary based on individual effort and preparation.
+            SonoBuddy is a study tool and does not guarantee exam success. Results may vary based on individual effort and preparation.
           </p>
 
           <h3 className="text-lg font-bold text-gray-900 mb-2 mt-4">Trademarks &amp; Affiliation</h3>

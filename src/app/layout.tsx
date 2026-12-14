@@ -19,7 +19,7 @@ import AnalyticsTracker from "@/components/AnalyticsTracker";
 import HeatmapOverlay from "@/components/HeatmapOverlay";
 
 export const metadata: Metadata = {
-  title: "SonoPass - Ultrasound Registry Exam Prep",
+  title: "SonoBuddy Registry Prep: Ultrasound Registry Exam Prep",
   description: "Master your ultrasound registry exam with comprehensive practice questions across all modalities",
   manifest: "/manifest.json",
   icons: {
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "SonoPass",
+    title: "SonoBuddy",
   },
   formatDetection: {
     telephone: false,

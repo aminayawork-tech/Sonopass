@@ -21,7 +21,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     description: post.description,
     keywords: post.keyword ? [post.keyword] : undefined,
     alternates: { canonical: url },
-    openGraph: { type: 'article', title: post.metaTitle, description: post.description, url, publishedTime: post.date, siteName: 'SonoPass' },
+    openGraph: { type: 'article', title: post.metaTitle, description: post.description, url, publishedTime: post.date, siteName: 'SonoBuddy' },
   };
 }
 
@@ -37,8 +37,8 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
       description: post.description,
       datePublished: post.date,
       dateModified: post.date,
-      author: { '@type': 'Organization', name: 'SonoPass' },
-      publisher: { '@type': 'Organization', name: 'SonoPass', logo: { '@type': 'ImageObject', url: 'https://sonopass.com/icon-512.png' } },
+      author: { '@type': 'Organization', name: 'SonoBuddy' },
+      publisher: { '@type': 'Organization', name: 'SonoBuddy', logo: { '@type': 'ImageObject', url: 'https://sonopass.com/icon-512.png' } },
       mainEntityOfPage: `https://sonopass.com/blog/${post.slug}`,
     },
     ...(post.faqs.length
@@ -78,10 +78,10 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
         )}
 
         <section className="mt-12 rounded-3xl p-7 sm:p-9 text-white" style={{ background: 'linear-gradient(135deg, #0E1726 0%, #1B2A44 100%)' }}>
-          <p className="text-sm font-semibold uppercase tracking-widest" style={{ color: '#4fd49a' }}>Study smarter with SonoPass</p>
+          <p className="text-sm font-semibold uppercase tracking-widest" style={{ color: '#4fd49a' }}>Study smarter with SonoBuddy</p>
           <h2 className="text-2xl sm:text-3xl font-black tracking-tight mt-2">3,200+ questions. 20 full-length mock exams. All 9 registries.</h2>
           <p className="text-slate-300 mt-3 leading-relaxed">Practice with detailed explanations, take mock exams timed like the real thing, and track your weak spots on your phone and the web. Start free with a daily Quick 10.</p>
-          <a href={DOWNLOAD_URL} className="inline-flex mt-6 items-center px-5 py-3 rounded-xl font-bold text-gray-900" style={{ backgroundColor: '#4fd49a' }}>Download SonoPass</a>
+          <a href={DOWNLOAD_URL} className="inline-flex mt-6 items-center px-5 py-3 rounded-xl font-bold text-gray-900" style={{ backgroundColor: '#4fd49a' }}>Download SonoBuddy</a>
         </section>
 
         {others.length > 0 && (

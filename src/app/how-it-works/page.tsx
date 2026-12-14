@@ -10,7 +10,7 @@ export default function HowItWorksPage() {
       <div className="max-w-4xl mx-auto px-5 sm:px-6 lg:px-8 pt-8 pb-6 space-y-6">
         <div>
           <h1 className="text-[30px] font-extrabold tracking-[-0.03em] text-ink leading-tight mb-1">How does this work</h1>
-          <p className="text-gray-600">Learn how SonoPass helps you ace your ultrasound registry exam</p>
+          <p className="text-gray-600">Learn how SonoBuddy helps you ace your ultrasound registry exam</p>
         </div>
 
         <Card className="p-6 rounded-2xl shadow-md">
@@ -21,7 +21,7 @@ export default function HowItWorksPage() {
             <div>
               <h2 className="text-xl font-bold text-gray-900 mb-2">Study Smart</h2>
               <p className="text-gray-600">
-                SonoPass uses spaced repetition and adaptive learning to help you master ultrasound concepts efficiently.
+                SonoBuddy uses spaced repetition and adaptive learning to help you master ultrasound concepts efficiently.
               </p>
             </div>
           </div>

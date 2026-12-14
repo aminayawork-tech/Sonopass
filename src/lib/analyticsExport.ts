@@ -375,7 +375,7 @@ export async function buildAnalyticsReport(
   }
 
   const head = [
-    '# SonoPass analytics export',
+    '# SonoBuddy analytics export',
     '',
     `- Exported: ${new Date().toISOString().replace('T', ' ').slice(0, 16)} UTC`,
     `- Period: ${since ? `${since} to ${today} (${range} days)` : `all time to ${today}`}`,

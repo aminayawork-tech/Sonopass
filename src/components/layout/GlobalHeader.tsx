@@ -17,7 +17,7 @@ export default function GlobalHeader() {
           <Link href="/dashboard" className="flex items-center gap-2">
             <h1 className="text-xl font-black">
               <span className="text-gray-900">Sono</span>
-              <span style={{ color: '#3abc83' }}>Pass</span>
+              <span style={{ color: '#3abc83' }}>Buddy</span>
             </h1>
           </Link>
 

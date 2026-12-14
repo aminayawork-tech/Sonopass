@@ -41,7 +41,7 @@ export default function ProCelebration({ restored = false, onDone }: { restored?
   return createPortal(
     <div
       role="dialog"
-      aria-label="SonoPass Pro unlocked"
+      aria-label="SonoBuddy Pro unlocked"
       className="fixed inset-0 z-[150] flex flex-col items-center justify-center px-6 pro-celebrate-backdrop"
       style={{ background: 'radial-gradient(120% 80% at 50% 25%, #1B2A44 0%, #0E1726 60%, #0A111D 100%)' }}
     >
@@ -76,7 +76,7 @@ export default function ProCelebration({ restored = false, onDone }: { restored?
         {restored ? 'Purchase restored' : 'You’re in'}
       </p>
       <h2 className="mt-2 text-[30px] font-extrabold text-white text-center leading-tight tracking-tight pro-fade" style={{ animationDelay: '1400ms' }}>
-        Welcome to SonoPass Pro
+        Welcome to SonoBuddy Pro
       </h2>
 
       <ul className="mt-6 w-full max-w-xs space-y-2.5">

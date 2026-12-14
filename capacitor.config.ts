@@ -2,7 +2,7 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'com.sonopass.app',
-  appName: 'SonoPass',
+  appName: 'SonoBuddy Prep',
   // Static export produced by `npm run build:mobile`
   webDir: 'out',
   // Lets the web code know it is running inside the store app

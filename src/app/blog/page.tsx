@@ -4,7 +4,7 @@ import { getAllPosts, formatPostDate } from '@/lib/blog';
 import { BlogShell } from './BlogShell';
 
 export const metadata: Metadata = {
-  title: 'Sonography Registry Exam Blog | SonoPass',
+  title: 'Sonography Registry Exam Blog | SonoBuddy',
   description: 'Study plans, exam-day tips and content breakdowns for the ARDMS SPI, RVT and specialty registry exams.',
   alternates: { canonical: 'https://sonopass.com/blog' },
 };
@@ -13,7 +13,7 @@ export default function BlogIndex() {
   const posts = getAllPosts();
   return (
     <BlogShell>
-      <p className="text-sm font-semibold uppercase tracking-widest" style={{ color: '#2a9d6f' }}>SonoPass Blog</p>
+      <p className="text-sm font-semibold uppercase tracking-widest" style={{ color: '#2a9d6f' }}>SonoBuddy Blog</p>
       <h1 className="text-3xl sm:text-4xl font-black tracking-tight text-gray-900 mt-2">Pass your registry exam with a plan</h1>
       <p className="text-gray-500 text-lg mt-3 max-w-2xl">Study plans, exam-day tips and honest guides for the ARDMS SPI, RVT and specialty exams.</p>
       <div className="grid sm:grid-cols-2 gap-5 mt-10">

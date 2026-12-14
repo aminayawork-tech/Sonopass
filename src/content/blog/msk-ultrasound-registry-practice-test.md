@@ -1,15 +1,15 @@
 ---
 slug: msk-ultrasound-registry-practice-test
 title: "Free MSK Ultrasound Registry Practice Test: 10 RMSKS Questions With Answers"
-metaTitle: Free MSK Ultrasound Registry Practice Test | SonoPass
+metaTitle: Free MSK Ultrasound Registry Practice Test | SonoBuddy
 description: Take a free 10-question MSK ultrasound registry practice test for the RMSKS, covering shoulder, knee, nerves and anisotropy. Tap an answer to see why.
 keyword: MSK ultrasound registry practice test
 date: 2026-12-08
 readMinutes: 8
 ---
-Studying for the ARDMS Musculoskeletal Sonography (MSK) exam for your RMSKS? This free MSK ultrasound registry practice test has **10 questions you can answer right on this page**. Tap an answer to see whether you got it and read the explanation, the same way it works in the SonoPass app. No sign-up.
+Studying for the ARDMS Musculoskeletal Sonography (MSK) exam for your RMSKS? This free MSK ultrasound registry practice test has **10 questions you can answer right on this page**. Tap an answer to see whether you got it and read the explanation, the same way it works in the SonoBuddy app. No sign-up.
 
-The questions cover what MSK sonography keeps coming back to: **the shoulder, scanning technique and artifacts, peripheral nerves and the knee**. They're original SonoPass practice questions, not real exam questions, and they're written to test the same reasoning.
+The questions cover what MSK sonography keeps coming back to: **the shoulder, scanning technique and artifacts, peripheral nerves and the knee**. They're original SonoBuddy practice questions, not real exam questions, and they're written to test the same reasoning.
 
 ## How to get the most out of this test
 
@@ -77,7 +77,7 @@ The RMSKS also requires passing the SPI, so try the [free SPI practice test](/bl
 
 ## Keep going with more MSK practice
 
-Ten questions give you a snapshot, not a full picture. SonoPass gives you:
+Ten questions give you a snapshot, not a full picture. SonoBuddy gives you:
 
 - **340 MSK practice questions**, each with a detailed explanation and a hint
 - **2 full-length MSK mock exams**, timed like the real thing: 170 questions in 3 hours, with a question grid, flags, a review screen and auto-submit
@@ -85,13 +85,13 @@ Ten questions give you a snapshot, not a full picture. SonoPass gives you:
 - **MSK flashcards**, an exam-date countdown and a **free Quick 10 every day**
 - **SPI practice included:** Pro covers all 9 registries in one plan
 
-**[Download SonoPass free](/get?utm_source=blog&utm_medium=article&utm_campaign=msk-ultrasound-registry-practice-test)** on iPhone or Android.
+**[Download SonoBuddy free](/get?utm_source=blog&utm_medium=article&utm_campaign=msk-ultrasound-registry-practice-test)** on iPhone or Android.
 
 <!-- FAQ -->
 Q: Is this MSK ultrasound registry practice test free?
-A: Yes. All 10 questions, hints and explanations are free on this page with no sign-up. The SonoPass app also gives you a free Quick 10 every day.
+A: Yes. All 10 questions, hints and explanations are free on this page with no sign-up. The SonoBuddy app also gives you a free Quick 10 every day.
 Q: Are these real MSK registry exam questions?
-A: No. They are original SonoPass practice questions written to test the same concepts as the ARDMS Musculoskeletal Sonography exam. Real exam questions are confidential.
+A: No. They are original SonoBuddy practice questions written to test the same concepts as the ARDMS Musculoskeletal Sonography exam. Real exam questions are confidential.
 Q: What exams do I need for the RMSKS?
 A: The RMSKS credential requires passing two ARDMS exams: the SPI (Sonography Principles and Instrumentation) and the Musculoskeletal Sonography (MSK) specialty exam. Both are scored on a 300–700 scale, and 555 passes.
 Q: How long is the MSK registry exam?

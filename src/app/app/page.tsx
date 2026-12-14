@@ -15,7 +15,7 @@ export default function AppEntryPage() {
       <div className="text-center">
         <h1 className="text-2xl font-black mb-2">
           <span className="text-gray-900">Sono</span>
-          <span style={{ color: '#3abc83' }}>Pass</span>
+          <span style={{ color: '#3abc83' }}>Buddy</span>
         </h1>
         <p className="text-gray-400 text-sm">Loading your app…</p>
       </div>

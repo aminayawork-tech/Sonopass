@@ -35,7 +35,7 @@ export function sonoBuddyLink(): string | null {
   return SONOBUDDY.appStore ?? SONOBUDDY.playStore;
 }
 
-// "From the makers of SonoPass" card on Home. Dismissible; stays hidden once closed.
+// "Also from SonoBuddy" card on Home. Dismissible; stays hidden once closed.
 export default function SonoBuddyPromo() {
   const [link, setLink] = useState<string | null>(null);
   const [hidden, setHidden] = useState(true);
@@ -70,7 +70,7 @@ export default function SonoBuddyPromo() {
         >
           <X size={15} />
         </button>
-        <p className="eyebrow">From the makers of SonoPass</p>
+        <p className="eyebrow">Also from SonoBuddy</p>
         <div className="flex items-center gap-3 mt-2.5">
           <SonoBuddyIcon size={44} />
           <div className="min-w-0">
@@ -85,7 +85,7 @@ export default function SonoBuddyPromo() {
           className="mt-3.5 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-[13.5px] font-bold text-white active:scale-[0.98] transition-transform"
           style={{ backgroundColor: '#2563EB' }}
         >
-          Get SonoBuddy <ArrowUpRight size={14} />
+          Get SonoBuddy Reference <ArrowUpRight size={14} />
         </a>
       </div>
     </div>

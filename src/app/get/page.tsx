@@ -43,9 +43,9 @@ export default function GetTheApp() {
   return (
     <div className="min-h-screen flex flex-col items-center justify-center px-6 text-center" style={{ background: 'linear-gradient(180deg, #E3F6EC 0%, #F4F5F7 60%)' }}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/sonopass-logo-clean.png" alt="SonoPass" width={220} height={52} />
+      <img src="/sonobuddy-prep-logo.png" alt="SonoBuddy" width={220} height={52} />
       <h1 className="mt-6 text-[28px] font-extrabold tracking-tight text-gray-900">
-        {other ? 'Get SonoPass' : 'Opening the store…'}
+        {other ? 'Get SonoBuddy' : 'Opening the store…'}
       </h1>
       <p className="mt-2 text-[15px] text-gray-500 max-w-sm">
         Practice questions, timed mock exams and flashcards for all 9 ultrasound registries. Free Quick 10 every day.

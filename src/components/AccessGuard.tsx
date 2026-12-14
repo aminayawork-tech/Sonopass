@@ -22,7 +22,7 @@ export function isProPath(pathname: string | null): boolean {
   return PRO_PATHS.some((g) => p === g || p.startsWith(`${g}/`));
 }
 
-export function ProPaywall({ title = 'Unlock SonoPass Pro', message }: { title?: string; message?: string }) {
+export function ProPaywall({ title = 'Unlock SonoBuddy Pro', message }: { title?: string; message?: string }) {
   const router = useRouter();
   const { currentModality } = useModality();
   const free = currentModality ? quickTenAccess(currentModality.id) : null;
@@ -33,7 +33,7 @@ export function ProPaywall({ title = 'Unlock SonoPass Pro', message }: { title?:
         <div className="w-12 h-12 rounded-2xl bg-white surface flex items-center justify-center">
           <Lock size={20} className="text-ink" />
         </div>
-        <p className="eyebrow mt-5">SonoPass Pro</p>
+        <p className="eyebrow mt-5">SonoBuddy Pro</p>
         <h1 className="text-[30px] font-extrabold tracking-[-0.03em] text-ink leading-[1.1] mt-1">{title}</h1>
         <p className="text-slate-500 text-[15px] mt-2 leading-relaxed mb-5">
           {message ?? 'Mock exams, study mode, flashcards and every question for all 9 registries are part of Pro. Free members get one Quick 10 a day.'}

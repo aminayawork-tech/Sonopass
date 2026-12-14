@@ -34,7 +34,7 @@ export default function SupportPage() {
           </div>
           {SUPPORT_EMAIL && (
             <a
-              href={`mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent('SonoPass support')}`}
+              href={`mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent('SonoBuddy support')}`}
               className="btn-primary h-12 rounded-2xl mt-4 flex items-center justify-center text-[15px] font-bold"
             >
               Send email

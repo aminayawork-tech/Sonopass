@@ -1,7 +1,7 @@
 ---
 slug: ultrasound-knobology
 title: Ultrasound Knobology - What Every Control Does (and the SPI Trap for Each)
-metaTitle: Ultrasound Knobology: Every Control Explained | SonoPass
+metaTitle: Ultrasound Knobology: Every Control Explained | SonoBuddy
 description: Ultrasound knobology explained control by control: what each knob changes, what it doesn't, the classic SPI exam trap, and a fix-this-image example for each.
 keyword: ultrasound knobology
 date: 2026-12-05
@@ -156,9 +156,9 @@ Each control below gets four parts: what it does, what it does **not** do, the c
 
 The SPI describes an image and offers four knobs that all do something. Practice picking the one that fixes the problem at the smallest cost.
 
-SonoPass has **370+ SPI practice questions**, each with a **detailed explanation and a hint**. Use **Study Mode** to drill image optimization by category, and the **24-question SPI Artifact Drill** to connect knobs to the artifacts they cause or remove. When you're ready, take one of the **3 full-length SPI mocks** (110 questions, 2 hours).
+SonoBuddy has **370+ SPI practice questions**, each with a **detailed explanation and a hint**. Use **Study Mode** to drill image optimization by category, and the **24-question SPI Artifact Drill** to connect knobs to the artifacts they cause or remove. When you're ready, take one of the **3 full-length SPI mocks** (110 questions, 2 hours).
 
-Try one free **Quick 10** a day, or go Pro for all 9 registries for $49.99 one-time with Pro Lifetime. **[Download SonoPass](/#download)** and test your knobology today.
+Try one free **Quick 10** a day, or go Pro for all 9 registries for $49.99 one-time with Pro Lifetime. **[Download SonoBuddy](/#download)** and test your knobology today.
 
 Want to check yourself first? Try our [12 free SPI practice questions](/blog/free-spi-practice-questions). For the physics behind these controls, see [SPI exam formulas](/blog/spi-exam-formulas) and [ultrasound artifacts on the SPI exam](/blog/ultrasound-artifacts-spi-exam).
 

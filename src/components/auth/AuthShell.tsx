@@ -21,7 +21,7 @@ export function AuthShell({ title, subtitle, children, back = '/dashboard' }: { 
       <div className="flex-1 px-5 pt-6 pb-10 w-full max-w-md mx-auto">
         <p className="text-[22px] font-extrabold tracking-[-0.03em]">
           <span className="text-ink">Sono</span>
-          <span style={{ color: '#2ea873' }}>Pass</span>
+          <span style={{ color: '#2ea873' }}>Buddy</span>
         </p>
         <h1 className="text-[28px] font-extrabold tracking-[-0.03em] text-ink leading-tight mt-5">{title}</h1>
         {subtitle && <p className="text-slate-500 text-[15px] mt-1.5 leading-relaxed">{subtitle}</p>}

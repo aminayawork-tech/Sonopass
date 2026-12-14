@@ -56,8 +56,8 @@ export default function HintsSheet({
   const handleShare = async () => {
     const url = webOrigin();
     const shareData = {
-      title: 'SonoPass',
-      text: "I'm prepping for my ultrasound registry exam with SonoPass. Check it out:",
+      title: 'SonoBuddy',
+      text: "I'm prepping for my ultrasound registry exam with SonoBuddy. Check it out:",
       url,
     };
     if (navigator.share) {
@@ -133,7 +133,7 @@ export default function HintsSheet({
           <div className="surface rounded-2xl p-3.5 flex items-center gap-3">
             <GradientIcon icon={Share2} gradient="blue" size={40} />
             <div className="flex-1 min-w-0">
-              <p className="text-[14.5px] font-bold text-ink">Share SonoPass</p>
+              <p className="text-[14.5px] font-bold text-ink">Share SonoBuddy</p>
               <p className="text-[12px] text-slate-400 font-medium mt-0.5">{shareAvailable ? 'Once a day' : 'Claimed today'}</p>
             </div>
             {shareAvailable ? (

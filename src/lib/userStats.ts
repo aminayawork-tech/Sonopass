@@ -139,7 +139,7 @@ function updateStreak(stats: UserStats): void {
 }
 
 // Hints: free members get FREE_HINTS_PER_DAY each day (back at local midnight); Pro members have
-// unlimited hints and never spend them. Answering STREAK_HINT_EVERY in a row, or sharing SonoPass once
+// unlimited hints and never spend them. Answering STREAK_HINT_EVERY in a row, or sharing SonoBuddy once
 // a day, adds bonus hints for today. Wrong answers never cost anything.
 export const FREE_HINTS_PER_DAY = 3;
 export const STREAK_HINT_EVERY = 5;

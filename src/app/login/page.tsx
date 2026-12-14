@@ -43,7 +43,7 @@ function LoginForm() {
   };
 
   return (
-    <AuthShell back={inApp ? '/dashboard' : '/'} title="Welcome to SonoPass" subtitle="Sign in to keep your progress, streak and flashcards on every device.">
+    <AuthShell back={inApp ? '/dashboard' : '/'} title="Welcome to SonoBuddy" subtitle="Sign in to keep your progress, streak and flashcards on every device.">
       <OAuthButtons next={next} />
       <p className="text-[12px] text-slate-400 text-center mt-4 leading-relaxed">
         New here? Continuing with Apple or Google creates your free account. By continuing you agree to the{' '}

@@ -1,15 +1,15 @@
 ---
 slug: fetal-echo-registry-practice-test
 title: "Free Fetal Echo Registry Practice Test: 10 ARDMS Fetal Echocardiography Questions With Answers"
-metaTitle: Free Fetal Echo Practice Test (10 Questions) | SonoPass
+metaTitle: Free Fetal Echo Practice Test (10 Questions) | SonoBuddy
 description: Take a free 10-question fetal echo registry practice test covering normal views, fetal circulation, AVSD, TOF, TGA and arrhythmias. Tap an answer to see why.
 keyword: fetal echo registry practice test
 date: 2026-12-08
 readMinutes: 8
 ---
-Studying for the ARDMS Fetal Echocardiography (FE) exam? This free fetal echo registry practice test has **10 questions you can answer right on this page**. Tap an answer to see whether you got it and read the explanation, the same way it works in the SonoPass app. No sign-up.
+Studying for the ARDMS Fetal Echocardiography (FE) exam? This free fetal echo registry practice test has **10 questions you can answer right on this page**. Tap an answer to see whether you got it and read the explanation, the same way it works in the SonoBuddy app. No sign-up.
 
-The questions cover what the FE exam keeps coming back to: **the normal fetal heart and screening views, fetal circulation, septal defects, conotruncal anomalies, and arrhythmias**. They're original SonoPass practice questions, not real exam questions, and they're written to test the same reasoning.
+The questions cover what the FE exam keeps coming back to: **the normal fetal heart and screening views, fetal circulation, septal defects, conotruncal anomalies, and arrhythmias**. They're original SonoBuddy practice questions, not real exam questions, and they're written to test the same reasoning.
 
 ## How to get the most out of this test
 
@@ -75,7 +75,7 @@ For the wider obstetric picture, see our guide to the [OB/GYN registry exam](/bl
 
 ## Keep going with more fetal echo practice
 
-Ten questions give you a snapshot, not a full picture. SonoPass gives you:
+Ten questions give you a snapshot, not a full picture. SonoBuddy gives you:
 
 - **340 Fetal Echo practice questions**, each with a detailed explanation and a hint
 - **2 full-length Fetal Echo mock exams**, timed like the real thing: 170 questions in 3 hours, with a question grid, flags, a review screen and auto-submit
@@ -83,13 +83,13 @@ Ten questions give you a snapshot, not a full picture. SonoPass gives you:
 - **Fetal Echo flashcards**, an **exam-date countdown** and a **free Quick 10 every day**
 - **SPI practice included:** Pro covers all 9 registries in one plan
 
-**[Download SonoPass free](/get?utm_source=blog&utm_medium=article&utm_campaign=fetal-echo-registry-practice-test)** on iPhone or Android.
+**[Download SonoBuddy free](/get?utm_source=blog&utm_medium=article&utm_campaign=fetal-echo-registry-practice-test)** on iPhone or Android.
 
 <!-- FAQ -->
 Q: Is this fetal echo registry practice test free?
-A: Yes. All 10 questions, hints and explanations are free on this page with no sign-up. The SonoPass app also gives you a free Quick 10 every day.
+A: Yes. All 10 questions, hints and explanations are free on this page with no sign-up. The SonoBuddy app also gives you a free Quick 10 every day.
 Q: Are these real Fetal Echocardiography exam questions?
-A: No. They are original SonoPass practice questions written to test the same concepts as the ARDMS Fetal Echocardiography exam. Real exam questions are confidential.
+A: No. They are original SonoBuddy practice questions written to test the same concepts as the ARDMS Fetal Echocardiography exam. Real exam questions are confidential.
 Q: Which credential does the Fetal Echocardiography exam lead to?
 A: Passing the SPI (Sonography Principles and Instrumentation) and the Fetal Echocardiography (FE) specialty exam earns an ARDMS credential: you can take FE under either the RDCS or the RDMS. Both exams are scored on a 300–700 scale, and 555 passes.
 Q: How long is the Fetal Echocardiography exam?

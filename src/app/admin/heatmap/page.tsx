@@ -523,7 +523,7 @@ export default function AnalyticsDashboard() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/icon-192.png" alt="" width={32} height={32} className="rounded-[9px]" />
             <p className="text-[17px] font-black tracking-tight truncate">
-              Sono<span style={{ color: ACCENT }}>Pass</span> <span className="text-slate-400 font-bold">Analytics</span>
+              Sono<span style={{ color: ACCENT }}>Buddy</span> <span className="text-slate-400 font-bold">Analytics</span>
             </p>
           </div>
           <div className="flex items-center gap-3">
