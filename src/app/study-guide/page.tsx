@@ -10,7 +10,7 @@ import { markLocalProgressChanged } from '@/lib/progressSync';
 import { hapticCorrect } from '@/lib/haptics';
 import { cn } from '@/lib/utils';
 import ReadableText from '@/components/ReadableText';
-import GuideSearch, { connectionTargets, type GuideCategory } from '@/components/GuideSearch';
+import GuideSearch, { connectionTargets, type GuideCategory, type KeyTerm, type SearchQuestion } from '@/components/GuideSearch';
 import { maybeAskForRating, noteSessionDone } from '@/lib/rating';
 import {
   Brain, Activity, AlertTriangle, ClipboardList, Zap,
@@ -169,7 +169,10 @@ function findTermTargets(categories: Category[], term: string, currentId: string
 
 export default function StudyGuidePage() {
   const [content, setContent] = useState<StudyGuideContent | null>(null);
-  const { currentModality } = useModality();
+  const { currentModality, loadQuestions } = useModality();
+  // For search: key terms (with definitions) and the practice questions of this registry
+  const [keyTerms, setKeyTerms] = useState<KeyTerm[]>([]);
+  const [searchQuestions, setSearchQuestions] = useState<SearchQuestion[]>([]);
   const [selectedCategory, setSelectedCategory] = useState<Category | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
   const [completedTopics, setCompletedTopics] = useState<Set<string>>(new Set());
@@ -233,6 +236,35 @@ export default function StudyGuidePage() {
     setReturnStack((stack) => stack.slice(0, -1));
     goToTopic(previous);
   };
+
+  useEffect(() => {
+    if (!currentModality) return;
+    let cancelled = false;
+    setKeyTerms([]);
+    setSearchQuestions([]);
+    fetch(`/glossary/${currentModality.id}/key-terms.json`)
+      .then((res) => (res.ok ? res.json() : []))
+      .then((data) => { if (!cancelled && Array.isArray(data)) setKeyTerms(data); })
+      .catch(() => {});
+    const modeName = (key: string) => {
+      const n = key.match(/^exam(\d+)$/)?.[1];
+      if (!n) return key === 'practice' ? 'Practice question' : key;
+      return currentModality.examModes.find((m) => m.id === `mock-${n}`)?.name ?? `Mock Exam ${n}`;
+    };
+    loadQuestions()
+      .then((data: Record<string, SearchQuestion[]> | null) => {
+        if (cancelled || !data) return;
+        const list: SearchQuestion[] = [];
+        for (const [key, qs] of Object.entries(data)) {
+          if (!Array.isArray(qs)) continue;
+          qs.forEach((q, i) => list.push({ ...q, source: `${modeName(key)} · Q${i + 1}` }));
+        }
+        setSearchQuestions(list);
+      })
+      .catch(() => {});
+    return () => { cancelled = true; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [currentModality?.id]);
 
   useEffect(() => {
     if (!currentModality) return;
@@ -902,6 +934,8 @@ export default function StudyGuidePage() {
             <div className="mb-7">
               <GuideSearch
                 categories={content.categories as GuideCategory[]}
+                terms={keyTerms}
+                questions={searchQuestions}
                 query={searchQuery}
                 onQueryChange={setSearchQuery}
                 onOpen={(ref) => {

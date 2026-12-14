@@ -1,7 +1,7 @@
 'use client';
 
-import { useMemo, type ReactNode } from 'react';
-import { Search, X, ChevronRight, Link2 } from 'lucide-react';
+import { useMemo, useState, type ReactNode } from 'react';
+import { Search, X, ChevronRight, ChevronDown, Link2, BookA, ListChecks, Check } from 'lucide-react';
 
 // Search for the Study Guide: finds the flashcards that cover a term across every chapter, and shows a
 // term map (the term → the cards about it → the cards those connect to, plus related terms to explore).
@@ -21,6 +21,17 @@ export type GuideTopic = {
 };
 export type GuideCategory = { id: string; title: string; topics: GuideTopic[] };
 export type GuideRef = { category: GuideCategory; index: number };
+// Key terms from the registry's questions (public/glossary/<registry>/key-terms.json)
+export type KeyTerm = { term: string; aliases?: string[]; definition: string; category?: string; questionIds?: string[] };
+// A practice question (mock exams and study mode share the same bank)
+export type SearchQuestion = {
+  id: string;
+  source: string;
+  question: string;
+  options: { letter: string; text: string }[];
+  correctAnswer: string;
+  explanation?: string;
+};
 
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const words = (q: string) => norm(q).split(' ').filter((w) => w.length > 0);
@@ -92,11 +103,15 @@ export function connectionTargets(categories: GuideCategory[], topic: GuideTopic
 
 export default function GuideSearch({
   categories,
+  terms = [],
+  questions = [],
   query,
   onQueryChange,
   onOpen,
 }: {
   categories: GuideCategory[];
+  terms?: KeyTerm[];
+  questions?: SearchQuestion[];
   query: string;
   onQueryChange: (q: string) => void;
   onOpen: (ref: GuideRef) => void;
@@ -138,6 +153,40 @@ export default function GuideSearch({
   }, [hits]);
   const matchedTerms = Array.from(new Set(core.flatMap((h) => h.terms))).slice(0, 6);
 
+  // Definitions: key terms whose name or alias matches (exact names first)
+  const definitions = useMemo(() => {
+    if (!active) return [];
+    const q = norm(query);
+    const scored = terms
+      .map((t) => {
+        const names = [t.term, ...(t.aliases ?? [])];
+        const exact = names.some((n) => norm(n) === q || norm(n.replace(/\s*\(.*\)\s*$/, '')) === q);
+        const starts = names.some((n) => norm(n).startsWith(q));
+        const hit = names.some((n) => hasAll(n, ws));
+        return { t, score: exact ? 3 : starts ? 2 : hit ? 1 : 0 };
+      })
+      .filter((x) => x.score > 0)
+      .sort((a, b) => b.score - a.score || a.t.term.length - b.t.term.length);
+    return scored.slice(0, 4).map((x) => x.t);
+  }, [terms, query, ws, active]);
+
+  // Practice questions that use the word (question, answers or explanation)
+  const questionHits = useMemo(() => {
+    if (!active) return [];
+    return questions
+      .map((q) => {
+        const inStem = hasAll(q.question, ws);
+        const inAnswers = q.options.some((o) => hasAll(o.text, ws));
+        const inExplanation = hasAll(q.explanation, ws);
+        const score = (inStem ? 3 : 0) + (inAnswers ? 2 : 0) + (inExplanation ? 1 : 0);
+        return { q, score };
+      })
+      .filter((x) => x.score > 0)
+      .sort((a, b) => b.score - a.score)
+      .map((x) => x.q);
+  }, [questions, ws, active]);
+  const nothing = hits.length === 0 && definitions.length === 0 && questionHits.length === 0;
+
   return (
     <div>
       <label className="relative block">
@@ -150,7 +199,7 @@ export default function GuideSearch({
           spellCheck={false}
           value={query}
           onChange={(e) => onQueryChange(e.target.value)}
-          placeholder="Search a term, e.g. carotid artery"
+          placeholder="Search a term, e.g. syncope or carotid"
           aria-label="Search the study guide"
           className="w-full h-12 pl-11 pr-11 rounded-2xl bg-white surface text-[15px] text-ink placeholder:text-slate-400 outline-none focus:ring-2 focus:ring-[#2ea873]/40"
         />
@@ -168,9 +217,36 @@ export default function GuideSearch({
 
       {active && (
         <div className="mt-5">
-          {hits.length === 0 ? (
+          {definitions.length > 0 && (
+            <>
+              <p className="eyebrow mb-3">Definition</p>
+              <div className="flex flex-col gap-2.5 mb-7">
+                {definitions.map((t) => (
+                  <div key={t.term} className="surface rounded-[22px] p-4">
+                    <div className="flex items-start gap-3">
+                      <span className="w-9 h-9 rounded-xl flex items-center justify-center shrink-0" style={{ backgroundColor: '#FEF9C3' }}>
+                        <BookA size={17} className="text-yellow-700" />
+                      </span>
+                      <div className="flex-1 min-w-0">
+                        <div className="flex items-center gap-2 flex-wrap">
+                          <p className="text-[16px] font-extrabold text-ink leading-tight"><Highlight text={t.term} ws={ws} /></p>
+                          {t.category && <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-500">{t.category}</span>}
+                        </div>
+                        <p className="text-[14px] text-slate-600 leading-relaxed mt-1.5">{t.definition}</p>
+                        {t.aliases && t.aliases.length > 0 && (
+                          <p className="text-[12px] text-slate-400 mt-1.5">Also: {t.aliases.join(', ')}</p>
+                        )}
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </>
+          )}
+
+          {nothing ? (
             <div className="surface rounded-[22px] p-6 text-center">
-              <p className="text-[15px] font-bold text-ink">No cards mention “{query.trim()}”</p>
+              <p className="text-[15px] font-bold text-ink">Nothing mentions “{query.trim()}”</p>
               <p className="text-[13px] text-slate-500 mt-1">Try a shorter word, or check the spelling.</p>
             </div>
           ) : (
@@ -242,6 +318,7 @@ export default function GuideSearch({
                 </>
               )}
 
+              {hits.length > 0 && (<>
               <p className="eyebrow mb-3">{hits.length} {hits.length === 1 ? 'card' : 'cards'} mention it</p>
               <div className="flex flex-col gap-2.5">
                 {hits.slice(0, 30).map((h) => {
@@ -274,9 +351,70 @@ export default function GuideSearch({
                   );
                 })}
               </div>
+              </>)}
+
+              {questionHits.length > 0 && (
+                <>
+                  <p className="eyebrow mt-7 mb-3">{questionHits.length} practice {questionHits.length === 1 ? 'question uses' : 'questions use'} it</p>
+                  <QuestionList questions={questionHits} ws={ws} />
+                </>
+              )}
             </>
           )}
         </div>
+      )}
+    </div>
+  );
+}
+
+function QuestionList({ questions, ws }: { questions: SearchQuestion[]; ws: string[] }) {
+  const [shown, setShown] = useState(8);
+  const [open, setOpen] = useState<string | null>(null);
+  return (
+    <div className="flex flex-col gap-2.5">
+      {questions.slice(0, shown).map((q) => {
+        const isOpen = open === q.id;
+        return (
+          <div key={q.id} className="surface rounded-[20px] overflow-hidden">
+            <button type="button" onClick={() => setOpen(isOpen ? null : q.id)} className="w-full text-left p-4 flex items-start gap-3">
+              <span className="w-8 h-8 rounded-xl flex items-center justify-center shrink-0 bg-indigo-50">
+                <ListChecks size={15} className="text-indigo-600" />
+              </span>
+              <span className="flex-1 min-w-0">
+                <span className="block text-[11px] font-bold tracking-[0.1em] text-slate-400 uppercase">{q.source}</span>
+                <span className={`block text-[14px] font-semibold text-ink leading-snug mt-0.5 ${isOpen ? '' : 'line-clamp-3'}`}><Highlight text={q.question} ws={ws} /></span>
+              </span>
+              <ChevronDown size={18} className={`text-slate-300 shrink-0 mt-1 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
+            </button>
+            {isOpen && (
+              <div className="px-4 pb-4 -mt-1">
+                <div className="flex flex-col gap-1.5">
+                  {q.options.map((o) => {
+                    const right = o.letter === q.correctAnswer;
+                    return (
+                      <div key={o.letter} className={`rounded-xl px-3 py-2 text-[13.5px] leading-snug flex gap-2 ${right ? 'bg-emerald-50 text-emerald-900 font-semibold' : 'bg-slate-50 text-slate-600'}`}>
+                        <span className="font-bold shrink-0">{o.letter}</span>
+                        <span className="flex-1"><Highlight text={o.text} ws={ws} /></span>
+                        {right && <Check size={15} className="text-emerald-600 shrink-0 mt-0.5" />}
+                      </div>
+                    );
+                  })}
+                </div>
+                {q.explanation && (
+                  <div className="mt-3 rounded-xl bg-blue-50/60 px-3 py-2.5">
+                    <p className="text-[11px] font-bold tracking-[0.1em] text-blue-700 uppercase mb-1">Explanation</p>
+                    <p className="text-[13.5px] text-slate-700 leading-relaxed"><Highlight text={q.explanation} ws={ws} /></p>
+                  </div>
+                )}
+              </div>
+            )}
+          </div>
+        );
+      })}
+      {questions.length > shown && (
+        <button type="button" onClick={() => setShown((n) => n + 8)} className="btn-secondary h-11 rounded-2xl text-[14px] font-bold">
+          Show more questions
+        </button>
       )}
     </div>
   );
