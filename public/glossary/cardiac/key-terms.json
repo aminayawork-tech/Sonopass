@@ -1,0 +1,4353 @@
+[
+ {
+  "term": "17-segment model",
+  "aliases": [
+   "17-segment",
+   "16-segment"
+  ],
+  "definition": "ASE LV segmentation: six basal, six mid, four apical segments plus the apical cap.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-086",
+   "ae-m2-006"
+  ]
+ },
+ {
+  "term": "Acceleration time (AT)",
+  "aliases": [
+   "acceleration time",
+   "AT"
+  ],
+  "definition": "Time from flow onset to peak velocity. RVOT AT under about 100 ms suggests pulmonary hypertension; prosthetic aortic AT over 100 ms suggests obstruction.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-004",
+   "ae-m1-007",
+   "ae-m1-027",
+   "ae-m1-031",
+   "ae-m1-033",
+   "ae-m1-042",
+   "ae-m1-043",
+   "ae-m1-051",
+   "ae-m1-053",
+   "ae-m1-067",
+   "ae-m1-078",
+   "ae-m1-081",
+   "ae-m1-085",
+   "ae-m1-092",
+   "ae-m1-093",
+   "ae-m1-096",
+   "ae-m1-097",
+   "ae-m1-098",
+   "ae-m1-105",
+   "ae-m1-113",
+   "ae-m1-114",
+   "ae-m1-119",
+   "ae-m1-128",
+   "ae-m1-130",
+   "ae-m1-131",
+   "ae-m1-135",
+   "ae-m1-136",
+   "ae-m1-138",
+   "ae-m1-144",
+   "ae-m1-146",
+   "ae-m1-147",
+   "ae-m1-148",
+   "ae-m1-150",
+   "ae-x-015",
+   "ae-x-020",
+   "ae-x-011",
+   "ae-m2-003",
+   "ae-m2-004",
+   "ae-m2-007",
+   "ae-m2-009",
+   "ae-m2-010",
+   "ae-m2-013",
+   "ae-m2-028",
+   "ae-m2-042",
+   "ae-m2-045",
+   "ae-m2-050",
+   "ae-m2-053",
+   "ae-m2-055",
+   "ae-m2-061",
+   "ae-m2-064",
+   "ae-m2-067",
+   "ae-m2-083",
+   "ae-m2-084",
+   "ae-m2-087",
+   "ae-m2-091",
+   "ae-m2-098",
+   "ae-m2-100",
+   "ae-m2-106",
+   "ae-m2-109",
+   "ae-m2-115",
+   "ae-m2-121",
+   "ae-m2-122",
+   "ae-m2-125",
+   "ae-m2-127",
+   "ae-m2-128",
+   "ae-m2-131",
+   "ae-m2-132",
+   "ae-m2-134",
+   "ae-m2-135",
+   "ae-m2-139",
+   "ae-x-012",
+   "ae-x-017",
+   "ae-x-022",
+   "ae-x-027",
+   "ae-x-008",
+   "ae-x-028",
+   "ae-x-032",
+   "ae-x-040",
+   "ae-x-009",
+   "ae-x-014",
+   "ae-x-019"
+  ]
+ },
+ {
+  "term": "Agitated saline contrast",
+  "aliases": [
+   "agitated saline",
+   "bubble study",
+   "saline"
+  ],
+  "definition": "Injected microbubbles that opacify the right heart but normally do not cross the lungs; early left-heart bubbles (≤3 beats) suggest PFO/ASD, late ones intrapulmonary shunting.",
+  "category": "Technique",
+  "questionIds": [
+   "ae-m1-050",
+   "ae-m1-134",
+   "ae-m1-143",
+   "ae-m1-144",
+   "ae-x-029",
+   "ae-m2-003",
+   "ae-m2-014",
+   "ae-m2-019",
+   "ae-m2-040",
+   "ae-m2-091",
+   "ae-m2-103",
+   "ae-m2-105",
+   "ae-m2-117"
+  ]
+ },
+ {
+  "term": "Akinesis",
+  "aliases": [
+   "akinetic"
+  ],
+  "definition": "Absent systolic thickening (score 3).",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m1-045",
+   "ae-m1-075",
+   "ae-m1-079",
+   "ae-m1-084",
+   "ae-m1-087",
+   "ae-m1-096",
+   "ae-m1-102",
+   "ae-x-021",
+   "ae-x-026",
+   "ae-m2-005",
+   "ae-m2-006",
+   "ae-m2-007",
+   "ae-m2-014",
+   "ae-m2-049",
+   "ae-m2-079",
+   "ae-m2-108",
+   "ae-m2-110",
+   "ae-m2-116"
+  ]
+ },
+ {
+  "term": "ALARA",
+  "aliases": [],
+  "definition": "As Low As Reasonably Achievable: minimize patient exposure, e.g. raise receiver gain or TGC before transmit power.",
+  "category": "Abbreviation",
+  "questionIds": [
+   "ae-m1-149",
+   "ae-m2-082"
+  ]
+ },
+ {
+  "term": "Aliasing",
+  "aliases": [
+   "aliasing velocity"
+  ],
+  "definition": "Wrap-around of Doppler signals when velocity exceeds the Nyquist limit in PW or color Doppler; used deliberately for PISA.",
+  "category": "Physiology",
+  "questionIds": [
+   "ae-m1-027",
+   "ae-m1-044",
+   "ae-m1-135",
+   "ae-m1-136",
+   "ae-m1-137",
+   "ae-m2-013",
+   "ae-m2-120"
+  ]
+ },
+ {
+  "term": "Angina",
+  "aliases": [
+   "chronic stable angina"
+  ],
+  "definition": "Chest pain caused by myocardial ischemia. In the ischemic cascade it is the last event, appearing after perfusion, wall motion and ECG changes.",
+  "category": "Symptom",
+  "questionIds": [
+   "ae-x-025",
+   "ae-x-026"
+  ]
+ },
+ {
+  "term": "Angiosarcoma",
+  "aliases": [],
+  "definition": "Most common primary malignant cardiac tumor in adults, usually RA free wall with pericardial involvement.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-112",
+   "ae-x-031"
+  ]
+ },
+ {
+  "term": "Annulus reversus",
+  "aliases": [],
+  "definition": "Medial e' equal to or greater than lateral e' in constriction because lateral motion is tethered.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m1-108",
+   "ae-m2-124"
+  ]
+ },
+ {
+  "term": "Anterior mitral leaflet",
+  "aliases": [
+   "anterior leaflet"
+  ],
+  "definition": "Larger mitral leaflet in fibrous continuity with the aortic valve (aortomitral continuity); it forms the posterior border of the LVOT.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-015",
+   "ae-m1-038",
+   "ae-m1-040",
+   "ae-m1-069",
+   "ae-m1-071",
+   "ae-m1-074",
+   "ae-m1-096",
+   "ae-m1-120",
+   "ae-m1-121",
+   "ae-m2-022",
+   "ae-m2-039",
+   "ae-m2-093",
+   "ae-m2-118",
+   "ae-m2-132",
+   "ae-m2-135",
+   "ae-m2-138"
+  ]
+ },
+ {
+  "term": "Aortic cusps",
+  "aliases": [
+   "right coronary cusp",
+   "left coronary cusp",
+   "noncoronary cusp"
+  ],
+  "definition": "The three aortic valve cusps: right coronary (most anterior, near RVOT), left coronary, and noncoronary (next to the interatrial septum). PLAX shows the right and noncoronary cusps.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-008",
+   "ae-m1-015",
+   "ae-m1-061",
+   "ae-m1-074",
+   "ae-m1-150",
+   "ae-m2-061",
+   "ae-m2-088",
+   "ae-m2-120",
+   "ae-m2-145",
+   "ae-x-032"
+  ]
+ },
+ {
+  "term": "Aortic dissection",
+  "aliases": [
+   "dissection",
+   "intimal flap",
+   "dissection flap"
+  ],
+  "definition": "Tear separating aortic wall layers into true and false lumens. Stanford type A (ascending) is surgical; type B distal to left subclavian.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-011",
+   "ae-m1-130",
+   "ae-m1-132",
+   "ae-m1-133",
+   "ae-m1-145",
+   "ae-m1-148",
+   "ae-x-034",
+   "ae-m2-041",
+   "ae-m2-062",
+   "ae-m2-122",
+   "ae-m2-137",
+   "ae-x-036"
+  ]
+ },
+ {
+  "term": "Aortic regurgitation (AR)",
+  "aliases": [
+   "aortic regurgitation",
+   "AR"
+  ],
+  "definition": "Diastolic leak into the LV. Severe signs: vena contracta >0.6 cm, PHT <200 ms, EROA ≥0.30 cm², holodiastolic reversal in the descending/abdominal aorta.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-044",
+   "ae-m1-052",
+   "ae-m1-053",
+   "ae-m1-054",
+   "ae-m1-055",
+   "ae-m1-069",
+   "ae-m1-074",
+   "ae-m1-125",
+   "ae-m1-130",
+   "ae-m1-133",
+   "ae-x-005",
+   "ae-x-015",
+   "ae-x-016",
+   "ae-m2-017",
+   "ae-m2-041",
+   "ae-m2-088",
+   "ae-m2-096",
+   "ae-m2-130",
+   "ae-m2-132",
+   "ae-m2-150",
+   "ae-x-017"
+  ]
+ },
+ {
+  "term": "Aortic stenosis (AS)",
+  "aliases": [
+   "aortic stenosis",
+   "AS"
+  ],
+  "definition": "Narrowed aortic valve. Severe: peak velocity ≥4 m/s, mean gradient ≥40 mmHg or AVA <1.0 cm²; very severe ≥5 m/s or ≥60 mmHg.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-010",
+   "ae-m1-013",
+   "ae-m1-014",
+   "ae-m1-035",
+   "ae-m1-036",
+   "ae-m1-037",
+   "ae-m1-047",
+   "ae-m1-049",
+   "ae-m1-050",
+   "ae-m1-051",
+   "ae-m1-055",
+   "ae-m1-061",
+   "ae-m1-062",
+   "ae-m1-065",
+   "ae-m1-072",
+   "ae-m1-083",
+   "ae-m1-084",
+   "ae-m1-100",
+   "ae-m1-103",
+   "ae-m1-113",
+   "ae-m1-118",
+   "ae-m1-128",
+   "ae-m1-132",
+   "ae-m1-143",
+   "ae-m1-145",
+   "ae-x-010",
+   "ae-x-011",
+   "ae-x-030",
+   "ae-x-034",
+   "ae-m2-009",
+   "ae-m2-014",
+   "ae-m2-024",
+   "ae-m2-029",
+   "ae-m2-034",
+   "ae-m2-035",
+   "ae-m2-040",
+   "ae-m2-042",
+   "ae-m2-045",
+   "ae-m2-050",
+   "ae-m2-051",
+   "ae-m2-059",
+   "ae-m2-060",
+   "ae-m2-073",
+   "ae-m2-082",
+   "ae-m2-083",
+   "ae-m2-089",
+   "ae-m2-093",
+   "ae-m2-094",
+   "ae-m2-097",
+   "ae-m2-098",
+   "ae-m2-103",
+   "ae-m2-112",
+   "ae-m2-119",
+   "ae-m2-120",
+   "ae-m2-125",
+   "ae-m2-126",
+   "ae-m2-133",
+   "ae-m2-139",
+   "ae-m2-140",
+   "ae-m2-144",
+   "ae-x-035",
+   "ae-x-023",
+   "ae-x-036",
+   "ae-x-009",
+   "ae-x-014"
+  ]
+ },
+ {
+  "term": "Aortic valve area (AVA)",
+  "aliases": [
+   "AVA",
+   "aortic valve area"
+  ],
+  "definition": "Orifice area of the aortic valve, usually by continuity equation; under 1.0 cm² is severe AS.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-023",
+   "ae-m1-035",
+   "ae-m1-042",
+   "ae-m1-050",
+   "ae-x-010",
+   "ae-x-011",
+   "ae-m2-040",
+   "ae-m2-042",
+   "ae-m2-045",
+   "ae-m2-050",
+   "ae-x-004"
+  ]
+ },
+ {
+  "term": "Apical four-chamber view",
+  "aliases": [
+   "four-chamber view",
+   "apical four-chamber",
+   "RV-focused"
+  ],
+  "definition": "Shows all four chambers, the inferoseptum and anterolateral wall; used for TAPSE, RV size and diastolic Doppler. Not used to diagnose MVP.",
+  "category": "View",
+  "questionIds": [
+   "ae-m1-009",
+   "ae-m1-059",
+   "ae-m1-080",
+   "ae-m1-082",
+   "ae-m1-126",
+   "ae-m1-146",
+   "ae-x-038",
+   "ae-m2-003",
+   "ae-m2-081",
+   "ae-m2-118",
+   "ae-m2-143",
+   "ae-x-009"
+  ]
+ },
+ {
+  "term": "Apical hypertrophic cardiomyopathy",
+  "aliases": [
+   "apical HCM",
+   "Yamaguchi",
+   "spade-shaped"
+  ],
+  "definition": "HCM confined to the apex with a spade-shaped cavity and giant T-wave inversions; contrast helps.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-075",
+   "ae-m1-076",
+   "ae-m2-021",
+   "ae-m2-049",
+   "ae-m2-109",
+   "ae-m2-127",
+   "ae-m2-131",
+   "ae-m2-149"
+  ]
+ },
+ {
+  "term": "Apical long-axis (three-chamber) view",
+  "aliases": [
+   "apical long-axis",
+   "three-chamber view"
+  ],
+  "definition": "Apical view showing the anteroseptum, inferolateral wall, LVOT and aortic valve.",
+  "category": "View",
+  "questionIds": [
+   "ae-m1-009",
+   "ae-m2-081"
+  ]
+ },
+ {
+  "term": "Apical two-chamber view",
+  "aliases": [
+   "two-chamber view",
+   "apical two-chamber"
+  ],
+  "definition": "Apical view showing the LV anterior and inferior walls and the LA; used with the four-chamber view for biplane volumes.",
+  "category": "View",
+  "questionIds": [
+   "ae-m1-009",
+   "ae-m1-059",
+   "ae-m1-150",
+   "ae-m2-003",
+   "ae-m2-064",
+   "ae-m2-081"
+  ]
+ },
+ {
+  "term": "Arrhythmogenic right ventricular cardiomyopathy (ARVC)",
+  "aliases": [
+   "ARVC",
+   "arrhythmogenic"
+  ],
+  "definition": "Fibrofatty RV replacement with regional aneurysms and RVOT dilation; VT with LBBB morphology.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-084",
+   "ae-m2-079",
+   "ae-m2-086"
+  ]
+ },
+ {
+  "term": "Ascites",
+  "aliases": [],
+  "definition": "Fluid in the peritoneal cavity; with a plethoric IVC it suggests elevated right-sided pressures, e.g. constrictive pericarditis or right heart failure.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m2-098",
+   "ae-m2-124"
+  ]
+ },
+ {
+  "term": "Athlete's heart",
+  "aliases": [
+   "athlete's heart",
+   "athletic remodeling"
+  ],
+  "definition": "Physiologic enlargement with mild symmetric thickening and normal or supranormal diastolic function, unlike HCM.",
+  "category": "Physiology",
+  "questionIds": [
+   "ae-m2-077",
+   "ae-m2-079"
+  ]
+ },
+ {
+  "term": "Atrial fibrillation (AF)",
+  "aliases": [
+   "atrial fibrillation",
+   "AF"
+  ],
+  "definition": "Irregularly irregular rhythm without P waves; the mitral A wave disappears. Causes LA appendage stasis and thrombus, especially with mitral stenosis.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-045",
+   "ae-m1-056",
+   "ae-m1-145",
+   "ae-m2-011",
+   "ae-m2-020",
+   "ae-m2-026",
+   "ae-m2-033",
+   "ae-m2-060",
+   "ae-m2-095",
+   "ae-m2-116"
+  ]
+ },
+ {
+  "term": "Atrial kick",
+  "aliases": [
+   "atrial contraction"
+  ],
+  "definition": "Late diastolic filling from atrial contraction (mitral A wave). Stiff, impaired-relaxation ventricles rely on it, so atrial fibrillation can cause decompensation.",
+  "category": "Physiology",
+  "questionIds": [
+   "ae-m1-005",
+   "ae-x-001",
+   "ae-m2-017",
+   "ae-m2-020",
+   "ae-m2-033"
+  ]
+ },
+ {
+  "term": "Atrial septal defect (ASD)",
+  "aliases": [
+   "ASD",
+   "atrial septal defect"
+  ],
+  "definition": "Hole in the atrial septum: secundum (most common), primum, sinus venosus or unroofed coronary sinus; causes RV volume overload.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-083",
+   "ae-m1-116",
+   "ae-m1-119",
+   "ae-m1-120",
+   "ae-m1-121",
+   "ae-m1-123",
+   "ae-m1-127",
+   "ae-m1-129",
+   "ae-m1-134",
+   "ae-m1-146",
+   "ae-m2-003",
+   "ae-m2-009",
+   "ae-m2-019",
+   "ae-m2-079",
+   "ae-m2-090",
+   "ae-m2-103",
+   "ae-m2-106",
+   "ae-m2-135",
+   "ae-x-036"
+  ]
+ },
+ {
+  "term": "Atropine",
+  "aliases": [],
+  "definition": "Anticholinergic that blocks vagal tone; added during dobutamine stress when target heart rate is not reached, especially with beta-blockers.",
+  "category": "Treatment",
+  "questionIds": [
+   "ae-m1-101",
+   "ae-m2-091",
+   "ae-x-027"
+  ]
+ },
+ {
+  "term": "AV block",
+  "aliases": [
+   "complete heart block",
+   "heart block",
+   "AV conduction delay"
+  ],
+  "definition": "Impaired conduction from atria to ventricles. Seen with inferior MI (RCA), aortic root abscess in endocarditis, and cardiac sarcoidosis.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-001",
+   "ae-m1-127",
+   "ae-x-021",
+   "ae-m2-002",
+   "ae-m2-074"
+  ]
+ },
+ {
+  "term": "AV node",
+  "aliases": [
+   "AV nodal artery",
+   "atrioventricular (AV) node"
+  ],
+  "definition": "Conduction tissue at the crux that delays atrial-to-ventricular conduction; its artery usually arises from the RCA, so inferior MI often causes AV block.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-001",
+   "ae-m2-074"
+  ]
+ },
+ {
+  "term": "Balloon mitral valvotomy",
+  "aliases": [
+   "percutaneous balloon mitral commissurotomy",
+   "balloon valvotomy",
+   "valvotomy",
+   "commissurotomy"
+  ],
+  "definition": "Catheter balloon splitting of fused commissures in rheumatic MS. Favorable with Wilkins score ≤8; contraindicated by LA thrombus or moderate-severe MR.",
+  "category": "Treatment",
+  "questionIds": [
+   "ae-m1-044",
+   "ae-m2-078",
+   "ae-m2-099",
+   "ae-x-013"
+  ]
+ },
+ {
+  "term": "Bicuspid aortic valve",
+  "aliases": [
+   "bicuspid"
+  ],
+  "definition": "Two-cusp aortic valve with fish-mouth systolic opening; raphe may mimic three cusps in diastole. Associated with coarctation and ascending aortopathy.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-037",
+   "ae-m1-038",
+   "ae-m1-039",
+   "ae-m1-120",
+   "ae-m1-129",
+   "ae-m1-150",
+   "ae-m2-109",
+   "ae-m2-117",
+   "ae-m2-120",
+   "ae-m2-135",
+   "ae-m2-136",
+   "ae-x-036",
+   "ae-x-014"
+  ]
+ },
+ {
+  "term": "Biphasic response",
+  "aliases": [
+   "biphasic"
+  ],
+  "definition": "Dobutamine response with improvement at low dose and worsening at high dose; indicates viable myocardium with ischemia.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m1-072",
+   "ae-m1-097",
+   "ae-m1-125",
+   "ae-m2-007"
+  ]
+ },
+ {
+  "term": "Biplane method of disks (modified Simpson)",
+  "aliases": [
+   "Simpson",
+   "biplane",
+   "method of disks"
+  ],
+  "definition": "ASE-recommended 2D method summing disks from apical four- and two-chamber views to calculate LV volumes and EF.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m1-024",
+   "ae-m1-025",
+   "ae-x-020",
+   "ae-m2-073",
+   "ae-m2-095",
+   "ae-m2-116"
+  ]
+ },
+ {
+  "term": "Cancer therapy-related cardiac dysfunction (CTRCD)",
+  "aliases": [
+   "cardiotoxicity",
+   "cancer therapy-related cardiac dysfunction"
+  ],
+  "definition": "LVEF drop >10 points to below normal during chemotherapy (e.g. doxorubicin, trastuzumab); GLS detects subclinical change earlier.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m2-128",
+   "ae-x-024"
+  ]
+ },
+ {
+  "term": "Carcinoid heart disease",
+  "aliases": [
+   "carcinoid",
+   "5-HIAA"
+  ],
+  "definition": "Serotonin from hepatic metastases thickens and fixes tricuspid and pulmonic leaflets, causing combined stenosis and regurgitation.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-048",
+   "ae-m1-049",
+   "ae-m2-072",
+   "ae-m2-086"
+  ]
+ },
+ {
+  "term": "Cardiac amyloidosis",
+  "aliases": [
+   "amyloidosis",
+   "amyloid"
+  ],
+  "definition": "Infiltrative cardiomyopathy: thick, granular walls with low ECG voltage, biatrial enlargement and apical sparing on strain.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-076",
+   "ae-m1-079",
+   "ae-m2-068",
+   "ae-m2-077",
+   "ae-m2-110",
+   "ae-x-024"
+  ]
+ },
+ {
+  "term": "Cardiac output (CO)",
+  "aliases": [
+   "cardiac output"
+  ],
+  "definition": "Stroke volume × heart rate, reported in L/min.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m1-022",
+   "ae-x-007",
+   "ae-m2-076",
+   "ae-x-008"
+  ]
+ },
+ {
+  "term": "Cardiac sarcoidosis",
+  "aliases": [
+   "sarcoidosis",
+   "sarcoid"
+  ],
+  "definition": "Granulomatous infiltration causing basal septal thinning/aneurysm, heart block and noncoronary wall motion abnormalities.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-x-021",
+   "ae-m2-149"
+  ]
+ },
+ {
+  "term": "Cardiac tamponade",
+  "aliases": [
+   "tamponade"
+  ],
+  "definition": "Effusion compressing the heart: RA collapse >1/3 cycle, RV diastolic collapse, IVC plethora and exaggerated respiratory inflow variation.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-094",
+   "ae-m1-104",
+   "ae-m1-105",
+   "ae-m1-106",
+   "ae-m1-118",
+   "ae-m1-133",
+   "ae-x-029",
+   "ae-x-002",
+   "ae-x-030",
+   "ae-m2-055",
+   "ae-m2-063",
+   "ae-m2-067",
+   "ae-m2-124",
+   "ae-m2-148"
+  ]
+ },
+ {
+  "term": "Cardiogenic shock",
+  "aliases": [
+   "shock"
+  ],
+  "definition": "Hypotension and poor organ perfusion caused by heart failure, e.g. after MI from ventricular septal rupture, papillary muscle rupture or extensive LV damage.",
+  "category": "Syndrome",
+  "questionIds": [
+   "ae-m2-046"
+  ]
+ },
+ {
+  "term": "Carpal tunnel syndrome",
+  "aliases": [
+   "carpal tunnel"
+  ],
+  "definition": "Median nerve compression at the wrist; bilateral carpal tunnel syndrome is a common early clue to transthyretin cardiac amyloidosis.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m2-068"
+  ]
+ },
+ {
+  "term": "Carpentier classification",
+  "aliases": [
+   "Carpentier"
+  ],
+  "definition": "MR mechanism: type I normal leaflet motion, II excessive (prolapse/flail), IIIa restricted in diastole and systole (rheumatic), IIIb restricted in systole (ischemic tethering).",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-060",
+   "ae-m2-123"
+  ]
+ },
+ {
+  "term": "Chagas cardiomyopathy",
+  "aliases": [
+   "Chagas",
+   "Trypanosoma cruzi"
+  ],
+  "definition": "Parasitic cardiomyopathy from Latin America with apical LV aneurysm, RBBB and arrhythmias with normal coronaries.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-x-021",
+   "ae-m2-149"
+  ]
+ },
+ {
+  "term": "Chest pain",
+  "aliases": [
+   "crushing chest pain",
+   "tearing chest pain"
+  ],
+  "definition": "Discomfort in the chest that may be ischemic (angina, MI), pericardial (pleuritic) or aortic (sudden tearing pain radiating to the back, as in dissection).",
+  "category": "Symptom",
+  "questionIds": [
+   "ae-m1-079",
+   "ae-x-025",
+   "ae-x-034",
+   "ae-m2-027",
+   "ae-m2-041",
+   "ae-m2-044",
+   "ae-m2-049",
+   "ae-m2-075",
+   "ae-m2-108"
+  ]
+ },
+ {
+  "term": "Chiari network",
+  "aliases": [],
+  "definition": "Fenestrated, highly mobile, net-like remnant of the right sinus venosus valve near the IVC and coronary sinus; a normal variant associated with PFO.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-113",
+   "ae-m1-114",
+   "ae-m1-117",
+   "ae-m2-034",
+   "ae-m2-059",
+   "ae-m2-143"
+  ]
+ },
+ {
+  "term": "Clubbing",
+  "aliases": [],
+  "definition": "Bulbous enlargement of the fingertips, associated with chronic hypoxemia such as cyanotic congenital heart disease or Eisenmenger syndrome.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m2-023"
+  ]
+ },
+ {
+  "term": "Coanda effect",
+  "aliases": [],
+  "definition": "Tendency of an eccentric jet to hug an adjacent wall; wall-hugging MR jets look smaller on color, so jet area underestimates severity.",
+  "category": "Physiology",
+  "questionIds": [
+   "ae-m2-058"
+  ]
+ },
+ {
+  "term": "Coarctation of the aorta",
+  "aliases": [
+   "coarctation"
+  ],
+  "definition": "Narrowing of the proximal descending aorta; high systolic velocity with a diastolic tail; associated with bicuspid valve and Turner syndrome.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-011",
+   "ae-m1-039",
+   "ae-m1-055",
+   "ae-m1-121",
+   "ae-m1-125",
+   "ae-m1-129",
+   "ae-m2-039",
+   "ae-m2-080",
+   "ae-m2-109",
+   "ae-m2-117",
+   "ae-m2-130",
+   "ae-x-036",
+   "ae-x-014"
+  ]
+ },
+ {
+  "term": "Congenitally corrected transposition of the great arteries",
+  "aliases": [
+   "corrected transposition",
+   "transposition"
+  ],
+  "definition": "Ventricular inversion so the morphologic RV supports the aorta; associated with congenital complete heart block.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-127",
+   "ae-m2-018"
+  ]
+ },
+ {
+  "term": "Constrictive pericarditis",
+  "aliases": [
+   "constriction",
+   "constrictive"
+  ],
+  "definition": "Stiff pericardium limits filling: septal bounce, respirophasic septal shift, annulus reversus, preserved e' and expiratory hepatic vein reversal.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-058",
+   "ae-m1-083",
+   "ae-m1-107",
+   "ae-m1-108",
+   "ae-x-030",
+   "ae-m2-002",
+   "ae-m2-009",
+   "ae-m2-025",
+   "ae-m2-030",
+   "ae-m2-038",
+   "ae-m2-063",
+   "ae-m2-068",
+   "ae-m2-110",
+   "ae-m2-117",
+   "ae-m2-124"
+  ]
+ },
+ {
+  "term": "Continuity equation",
+  "aliases": [
+   "continuity"
+  ],
+  "definition": "Flow in = flow out: AVA = (LVOT area × LVOT VTI) / AV VTI. LVOT diameter is the largest error source because it is squared.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m1-015",
+   "ae-m1-023",
+   "ae-m2-021",
+   "ae-m2-059",
+   "ae-m2-094",
+   "ae-m2-138",
+   "ae-x-018"
+  ]
+ },
+ {
+  "term": "Continuous (machinery) murmur",
+  "aliases": [
+   "continuous murmur",
+   "machinery murmur"
+  ],
+  "definition": "A murmur through systole and diastole, produced when a high-pressure source exceeds the receiving chamber in both phases, e.g. PDA or ruptured sinus of Valsalva aneurysm.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m2-027",
+   "ae-m2-121"
+  ]
+ },
+ {
+  "term": "Continuous-wave Doppler (CW)",
+  "aliases": [
+   "continuous-wave",
+   "CW Doppler",
+   "CW"
+  ],
+  "definition": "Doppler with separate transmit and receive elements that measures very high velocities without aliasing but cannot localize depth (range ambiguity).",
+  "category": "Technique",
+  "questionIds": [
+   "ae-m1-044",
+   "ae-m1-051",
+   "ae-m1-068",
+   "ae-m1-072",
+   "ae-m1-125",
+   "ae-m1-136",
+   "ae-m1-142",
+   "ae-x-005",
+   "ae-m2-008",
+   "ae-m2-032",
+   "ae-m2-047",
+   "ae-m2-048",
+   "ae-m2-058",
+   "ae-m2-080",
+   "ae-m2-083",
+   "ae-m2-085",
+   "ae-m2-119",
+   "ae-m2-147",
+   "ae-m2-150"
+  ]
+ },
+ {
+  "term": "Contractile reserve",
+  "aliases": [],
+  "definition": "Ability of myocardium to augment contraction with inotropic stimulation (e.g. low-dose dobutamine); indicates viability. In low-flow AS, an SV increase of 20% or more defines it.",
+  "category": "Physiology",
+  "questionIds": [
+   "ae-m1-050",
+   "ae-m1-097",
+   "ae-x-026",
+   "ae-m2-007",
+   "ae-m2-040",
+   "ae-m2-042"
+  ]
+ },
+ {
+  "term": "Cor triatriatum sinister",
+  "aliases": [
+   "cor triatriatum"
+  ],
+  "definition": "Membrane dividing the LA, above the LA appendage; unlike a supravalvular mitral ring, which lies below it.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-x-033"
+  ]
+ },
+ {
+  "term": "Coronary sinus",
+  "aliases": [],
+  "definition": "Vein in the posterior AV groove draining cardiac venous blood into the RA; dilation suggests persistent left SVC or elevated RA pressure.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-012",
+   "ae-m1-013",
+   "ae-m1-113",
+   "ae-m1-114",
+   "ae-m1-119",
+   "ae-m1-124",
+   "ae-m1-134",
+   "ae-m2-019",
+   "ae-m2-027",
+   "ae-m2-034",
+   "ae-m2-066",
+   "ae-m2-098",
+   "ae-m2-106"
+  ]
+ },
+ {
+  "term": "Coumadin (warfarin) ridge",
+  "aliases": [
+   "coumadin",
+   "warfarin ridge"
+  ],
+  "definition": "Normal infolding between the LA appendage and left upper pulmonary vein on TEE; may look bulbous and is a classic thrombus mimic.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-117",
+   "ae-m2-137"
+  ]
+ },
+ {
+  "term": "Cyanosis",
+  "aliases": [
+   "cyanotic"
+  ],
+  "definition": "Bluish skin from low arterial oxygen saturation, seen with right-to-left shunting (e.g. Eisenmenger syndrome) or methemoglobinemia.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m2-023",
+   "ae-m2-101"
+  ]
+ },
+ {
+  "term": "D-shaped LV",
+  "aliases": [
+   "D-shaped",
+   "septal flattening"
+  ],
+  "definition": "Septal flattening in short axis: systolic = RV pressure overload; diastolic = volume overload.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m1-083",
+   "ae-m1-123",
+   "ae-m2-009",
+   "ae-m2-038",
+   "ae-m2-106"
+  ]
+ },
+ {
+  "term": "Deceleration time (DT)",
+  "aliases": [
+   "deceleration time",
+   "DT"
+  ],
+  "definition": "Time for the E wave to decline to baseline; prolonged in impaired relaxation and short (under about 160 ms) in restrictive filling.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-028",
+   "ae-m1-077",
+   "ae-m2-008"
+  ]
+ },
+ {
+  "term": "Descending thoracic aorta",
+  "aliases": [
+   "descending aorta"
+  ],
+  "definition": "Aorta beyond the left subclavian artery. In PLAX it is the landmark separating pericardial fluid (anterior to it) from left pleural fluid (posterior to it).",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-011",
+   "ae-m1-013",
+   "ae-m1-103",
+   "ae-m1-124",
+   "ae-m1-125",
+   "ae-m1-130",
+   "ae-m2-080",
+   "ae-m2-098",
+   "ae-m2-130",
+   "ae-x-040",
+   "ae-x-014"
+  ]
+ },
+ {
+  "term": "Diarrhea",
+  "aliases": [],
+  "definition": "Frequent loose stools; together with flushing and liver metastases suggests carcinoid syndrome, which can cause right-sided carcinoid heart disease.",
+  "category": "Symptom",
+  "questionIds": [
+   "ae-m2-072"
+  ]
+ },
+ {
+  "term": "Diastolic dysfunction grades",
+  "aliases": [
+   "grade I",
+   "grade II",
+   "grade III",
+   "pseudonormal",
+   "impaired relaxation",
+   "restrictive"
+  ],
+  "definition": "Grade I impaired relaxation (E/A ≤0.8, normal pressures), grade II pseudonormal (elevated pressure), grade III restrictive (E/A ≥2, short DT).",
+  "category": "Physiology",
+  "questionIds": [
+   "ae-m1-028",
+   "ae-m1-032",
+   "ae-m1-056",
+   "ae-m1-077",
+   "ae-m1-107",
+   "ae-m1-108",
+   "ae-x-001",
+   "ae-x-030",
+   "ae-m2-023",
+   "ae-m2-025",
+   "ae-m2-033",
+   "ae-m2-070",
+   "ae-m2-111",
+   "ae-m2-124"
+  ]
+ },
+ {
+  "term": "Diastolic tail",
+  "aliases": [
+   "sawtooth"
+  ],
+  "definition": "Persistent antegrade diastolic flow in the descending aorta indicating severe coarctation.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m1-125",
+   "ae-m2-080"
+  ]
+ },
+ {
+  "term": "Dilated cardiomyopathy",
+  "aliases": [],
+  "definition": "Dilated LV with global systolic dysfunction; increased EPSS on M-mode.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m2-008",
+   "ae-m2-049",
+   "ae-m2-077",
+   "ae-m2-132"
+  ]
+ },
+ {
+  "term": "Dimensionless index (DVI)",
+  "aliases": [
+   "DVI",
+   "dimensionless index",
+   "Doppler velocity index"
+  ],
+  "definition": "LVOT VTI (or velocity) divided by aortic valve VTI; ≤0.25 suggests severe AS or prosthetic obstruction and avoids LVOT diameter error.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m1-023",
+   "ae-m1-035",
+   "ae-m1-036",
+   "ae-m1-067",
+   "ae-x-011",
+   "ae-m2-045",
+   "ae-m2-051",
+   "ae-m2-125"
+  ]
+ },
+ {
+  "term": "Dobutamine stress echocardiography (DSE)",
+  "aliases": [
+   "dobutamine"
+  ],
+  "definition": "Pharmacologic stress in 3-minute stages from 5 to 40 mcg/kg/min, with atropine if needed; low dose tests viability/contractile reserve and low-flow AS.",
+  "category": "Technique",
+  "questionIds": [
+   "ae-m1-050",
+   "ae-m1-097",
+   "ae-m1-101",
+   "ae-x-026",
+   "ae-m2-007",
+   "ae-m2-040",
+   "ae-m2-042",
+   "ae-m2-091",
+   "ae-x-027",
+   "ae-x-028"
+  ]
+ },
+ {
+  "term": "Doppler angle (intercept angle)",
+  "aliases": [
+   "intercept angle",
+   "cosine"
+  ],
+  "definition": "Angle between the beam and flow. Measured velocity equals true velocity times cosine of the angle; at 60 degrees it is underestimated by half.",
+  "category": "Physiology",
+  "questionIds": [
+   "ae-m1-051",
+   "ae-m1-138",
+   "ae-m2-115",
+   "ae-x-012",
+   "ae-x-008"
+  ]
+ },
+ {
+  "term": "Dressler syndrome",
+  "aliases": [
+   "Dressler",
+   "post-MI pericarditis"
+  ],
+  "definition": "Immune-mediated pericarditis weeks after MI with fever, pleuritic pain and small effusion.",
+  "category": "Syndrome",
+  "questionIds": [
+   "ae-m2-044",
+   "ae-m2-148"
+  ]
+ },
+ {
+  "term": "Dynamic LVOT obstruction",
+  "aliases": [
+   "LVOT obstruction",
+   "dagger-shaped"
+  ],
+  "definition": "Obstruction that worsens late in systole, giving a late-peaking dagger-shaped CW signal; provoked gradient ≥30 mmHg indicates obstruction.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-072",
+   "ae-m1-074",
+   "ae-m2-046",
+   "ae-m2-111",
+   "ae-m2-119"
+  ]
+ },
+ {
+  "term": "Dyskinesis",
+  "aliases": [
+   "dyskinetic"
+  ],
+  "definition": "Outward systolic motion of a segment (score 4), as in a true aneurysm.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m1-078",
+   "ae-m1-087",
+   "ae-m1-092",
+   "ae-m1-093",
+   "ae-m1-096",
+   "ae-m2-006",
+   "ae-m2-021",
+   "ae-m2-079"
+  ]
+ },
+ {
+  "term": "Dyspnea",
+  "aliases": [
+   "exertional dyspnea"
+  ],
+  "definition": "Shortness of breath. A common presenting symptom of heart failure, valve disease, pulmonary hypertension, pulmonary embolism and pericardial disease.",
+  "category": "Symptom",
+  "questionIds": [
+   "ae-m1-084",
+   "ae-x-033",
+   "ae-x-007",
+   "ae-m2-004",
+   "ae-m2-011",
+   "ae-m2-030",
+   "ae-m2-032",
+   "ae-m2-070",
+   "ae-m2-096",
+   "ae-m2-102",
+   "ae-m2-110"
+  ]
+ },
+ {
+  "term": "e' (mitral annular velocity)",
+  "aliases": [
+   "e'",
+   "septal e'",
+   "lateral e'"
+  ],
+  "definition": "Early diastolic tissue Doppler velocity of the mitral annulus reflecting relaxation; abnormal if septal <7 cm/s or lateral <10 cm/s.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-031",
+   "ae-m1-108",
+   "ae-m2-016",
+   "ae-m2-077",
+   "ae-m2-124"
+  ]
+ },
+ {
+  "term": "E-point septal separation (EPSS)",
+  "aliases": [
+   "EPSS",
+   "E-point septal separation"
+  ],
+  "definition": "M-mode distance from the anterior mitral leaflet E point to the septum; over 7 mm suggests reduced LVEF.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-069",
+   "ae-m2-132"
+  ]
+ },
+ {
+  "term": "E/A ratio",
+  "aliases": [
+   "E/A"
+  ],
+  "definition": "Ratio of early to atrial mitral inflow; ≤0.8 suggests impaired relaxation and ≥2 suggests restrictive filling in diseased hearts.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-028",
+   "ae-m1-032",
+   "ae-m1-077",
+   "ae-m1-105",
+   "ae-m2-025",
+   "ae-m2-070"
+  ]
+ },
+ {
+  "term": "E/e' ratio",
+  "aliases": [
+   "E/e'"
+  ],
+  "definition": "Mitral E divided by annular e'; average >14 suggests elevated LV filling pressure (2016 ASE/EACVI).",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m1-028",
+   "ae-m1-029",
+   "ae-m2-016",
+   "ae-m2-035",
+   "ae-m2-070"
+  ]
+ },
+ {
+  "term": "Ebstein anomaly",
+  "aliases": [
+   "Ebstein"
+  ],
+  "definition": "Apical displacement of the septal tricuspid leaflet ≥8 mm/m² with an atrialized RV; associated with WPW and interatrial shunts.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-039",
+   "ae-m1-049",
+   "ae-m1-120",
+   "ae-m1-126",
+   "ae-m1-127",
+   "ae-m2-018",
+   "ae-m2-072",
+   "ae-m2-079",
+   "ae-m2-086",
+   "ae-m2-117"
+  ]
+ },
+ {
+  "term": "Edema",
+  "aliases": [],
+  "definition": "Swelling from fluid in the tissues, commonly of the legs, seen with right heart failure, severe TR and constrictive pericarditis.",
+  "category": "Symptom",
+  "questionIds": [
+   "ae-m2-032",
+   "ae-m2-033",
+   "ae-m2-104",
+   "ae-m2-113",
+   "ae-m2-124"
+  ]
+ },
+ {
+  "term": "Effective regurgitant orifice area (EROA)",
+  "aliases": [
+   "EROA",
+   "effective regurgitant orifice area",
+   "EOA"
+  ],
+  "definition": "Regurgitant orifice size, often by PISA. Severe primary MR ≥0.40 cm²; severe AR ≥0.30 cm².",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-027",
+   "ae-m1-057",
+   "ae-x-016",
+   "ae-m2-013",
+   "ae-x-018"
+  ]
+ },
+ {
+  "term": "Effusive-constrictive pericarditis",
+  "aliases": [
+   "effusive-constrictive"
+  ],
+  "definition": "Effusion plus a stiff visceral pericardium; RA pressure remains high after drainage.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-x-030"
+  ]
+ },
+ {
+  "term": "Eisenmenger syndrome",
+  "aliases": [
+   "Eisenmenger"
+  ],
+  "definition": "Pulmonary vascular disease from a long-standing shunt causing bidirectional/right-to-left flow and cyanosis.",
+  "category": "Syndrome",
+  "questionIds": [
+   "ae-m2-023"
+  ]
+ },
+ {
+  "term": "Ejection fraction (EF)",
+  "aliases": [
+   "LVEF",
+   "EF",
+   "ejection fraction"
+  ],
+  "definition": "(EDV − ESV) / EDV. ASE 2015 normal LVEF is about 52-72% in men and 54-74% in women.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m1-024",
+   "ae-m1-026",
+   "ae-m1-050",
+   "ae-m1-069",
+   "ae-m1-082",
+   "ae-x-010",
+   "ae-x-020",
+   "ae-m2-016",
+   "ae-m2-030",
+   "ae-m2-040",
+   "ae-m2-042",
+   "ae-m2-050",
+   "ae-m2-057",
+   "ae-m2-070",
+   "ae-m2-073",
+   "ae-m2-077",
+   "ae-m2-116",
+   "ae-m2-128",
+   "ae-m2-132",
+   "ae-x-024"
+  ]
+ },
+ {
+  "term": "Electrical alternans",
+  "aliases": [],
+  "definition": "Beat-to-beat change in QRS amplitude from a heart swinging within a large pericardial effusion; a classic sign of tamponade.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m1-118"
+  ]
+ },
+ {
+  "term": "Epicardial fat",
+  "aliases": [
+   "epicardial fat pad"
+  ],
+  "definition": "Fat on the heart surface seen as an isolated anterior, often speckled space moving with the heart; distinguished from effusion, which collects posteriorly first.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-109",
+   "ae-m2-028"
+  ]
+ },
+ {
+  "term": "Eustachian valve",
+  "aliases": [],
+  "definition": "Normal embryologic remnant at the IVC-RA junction appearing as a fixed ridge; should not be mistaken for thrombus.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-113",
+   "ae-m1-114",
+   "ae-m1-117",
+   "ae-x-003",
+   "ae-m2-059",
+   "ae-m2-143"
+  ]
+ },
+ {
+  "term": "Fever",
+  "aliases": [],
+  "definition": "Elevated body temperature. With positive blood cultures and a valve mass it supports infective endocarditis; after MI it may indicate Dressler syndrome.",
+  "category": "Symptom",
+  "questionIds": [
+   "ae-m2-012",
+   "ae-m2-022",
+   "ae-m2-043",
+   "ae-m2-044",
+   "ae-m2-145"
+  ]
+ },
+ {
+  "term": "First heart sound (S1)",
+  "aliases": [
+   "S1"
+  ],
+  "definition": "Heart sound at the onset of ventricular systole, produced mainly by closure of the mitral and tricuspid (AV) valves.",
+  "category": "Physiology",
+  "questionIds": [
+   "ae-m1-007"
+  ]
+ },
+ {
+  "term": "Flail leaflet",
+  "aliases": [
+   "flail"
+  ],
+  "definition": "Leaflet tip everting into the atrium from chordal or papillary rupture; jet is directed away from the flail leaflet.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-040",
+   "ae-m1-060",
+   "ae-m2-046",
+   "ae-m2-058",
+   "ae-m2-066",
+   "ae-m2-104",
+   "ae-m2-123",
+   "ae-x-035"
+  ]
+ },
+ {
+  "term": "Flushing",
+  "aliases": [],
+  "definition": "Episodic reddening of the skin; with diarrhea it is a classic symptom of carcinoid syndrome.",
+  "category": "Symptom",
+  "questionIds": [
+   "ae-m2-072"
+  ]
+ },
+ {
+  "term": "Fossa ovalis",
+  "aliases": [],
+  "definition": "Thin central depression of the interatrial septum; site of secundum ASD, PFO and typical myxoma attachment, and spared in lipomatous hypertrophy.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-110",
+   "ae-m1-116",
+   "ae-m1-119",
+   "ae-m2-011",
+   "ae-m2-087",
+   "ae-m2-106"
+  ]
+ },
+ {
+  "term": "Fractional area change (FAC)",
+  "aliases": [
+   "FAC",
+   "fractional area change"
+  ],
+  "definition": "RV (EDA − ESA)/EDA from an RV-focused view; under 35% indicates RV systolic dysfunction.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m1-082"
+  ]
+ },
+ {
+  "term": "Fractional shortening (FS)",
+  "aliases": [
+   "fractional shortening",
+   "FS"
+  ],
+  "definition": "(LVIDd − LVIDs) / LVIDd; normal roughly 25-45%.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m2-036"
+  ]
+ },
+ {
+  "term": "Free wall rupture",
+  "aliases": [
+   "free-wall rupture",
+   "LV free wall rupture"
+  ],
+  "definition": "Post-MI myocardial rupture into the pericardium causing hemopericardium, tamponade and sudden PEA.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-093",
+   "ae-m1-094",
+   "ae-m2-015",
+   "ae-m2-044",
+   "ae-m2-046",
+   "ae-m2-148"
+  ]
+ },
+ {
+  "term": "Gerbode defect",
+  "aliases": [
+   "Gerbode"
+  ],
+  "definition": "LV-to-RA shunt producing a high-velocity systolic jet that mimics TR and falsely suggests pulmonary hypertension.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-x-035"
+  ]
+ },
+ {
+  "term": "Global longitudinal strain (GLS)",
+  "aliases": [
+   "GLS",
+   "global longitudinal strain"
+  ],
+  "definition": "Average longitudinal myocardial shortening (negative %). A relative drop >15% from baseline suggests subclinical cardiotoxicity.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-076",
+   "ae-m2-128"
+  ]
+ },
+ {
+  "term": "Hematuria",
+  "aliases": [],
+  "definition": "Blood in the urine; with a renal mass it suggests renal cell carcinoma, which can extend up the IVC into the right atrium as tumor thrombus.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m2-059"
+  ]
+ },
+ {
+  "term": "Hemolytic anemia",
+  "aliases": [
+   "hemolysis"
+  ],
+  "definition": "Destruction of red cells by turbulent flow, characteristically caused by a paravalvular leak around a prosthetic valve.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m2-056"
+  ]
+ },
+ {
+  "term": "Hibernating myocardium",
+  "aliases": [
+   "hibernating",
+   "hibernation"
+  ],
+  "definition": "Viable myocardium with chronically reduced flow and contraction that recovers after revascularization.",
+  "category": "Physiology",
+  "questionIds": [
+   "ae-m1-097",
+   "ae-m1-102",
+   "ae-x-026",
+   "ae-m2-092"
+  ]
+ },
+ {
+  "term": "Hockey stick appearance",
+  "aliases": [
+   "hockey stick",
+   "diastolic doming"
+  ],
+  "definition": "Diastolic doming of the anterior mitral leaflet in rheumatic MS from commissural fusion.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m1-038",
+   "ae-m1-040",
+   "ae-m2-010",
+   "ae-m2-022",
+   "ae-m2-099"
+  ]
+ },
+ {
+  "term": "Holodiastolic flow reversal",
+  "aliases": [
+   "holodiastolic reversal"
+  ],
+  "definition": "Retrograde flow throughout diastole in the descending or abdominal aorta; a specific sign of severe AR (end-diastolic velocity above about 20 cm/s).",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m1-055",
+   "ae-m1-125",
+   "ae-m2-130"
+  ]
+ },
+ {
+  "term": "Hypertension",
+  "aliases": [
+   "hypertensive",
+   "upper extremity hypertension"
+  ],
+  "definition": "High blood pressure. A cause of LV hypertrophy and concentric remodeling and a risk factor for aortic dissection; arm hypertension with weak leg pulses suggests coarctation.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-068",
+   "ae-m1-069",
+   "ae-m1-083",
+   "ae-m1-084",
+   "ae-m1-085",
+   "ae-x-006",
+   "ae-x-034",
+   "ae-m2-004",
+   "ae-m2-009",
+   "ae-m2-041",
+   "ae-m2-057",
+   "ae-m2-060",
+   "ae-m2-068",
+   "ae-m2-070",
+   "ae-m2-080",
+   "ae-m2-112",
+   "ae-x-035",
+   "ae-x-028"
+  ]
+ },
+ {
+  "term": "Hypertrophic cardiomyopathy (HCM)",
+  "aliases": [
+   "HCM",
+   "hypertrophic cardiomyopathy",
+   "hypertrophic obstructive cardiomyopathy"
+  ],
+  "definition": "Unexplained LV hypertrophy, usually wall thickness ≥15 mm; ≥30 mm is a major sudden death risk factor. May have dynamic LVOT obstruction.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-040",
+   "ae-m1-069",
+   "ae-m1-070",
+   "ae-m1-071",
+   "ae-m1-072",
+   "ae-m1-073",
+   "ae-m1-074",
+   "ae-m1-075",
+   "ae-m1-076",
+   "ae-m1-079",
+   "ae-x-021",
+   "ae-m2-021",
+   "ae-m2-030",
+   "ae-m2-031",
+   "ae-m2-049",
+   "ae-m2-068",
+   "ae-m2-077",
+   "ae-m2-093",
+   "ae-m2-109",
+   "ae-m2-119",
+   "ae-m2-127",
+   "ae-m2-131",
+   "ae-m2-132",
+   "ae-m2-149",
+   "ae-x-022"
+  ]
+ },
+ {
+  "term": "Hypotension",
+  "aliases": [
+   "hypotensive"
+  ],
+  "definition": "Low blood pressure. With a pericardial effusion it raises concern for tamponade; after MI it may signal RV infarction, rupture or cardiogenic shock.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-x-029",
+   "ae-m2-067",
+   "ae-m2-096",
+   "ae-m2-113",
+   "ae-x-028"
+  ]
+ },
+ {
+  "term": "Hypoxemia",
+  "aliases": [
+   "low saturation",
+   "pulse oximetry"
+  ],
+  "definition": "Low blood oxygen. Can result from right-to-left shunting (intracardiac or intrapulmonary) or methemoglobinemia, in which saturation does not improve with oxygen.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m2-101",
+   "ae-m2-103"
+  ]
+ },
+ {
+  "term": "Infective endocarditis",
+  "aliases": [
+   "endocarditis",
+   "vegetation",
+   "vegetations"
+  ],
+  "definition": "Valve infection forming mobile vegetations on the low-pressure (upstream) side; complications include abscess and dehiscence.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-061",
+   "ae-m1-062",
+   "ae-m1-111",
+   "ae-m2-002",
+   "ae-m2-012",
+   "ae-m2-034",
+   "ae-m2-043",
+   "ae-m2-057",
+   "ae-m2-060",
+   "ae-m2-061",
+   "ae-m2-072",
+   "ae-m2-096",
+   "ae-m2-126",
+   "ae-m2-145",
+   "ae-x-035",
+   "ae-x-032"
+  ]
+ },
+ {
+  "term": "Inferior vena cava (IVC)",
+  "aliases": [
+   "IVC"
+  ],
+  "definition": "Large vein entering the RA, imaged from the subcostal window; its size and sniff collapse estimate RA pressure.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-010",
+   "ae-m1-012",
+   "ae-m1-020",
+   "ae-m1-106",
+   "ae-m1-113",
+   "ae-m1-114",
+   "ae-m1-146",
+   "ae-m2-034",
+   "ae-m2-059",
+   "ae-m2-065",
+   "ae-m2-124",
+   "ae-m2-141"
+  ]
+ },
+ {
+  "term": "Interatrial septum",
+  "aliases": [
+   "IAS",
+   "atrial septum"
+  ],
+  "definition": "Wall between the atria; its thin central fossa ovalis is the site of secundum ASDs and PFOs.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-060",
+   "ae-m1-071",
+   "ae-m1-110",
+   "ae-m1-114",
+   "ae-m1-116",
+   "ae-m1-146",
+   "ae-m2-003",
+   "ae-m2-011",
+   "ae-m2-039",
+   "ae-m2-061",
+   "ae-m2-087",
+   "ae-m2-093",
+   "ae-m2-099",
+   "ae-m2-106",
+   "ae-m2-135"
+  ]
+ },
+ {
+  "term": "Intramural hematoma",
+  "aliases": [],
+  "definition": "Crescentic aortic wall thickening >5 mm without flap or flow; an acute aortic syndrome.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-x-034",
+   "ae-m2-041"
+  ]
+ },
+ {
+  "term": "Intrapulmonary shunt",
+  "aliases": [
+   "intrapulmonary",
+   "hepatopulmonary syndrome"
+  ],
+  "definition": "Bubbles reach left heart after >3-5 cycles; e.g. hepatopulmonary syndrome in cirrhosis.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-143",
+   "ae-m2-103"
+  ]
+ },
+ {
+  "term": "Ischemic cascade",
+  "aliases": [],
+  "definition": "Sequence after reduced coronary flow: perfusion heterogeneity, metabolic change, diastolic then systolic (wall motion) dysfunction, ECG changes, then angina.",
+  "category": "Physiology",
+  "questionIds": [
+   "ae-x-025"
+  ]
+ },
+ {
+  "term": "Isovolumic contraction",
+  "aliases": [],
+  "definition": "Early systolic phase between mitral valve closure and aortic valve opening; all valves are closed and LV pressure rises.",
+  "category": "Physiology",
+  "questionIds": [
+   "ae-m1-016",
+   "ae-m2-001",
+   "ae-m2-017",
+   "ae-m2-033",
+   "ae-m2-083",
+   "ae-x-023"
+  ]
+ },
+ {
+  "term": "Isovolumic relaxation",
+  "aliases": [
+   "isovolumic relaxation time"
+  ],
+  "definition": "Early diastolic phase from aortic valve closure to mitral valve opening; all valves are closed and LV pressure falls.",
+  "category": "Physiology",
+  "questionIds": [
+   "ae-m1-004",
+   "ae-m1-016",
+   "ae-x-001",
+   "ae-m2-001",
+   "ae-m2-020",
+   "ae-m2-083",
+   "ae-m2-136",
+   "ae-x-023"
+  ]
+ },
+ {
+  "term": "Jugular venous distension",
+  "aliases": [
+   "distended neck veins",
+   "neck veins"
+  ],
+  "definition": "Visible engorged neck veins indicating elevated right atrial pressure, as in tamponade, constriction or RV infarction.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m2-113"
+  ]
+ },
+ {
+  "term": "LA volume index (LAVI)",
+  "aliases": [
+   "LAVI",
+   "LA volume index"
+  ],
+  "definition": "LA volume divided by BSA; above 34 mL/m² is enlarged and reflects chronically elevated filling pressure.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-028",
+   "ae-m1-030",
+   "ae-m2-016",
+   "ae-m2-070",
+   "ae-m2-095"
+  ]
+ },
+ {
+  "term": "Lambl excrescences",
+  "aliases": [
+   "Lambl excrescence"
+  ],
+  "definition": "Thin, filamentous degenerative strands on valve closure lines, common in older adults and usually not clinically significant.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-062",
+   "ae-m2-012",
+   "ae-m2-043",
+   "ae-x-032"
+  ]
+ },
+ {
+  "term": "Left anterior descending artery (LAD)",
+  "aliases": [
+   "LAD",
+   "left anterior descending artery"
+  ],
+  "definition": "Runs in the anterior interventricular groove; supplies the anterior wall, anteroseptum and most of the apex.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-001",
+   "ae-m1-076",
+   "ae-m1-079",
+   "ae-m1-084",
+   "ae-m1-089",
+   "ae-m1-091",
+   "ae-m1-092",
+   "ae-m1-095",
+   "ae-m1-096",
+   "ae-m2-005",
+   "ae-m2-021",
+   "ae-m2-049",
+   "ae-m2-069",
+   "ae-m2-074",
+   "ae-m2-075",
+   "ae-m2-092",
+   "ae-m2-104",
+   "ae-m2-108",
+   "ae-m2-139"
+  ]
+ },
+ {
+  "term": "Left atrial appendage (LAA)",
+  "aliases": [
+   "LAA",
+   "LA appendage",
+   "left atrial appendage"
+  ],
+  "definition": "Finger-like pouch of the LA and the most common site of thrombus in AF and mitral stenosis; best seen on TEE.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-011",
+   "ae-m1-013",
+   "ae-m1-045",
+   "ae-m1-060",
+   "ae-m1-115",
+   "ae-m1-117",
+   "ae-x-033",
+   "ae-m2-002",
+   "ae-m2-011",
+   "ae-m2-026",
+   "ae-m2-061",
+   "ae-m2-064",
+   "ae-m2-099",
+   "ae-m2-137"
+  ]
+ },
+ {
+  "term": "Left bundle branch block (LBBB)",
+  "aliases": [
+   "LBBB",
+   "left bundle branch block"
+  ],
+  "definition": "Conduction delay causing early septal activation (septal flash) and delayed lateral wall contraction, producing mechanical dyssynchrony.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m2-038",
+   "ae-m2-079"
+  ]
+ },
+ {
+  "term": "Left circumflex artery (LCx)",
+  "aliases": [
+   "circumflex",
+   "left circumflex artery"
+  ],
+  "definition": "Runs in the left AV groove and supplies the anterolateral and inferolateral walls through obtuse marginal branches.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-001",
+   "ae-m1-091",
+   "ae-m1-095",
+   "ae-m2-074",
+   "ae-m2-075",
+   "ae-m2-104",
+   "ae-m2-108"
+  ]
+ },
+ {
+  "term": "Left ventricular end-diastolic pressure (LVEDP)",
+  "aliases": [
+   "LVEDP",
+   "LV end-diastolic pressure"
+  ],
+  "definition": "LV pressure just before systole; normally about 3-12 mmHg. Can be estimated from AR end-diastolic velocity: diastolic BP minus 4V².",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-017",
+   "ae-x-005",
+   "ae-m2-017",
+   "ae-m2-035"
+  ]
+ },
+ {
+  "term": "Left ventricular noncompaction (LVNC)",
+  "aliases": [
+   "noncompaction",
+   "LVNC"
+  ],
+  "definition": "Prominent trabeculations with deep recesses filling with color; noncompacted:compacted ratio >2 at end-systole.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-075",
+   "ae-m1-078",
+   "ae-m2-018",
+   "ae-m2-021",
+   "ae-m2-096",
+   "ae-m2-127",
+   "ae-m2-131"
+  ]
+ },
+ {
+  "term": "Left ventricular outflow tract (LVOT)",
+  "aliases": [
+   "LVOT"
+  ],
+  "definition": "Outflow region below the aortic valve, bounded by the septum and anterior mitral leaflet; its diameter and VTI are used for stroke volume and the continuity equation.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-015",
+   "ae-m1-021",
+   "ae-m1-023",
+   "ae-m1-033",
+   "ae-m1-034",
+   "ae-m1-036",
+   "ae-m1-067",
+   "ae-m1-071",
+   "ae-m1-072",
+   "ae-m1-073",
+   "ae-m1-074",
+   "ae-x-015",
+   "ae-x-038",
+   "ae-m2-031",
+   "ae-m2-045",
+   "ae-m2-046",
+   "ae-m2-051",
+   "ae-m2-064",
+   "ae-m2-076",
+   "ae-m2-090",
+   "ae-m2-093",
+   "ae-m2-094",
+   "ae-m2-100",
+   "ae-m2-111",
+   "ae-m2-119",
+   "ae-m2-120",
+   "ae-m2-125",
+   "ae-m2-138",
+   "ae-x-017"
+  ]
+ },
+ {
+  "term": "Libman-Sacks endocarditis",
+  "aliases": [
+   "Libman-Sacks"
+  ],
+  "definition": "Nonbacterial verrucous, usually sessile vegetations associated with lupus and antiphospholipid syndrome.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m2-043"
+  ]
+ },
+ {
+  "term": "Lightheadedness",
+  "aliases": [
+   "positional lightheadedness"
+  ],
+  "definition": "A feeling of faintness; positional episodes can occur when a mobile atrial myxoma intermittently obstructs mitral inflow.",
+  "category": "Symptom",
+  "questionIds": [
+   "ae-m2-011"
+  ]
+ },
+ {
+  "term": "Lipomatous hypertrophy of the interatrial septum",
+  "aliases": [
+   "lipomatous hypertrophy"
+  ],
+  "definition": "Benign fat thickening of the septum (>1.5 cm) sparing the fossa ovalis, giving a dumbbell shape.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-116",
+   "ae-m2-087"
+  ]
+ },
+ {
+  "term": "Low-flow, low-gradient aortic stenosis",
+  "aliases": [
+   "low-flow, low-gradient",
+   "pseudo-severe",
+   "pseudosevere"
+  ],
+  "definition": "Small AVA with mean gradient <40 mmHg due to low flow. Classic form has EF <50% (dobutamine test); paradoxical form has preserved EF with SVi <35 mL/m².",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-050",
+   "ae-m2-040",
+   "ae-m2-042",
+   "ae-m2-050",
+   "ae-x-012"
+  ]
+ },
+ {
+  "term": "LV dP/dt",
+  "aliases": [
+   "dP/dt"
+  ],
+  "definition": "Rate of LV pressure rise from the MR CW signal (32 mmHg between 1 and 3 m/s ÷ time); normal above about 1200 mmHg/s.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m2-008"
+  ]
+ },
+ {
+  "term": "LV pseudoaneurysm",
+  "aliases": [
+   "pseudoaneurysm"
+  ],
+  "definition": "Contained free-wall rupture bounded by pericardium with narrow neck (ratio <0.5), often inferior/inferolateral; needs urgent surgery.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-092",
+   "ae-m1-093",
+   "ae-m1-094",
+   "ae-m2-015",
+   "ae-m2-021"
+  ]
+ },
+ {
+  "term": "LV thrombus",
+  "aliases": [
+   "apical thrombus",
+   "thrombus"
+  ],
+  "definition": "Clot in an akinetic or aneurysmal apex after anterior MI; enhancing agents improve detection.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-002",
+   "ae-m1-045",
+   "ae-m1-063",
+   "ae-m1-075",
+   "ae-m1-093",
+   "ae-m1-096",
+   "ae-m1-114",
+   "ae-m1-115",
+   "ae-m1-117",
+   "ae-m2-002",
+   "ae-m2-011",
+   "ae-m2-014",
+   "ae-m2-021",
+   "ae-m2-026",
+   "ae-m2-034",
+   "ae-m2-059",
+   "ae-m2-062",
+   "ae-m2-099",
+   "ae-m2-102",
+   "ae-m2-125",
+   "ae-m2-127",
+   "ae-m2-131",
+   "ae-m2-134",
+   "ae-m2-137",
+   "ae-m2-143"
+  ]
+ },
+ {
+  "term": "M-mode",
+  "aliases": [],
+  "definition": "Single-line display over time with very high temporal resolution, ideal for timing rapid events (SAM, fluttering, EPSS, TAPSE).",
+  "category": "Technique",
+  "questionIds": [
+   "ae-m1-025",
+   "ae-m1-069",
+   "ae-m1-074",
+   "ae-m1-080",
+   "ae-m1-139",
+   "ae-m2-001",
+   "ae-m2-014",
+   "ae-m2-036",
+   "ae-m2-089",
+   "ae-m2-096",
+   "ae-m2-105",
+   "ae-m2-116",
+   "ae-m2-120",
+   "ae-m2-122",
+   "ae-m2-132"
+  ]
+ },
+ {
+  "term": "Marfan syndrome",
+  "aliases": [
+   "Marfan"
+  ],
+  "definition": "Connective tissue disorder with sinus of Valsalva dilation, effaced sinotubular junction, MVP and dissection risk.",
+  "category": "Syndrome",
+  "questionIds": [
+   "ae-m1-130",
+   "ae-m2-109"
+  ]
+ },
+ {
+  "term": "McConnell sign",
+  "aliases": [
+   "McConnell"
+  ],
+  "definition": "RV free wall akinesis with preserved apical contraction; fairly specific for acute PE.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m1-084",
+   "ae-m2-110"
+  ]
+ },
+ {
+  "term": "Mechanical index (MI)",
+  "aliases": [
+   "mechanical index"
+  ],
+  "definition": "Index of acoustic pressure that predicts bubble destruction; contrast LV opacification uses low MI (about under 0.3), with brief high-MI flash for perfusion.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-001",
+   "ae-m1-045",
+   "ae-m1-090",
+   "ae-m1-094",
+   "ae-m1-095",
+   "ae-m1-096",
+   "ae-m1-142",
+   "ae-m1-149",
+   "ae-m2-006",
+   "ae-m2-014",
+   "ae-m2-015",
+   "ae-m2-021",
+   "ae-m2-029",
+   "ae-m2-044",
+   "ae-m2-046",
+   "ae-m2-054",
+   "ae-m2-074",
+   "ae-m2-082",
+   "ae-m2-104",
+   "ae-m2-116",
+   "ae-m2-123",
+   "ae-m2-148"
+  ]
+ },
+ {
+  "term": "Methemoglobinemia",
+  "aliases": [],
+  "definition": "Oxidized hemoglobin causing cyanosis unresponsive to O2 and chocolate-brown blood; benzocaine spray.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m2-101"
+  ]
+ },
+ {
+  "term": "Midesophageal bicaval view",
+  "aliases": [
+   "bicaval view",
+   "bicaval"
+  ],
+  "definition": "TEE view at about 90-110 degrees showing the SVC, interatrial septum and IVC; used for sinus venosus ASD and PFO.",
+  "category": "View",
+  "questionIds": [
+   "ae-m1-120",
+   "ae-m1-146",
+   "ae-m1-147"
+  ]
+ },
+ {
+  "term": "Mitral inflow A wave",
+  "aliases": [
+   "A wave"
+  ],
+  "definition": "Late diastolic mitral inflow velocity from atrial contraction after the P wave; absent in atrial fibrillation.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-005",
+   "ae-m1-077",
+   "ae-m2-020"
+  ]
+ },
+ {
+  "term": "Mitral inflow E wave",
+  "aliases": [
+   "E wave",
+   "E velocity"
+  ],
+  "definition": "Early diastolic mitral inflow velocity from passive LV filling; it occurs after the T wave.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-005",
+   "ae-m1-031",
+   "ae-m1-077",
+   "ae-m1-105",
+   "ae-x-001",
+   "ae-m2-020",
+   "ae-m2-055",
+   "ae-m2-058",
+   "ae-m2-063"
+  ]
+ },
+ {
+  "term": "Mitral regurgitation (MR)",
+  "aliases": [
+   "mitral regurgitation",
+   "MR"
+  ],
+  "definition": "Systolic backflow into the LA. Severe primary MR: vena contracta ≥0.7 cm, EROA ≥0.40 cm², RVol ≥60 mL, pulmonary vein systolic reversal.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-027",
+   "ae-m1-052",
+   "ae-m1-053",
+   "ae-m1-055",
+   "ae-m1-056",
+   "ae-m1-057",
+   "ae-m1-060",
+   "ae-m1-066",
+   "ae-m1-071",
+   "ae-m1-094",
+   "ae-m1-121",
+   "ae-x-015",
+   "ae-x-016",
+   "ae-m2-008",
+   "ae-m2-013",
+   "ae-m2-017",
+   "ae-m2-026",
+   "ae-m2-046",
+   "ae-m2-053",
+   "ae-m2-058",
+   "ae-m2-066",
+   "ae-m2-083",
+   "ae-m2-093",
+   "ae-m2-099",
+   "ae-m2-104",
+   "ae-m2-119",
+   "ae-m2-123",
+   "ae-m2-133",
+   "ae-m2-135"
+  ]
+ },
+ {
+  "term": "Mitral stenosis (MS)",
+  "aliases": [
+   "mitral stenosis",
+   "MS"
+  ],
+  "definition": "Narrowed mitral orifice, usually rheumatic; severe MVA ≤1.5 cm². Causes LA enlargement, AF and LA appendage thrombus.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-028",
+   "ae-m1-040",
+   "ae-m1-041",
+   "ae-m1-042",
+   "ae-m1-044",
+   "ae-m1-045",
+   "ae-m1-046",
+   "ae-m1-054",
+   "ae-m1-056",
+   "ae-m1-067",
+   "ae-m1-068",
+   "ae-m1-069",
+   "ae-m1-077",
+   "ae-m1-085",
+   "ae-m1-128",
+   "ae-m1-129",
+   "ae-x-033",
+   "ae-m2-004",
+   "ae-m2-008",
+   "ae-m2-010",
+   "ae-m2-011",
+   "ae-m2-035",
+   "ae-m2-037",
+   "ae-m2-096",
+   "ae-m2-097",
+   "ae-m2-099",
+   "ae-m2-100",
+   "ae-m2-109",
+   "ae-m2-125",
+   "ae-m2-132",
+   "ae-m2-150",
+   "ae-x-004"
+  ]
+ },
+ {
+  "term": "Mitral valve area (MVA)",
+  "aliases": [
+   "MVA",
+   "mitral valve area"
+  ],
+  "definition": "Normal 4-6 cm²; ≤1.5 cm² is severe MS. Measured by planimetry at leaflet tips or 220/pressure half-time.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-041",
+   "ae-m1-042",
+   "ae-m1-043",
+   "ae-m1-044",
+   "ae-m2-037",
+   "ae-m2-078",
+   "ae-x-004"
+  ]
+ },
+ {
+  "term": "Mitral valve prolapse (MVP)",
+  "aliases": [
+   "MVP",
+   "mitral valve prolapse",
+   "prolapse"
+  ],
+  "definition": "Systolic leaflet displacement more than 2 mm above the annular plane in PLAX; apical four-chamber can give false positives due to the saddle-shaped annulus.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-059",
+   "ae-m1-110",
+   "ae-m1-130",
+   "ae-m2-066",
+   "ae-m2-086",
+   "ae-m2-088",
+   "ae-m2-093",
+   "ae-m2-109",
+   "ae-m2-118",
+   "ae-m2-123",
+   "ae-x-036"
+  ]
+ },
+ {
+  "term": "Moderator band",
+  "aliases": [
+   "septomarginal trabecula"
+  ],
+  "definition": "Muscular band crossing the apical RV from the septum to the anterior papillary muscle; carries part of the right bundle branch and identifies the morphologic RV.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-002",
+   "ae-m1-114",
+   "ae-x-003",
+   "ae-m2-018",
+   "ae-m2-104",
+   "ae-m2-143"
+  ]
+ },
+ {
+  "term": "Murmur",
+  "aliases": [
+   "holosystolic murmur",
+   "systolic murmur",
+   "diastolic murmur"
+  ],
+  "definition": "An abnormal heart sound from turbulent flow. A new holosystolic murmur after MI suggests VSD or papillary muscle rupture; a diastolic murmur after AVR suggests regurgitation.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m1-094",
+   "ae-m2-027",
+   "ae-m2-046",
+   "ae-m2-056",
+   "ae-m2-085",
+   "ae-m2-120",
+   "ae-m2-121",
+   "ae-x-014"
+  ]
+ },
+ {
+  "term": "Myocardial infarction (MI)",
+  "aliases": [
+   "MI",
+   "infarct",
+   "myocardial infarction"
+  ],
+  "definition": "Myocardial necrosis from coronary occlusion; complications include aneurysm, pseudoaneurysm, septal rupture, papillary rupture, free wall rupture and thrombus.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-001",
+   "ae-m1-045",
+   "ae-m1-090",
+   "ae-m1-094",
+   "ae-m1-095",
+   "ae-m1-096",
+   "ae-m1-102",
+   "ae-m1-142",
+   "ae-x-026",
+   "ae-m2-006",
+   "ae-m2-014",
+   "ae-m2-015",
+   "ae-m2-021",
+   "ae-m2-029",
+   "ae-m2-044",
+   "ae-m2-046",
+   "ae-m2-049",
+   "ae-m2-074",
+   "ae-m2-075",
+   "ae-m2-104",
+   "ae-m2-116",
+   "ae-m2-123",
+   "ae-m2-148"
+  ]
+ },
+ {
+  "term": "Myxoma",
+  "aliases": [
+   "atrial myxoma"
+  ],
+  "definition": "Most common primary benign cardiac tumor in adults, usually in the LA on a stalk at the fossa ovalis; may prolapse into the LV.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-110",
+   "ae-m1-111",
+   "ae-m1-112",
+   "ae-m1-113",
+   "ae-m1-116",
+   "ae-m2-010",
+   "ae-m2-011",
+   "ae-m2-012",
+   "ae-m2-034",
+   "ae-m2-059",
+   "ae-m2-084",
+   "ae-m2-087",
+   "ae-m2-137",
+   "ae-x-032"
+  ]
+ },
+ {
+  "term": "Nyquist limit",
+  "aliases": [],
+  "definition": "Highest Doppler shift measurable without aliasing, equal to one-half the PRF. Lowering the color Nyquist limit enlarges jets; ASE suggests about 50-70 cm/s for jets.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-135",
+   "ae-m1-137",
+   "ae-m2-053",
+   "ae-m2-085"
+  ]
+ },
+ {
+  "term": "Outlet (supracristal) VSD",
+  "aliases": [
+   "supracristal",
+   "outlet"
+  ],
+  "definition": "Defect just below the pulmonic valve; right coronary cusp can prolapse into it causing AR.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-122",
+   "ae-m1-129",
+   "ae-m2-088"
+  ]
+ },
+ {
+  "term": "Palpitations",
+  "aliases": [],
+  "definition": "An awareness of a rapid, irregular or forceful heartbeat, often from arrhythmias; associated in the questions with ASD, Ebstein anomaly/WPW, ARVC and sarcoidosis.",
+  "category": "Symptom",
+  "questionIds": [
+   "ae-x-021",
+   "ae-m2-079",
+   "ae-m2-086",
+   "ae-m2-106"
+  ]
+ },
+ {
+  "term": "Pannus",
+  "aliases": [],
+  "definition": "Slowly growing dense fibrous tissue beneath a prosthetic ring causing obstruction.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-064",
+   "ae-m2-102",
+   "ae-m2-125"
+  ]
+ },
+ {
+  "term": "Papillary fibroelastoma",
+  "aliases": [
+   "fibroelastoma"
+  ],
+  "definition": "Most common primary valvular tumor: small, mobile, frond-like, usually aortic valve; embolic risk.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-110",
+   "ae-m1-111",
+   "ae-m1-112",
+   "ae-m2-011",
+   "ae-m2-012",
+   "ae-m2-043",
+   "ae-x-032"
+  ]
+ },
+ {
+  "term": "Papillary muscle rupture",
+  "aliases": [],
+  "definition": "Post-MI rupture, usually posteromedial, causing flail leaflet and acute severe MR.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-094",
+   "ae-m2-002",
+   "ae-m2-046",
+   "ae-m2-148"
+  ]
+ },
+ {
+  "term": "Papillary muscles",
+  "aliases": [
+   "anterolateral papillary muscle",
+   "posteromedial papillary muscle"
+  ],
+  "definition": "LV muscles anchoring the mitral chordae. The posteromedial muscle usually has a single (PDA) blood supply and ruptures more often after MI.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-043",
+   "ae-m1-095",
+   "ae-m2-104",
+   "ae-m2-138"
+  ]
+ },
+ {
+  "term": "Parasternal long-axis view (PLAX)",
+  "aliases": [
+   "PLAX",
+   "parasternal long-axis"
+  ],
+  "definition": "Long-axis view of the LV, LVOT, aortic root and mitral valve; used for LV dimensions, aortic root, MVP diagnosis and AR vena contracta.",
+  "category": "View",
+  "questionIds": [
+   "ae-m1-008",
+   "ae-m1-013",
+   "ae-m1-024",
+   "ae-m1-033",
+   "ae-m1-040",
+   "ae-m1-051",
+   "ae-m1-053",
+   "ae-m1-059",
+   "ae-m1-103",
+   "ae-m2-003",
+   "ae-m2-019",
+   "ae-m2-098",
+   "ae-m2-118",
+   "ae-m2-122",
+   "ae-m2-138",
+   "ae-x-017"
+  ]
+ },
+ {
+  "term": "Parasternal short-axis view (PSAX)",
+  "aliases": [
+   "PSAX",
+   "parasternal short-axis",
+   "parasternal short axis"
+  ],
+  "definition": "Cross-sectional views at aortic valve, mitral and papillary levels; used for cusp anatomy, mitral planimetry, septal shape and PDA flow.",
+  "category": "View",
+  "questionIds": [
+   "ae-m1-008",
+   "ae-m1-038",
+   "ae-m1-043",
+   "ae-m1-051",
+   "ae-m1-083",
+   "ae-m1-124",
+   "ae-m2-009",
+   "ae-m2-047",
+   "ae-m2-061",
+   "ae-m2-078",
+   "ae-m2-121",
+   "ae-m2-136"
+  ]
+ },
+ {
+  "term": "Paravalvular leak",
+  "aliases": [
+   "paravalvular",
+   "paravalvular regurgitation"
+  ],
+  "definition": "Regurgitation outside the sewing ring between ring and annulus; pathologic and can cause hemolysis.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-063",
+   "ae-m1-064",
+   "ae-m1-065",
+   "ae-m2-056",
+   "ae-m2-125",
+   "ae-m2-126",
+   "ae-m2-134",
+   "ae-x-019"
+  ]
+ },
+ {
+  "term": "Partial anomalous pulmonary venous return",
+  "aliases": [
+   "anomalous pulmonary venous return",
+   "anomalous drainage",
+   "anomalous right upper pulmonary vein",
+   "partial anomalous"
+  ],
+  "definition": "One or more pulmonary veins drain to the right heart, typically right upper vein with sinus venosus ASD.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-039",
+   "ae-m1-120",
+   "ae-m1-121",
+   "ae-m1-134",
+   "ae-m2-039",
+   "ae-m2-135"
+  ]
+ },
+ {
+  "term": "Patent ductus arteriosus (PDA)",
+  "aliases": [
+   "patent ductus arteriosus"
+  ],
+  "definition": "Persistent aorta-to-pulmonary artery connection; continuous flow into the main PA near the left PA origin and left heart volume overload.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-090",
+   "ae-m1-095",
+   "ae-m1-124",
+   "ae-m2-027",
+   "ae-m2-104",
+   "ae-m2-121"
+  ]
+ },
+ {
+  "term": "Patent foramen ovale (PFO)",
+  "aliases": [
+   "PFO",
+   "patent foramen ovale"
+  ],
+  "definition": "Persistent flap opening at the fossa ovalis; detected by early bubble crossing, especially with Valsalva release.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-127",
+   "ae-m1-134",
+   "ae-m1-143",
+   "ae-m1-144",
+   "ae-m1-146",
+   "ae-x-037",
+   "ae-m2-034",
+   "ae-m2-103",
+   "ae-m2-117"
+  ]
+ },
+ {
+  "term": "Patient-prosthesis mismatch",
+  "aliases": [
+   "patient-prosthesis mismatch"
+  ],
+  "definition": "A normally functioning prosthesis too small for the patient's body size, judged by indexed EOA.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-064",
+   "ae-m2-042",
+   "ae-m2-056",
+   "ae-m2-126",
+   "ae-x-018"
+  ]
+ },
+ {
+  "term": "Pericardial cyst",
+  "aliases": [],
+  "definition": "Benign anechoic avascular lesion, often at the right cardiophrenic angle.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-092",
+   "ae-m1-109",
+   "ae-m1-111",
+   "ae-m2-015",
+   "ae-m2-028",
+   "ae-m2-084"
+  ]
+ },
+ {
+  "term": "Pericardial effusion",
+  "aliases": [
+   "effusion"
+  ],
+  "definition": "Fluid in the pericardial space, anterior to the descending aorta; <1 cm small, 1-2 cm moderate, >2 cm large (cutoffs vary).",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-013",
+   "ae-m1-103",
+   "ae-m1-109",
+   "ae-m1-118",
+   "ae-m1-133",
+   "ae-x-029",
+   "ae-x-030",
+   "ae-m2-015",
+   "ae-m2-028",
+   "ae-m2-041",
+   "ae-m2-044",
+   "ae-m2-055",
+   "ae-m2-057",
+   "ae-m2-067",
+   "ae-m2-068",
+   "ae-m2-098",
+   "ae-m2-105",
+   "ae-m2-113",
+   "ae-m2-140",
+   "ae-m2-148"
+  ]
+ },
+ {
+  "term": "Pericardial friction rub",
+  "aliases": [
+   "friction rub"
+  ],
+  "definition": "A scratchy sound from inflamed pericardial layers rubbing together, typical of pericarditis such as Dressler syndrome.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m2-044"
+  ]
+ },
+ {
+  "term": "Pericardiocentesis",
+  "aliases": [],
+  "definition": "Needle drainage of a pericardial effusion, often echo-guided; agitated saline through the needle confirms position in the pericardial space.",
+  "category": "Treatment",
+  "questionIds": [
+   "ae-x-030",
+   "ae-m2-105"
+  ]
+ },
+ {
+  "term": "Peripartum cardiomyopathy",
+  "aliases": [
+   "peripartum"
+  ],
+  "definition": "New LV systolic dysfunction (EF typically <45%) late in pregnancy or in the months after delivery without another cause.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m2-030"
+  ]
+ },
+ {
+  "term": "Perivalvular abscess",
+  "aliases": [
+   "root abscess",
+   "abscess"
+  ],
+  "definition": "Infection extending into the aortic root/annulus, seen as thickening or an echolucent cavity; new AV block suggests it. TEE is more sensitive.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-062",
+   "ae-m2-002"
+  ]
+ },
+ {
+  "term": "Persistent left superior vena cava",
+  "aliases": [
+   "persistent left SVC",
+   "persistent left superior vena cava"
+  ],
+  "definition": "Left SVC draining into the coronary sinus, which dilates; left-arm saline opacifies the coronary sinus before the RA.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-012",
+   "ae-m1-121",
+   "ae-m1-134",
+   "ae-m2-019",
+   "ae-m2-039",
+   "ae-m2-103"
+  ]
+ },
+ {
+  "term": "Planimetry",
+  "aliases": [
+   "planimetered"
+  ],
+  "definition": "Direct tracing of a valve orifice, e.g. mitral area at the leaflet tips in PSAX mid-diastole; independent of flow and compliance.",
+  "category": "Technique",
+  "questionIds": [
+   "ae-m1-043",
+   "ae-m1-046",
+   "ae-m1-150",
+   "ae-x-038",
+   "ae-m2-078"
+  ]
+ },
+ {
+  "term": "Pleuritic chest pain",
+  "aliases": [
+   "pleuritic pain"
+  ],
+  "definition": "Sharp chest pain that worsens with breathing, typical of pericarditis (including Dressler syndrome) or pleural disease.",
+  "category": "Symptom",
+  "questionIds": [
+   "ae-m2-044"
+  ]
+ },
+ {
+  "term": "Posterior descending artery (PDA)",
+  "aliases": [
+   "posterior descending artery"
+  ],
+  "definition": "Artery in the posterior interventricular groove supplying the inferior septum; the vessel giving rise to it determines coronary dominance.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-090",
+   "ae-m1-095",
+   "ae-m1-124",
+   "ae-m2-069",
+   "ae-m2-104",
+   "ae-m2-121"
+  ]
+ },
+ {
+  "term": "Preload",
+  "aliases": [],
+  "definition": "Ventricular filling (stretch) before contraction. Lowering preload (Valsalva strain) worsens dynamic LVOT obstruction and unmasks pseudonormal filling.",
+  "category": "Physiology",
+  "questionIds": [
+   "ae-m1-032",
+   "ae-m1-073",
+   "ae-m2-025",
+   "ae-m2-031",
+   "ae-m2-113"
+  ]
+ },
+ {
+  "term": "Pressure half-time (PHT)",
+  "aliases": [
+   "PHT",
+   "pressure half-time",
+   "Hatle"
+  ],
+  "definition": "Time for the peak pressure gradient to halve. In MS, MVA = 220/PHT; in AR, PHT <200 ms suggests severe and >500 ms mild.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m1-041",
+   "ae-m1-044",
+   "ae-m1-054",
+   "ae-m1-068",
+   "ae-m2-037",
+   "ae-m2-078",
+   "ae-m2-097",
+   "ae-m2-100",
+   "ae-m2-150",
+   "ae-x-012"
+  ]
+ },
+ {
+  "term": "Pressure recovery",
+  "aliases": [],
+  "definition": "Downstream reconversion of kinetic energy to pressure beyond a stenosis; most marked with a small ascending aorta (under 3 cm), causing Doppler to overestimate the net gradient.",
+  "category": "Physiology",
+  "questionIds": [
+   "ae-m2-125",
+   "ae-x-012"
+  ]
+ },
+ {
+  "term": "Primum ASD",
+  "aliases": [
+   "primum"
+  ],
+  "definition": "Low septal defect adjacent to AV valves, part of AV septal defect; cleft mitral leaflet and loss of tricuspid offset; Down syndrome.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-119",
+   "ae-m1-121",
+   "ae-m1-129",
+   "ae-m2-039",
+   "ae-m2-106",
+   "ae-m2-135",
+   "ae-x-036"
+  ]
+ },
+ {
+  "term": "Prosthetic valve dehiscence",
+  "aliases": [
+   "dehiscence",
+   "rocking"
+  ],
+  "definition": "Partial detachment of the sewing ring causing rocking motion and large paravalvular leak; needs urgent surgery.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-063",
+   "ae-m1-064",
+   "ae-m2-126",
+   "ae-m2-134"
+  ]
+ },
+ {
+  "term": "Prosthetic valve thrombosis",
+  "aliases": [
+   "valve thrombosis"
+  ],
+  "definition": "Thrombus on a prosthesis, usually soft, mobile and associated with inadequate anticoagulation and acute presentation.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m2-102"
+  ]
+ },
+ {
+  "term": "Proximal isovelocity surface area (PISA)",
+  "aliases": [
+   "PISA"
+  ],
+  "definition": "Hemispheric aliasing shell proximal to a regurgitant orifice. Flow = 2πr² × aliasing velocity; EROA = flow / peak regurgitant velocity.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m1-027",
+   "ae-m2-013",
+   "ae-m2-078"
+  ]
+ },
+ {
+  "term": "Pulmonary artery diastolic pressure (PADP)",
+  "aliases": [
+   "PADP",
+   "PA diastolic pressure"
+  ],
+  "definition": "4 × (end-diastolic PR velocity)² + RA pressure. The early peak PR velocity instead estimates mean PA pressure.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-x-006",
+   "ae-m2-129"
+  ]
+ },
+ {
+  "term": "Pulmonary capillary wedge pressure (PCWP)",
+  "aliases": [
+   "wedge pressure",
+   "pulmonary capillary wedge pressure"
+  ],
+  "definition": "Catheter pressure measured with the balloon wedged in a pulmonary artery branch; estimates left atrial pressure.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m2-035"
+  ]
+ },
+ {
+  "term": "Pulmonary edema",
+  "aliases": [
+   "flash pulmonary edema"
+  ],
+  "definition": "Fluid in the lung air spaces from high left atrial/pulmonary venous pressure. Sudden (flash) edema suggests an acute lesion such as papillary muscle rupture or loss of atrial kick.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m2-033",
+   "ae-m2-104",
+   "ae-m2-113"
+  ]
+ },
+ {
+  "term": "Pulmonary embolism (PE)",
+  "aliases": [
+   "pulmonary embolism",
+   "PE"
+  ],
+  "definition": "Clot in pulmonary arteries causing acute RV pressure overload; McConnell sign.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-084",
+   "ae-m2-110"
+  ]
+ },
+ {
+  "term": "Pulmonary hypertension",
+  "aliases": [
+   "PH",
+   "pulmonary arterial hypertension"
+  ],
+  "definition": "Elevated PA pressure: high TR velocity, short RVOT AT with notching, systolic septal flattening and RV hypertrophy.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-068",
+   "ae-m1-069",
+   "ae-m1-083",
+   "ae-m1-084",
+   "ae-m1-085",
+   "ae-x-006",
+   "ae-m2-004",
+   "ae-m2-009",
+   "ae-m2-057",
+   "ae-x-035"
+  ]
+ },
+ {
+  "term": "Pulmonary vascular resistance (PVR)",
+  "aliases": [
+   "PVR",
+   "pulmonary vascular resistance"
+  ],
+  "definition": "Resistance of the pulmonary circulation; elevated PVR shortens RVOT acceleration time and causes mid-systolic notching. Echo estimates it with the TR velocity/RVOT VTI ratio.",
+  "category": "Physiology",
+  "questionIds": [
+   "ae-m1-085",
+   "ae-x-007",
+   "ae-m2-004"
+  ]
+ },
+ {
+  "term": "Pulmonary vein atrial reversal (Ar)",
+  "aliases": [
+   "atrial reversal"
+  ],
+  "definition": "Brief retrograde pulmonary vein flow after the P wave from atrial contraction; its duration lengthens with elevated LVEDP.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-052",
+   "ae-m1-053",
+   "ae-m1-054",
+   "ae-m1-055",
+   "ae-m1-069",
+   "ae-m1-074",
+   "ae-m1-125",
+   "ae-m1-130",
+   "ae-m1-133",
+   "ae-x-005",
+   "ae-x-016",
+   "ae-m2-017",
+   "ae-m2-032",
+   "ae-m2-041",
+   "ae-m2-088",
+   "ae-m2-096",
+   "ae-m2-130",
+   "ae-m2-132",
+   "ae-m2-150",
+   "ae-x-017"
+  ]
+ },
+ {
+  "term": "Pulmonic regurgitation (PR)",
+  "aliases": [
+   "pulmonic regurgitation",
+   "pulmonary regurgitation",
+   "PR"
+  ],
+  "definition": "Diastolic leak into the RV. Severe PR gives a dense signal with PHT <100 ms ending early; common after tetralogy repair.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-068",
+   "ae-m1-085",
+   "ae-m1-128",
+   "ae-x-006",
+   "ae-m2-002",
+   "ae-m2-004",
+   "ae-m2-027",
+   "ae-m2-121",
+   "ae-m2-129",
+   "ae-m2-147"
+  ]
+ },
+ {
+  "term": "Pulmonic stenosis (PS)",
+  "aliases": [
+   "pulmonic stenosis",
+   "PS"
+  ],
+  "definition": "Right ventricular outflow obstruction at the pulmonic valve; severe peak velocity >4 m/s (gradient >64 mmHg).",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-006",
+   "ae-m1-047",
+   "ae-m1-058",
+   "ae-m1-068",
+   "ae-m1-085",
+   "ae-m2-047",
+   "ae-m2-147"
+  ]
+ },
+ {
+  "term": "Pulse repetition frequency (PRF)",
+  "aliases": [
+   "PRF",
+   "scale"
+  ],
+  "definition": "Number of pulses sent per second; shallower depth allows higher PRF, raising the Nyquist limit and reducing aliasing.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-135",
+   "ae-m1-137",
+   "ae-m2-048",
+   "ae-m2-053",
+   "ae-m2-085",
+   "ae-m2-105"
+  ]
+ },
+ {
+  "term": "Pulsed-wave Doppler (PW)",
+  "aliases": [
+   "pulsed-wave",
+   "pulsed Doppler",
+   "PW Doppler"
+  ],
+  "definition": "Doppler sampling a specific depth (range-specific); limited by aliasing when the shift exceeds the Nyquist limit.",
+  "category": "Technique",
+  "questionIds": [
+   "ae-m1-135",
+   "ae-m1-136",
+   "ae-m1-137",
+   "ae-m2-004",
+   "ae-m2-017",
+   "ae-m2-020",
+   "ae-m2-085",
+   "ae-x-023"
+  ]
+ },
+ {
+  "term": "Pulsus paradoxus",
+  "aliases": [],
+  "definition": "An inspiratory fall in systolic blood pressure greater than 10 mmHg; a clinical hallmark of cardiac tamponade. Normal inspiratory fall is under 10 mmHg.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-x-002"
+  ]
+ },
+ {
+  "term": "Qp:Qs",
+  "aliases": [
+   "Qp/Qs"
+  ],
+  "definition": "Pulmonary-to-systemic flow ratio from RVOT and LVOT stroke volumes; about 1.5 or more is generally considered a significant left-to-right shunt.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m1-034",
+   "ae-m2-090"
+  ]
+ },
+ {
+  "term": "Regurgitant volume",
+  "aliases": [],
+  "definition": "Volume leaking backward per beat, e.g. mitral inflow SV minus LVOT SV; ≥60 mL is severe for MR and AR.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m1-055",
+   "ae-m1-057",
+   "ae-x-015",
+   "ae-x-016",
+   "ae-m2-032"
+  ]
+ },
+ {
+  "term": "Relative wall thickness (RWT)",
+  "aliases": [
+   "relative wall thickness",
+   "RWT"
+  ],
+  "definition": "2 × posterior wall thickness / LV end-diastolic dimension; above 0.42 is increased (concentric remodeling or hypertrophy depending on mass).",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m2-112"
+  ]
+ },
+ {
+  "term": "Restrictive cardiomyopathy",
+  "aliases": [
+   "restrictive"
+  ],
+  "definition": "Stiff myocardium with restrictive filling (E/A >2, short DT), reduced e' and inspiratory hepatic vein reversal.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-028",
+   "ae-m1-077",
+   "ae-m1-107",
+   "ae-m1-108",
+   "ae-x-030",
+   "ae-m2-023",
+   "ae-m2-025",
+   "ae-m2-070",
+   "ae-m2-111",
+   "ae-m2-124"
+  ]
+ },
+ {
+  "term": "Reverberation artifact",
+  "aliases": [
+   "reverberation"
+  ],
+  "definition": "Artifact appearing at multiples of the distance to a strong reflector and moving with it; can mimic an aortic dissection flap.",
+  "category": "Technique",
+  "questionIds": [
+   "ae-m1-148",
+   "ae-x-034",
+   "ae-m2-041",
+   "ae-m2-122",
+   "ae-m2-136"
+  ]
+ },
+ {
+  "term": "Rheumatic heart disease",
+  "aliases": [
+   "rheumatic"
+  ],
+  "definition": "Post-streptococcal valve damage with commissural fusion; mitral most often, then aortic, with tricuspid less common.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-037",
+   "ae-m1-040",
+   "ae-m1-042",
+   "ae-m1-045",
+   "ae-m1-049",
+   "ae-x-033",
+   "ae-m2-010",
+   "ae-m2-022",
+   "ae-m2-037",
+   "ae-m2-072",
+   "ae-m2-088",
+   "ae-m2-097",
+   "ae-m2-099",
+   "ae-m2-109",
+   "ae-m2-123",
+   "ae-m2-132"
+  ]
+ },
+ {
+  "term": "Right atrial pressure (RAP)",
+  "aliases": [
+   "RAP",
+   "RA pressure"
+  ],
+  "definition": "Estimated from IVC size and sniff collapse: IVC ≤2.1 cm with >50% collapse ≈3 mmHg; dilated with <50% collapse ≈15 mmHg; mixed findings ≈8 mmHg.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-012",
+   "ae-m1-019",
+   "ae-m1-020",
+   "ae-m1-106",
+   "ae-m1-144",
+   "ae-x-006",
+   "ae-x-030",
+   "ae-m2-019",
+   "ae-m2-035",
+   "ae-m2-065",
+   "ae-m2-129",
+   "ae-m2-141"
+  ]
+ },
+ {
+  "term": "Right bundle branch block (RBBB)",
+  "aliases": [
+   "RBBB",
+   "right bundle branch block"
+  ],
+  "definition": "Conduction delay in the right bundle; with an apical LV aneurysm in a patient from Latin America it suggests Chagas cardiomyopathy.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m2-149"
+  ]
+ },
+ {
+  "term": "Right coronary artery (RCA)",
+  "aliases": [
+   "RCA",
+   "right coronary artery"
+  ],
+  "definition": "Runs in the right AV groove; in right-dominant hearts supplies the RV, inferior wall, basal inferoseptum (via the PDA) and usually the AV node.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-001",
+   "ae-m1-089",
+   "ae-m1-090",
+   "ae-m1-091",
+   "ae-m1-133",
+   "ae-m2-005",
+   "ae-m2-074",
+   "ae-m2-108",
+   "ae-m2-113"
+  ]
+ },
+ {
+  "term": "Right ventricular systolic pressure (RVSP)",
+  "aliases": [
+   "RVSP",
+   "RV systolic pressure"
+  ],
+  "definition": "RVSP = 4 × (peak TR velocity)² + RA pressure; approximates PA systolic pressure without pulmonic stenosis. Normal RV systolic pressure is about 15-30 mmHg.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m1-006",
+   "ae-m1-019",
+   "ae-m1-083",
+   "ae-m2-032",
+   "ae-m2-057",
+   "ae-m2-065",
+   "ae-m2-111",
+   "ae-m2-141",
+   "ae-x-035"
+  ]
+ },
+ {
+  "term": "RV index of myocardial performance (RIMP)",
+  "aliases": [
+   "RIMP",
+   "myocardial performance"
+  ],
+  "definition": "(Isovolumic contraction time + isovolumic relaxation time) / ejection time; abnormal above 0.54 by tissue Doppler or 0.43 by pulsed Doppler.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-x-023"
+  ]
+ },
+ {
+  "term": "RV infarction",
+  "aliases": [
+   "RV infarction"
+  ],
+  "definition": "RV damage from proximal RCA occlusion causing RV dilation, hypotension and raised neck veins with clear lungs; preload dependent.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-084",
+   "ae-m2-113"
+  ]
+ },
+ {
+  "term": "RV S' velocity",
+  "aliases": [
+   "RV S'",
+   "S'"
+  ],
+  "definition": "Tissue Doppler systolic velocity of the lateral tricuspid annulus; under 9.5 cm/s indicates reduced RV function.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-081",
+   "ae-m2-024"
+  ]
+ },
+ {
+  "term": "Second heart sound (S2)",
+  "aliases": [
+   "S2"
+  ],
+  "definition": "Heart sound at end-systole produced by closure of the aortic and pulmonic (semilunar) valves; it corresponds roughly to the end of the ECG T wave.",
+  "category": "Physiology",
+  "questionIds": [
+   "ae-m1-007",
+   "ae-m2-071"
+  ]
+ },
+ {
+  "term": "Secundum ASD",
+  "aliases": [
+   "secundum"
+  ],
+  "definition": "Most common ASD (about 70-75%), at the fossa ovalis.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-116",
+   "ae-m1-119",
+   "ae-m1-123",
+   "ae-m1-127",
+   "ae-m1-134",
+   "ae-m2-019",
+   "ae-m2-079",
+   "ae-m2-090",
+   "ae-m2-103",
+   "ae-m2-106"
+  ]
+ },
+ {
+  "term": "Septal bounce",
+  "aliases": [],
+  "definition": "Abrupt early diastolic septal motion from ventricular interdependence in constriction.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m1-045",
+   "ae-x-030",
+   "ae-m2-110",
+   "ae-m2-124"
+  ]
+ },
+ {
+  "term": "Septal flash",
+  "aliases": [],
+  "definition": "Early brief inward septal motion in LBBB indicating mechanical dyssynchrony.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m2-038"
+  ]
+ },
+ {
+  "term": "Simplified Bernoulli equation",
+  "aliases": [
+   "Bernoulli",
+   "4V²",
+   "4V squared"
+  ],
+  "definition": "Pressure gradient (mmHg) = 4 × velocity² (m/s). Example: 4 m/s gives 64 mmHg.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m1-018",
+   "ae-m1-019",
+   "ae-x-006",
+   "ae-m2-008",
+   "ae-m2-047",
+   "ae-m2-129",
+   "ae-m2-141"
+  ]
+ },
+ {
+  "term": "Sinotubular junction",
+  "aliases": [],
+  "definition": "Junction between the sinuses of Valsalva and the tubular ascending aorta; it is effaced in Marfan syndrome and narrowed in supravalvular aortic stenosis.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-124",
+   "ae-m1-130",
+   "ae-m2-088",
+   "ae-m2-109",
+   "ae-x-012",
+   "ae-x-014"
+  ]
+ },
+ {
+  "term": "Sinus of Valsalva aneurysm",
+  "aliases": [
+   "windsock"
+  ],
+  "definition": "Dilated sinus, usually right coronary sinus, that may rupture into the RV or RA with continuous flow.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m2-027",
+   "ae-m2-121",
+   "ae-m2-122",
+   "ae-x-035"
+  ]
+ },
+ {
+  "term": "Sinus venosus ASD",
+  "aliases": [
+   "sinus venosus"
+  ],
+  "definition": "Defect near the SVC (or IVC) entry; superior type associated with anomalous right upper pulmonary vein.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-113",
+   "ae-m1-119",
+   "ae-m1-120",
+   "ae-m1-121",
+   "ae-m1-146",
+   "ae-m2-034",
+   "ae-m2-039",
+   "ae-m2-106",
+   "ae-m2-135"
+  ]
+ },
+ {
+  "term": "Sinuses of Valsalva",
+  "aliases": [
+   "sinus of Valsalva",
+   "sinuses"
+  ],
+  "definition": "The three outpouchings of the aortic root behind the cusps; the aortic root is measured here and dilates maximally here in Marfan syndrome.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ae-m1-130",
+   "ae-m1-131",
+   "ae-m2-027",
+   "ae-m2-061",
+   "ae-m2-109",
+   "ae-m2-120",
+   "ae-m2-121",
+   "ae-m2-122",
+   "ae-x-035",
+   "ae-x-040",
+   "ae-x-014"
+  ]
+ },
+ {
+  "term": "Spontaneous echo contrast",
+  "aliases": [
+   "smoke"
+  ],
+  "definition": "Swirling smoke-like echoes of stasis in the LA/appendage; marks high thrombus risk.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m1-045",
+   "ae-m1-115",
+   "ae-m2-026",
+   "ae-m2-062"
+  ]
+ },
+ {
+  "term": "ST elevation",
+  "aliases": [
+   "ST-elevation",
+   "STEMI"
+  ],
+  "definition": "ECG sign of acute transmural injury (STEMI). ST elevation in II, III and aVF indicates an inferior MI, usually from RCA occlusion.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m2-005",
+   "ae-m2-046",
+   "ae-m2-074",
+   "ae-m2-092",
+   "ae-m2-113"
+  ]
+ },
+ {
+  "term": "Stress echocardiography",
+  "aliases": [
+   "stress echo",
+   "exercise stress",
+   "treadmill"
+  ],
+  "definition": "Imaging at rest and with exercise or dobutamine stress; a new or worsening wall motion abnormality indicates ischemia. Post-exercise images should be acquired within about 1 minute.",
+  "category": "Technique",
+  "questionIds": [
+   "ae-m1-050",
+   "ae-m1-099",
+   "ae-m1-100",
+   "ae-m1-101",
+   "ae-x-025",
+   "ae-x-037",
+   "ae-m2-007",
+   "ae-m2-040",
+   "ae-m2-052",
+   "ae-m2-091",
+   "ae-m2-139",
+   "ae-m2-144",
+   "ae-x-027",
+   "ae-x-028"
+  ]
+ },
+ {
+  "term": "Stroke volume (SV)",
+  "aliases": [
+   "stroke volume",
+   "SV"
+  ],
+  "definition": "Blood ejected per beat. By Doppler: LVOT area (0.785 × D²) × LVOT VTI; by volumes: EDV − ESV.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m1-021",
+   "ae-m1-022",
+   "ae-m1-026",
+   "ae-m1-034",
+   "ae-x-015",
+   "ae-m2-042",
+   "ae-m2-050",
+   "ae-m2-073",
+   "ae-m2-076",
+   "ae-m2-094",
+   "ae-m2-132"
+  ]
+ },
+ {
+  "term": "Stunned myocardium",
+  "aliases": [
+   "stunned",
+   "stunning"
+  ],
+  "definition": "Transient post-ischemic dysfunction persisting after restored flow that recovers on its own in days to weeks.",
+  "category": "Physiology",
+  "questionIds": [
+   "ae-m1-097",
+   "ae-x-026",
+   "ae-m2-092"
+  ]
+ },
+ {
+  "term": "Subaortic membrane",
+  "aliases": [
+   "discrete subaortic membrane"
+  ],
+  "definition": "Fibrous ridge below the aortic valve causing fixed LVOT obstruction; flow acceleration begins below the valve with early systolic cusp closure.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-037",
+   "ae-m2-023",
+   "ae-m2-119",
+   "ae-m2-120",
+   "ae-x-014"
+  ]
+ },
+ {
+  "term": "Subcostal window",
+  "aliases": [
+   "subcostal",
+   "subcostal four-chamber"
+  ],
+  "definition": "Window below the xiphoid using the liver; best for the IVC, interatrial septum (beam perpendicular) and patients with COPD/hyperinflated lungs.",
+  "category": "View",
+  "questionIds": [
+   "ae-m1-010",
+   "ae-m1-051",
+   "ae-m1-114",
+   "ae-m2-003",
+   "ae-m2-105",
+   "ae-m2-146"
+  ]
+ },
+ {
+  "term": "Suprasternal notch window",
+  "aliases": [
+   "suprasternal",
+   "suprasternal notch"
+  ],
+  "definition": "Window above the sternum showing the aortic arch and branches; used for coarctation, dissection and aligned aortic stenosis jets.",
+  "category": "View",
+  "questionIds": [
+   "ae-m1-010",
+   "ae-m1-011",
+   "ae-m1-051",
+   "ae-m1-125",
+   "ae-m2-003",
+   "ae-m2-080",
+   "ae-m2-085",
+   "ae-m2-146"
+  ]
+ },
+ {
+  "term": "Syncope",
+  "aliases": [
+   "exertional syncope",
+   "loses consciousness"
+  ],
+  "definition": "Sudden, brief loss of consciousness from reduced brain blood flow. Exertional syncope in a young patient should prompt evaluation for HCM with LVOT obstruction or severe aortic stenosis.",
+  "category": "Symptom",
+  "questionIds": [
+   "ae-m2-119",
+   "ae-m2-148"
+  ]
+ },
+ {
+  "term": "Systolic anterior motion (SAM)",
+  "aliases": [
+   "SAM",
+   "systolic anterior motion"
+  ],
+  "definition": "Mitral leaflet pulled into the LVOT in systole, causing dynamic obstruction and a posteriorly directed MR jet.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m1-040",
+   "ae-m1-071",
+   "ae-m1-123",
+   "ae-m2-031",
+   "ae-m2-089",
+   "ae-m2-093",
+   "ae-m2-119",
+   "ae-m2-132"
+  ]
+ },
+ {
+  "term": "Systolic ejection click",
+  "aliases": [
+   "ejection click"
+  ],
+  "definition": "A sharp early systolic sound from a doming stenotic semilunar valve, classic for bicuspid aortic valve or congenital pulmonic stenosis.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m2-047",
+   "ae-m2-117"
+  ]
+ },
+ {
+  "term": "Tachycardia",
+  "aliases": [
+   "supraventricular tachycardia",
+   "ventricular tachycardia",
+   "VT"
+  ],
+  "definition": "Heart rate above 100 bpm. Tachycardia shortens diastole and raises the mitral stenosis gradient; VT with LBBB morphology suggests an RV origin such as ARVC.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m1-046",
+   "ae-m1-127",
+   "ae-m2-067",
+   "ae-m2-079"
+  ]
+ },
+ {
+  "term": "Takotsubo cardiomyopathy",
+  "aliases": [
+   "Takotsubo",
+   "apical ballooning"
+  ],
+  "definition": "Stress-induced transient apical/mid akinesis with hyperkinetic base crossing coronary territories, typically postmenopausal women with open coronaries.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-075",
+   "ae-m1-076",
+   "ae-m1-079",
+   "ae-x-021",
+   "ae-m2-030",
+   "ae-m2-049",
+   "ae-m2-092",
+   "ae-m2-110",
+   "ae-m2-127",
+   "ae-m2-149"
+  ]
+ },
+ {
+  "term": "Target heart rate",
+  "aliases": [
+   "age-predicted maximum"
+  ],
+  "definition": "85% of the age-predicted maximum heart rate (220 minus age) required for an adequate stress test.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m1-099",
+   "ae-m1-101",
+   "ae-m2-052",
+   "ae-m2-091",
+   "ae-m2-139",
+   "ae-x-027",
+   "ae-x-028"
+  ]
+ },
+ {
+  "term": "Teichholz method",
+  "aliases": [
+   "Teichholz"
+  ],
+  "definition": "Linear M-mode/2D formula deriving volume from a basal dimension; inaccurate with regional (e.g. apical) abnormalities and no longer recommended for EF.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m1-024",
+   "ae-m1-025",
+   "ae-m2-116"
+  ]
+ },
+ {
+  "term": "Tetralogy of Fallot",
+  "aliases": [
+   "tetralogy"
+  ],
+  "definition": "Malaligned VSD, overriding aorta, RVOT obstruction and RV hypertrophy; after transannular patch repair, chronic PR and RV dilation.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-128",
+   "ae-m1-129",
+   "ae-m2-018",
+   "ae-m2-147"
+  ]
+ },
+ {
+  "term": "Tissue Doppler imaging (TDI)",
+  "aliases": [
+   "TDI",
+   "tissue Doppler"
+  ],
+  "definition": "Doppler optimized for low-velocity, high-amplitude myocardial signals using low scale, low gain and minimal wall filter; gives e', a' and s'.",
+  "category": "Technique",
+  "questionIds": [
+   "ae-m1-081",
+   "ae-m1-108",
+   "ae-m1-140",
+   "ae-m2-014",
+   "ae-m2-024",
+   "ae-m2-048",
+   "ae-m2-114",
+   "ae-m2-124",
+   "ae-x-023"
+  ]
+ },
+ {
+  "term": "Tissue harmonic imaging",
+  "aliases": [
+   "harmonic imaging"
+  ],
+  "definition": "Imaging using harmonic frequencies that improves endocardial borders and reduces clutter, but can make valves look artificially thick.",
+  "category": "Technique",
+  "questionIds": [
+   "ae-m1-141",
+   "ae-m2-142"
+  ]
+ },
+ {
+  "term": "Transesophageal echocardiography (TEE)",
+  "aliases": [
+   "TEE"
+  ],
+  "definition": "Echo from a probe in the esophagus; superior for LA appendage thrombus, prosthetic valves, abscess and the posterior heart. Contraindicated with esophageal stricture, perforation or recent esophageal surgery.",
+  "category": "Technique",
+  "questionIds": [
+   "ae-m1-050",
+   "ae-m1-062",
+   "ae-m1-066",
+   "ae-m1-115",
+   "ae-m1-117",
+   "ae-m1-120",
+   "ae-m1-145",
+   "ae-m1-146",
+   "ae-m1-147",
+   "ae-m1-150",
+   "ae-x-029",
+   "ae-x-034",
+   "ae-x-038",
+   "ae-m2-002",
+   "ae-m2-012",
+   "ae-m2-026",
+   "ae-m2-039",
+   "ae-m2-056",
+   "ae-m2-057",
+   "ae-m2-060",
+   "ae-m2-064",
+   "ae-m2-099",
+   "ae-m2-100",
+   "ae-m2-101",
+   "ae-m2-102",
+   "ae-m2-122",
+   "ae-m2-134",
+   "ae-m2-137",
+   "ae-x-032",
+   "ae-x-040"
+  ]
+ },
+ {
+  "term": "Transgastric mid short-axis view",
+  "aliases": [
+   "transgastric mid-papillary short-axis",
+   "transgastric mid short-axis"
+  ],
+  "definition": "TEE view through the LV at papillary level showing all three coronary territories; used to monitor LV function intraoperatively.",
+  "category": "View",
+  "questionIds": [
+   "ae-m1-146",
+   "ae-m1-147"
+  ]
+ },
+ {
+  "term": "Transient ischemic attack",
+  "aliases": [],
+  "definition": "Brief neurologic deficit from temporary brain ischemia; prompts a search for a cardiac embolic source such as papillary fibroelastoma, thrombus or PFO.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m2-012"
+  ]
+ },
+ {
+  "term": "Transthoracic echocardiography (TTE)",
+  "aliases": [
+   "TTE"
+  ],
+  "definition": "Standard echo from the chest wall; limited by poor windows and prosthetic shadowing, which may require TEE.",
+  "category": "Technique",
+  "questionIds": [
+   "ae-m1-062",
+   "ae-m1-066",
+   "ae-x-029",
+   "ae-x-038",
+   "ae-m2-002",
+   "ae-m2-003",
+   "ae-m2-034",
+   "ae-m2-039",
+   "ae-m2-040",
+   "ae-m2-041",
+   "ae-m2-057",
+   "ae-m2-082"
+  ]
+ },
+ {
+  "term": "Tricuspid annular plane systolic excursion (TAPSE)",
+  "aliases": [
+   "TAPSE"
+  ],
+  "definition": "M-mode longitudinal motion of the lateral tricuspid annulus; under 17 mm indicates RV systolic dysfunction.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-080",
+   "ae-m2-024"
+  ]
+ },
+ {
+  "term": "Tricuspid regurgitation (TR)",
+  "aliases": [
+   "tricuspid regurgitation",
+   "TR"
+  ],
+  "definition": "Systolic backflow into the RA. Severe TR: vena contracta ≥0.7 cm, dense triangular early-peaking CW signal, hepatic vein systolic reversal.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-019",
+   "ae-m1-056",
+   "ae-m1-058",
+   "ae-m1-107",
+   "ae-x-007",
+   "ae-m2-009",
+   "ae-m2-016",
+   "ae-m2-019",
+   "ae-m2-032",
+   "ae-m2-070",
+   "ae-m2-072",
+   "ae-m2-097",
+   "ae-m2-124",
+   "ae-m2-141",
+   "ae-x-035"
+  ]
+ },
+ {
+  "term": "Tricuspid stenosis (TS)",
+  "aliases": [
+   "tricuspid stenosis"
+  ],
+  "definition": "Narrowed tricuspid valve, usually rheumatic with mitral disease; mean gradient ≥5 mmHg is significant.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-049",
+   "ae-m1-128",
+   "ae-m2-097"
+  ]
+ },
+ {
+  "term": "True LV aneurysm",
+  "aliases": [
+   "true aneurysm"
+  ],
+  "definition": "Wide-necked, dyskinetic outpouching of thinned scar, usually apical after LAD infarction; risk of thrombus.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-092",
+   "ae-m1-093",
+   "ae-m2-015",
+   "ae-m2-021"
+  ]
+ },
+ {
+  "term": "Turner syndrome",
+  "aliases": [
+   "Turner"
+  ],
+  "definition": "45,X syndrome associated with bicuspid aortic valve, coarctation and aortic dilation.",
+  "category": "Syndrome",
+  "questionIds": [
+   "ae-x-036"
+  ]
+ },
+ {
+  "term": "Ultrasound enhancing agent (UEA)",
+  "aliases": [
+   "ultrasound enhancing agent",
+   "contrast",
+   "perflutren"
+  ],
+  "definition": "Transpulmonary microbubble contrast that opacifies the LV to define borders and detect thrombus; imaged at low MI. Contraindicated with hypersensitivity to the agent or PEG.",
+  "category": "Technique",
+  "questionIds": [
+   "ae-m1-025",
+   "ae-m1-045",
+   "ae-m1-050",
+   "ae-m1-075",
+   "ae-m1-113",
+   "ae-m1-115",
+   "ae-m1-131",
+   "ae-m1-134",
+   "ae-x-037",
+   "ae-m2-010",
+   "ae-m2-014",
+   "ae-m2-026",
+   "ae-m2-029",
+   "ae-m2-040",
+   "ae-m2-054",
+   "ae-m2-062",
+   "ae-m2-105",
+   "ae-m2-116",
+   "ae-m2-127"
+  ]
+ },
+ {
+  "term": "Valsalva maneuver",
+  "aliases": [
+   "Valsalva"
+  ],
+  "definition": "Forced expiration against a closed airway. The strain phase lowers preload (unmasks pseudonormal filling, increases HCM gradients); release raises RA pressure to reveal a PFO.",
+  "category": "Technique",
+  "questionIds": [
+   "ae-m1-032",
+   "ae-m1-073",
+   "ae-m1-130",
+   "ae-m1-131",
+   "ae-m1-144",
+   "ae-m2-025",
+   "ae-m2-027",
+   "ae-m2-031",
+   "ae-m2-061",
+   "ae-m2-103",
+   "ae-m2-109",
+   "ae-m2-121",
+   "ae-m2-122",
+   "ae-x-035",
+   "ae-x-040",
+   "ae-x-014"
+  ]
+ },
+ {
+  "term": "Velocity time integral (VTI)",
+  "aliases": [
+   "VTI"
+  ],
+  "definition": "Area under a Doppler velocity curve (cm), the stroke distance; multiplied by area gives stroke volume.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-021",
+   "ae-m1-023",
+   "ae-m1-036",
+   "ae-x-007",
+   "ae-m2-045",
+   "ae-m2-051",
+   "ae-m2-076",
+   "ae-m2-090",
+   "ae-m2-097",
+   "ae-m2-100"
+  ]
+ },
+ {
+  "term": "Vena contracta",
+  "aliases": [],
+  "definition": "Narrowest neck of a regurgitant jet. Severe MR ≥0.7 cm; severe AR >0.6 cm; severe TR ≥0.7 cm.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m1-052",
+   "ae-m1-053",
+   "ae-m2-032",
+   "ae-x-012"
+  ]
+ },
+ {
+  "term": "Ventricular interdependence",
+  "aliases": [
+   "interdependence"
+  ],
+  "definition": "Reciprocal respiratory change in left and right filling when the heart is constrained, as in tamponade and constrictive pericarditis.",
+  "category": "Physiology",
+  "questionIds": [
+   "ae-m1-105",
+   "ae-m1-107",
+   "ae-x-002",
+   "ae-x-030",
+   "ae-m2-055"
+  ]
+ },
+ {
+  "term": "Ventricular septal defect (VSD)",
+  "aliases": [
+   "VSD",
+   "ventricular septal defect"
+  ],
+  "definition": "Hole in the ventricular septum; perimembranous most common. High-velocity jet means restrictive defect with normal RV pressure.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-122",
+   "ae-m1-128",
+   "ae-m1-129",
+   "ae-m2-023",
+   "ae-m2-027",
+   "ae-m2-088",
+   "ae-m2-111",
+   "ae-m2-147"
+  ]
+ },
+ {
+  "term": "Ventricular septal rupture",
+  "aliases": [
+   "septal rupture"
+  ],
+  "definition": "Post-MI septal tear (about 3-5 days) with left-to-right flow and a new holosystolic murmur.",
+  "category": "Disease",
+  "questionIds": [
+   "ae-m1-079",
+   "ae-m1-092",
+   "ae-m1-094",
+   "ae-m2-044",
+   "ae-m2-046",
+   "ae-m2-148"
+  ]
+ },
+ {
+  "term": "Wall motion score index (WMSI)",
+  "aliases": [
+   "WMSI",
+   "wall motion score index"
+  ],
+  "definition": "Sum of segment scores (1 normal, 2 hypokinetic, 3 akinetic, 4 dyskinetic) divided by segments scored; normal is 1.0.",
+  "category": "Formula",
+  "questionIds": [
+   "ae-m1-088",
+   "ae-m2-006"
+  ]
+ },
+ {
+  "term": "Washing jets",
+  "aliases": [
+   "washing jets"
+  ],
+  "definition": "Normal small, brief, symmetric jets inside the sewing ring of mechanical valves that reduce thrombus formation.",
+  "category": "Physiology",
+  "questionIds": [
+   "ae-m1-063",
+   "ae-m2-134"
+  ]
+ },
+ {
+  "term": "Weak femoral pulses",
+  "aliases": [
+   "femoral pulses"
+  ],
+  "definition": "Diminished leg pulses; with upper extremity hypertension they suggest coarctation of the aorta.",
+  "category": "Sign",
+  "questionIds": [
+   "ae-m2-080"
+  ]
+ },
+ {
+  "term": "Weight loss",
+  "aliases": [],
+  "definition": "Unintended loss of weight; a constitutional symptom that can accompany left atrial myxoma or malignancy.",
+  "category": "Symptom",
+  "questionIds": [
+   "ae-m2-011"
+  ]
+ },
+ {
+  "term": "Wilkins score",
+  "aliases": [
+   "Wilkins"
+  ],
+  "definition": "Echo score of rheumatic mitral valve: leaflet mobility, thickening, calcification and subvalvular thickening (1-4 each); ≤8 favors balloon valvotomy.",
+  "category": "Measurement",
+  "questionIds": [
+   "ae-m2-099",
+   "ae-x-013"
+  ]
+ },
+ {
+  "term": "Williams syndrome",
+  "aliases": [
+   "Williams"
+  ],
+  "definition": "Elastin gene deletion syndrome with supravalvular AS, elfin facies and hypercalcemia.",
+  "category": "Syndrome",
+  "questionIds": [
+   "ae-m2-120",
+   "ae-x-036",
+   "ae-x-014"
+  ]
+ },
+ {
+  "term": "Wolff-Parkinson-White (WPW)",
+  "aliases": [
+   "WPW",
+   "Wolff-Parkinson-White",
+   "delta wave",
+   "pre-excitation"
+  ],
+  "definition": "Pre-excitation through an accessory pathway, shown by a delta wave on ECG; classically associated with Ebstein anomaly.",
+  "category": "Syndrome",
+  "questionIds": [
+   "ae-m1-118",
+   "ae-m1-127",
+   "ae-m2-086"
+  ]
+ }
+]

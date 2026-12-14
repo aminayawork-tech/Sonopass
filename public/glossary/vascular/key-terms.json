@@ -1,0 +1,5419 @@
+[
+ {
+  "term": "Abdominal aorta",
+  "aliases": [],
+  "definition": "The largest artery in the abdomen, supplying blood to the lower body; located in the retroperitoneum and prone to aneurysms or occlusion.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-175",
+   "vasc-x-185",
+   "vasc-m2-020",
+   "vasc-x-106"
+  ]
+ },
+ {
+  "term": "Abdominal aortic aneurysm (AAA)",
+  "aliases": [
+   "AAA"
+  ],
+  "definition": "Dilation of the abdominal aorta, commonly defined as an infrarenal diameter of 3.0 cm or more. Measured outer wall to outer wall.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-172",
+   "vasc-x-173",
+   "vasc-x-174",
+   "vasc-x-176",
+   "vasc-x-221",
+   "vasc-x-096",
+   "vasc-m3-029",
+   "vasc-m3-036",
+   "vasc-m3-080",
+   "vasc-x-212"
+  ]
+ },
+ {
+  "term": "Abdominal bruit",
+  "aliases": [],
+  "definition": "An abnormal whooshing sound heard over the abdomen due to turbulent blood flow, often indicating arterial stenosis or aneurysm.",
+  "category": "Doppler",
+  "questionIds": []
+ },
+ {
+  "term": "Aberrant right subclavian artery",
+  "aliases": [
+   "arteria lusoria"
+  ],
+  "definition": "Variant arising as the last arch branch and passing behind the esophagus; can cause dysphagia.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-030",
+   "vasc-m1-031"
+  ]
+ },
+ {
+  "term": "Acceleration index",
+  "aliases": [],
+  "definition": "A Doppler measurement used in renal artery evaluation; values less than 3 m/s² suggest stenosis by indicating delayed systolic upstroke.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Acceleration time",
+  "aliases": [],
+  "definition": "Time from the start of systole to the early systolic peak. A prolonged acceleration time in intrarenal arteries indicates a tardus-parvus waveform from upstream stenosis.",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-m2-033",
+   "vasc-m2-047",
+   "vasc-m3-084"
+  ]
+ },
+ {
+  "term": "Accessory renal artery",
+  "aliases": [
+   "accessory renal arteries"
+  ],
+  "definition": "An additional renal artery, present in roughly a quarter to a third of people, often not seen on duplex.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-180"
+  ]
+ },
+ {
+  "term": "Acoustic shadowing",
+  "aliases": [
+   "shadowing",
+   "acoustic shadow"
+  ],
+  "definition": "Dark area behind a strong reflector or attenuator such as calcified plaque.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-m1-004",
+   "vasc-m1-013",
+   "vasc-m1-027",
+   "vasc-x-088",
+   "vasc-x-056",
+   "vasc-x-046",
+   "vasc-m3-009",
+   "vasc-m3-011",
+   "vasc-x-045",
+   "vasc-x-029"
+  ]
+ },
+ {
+  "term": "Acute ischemia",
+  "aliases": [],
+  "definition": "Sudden reduction in blood flow to tissues, often due to emboli or thrombosis, leading to pain, pallor, and potential tissue death.",
+  "category": "Doppler",
+  "questionIds": []
+ },
+ {
+  "term": "Acute limb ischemia",
+  "aliases": [],
+  "definition": "Sudden loss of limb perfusion, usually from embolism or in situ thrombosis. Sensory loss beyond the toes and muscle weakness mean an immediately threatened limb.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-092",
+   "vasc-m2-046"
+  ]
+ },
+ {
+  "term": "Acute thrombus",
+  "aliases": [
+   "acute DVT"
+  ],
+  "definition": "Fresh clot: hypoechoic or anechoic, loosely attached, distends the vein and makes it noncompressible.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-m1-075",
+   "vasc-m1-078",
+   "vasc-m2-062",
+   "vasc-m3-064",
+   "vasc-m3-065",
+   "vasc-x-135",
+   "vasc-x-136"
+  ]
+ },
+ {
+  "term": "Acute tubular necrosis",
+  "aliases": [],
+  "definition": "Kidney injury that, in transplants, can raise the intrarenal resistive index, as can rejection and obstruction.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-183",
+   "vasc-m2-056"
+  ]
+ },
+ {
+  "term": "Adductor canal",
+  "aliases": [],
+  "definition": "Muscular canal in the distal thigh carrying the femoral artery and vein; a common SFA disease site and where the femoral vein is hard to compress.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-054",
+   "vasc-m1-094",
+   "vasc-m1-099",
+   "vasc-x-122",
+   "vasc-x-091"
+  ]
+ },
+ {
+  "term": "ALARA",
+  "aliases": [],
+  "definition": "'As low as reasonably achievable': use the minimum output and scan time needed for a diagnostic exam.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-m3-096"
+  ]
+ },
+ {
+  "term": "Aliasing",
+  "aliases": [
+   "aliased"
+  ],
+  "definition": "Wraparound of high-velocity Doppler signals when the shift exceeds the Nyquist limit. Fixes include raising the scale, lowering the frequency or shifting the baseline.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-m1-002",
+   "vasc-m1-021",
+   "vasc-m1-022",
+   "vasc-m1-024",
+   "vasc-x-052",
+   "vasc-x-196",
+   "vasc-x-027",
+   "vasc-m2-014",
+   "vasc-m2-032",
+   "vasc-m2-034",
+   "vasc-m2-058",
+   "vasc-x-043",
+   "vasc-x-049",
+   "vasc-x-054",
+   "vasc-m3-006",
+   "vasc-m3-039",
+   "vasc-m3-040",
+   "vasc-m3-041",
+   "vasc-x-048"
+  ]
+ },
+ {
+  "term": "Allen test",
+  "aliases": [
+   "modified Allen test"
+  ],
+  "definition": "Assesses palmar arch patency by compressing the radial artery and checking digit perfusion via the ulnar artery (with PPG or Doppler in the modified test).",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-m2-018"
+  ]
+ },
+ {
+  "term": "Amaurosis fugax",
+  "aliases": [
+   "transient monocular blindness"
+  ],
+  "definition": "Temporary painless loss of vision in one eye, often described as a shade coming down. Usually caused by emboli to the ophthalmic artery from the ipsilateral ICA.",
+  "category": "Symptom",
+  "questionIds": [
+   "vasc-m1-047",
+   "vasc-m1-048"
+  ]
+ },
+ {
+  "term": "Aneurysm",
+  "aliases": [
+   "aneurysmal"
+  ],
+  "definition": "A permanent localized dilation of an artery involving all wall layers; may be fusiform or saccular and often lined with mural thrombus.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-011",
+   "vasc-m1-096",
+   "vasc-m1-100",
+   "vasc-x-172",
+   "vasc-x-173",
+   "vasc-x-080",
+   "vasc-x-174",
+   "vasc-x-176",
+   "vasc-x-177",
+   "vasc-x-178",
+   "vasc-x-221",
+   "vasc-x-092",
+   "vasc-x-205",
+   "vasc-m2-005",
+   "vasc-m2-016",
+   "vasc-m2-019",
+   "vasc-m2-020",
+   "vasc-m2-021",
+   "vasc-m2-043",
+   "vasc-m2-045",
+   "vasc-m2-046",
+   "vasc-m2-055",
+   "vasc-x-138",
+   "vasc-x-105",
+   "vasc-x-087",
+   "vasc-x-096",
+   "vasc-x-159",
+   "vasc-x-169",
+   "vasc-m3-029",
+   "vasc-m3-030",
+   "vasc-m3-034",
+   "vasc-m3-036",
+   "vasc-m3-037",
+   "vasc-m3-064",
+   "vasc-m3-072",
+   "vasc-m3-077",
+   "vasc-m3-080",
+   "vasc-x-078",
+   "vasc-x-212",
+   "vasc-x-139",
+   "vasc-x-086",
+   "vasc-x-203"
+  ]
+ },
+ {
+  "term": "Angina",
+  "aliases": [],
+  "definition": "Chest pain from myocardial ischemia. Coronary-subclavian steal can cause angina when arm exercise reverses flow in an internal mammary artery bypass graft.",
+  "category": "Symptom",
+  "questionIds": [
+   "vasc-x-015"
+  ]
+ },
+ {
+  "term": "Ankle-brachial index (ABI)",
+  "aliases": [
+   "ABI",
+   "ankle-brachial index"
+  ],
+  "definition": "Ankle systolic pressure divided by the higher brachial pressure. Normal about 1.0 or higher; falsely high (over about 1.3 to 1.4) with calcified arteries.",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-m1-049",
+   "vasc-m1-071",
+   "vasc-m1-074",
+   "vasc-m1-076",
+   "vasc-m1-090",
+   "vasc-m1-096",
+   "vasc-x-062",
+   "vasc-x-065",
+   "vasc-x-070",
+   "vasc-x-075",
+   "vasc-x-095",
+   "vasc-x-083",
+   "vasc-x-069",
+   "vasc-x-073",
+   "vasc-x-162",
+   "vasc-m3-028",
+   "vasc-m3-035",
+   "vasc-m3-046",
+   "vasc-m3-048",
+   "vasc-m3-088",
+   "vasc-m3-089",
+   "vasc-m3-093",
+   "vasc-x-113",
+   "vasc-x-077"
+  ]
+ },
+ {
+  "term": "Anterior cerebral artery (ACA)",
+  "aliases": [
+   "ACA",
+   "A1 segment"
+  ],
+  "definition": "ICA terminal branch heading medially; A1 normally flows away from a temporal transducer.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m2-001",
+   "vasc-m2-003",
+   "vasc-m2-008",
+   "vasc-m2-010",
+   "vasc-m2-011",
+   "vasc-m2-012",
+   "vasc-m3-007",
+   "vasc-m3-019",
+   "vasc-x-026"
+  ]
+ },
+ {
+  "term": "Anterior tibial artery",
+  "aliases": [],
+  "definition": "Passes through the upper interosseous membrane into the anterior compartment and continues as the dorsalis pedis.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-035",
+   "vasc-m1-036",
+   "vasc-x-163",
+   "vasc-m3-016",
+   "vasc-m3-018"
+  ]
+ },
+ {
+  "term": "Anterior tibial vein",
+  "aliases": [],
+  "definition": "A deep vein in the lower leg accompanying the anterior tibial artery; often paired and drains the anterior compartment.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m3-055"
+  ]
+ },
+ {
+  "term": "Aortic coarctation",
+  "aliases": [],
+  "definition": "Congenital narrowing of the aorta, causing hypertension in the upper body and decreased femoral pulses, often with abdominal bruit.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Aortic dissection",
+  "aliases": [
+   "Stanford type A",
+   "Stanford type B"
+  ],
+  "definition": "Dissection of the aortic wall. Stanford type A involves the ascending aorta (usually surgical); type B spares it, starting beyond the left subclavian artery.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-175",
+   "vasc-x-007"
+  ]
+ },
+ {
+  "term": "Aortic regurgitation",
+  "aliases": [],
+  "definition": "Diastolic backflow into the left ventricle; severe cases cause holodiastolic flow reversal in both carotids.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-017",
+   "vasc-x-001",
+   "vasc-x-006",
+   "vasc-x-031"
+  ]
+ },
+ {
+  "term": "Aortic stenosis",
+  "aliases": [
+   "aortic valve stenosis"
+  ],
+  "definition": "Narrowing of the aortic valve producing bilateral tardus-parvus carotid waveforms.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-017",
+   "vasc-x-001",
+   "vasc-x-031",
+   "vasc-m3-077",
+   "vasc-x-002"
+  ]
+ },
+ {
+  "term": "Aortoiliac occlusive disease",
+  "aliases": [],
+  "definition": "Blockage or narrowing of the aorta and iliac arteries due to atherosclerosis, leading to claudication or blue toe syndrome.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-098",
+   "vasc-x-083",
+   "vasc-m3-092"
+  ]
+ },
+ {
+  "term": "Aphasia",
+  "aliases": [
+   "difficulty finding words"
+  ],
+  "definition": "Loss or impairment of language (speaking or understanding). A hemispheric (anterior circulation) symptom, usually from the dominant, typically left, hemisphere supplied by the left ICA.",
+  "category": "Symptom",
+  "questionIds": [
+   "vasc-m1-048",
+   "vasc-m1-050"
+  ]
+ },
+ {
+  "term": "Arc of Riolan",
+  "aliases": [
+   "Riolan"
+  ],
+  "definition": "Collateral connecting the SMA and IMA via the middle and left colic arteries.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m2-051",
+   "vasc-m3-078"
+  ]
+ },
+ {
+  "term": "Arm claudication",
+  "aliases": [],
+  "definition": "Exercise-induced arm pain or fatigue from inadequate arterial inflow, classically from proximal subclavian disease; may be accompanied by dizziness in subclavian steal.",
+  "category": "Symptom",
+  "questionIds": [
+   "vasc-m1-049",
+   "vasc-m2-019",
+   "vasc-x-032"
+  ]
+ },
+ {
+  "term": "Arteriovenous fistula (AVF)",
+  "aliases": [
+   "arteriovenous fistula",
+   "AVF",
+   "fistula"
+  ],
+  "definition": "A direct connection between an artery and a vein: iatrogenic after puncture (pulsatile, arterialized venous flow and tissue vibration) or surgically created for dialysis access.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-045",
+   "vasc-m1-065",
+   "vasc-x-110",
+   "vasc-x-114",
+   "vasc-x-016",
+   "vasc-x-158",
+   "vasc-x-202",
+   "vasc-x-168",
+   "vasc-x-205",
+   "vasc-x-209",
+   "vasc-m2-022",
+   "vasc-m2-057",
+   "vasc-m2-058",
+   "vasc-m2-059",
+   "vasc-m2-060",
+   "vasc-x-134",
+   "vasc-x-051",
+   "vasc-x-089",
+   "vasc-x-156",
+   "vasc-m3-030",
+   "vasc-m3-031",
+   "vasc-m3-085",
+   "vasc-m3-086",
+   "vasc-x-086",
+   "vasc-x-099",
+   "vasc-x-203",
+   "vasc-x-206"
+  ]
+ },
+ {
+  "term": "Arteriovenous malformation (AVM)",
+  "aliases": [
+   "AVM",
+   "malformation"
+  ],
+  "definition": "An abnormal tangle of vessels connecting arteries to veins without capillaries, producing high-velocity, low-resistance flow in feeding arteries.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m3-008",
+   "vasc-x-164"
+  ]
+ },
+ {
+  "term": "Ascites",
+  "aliases": [],
+  "definition": "Fluid in the peritoneal cavity. Seen with portal hypertension and hepatic venous outflow obstruction (e.g., Budd-Chiari, hepatic vein stenosis after transplant).",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-x-195",
+   "vasc-x-197"
+  ]
+ },
+ {
+  "term": "Ataxia",
+  "aliases": [
+   "unsteady gait"
+  ],
+  "definition": "Loss of coordination, such as an unsteady gait. Reflects brainstem or cerebellar ischemia and suggests vertebrobasilar (posterior circulation) insufficiency.",
+  "category": "Symptom",
+  "questionIds": [
+   "vasc-m1-048"
+  ]
+ },
+ {
+  "term": "Atheroembolism",
+  "aliases": [],
+  "definition": "Showering of cholesterol crystals or plaque debris from a proximal source into small distal arteries, causing blue toe syndrome with palpable pulses.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-095",
+   "vasc-m1-096"
+  ]
+ },
+ {
+  "term": "Atherosclerosis",
+  "aliases": [],
+  "definition": "Buildup of plaque in arteries, leading to narrowing or occlusion; common cause of peripheral arterial disease and ulcers.",
+  "category": "Pathology",
+  "questionIds": [
+   "vasc-x-098",
+   "vasc-x-034",
+   "vasc-m3-011",
+   "vasc-m3-012",
+   "vasc-m3-032",
+   "vasc-m3-034",
+   "vasc-x-079"
+  ]
+ },
+ {
+  "term": "Atrial fibrillation",
+  "aliases": [],
+  "definition": "An irregular heart rhythm that predisposes to left atrial thrombus and arterial embolism; also makes ABI pressures vary beat to beat.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-093",
+   "vasc-x-084",
+   "vasc-x-075",
+   "vasc-x-004",
+   "vasc-x-189"
+  ]
+ },
+ {
+  "term": "Atrophie blanche",
+  "aliases": [],
+  "definition": "Smooth, white, scarred areas of skin in chronic venous disease, classified with lipodermatosclerosis as CEAP C4b and signalling a higher ulcer risk.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-m2-069"
+  ]
+ },
+ {
+  "term": "Augmentation",
+  "aliases": [
+   "distal augmentation"
+  ],
+  "definition": "Increase in venous flow when a distal limb segment is squeezed; blunted response suggests obstruction between the compression and sampling sites.",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-m1-062",
+   "vasc-m1-064",
+   "vasc-m2-065",
+   "vasc-x-137",
+   "vasc-x-131",
+   "vasc-m3-092",
+   "vasc-x-002",
+   "vasc-x-136"
+  ]
+ },
+ {
+  "term": "Axial resolution",
+  "aliases": [],
+  "definition": "Ability to separate structures along the beam; equals half the spatial pulse length, improved by higher frequency and shorter pulses.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-m1-019",
+   "vasc-m1-020",
+   "vasc-m1-028",
+   "vasc-x-043",
+   "vasc-x-047"
+  ]
+ },
+ {
+  "term": "Azygos vein",
+  "aliases": [],
+  "definition": "A thoracic vein that drains into the superior vena cava; can serve as collateral in central venous obstruction.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m2-074",
+   "vasc-x-200"
+  ]
+ },
+ {
+  "term": "Baker cyst",
+  "aliases": [],
+  "definition": "A fluid collection in the popliteal fossa between the medial gastrocnemius and semimembranosus tendons; can compress vessels or rupture and mimic DVT.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-097",
+   "vasc-x-161",
+   "vasc-x-138",
+   "vasc-x-159",
+   "vasc-m3-072",
+   "vasc-x-139",
+   "vasc-x-086",
+   "vasc-x-167"
+  ]
+ },
+ {
+  "term": "Basilar artery",
+  "aliases": [],
+  "definition": "Formed by the vertebral arteries; insonated through the suboccipital window at about 80 to 110 mm with flow away from the transducer.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-050",
+   "vasc-x-021",
+   "vasc-x-024",
+   "vasc-m2-002",
+   "vasc-m3-004",
+   "vasc-m3-007",
+   "vasc-x-017",
+   "vasc-x-026",
+   "vasc-x-035"
+  ]
+ },
+ {
+  "term": "Bernoulli equation",
+  "aliases": [
+   "Bernoulli"
+  ],
+  "definition": "Energy conservation: as velocity rises in a stenosis, pressure falls. Simplified form: pressure gradient (mmHg) = 4 x velocity squared (m/s).",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-m2-029",
+   "vasc-m3-022"
+  ]
+ },
+ {
+  "term": "Bisferiens pulse",
+  "aliases": [
+   "bisferiens"
+  ],
+  "definition": "Two systolic peaks with a midsystolic dip, seen with aortic regurgitation (especially with stenosis) and hypertrophic obstructive cardiomyopathy.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-x-031"
+  ]
+ },
+ {
+  "term": "Blue toe syndrome",
+  "aliases": [],
+  "definition": "Sudden painful blue discoloration of toes with palpable pulses, caused by atheroembolism (cholesterol or plaque microemboli) from a proximal source such as ulcerated plaque or aneurysm.",
+  "category": "Syndrome",
+  "questionIds": [
+   "vasc-m1-096"
+  ]
+ },
+ {
+  "term": "Bovine arch",
+  "aliases": [],
+  "definition": "Common origin of the brachiocephalic and left common carotid arteries, the most frequent aortic arch variant.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-030"
+  ]
+ },
+ {
+  "term": "Brachial vein",
+  "aliases": [],
+  "definition": "Deep vein in the upper arm accompanying the brachial artery; typically paired and joins to form the axillary vein.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-121",
+   "vasc-x-118"
+  ]
+ },
+ {
+  "term": "Brachiocephalic artery",
+  "aliases": [
+   "innominate artery",
+   "innominate"
+  ],
+  "definition": "First branch of the aortic arch, dividing into the right subclavian and right common carotid arteries.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-013",
+   "vasc-m1-015",
+   "vasc-m1-029",
+   "vasc-m1-031",
+   "vasc-x-013",
+   "vasc-m2-013",
+   "vasc-x-001",
+   "vasc-m3-004"
+  ]
+ },
+ {
+  "term": "Brachiocephalic vein",
+  "aliases": [],
+  "definition": "Major vein formed by confluence of subclavian and internal jugular veins; drains upper body and can be obstructed in thoracic outlet syndrome.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-205",
+   "vasc-m2-063",
+   "vasc-m2-074"
+  ]
+ },
+ {
+  "term": "Brain death",
+  "aliases": [
+   "cerebral circulatory arrest"
+  ],
+  "definition": "Irreversible loss of brain function. TCD supports it by showing oscillating (to-and-fro) flow or small systolic spikes with no net forward flow.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-021",
+   "vasc-x-038",
+   "vasc-x-025"
+  ]
+ },
+ {
+  "term": "Bruit",
+  "aliases": [
+   "cervical bruit"
+  ],
+  "definition": "An audible whooshing sound over an artery caused by turbulent flow. A neck bruit can signal carotid bifurcation stenosis and is an accepted indication for carotid duplex.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-m3-049"
+  ]
+ },
+ {
+  "term": "Budd-Chiari syndrome",
+  "aliases": [
+   "Budd-Chiari"
+  ],
+  "definition": "Obstruction of hepatic venous outflow; the caudate lobe, which drains directly into the IVC, often enlarges.",
+  "category": "Syndrome",
+  "questionIds": [
+   "vasc-m2-053",
+   "vasc-m2-055",
+   "vasc-x-192",
+   "vasc-m3-082"
+  ]
+ },
+ {
+  "term": "Buerger's disease (Thromboangiitis obliterans)",
+  "aliases": [],
+  "definition": "Inflammatory disease affecting small arteries/veins in smokers, often involving distal vessels like posterior tibial artery.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-095",
+   "vasc-x-080",
+   "vasc-x-093",
+   "vasc-m3-032"
+  ]
+ },
+ {
+  "term": "Bypass graft",
+  "aliases": [
+   "vein graft",
+   "bypass"
+  ],
+  "definition": "A conduit routing blood around an obstruction. PSV over about 300 cm/s with a ratio over 3.5 or graft velocity under 45 cm/s marks a high-risk graft.",
+  "category": "Treatment",
+  "questionIds": [
+   "vasc-m1-043",
+   "vasc-x-112",
+   "vasc-x-088",
+   "vasc-x-090",
+   "vasc-x-147",
+   "vasc-m2-018",
+   "vasc-m2-053",
+   "vasc-x-089",
+   "vasc-x-015",
+   "vasc-x-192",
+   "vasc-x-022",
+   "vasc-m3-034",
+   "vasc-m3-045",
+   "vasc-x-111",
+   "vasc-x-086",
+   "vasc-x-099"
+  ]
+ },
+ {
+  "term": "Calf muscle pump",
+  "aliases": [],
+  "definition": "Contraction of calf muscles propels venous blood toward the heart; competent valves prevent backflow on relaxation.",
+  "category": "Physiology",
+  "questionIds": [
+   "vasc-x-126",
+   "vasc-m3-058"
+  ]
+ },
+ {
+  "term": "Caput medusae",
+  "aliases": [],
+  "definition": "Dilated veins radiating from the umbilicus via a recanalized paraumbilical vein, a sign of portal hypertension.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-x-166"
+  ]
+ },
+ {
+  "term": "Carotid artery stenting",
+  "aliases": [
+   "stenting"
+  ],
+  "definition": "Placement of a stent across a carotid stenosis, pressing plaque against the wall; usually with embolic protection.",
+  "category": "Treatment",
+  "questionIds": [
+   "vasc-m1-010",
+   "vasc-m1-044",
+   "vasc-m3-006",
+   "vasc-m3-046",
+   "vasc-x-113"
+  ]
+ },
+ {
+  "term": "Carotid body tumor",
+  "aliases": [
+   "paraganglioma"
+  ],
+  "definition": "A highly vascular paraganglioma at the carotid bifurcation that splays the ICA and ECA apart, with internal low-resistance flow usually fed by ECA branches.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-011",
+   "vasc-x-012",
+   "vasc-x-028",
+   "vasc-m3-010",
+   "vasc-m3-011"
+  ]
+ },
+ {
+  "term": "Carotid bulb",
+  "aliases": [
+   "bulb"
+  ],
+  "definition": "Widened segment at the carotid bifurcation, normally showing flow separation with transient reversal along the outer wall.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-002",
+   "vasc-m1-003",
+   "vasc-m1-009",
+   "vasc-m1-014",
+   "vasc-m2-041",
+   "vasc-x-010",
+   "vasc-x-034",
+   "vasc-m3-002",
+   "vasc-m3-010",
+   "vasc-m3-011",
+   "vasc-x-037"
+  ]
+ },
+ {
+  "term": "Carotid endarterectomy",
+  "aliases": [
+   "endarterectomy"
+  ],
+  "definition": "Surgical removal of carotid plaque with the intima and inner media through an arteriotomy, often closed with a patch.",
+  "category": "Treatment",
+  "questionIds": [
+   "vasc-m1-009",
+   "vasc-m1-010",
+   "vasc-m1-042",
+   "vasc-m1-043",
+   "vasc-x-038",
+   "vasc-m2-007",
+   "vasc-x-012",
+   "vasc-m3-012",
+   "vasc-x-011",
+   "vasc-x-020"
+  ]
+ },
+ {
+  "term": "Cavernosal artery",
+  "aliases": [
+   "cavernosal arteries"
+  ],
+  "definition": "Penile artery evaluated after vasoactive injection; PSV below about 25 cm/s suggests arterial insufficiency, above about 35 cm/s is normal.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-207",
+   "vasc-x-208"
+  ]
+ },
+ {
+  "term": "Cavernous transformation",
+  "aliases": [],
+  "definition": "A network of periportal collateral veins after chronic portal vein occlusion that carries hepatopetal flow around the blocked segment.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m2-055"
+  ]
+ },
+ {
+  "term": "CEAP classification",
+  "aliases": [
+   "CEAP"
+  ],
+  "definition": "Clinical-Etiologic-Anatomic-Pathophysiologic classification of chronic venous disease; clinical classes run C0 to C6 (e.g., C3 edema, C4a pigmentation, C4b lipodermatosclerosis, C5 healed ulcer, C6 active ulcer).",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-m2-069",
+   "vasc-m2-070",
+   "vasc-x-153",
+   "vasc-m3-070",
+   "vasc-x-154"
+  ]
+ },
+ {
+  "term": "Celiac artery",
+  "aliases": [
+   "celiac trunk",
+   "celiac"
+  ],
+  "definition": "First major anterior branch of the abdominal aorta, dividing into the left gastric, common hepatic and splenic arteries (seagull sign); normally low-resistance.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m2-051",
+   "vasc-m2-052",
+   "vasc-x-106",
+   "vasc-x-189",
+   "vasc-x-198",
+   "vasc-m3-078",
+   "vasc-m3-079",
+   "vasc-m3-087",
+   "vasc-x-107",
+   "vasc-x-186",
+   "vasc-x-188"
+  ]
+ },
+ {
+  "term": "Celiac artery (axis)",
+  "aliases": [],
+  "definition": "Major branch of abdominal aorta supplying foregut; velocities increase post-meal normally, but can be compressed in median arcuate syndrome.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-013",
+   "vasc-m2-051",
+   "vasc-m2-052",
+   "vasc-m2-084",
+   "vasc-x-140",
+   "vasc-m3-029",
+   "vasc-m3-079",
+   "vasc-m3-087",
+   "vasc-x-186",
+   "vasc-x-188"
+  ]
+ },
+ {
+  "term": "Celiac axis stenosis",
+  "aliases": [],
+  "definition": "Narrowing of the celiac artery, causing turbulent flow; differentiated from compression syndromes via breathing maneuvers.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Central arterial occlusion",
+  "aliases": [],
+  "definition": "Blockage in major proximal arteries, leading to altered flow patterns like high resistive in distal branches.",
+  "category": "Doppler",
+  "questionIds": []
+ },
+ {
+  "term": "Central venous catheter",
+  "aliases": [
+   "PICC",
+   "central venous catheters"
+  ],
+  "definition": "Catheter in a large central vein (including PICC lines); the main cause of secondary upper extremity DVT and central venous stenosis.",
+  "category": "Treatment",
+  "questionIds": [
+   "vasc-m3-071",
+   "vasc-x-144"
+  ]
+ },
+ {
+  "term": "Central venous obstruction",
+  "aliases": [],
+  "definition": "Blockage in major veins like SVC or brachiocephalic, causing edema and collateral veins; common in AVF patients with arm swelling.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Central venous stenosis",
+  "aliases": [],
+  "definition": "Narrowing of the subclavian or brachiocephalic vein, often from prior catheters, causing arm swelling and chest wall collaterals with loss of phasicity.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-205",
+   "vasc-m2-059",
+   "vasc-x-146"
+  ]
+ },
+ {
+  "term": "Cephalic vein",
+  "aliases": [],
+  "definition": "Superficial vein on the lateral upper arm/forearm; drains into axillary vein and used in AVF creation.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m2-061",
+   "vasc-m2-072",
+   "vasc-m2-076",
+   "vasc-x-121",
+   "vasc-x-143",
+   "vasc-m3-071",
+   "vasc-m3-086",
+   "vasc-x-118"
+  ]
+ },
+ {
+  "term": "Cerebral hyperperfusion syndrome",
+  "aliases": [
+   "hyperperfusion"
+  ],
+  "definition": "Headache, seizures or hemorrhage after correction of a severe carotid stenosis because chronically dilated arterioles cannot constrict; TCD shows MCA velocity markedly above baseline.",
+  "category": "Syndrome",
+  "questionIds": [
+   "vasc-x-038",
+   "vasc-x-020"
+  ]
+ },
+ {
+  "term": "Cerebral vasospasm",
+  "aliases": [
+   "vasospasm"
+  ],
+  "definition": "Narrowing of intracranial arteries, typically 3 to 14 days after subarachnoid hemorrhage (peaking around days 7 to 10). TCD shows high velocities with a Lindegaard ratio above 3.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-096",
+   "vasc-x-084",
+   "vasc-x-021",
+   "vasc-x-038",
+   "vasc-m2-004",
+   "vasc-m2-005",
+   "vasc-m2-006",
+   "vasc-m2-015",
+   "vasc-m2-017",
+   "vasc-m3-008",
+   "vasc-m3-027",
+   "vasc-x-011",
+   "vasc-x-094"
+  ]
+ },
+ {
+  "term": "Chronic post-thrombotic change",
+  "aliases": [
+   "chronic thrombus",
+   "synechiae",
+   "webs"
+  ],
+  "definition": "Residual findings months after DVT: thick echogenic walls, webs or synechiae, a contracted or partly recanalized lumen and collaterals.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-m1-078",
+   "vasc-x-137",
+   "vasc-m3-011",
+   "vasc-m3-064",
+   "vasc-m3-065",
+   "vasc-x-135"
+  ]
+ },
+ {
+  "term": "Chronic venous insufficiency",
+  "aliases": [
+   "venous insufficiency"
+  ],
+  "definition": "Ambulatory venous hypertension from valve reflux and/or obstruction, leading to edema, skin changes and ulceration.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-073",
+   "vasc-m1-091",
+   "vasc-m2-070",
+   "vasc-m3-032",
+   "vasc-m3-058"
+  ]
+ },
+ {
+  "term": "Circle of Willis",
+  "aliases": [],
+  "definition": "Arterial ring at the brain base linking the carotid and vertebrobasilar systems via the communicating arteries; provides collateral flow.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m2-003",
+   "vasc-m2-011",
+   "vasc-x-015",
+   "vasc-m3-019",
+   "vasc-x-020"
+  ]
+ },
+ {
+  "term": "Claudication",
+  "aliases": [
+   "intermittent claudication"
+  ],
+  "definition": "Reproducible muscle pain or cramping with exercise that is relieved by rest, caused by arterial insufficiency. The muscle group affected points to the level of disease (e.g., calf pain often means SFA disease).",
+  "category": "Symptom",
+  "questionIds": [
+   "vasc-m1-049",
+   "vasc-m1-087",
+   "vasc-m1-091",
+   "vasc-m1-093",
+   "vasc-m1-098",
+   "vasc-m1-099",
+   "vasc-x-084",
+   "vasc-x-114",
+   "vasc-x-033",
+   "vasc-m2-019",
+   "vasc-x-061",
+   "vasc-x-069",
+   "vasc-x-093",
+   "vasc-m3-032",
+   "vasc-m3-037",
+   "vasc-m3-049",
+   "vasc-m3-089",
+   "vasc-m3-093",
+   "vasc-x-032"
+  ]
+ },
+ {
+  "term": "Cold immersion test",
+  "aliases": [
+   "cold immersion"
+  ],
+  "definition": "Measures digit temperature recovery after immersing hands in ice water; delayed recovery suggests vasospasm (Raynaud).",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-m1-096",
+   "vasc-m2-015",
+   "vasc-m2-017"
+  ]
+ },
+ {
+  "term": "Collateral arteries",
+  "aliases": [],
+  "definition": "Alternative pathways that develop around occlusions; typically more numerous, tortuous, and smaller than native vessels.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Common carotid artery (CCA)",
+  "aliases": [
+   "CCA"
+  ],
+  "definition": "Artery supplying the head; normally low-resistance with forward diastolic flow because 70 to 80% of its flow enters the ICA.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-001",
+   "vasc-m1-003",
+   "vasc-m1-004",
+   "vasc-m1-006",
+   "vasc-m1-008",
+   "vasc-m1-013",
+   "vasc-m1-014",
+   "vasc-m1-015",
+   "vasc-m1-016",
+   "vasc-m1-031",
+   "vasc-x-013",
+   "vasc-x-053",
+   "vasc-x-027",
+   "vasc-x-030",
+   "vasc-m2-009",
+   "vasc-m2-041",
+   "vasc-x-006",
+   "vasc-x-007",
+   "vasc-x-031",
+   "vasc-x-034",
+   "vasc-m3-001",
+   "vasc-m3-002",
+   "vasc-m3-005",
+   "vasc-m3-011",
+   "vasc-m3-013",
+   "vasc-x-041",
+   "vasc-x-002",
+   "vasc-x-120",
+   "vasc-x-017",
+   "vasc-x-032",
+   "vasc-x-040"
+  ]
+ },
+ {
+  "term": "Common femoral vein",
+  "aliases": [],
+  "definition": "Major vein at groin level; assessed for phasicity and augmentation to detect iliac or femoral obstruction.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-051",
+   "vasc-m1-052",
+   "vasc-m1-059",
+   "vasc-m1-061",
+   "vasc-m1-065",
+   "vasc-m1-069",
+   "vasc-m2-065",
+   "vasc-m2-077",
+   "vasc-m2-080",
+   "vasc-m2-083",
+   "vasc-x-115",
+   "vasc-x-140",
+   "vasc-x-134",
+   "vasc-x-150",
+   "vasc-x-156",
+   "vasc-x-162",
+   "vasc-m3-057",
+   "vasc-m3-066",
+   "vasc-m3-067",
+   "vasc-x-136",
+   "vasc-x-133",
+   "vasc-x-124",
+   "vasc-x-170"
+  ]
+ },
+ {
+  "term": "Common femoral vein (CFV)",
+  "aliases": [
+   "CFV",
+   "common femoral vein"
+  ],
+  "definition": "Formed by the femoral and deep femoral veins; continues as the external iliac vein above the inguinal ligament.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-051",
+   "vasc-m1-052",
+   "vasc-m1-059",
+   "vasc-m1-061",
+   "vasc-m1-065",
+   "vasc-m1-069",
+   "vasc-m2-065",
+   "vasc-m2-077",
+   "vasc-m2-080",
+   "vasc-m2-083",
+   "vasc-x-115",
+   "vasc-x-140",
+   "vasc-x-134",
+   "vasc-x-150",
+   "vasc-x-156",
+   "vasc-x-162",
+   "vasc-m3-057",
+   "vasc-m3-066",
+   "vasc-m3-067",
+   "vasc-x-136",
+   "vasc-x-133",
+   "vasc-x-124",
+   "vasc-x-170"
+  ]
+ },
+ {
+  "term": "Compartment syndrome",
+  "aliases": [],
+  "definition": "Increased pressure within muscle fascial compartments, causing ischemia; due to swelling, not atherosclerosis.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-083",
+   "vasc-x-085"
+  ]
+ },
+ {
+  "term": "Complete palmar arch",
+  "aliases": [],
+  "definition": "Full arterial loop in hand connecting radial and ulnar arteries; patency tested with PPG and compression.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m2-018"
+  ]
+ },
+ {
+  "term": "Compressibility",
+  "aliases": [],
+  "definition": "Ultrasound test where veins are compressed transversely; lack indicates thrombosis or incompressibility.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-055",
+   "vasc-m1-075",
+   "vasc-m2-065"
+  ]
+ },
+ {
+  "term": "Compression maneuver",
+  "aliases": [
+   "compressibility",
+   "compression exam"
+  ],
+  "definition": "Transducer pressure in transverse view every 1 to 2 cm along deep veins; full wall coaptation means no thrombus.",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-m1-054",
+   "vasc-m1-055",
+   "vasc-m1-074",
+   "vasc-m1-075",
+   "vasc-m2-065"
+  ]
+ },
+ {
+  "term": "Compression therapy",
+  "aliases": [
+   "compression bandaging",
+   "compression stockings"
+  ],
+  "definition": "External compression for venous disease; ABI should be checked first because compression can worsen arterial ischemia.",
+  "category": "Treatment",
+  "questionIds": [
+   "vasc-m1-071",
+   "vasc-x-155",
+   "vasc-x-151"
+  ]
+ },
+ {
+  "term": "Continuity principle",
+  "aliases": [
+   "continuity"
+  ],
+  "definition": "Volume flow equals area x velocity and stays constant, so reducing area raises velocity proportionally.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-x-072"
+  ]
+ },
+ {
+  "term": "Continuous Doppler waveform",
+  "aliases": [],
+  "definition": "Non-phasic, steady flow signal; indicates proximal venous obstruction (e.g., brachiocephalic or SVC).",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Continuous-wave Doppler (CW)",
+  "aliases": [
+   "continuous-wave",
+   "CW"
+  ],
+  "definition": "Doppler transmitting and receiving continuously with separate elements; no aliasing but no depth resolution.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-x-104",
+   "vasc-x-049",
+   "vasc-x-076",
+   "vasc-m3-096",
+   "vasc-x-055"
+  ]
+ },
+ {
+  "term": "Contrast-enhanced ultrasound",
+  "aliases": [
+   "microbubbles",
+   "contrast agent"
+  ],
+  "definition": "Imaging with intravascular microbubble agents, using low MI to detect slow flow such as endoleaks.",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-x-223",
+   "vasc-x-222",
+   "vasc-x-220",
+   "vasc-x-224"
+  ]
+ },
+ {
+  "term": "Corona phlebectatica",
+  "aliases": [],
+  "definition": "A fan-shaped pattern of small dilated intradermal veins around the ankle or foot, an early sign of chronic venous disease.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-m1-073",
+   "vasc-x-153"
+  ]
+ },
+ {
+  "term": "Coronal orientation",
+  "aliases": [],
+  "definition": "Imaging plane dividing body into front/back; not standard for vein compressibility (transverse is preferred).",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Coronary-subclavian steal",
+  "aliases": [],
+  "definition": "Reversal of flow in an internal mammary artery coronary bypass graft due to proximal subclavian stenosis, diverting blood from the heart to the arm and causing angina.",
+  "category": "Syndrome",
+  "questionIds": [
+   "vasc-x-015"
+  ]
+ },
+ {
+  "term": "Cyanosis",
+  "aliases": [
+   "cyanotic",
+   "blue discoloration"
+  ],
+  "definition": "Bluish skin discoloration from deoxygenated blood. Seen in blue toe syndrome, phlegmasia cerulea dolens and vasospastic attacks.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-m1-067",
+   "vasc-m1-096",
+   "vasc-m3-075"
+  ]
+ },
+ {
+  "term": "D-dimer",
+  "aliases": [],
+  "definition": "A fibrin breakdown product. A negative high-sensitivity D-dimer with low pretest probability essentially excludes DVT; a positive result is nonspecific.",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-m1-071",
+   "vasc-m1-074",
+   "vasc-m1-080"
+  ]
+ },
+ {
+  "term": "Deep femoral artery",
+  "aliases": [
+   "profunda femoris"
+  ],
+  "definition": "Supplies the thigh and is the main collateral source around SFA occlusion via geniculate branches.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-035",
+   "vasc-m1-052",
+   "vasc-m1-085",
+   "vasc-m1-099",
+   "vasc-x-115",
+   "vasc-x-103",
+   "vasc-x-105",
+   "vasc-m3-017",
+   "vasc-x-097"
+  ]
+ },
+ {
+  "term": "Deep vein thrombosis (DVT)",
+  "aliases": [
+   "DVT"
+  ],
+  "definition": "Thrombus in a deep vein. Primary duplex criterion is noncompressibility. Proximal (iliac, femoral, popliteal) DVT carries the greatest pulmonary embolism risk.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-067",
+   "vasc-m1-068",
+   "vasc-m1-070",
+   "vasc-m1-072",
+   "vasc-m1-074",
+   "vasc-m1-075",
+   "vasc-m1-076",
+   "vasc-m1-078",
+   "vasc-m1-080",
+   "vasc-m1-093",
+   "vasc-x-142",
+   "vasc-x-152",
+   "vasc-x-171",
+   "vasc-m2-070",
+   "vasc-m2-072",
+   "vasc-m2-077",
+   "vasc-m2-082",
+   "vasc-x-128",
+   "vasc-x-138",
+   "vasc-x-129",
+   "vasc-x-140",
+   "vasc-x-085",
+   "vasc-x-143",
+   "vasc-x-069",
+   "vasc-x-150",
+   "vasc-x-156",
+   "vasc-x-159",
+   "vasc-x-162",
+   "vasc-m3-050",
+   "vasc-m3-061",
+   "vasc-m3-064",
+   "vasc-m3-065",
+   "vasc-m3-067",
+   "vasc-m3-068",
+   "vasc-m3-071",
+   "vasc-m3-073",
+   "vasc-m3-074",
+   "vasc-x-135",
+   "vasc-x-136",
+   "vasc-x-139"
+  ]
+ },
+ {
+  "term": "Deep venous thrombosis (DVT)",
+  "aliases": [],
+  "definition": "Blood clot in deep veins, causing secondary venous insufficiency; history can lead to reflux.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-067",
+   "vasc-m1-068",
+   "vasc-m1-070",
+   "vasc-m1-072",
+   "vasc-m1-074",
+   "vasc-m1-075",
+   "vasc-m1-076",
+   "vasc-m1-078",
+   "vasc-m1-080",
+   "vasc-x-142",
+   "vasc-x-171",
+   "vasc-m2-070",
+   "vasc-m2-072",
+   "vasc-m2-077",
+   "vasc-m2-082",
+   "vasc-x-128",
+   "vasc-x-138",
+   "vasc-x-140",
+   "vasc-x-150",
+   "vasc-x-156",
+   "vasc-x-159",
+   "vasc-x-162",
+   "vasc-m3-050",
+   "vasc-m3-061",
+   "vasc-m3-065",
+   "vasc-m3-067",
+   "vasc-m3-068",
+   "vasc-m3-071",
+   "vasc-m3-073",
+   "vasc-m3-074",
+   "vasc-x-135",
+   "vasc-x-136",
+   "vasc-x-139"
+  ]
+ },
+ {
+  "term": "Diabetic neuropathy",
+  "aliases": [],
+  "definition": "Nerve damage from diabetes, causing foot issues but not directly blue toe syndrome.",
+  "category": "Pathology",
+  "questionIds": [
+   "vasc-m2-068"
+  ]
+ },
+ {
+  "term": "Diastolic flow",
+  "aliases": [],
+  "definition": "Blood flow during heart relaxation; increased in low-resistance beds or AVFs.",
+  "category": "Doppler",
+  "questionIds": [
+   "vasc-m1-001",
+   "vasc-m1-006",
+   "vasc-m1-007",
+   "vasc-m1-017",
+   "vasc-m1-089",
+   "vasc-x-016",
+   "vasc-x-187",
+   "vasc-m2-001",
+   "vasc-m2-014",
+   "vasc-m2-022",
+   "vasc-m2-032",
+   "vasc-m2-057",
+   "vasc-x-001",
+   "vasc-x-006",
+   "vasc-m3-003",
+   "vasc-m3-008",
+   "vasc-m3-010",
+   "vasc-m3-014",
+   "vasc-m3-024",
+   "vasc-m3-041",
+   "vasc-m3-063",
+   "vasc-x-111",
+   "vasc-x-074",
+   "vasc-x-188",
+   "vasc-x-099",
+   "vasc-x-206",
+   "vasc-x-208"
+  ]
+ },
+ {
+  "term": "Dicrotic notch",
+  "aliases": [],
+  "definition": "The small notch on the downslope of an arterial pulse or PPG waveform. Its loss suggests proximal obstruction; a notch high near the peak (peaked pulse) suggests increased vasomotor tone.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-x-068",
+   "vasc-x-064",
+   "vasc-m3-091"
+  ]
+ },
+ {
+  "term": "Diplopia",
+  "aliases": [
+   "double vision"
+  ],
+  "definition": "Double vision. Together with vertigo, ataxia and dysarthria it suggests vertebrobasilar (posterior circulation) ischemia rather than a carotid territory event.",
+  "category": "Symptom",
+  "questionIds": [
+   "vasc-m1-048"
+  ]
+ },
+ {
+  "term": "Dissection",
+  "aliases": [
+   "arterial dissection",
+   "intimal flap"
+  ],
+  "definition": "A tear in the intima that lets blood enter the wall, creating a mobile intimal flap and true and false lumens, or an intramural hematoma narrowing the lumen.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-018",
+   "vasc-m1-045",
+   "vasc-x-175",
+   "vasc-x-179",
+   "vasc-x-053",
+   "vasc-x-016",
+   "vasc-x-033",
+   "vasc-m2-019",
+   "vasc-m2-020",
+   "vasc-m2-052",
+   "vasc-x-138",
+   "vasc-x-007",
+   "vasc-x-010",
+   "vasc-x-096",
+   "vasc-m3-010",
+   "vasc-m3-012",
+   "vasc-m3-014",
+   "vasc-m3-037",
+   "vasc-x-008",
+   "vasc-x-144",
+   "vasc-x-011",
+   "vasc-x-032"
+  ]
+ },
+ {
+  "term": "Dizziness",
+  "aliases": [],
+  "definition": "A nonspecific feeling of lightheadedness or imbalance. With arm exercise or head turning it can suggest subclavian steal or positional vertebral artery compression.",
+  "category": "Symptom",
+  "questionIds": [
+   "vasc-m1-049",
+   "vasc-x-039"
+  ]
+ },
+ {
+  "term": "Doppler angle",
+  "aliases": [
+   "angle correction",
+   "insonation angle"
+  ],
+  "definition": "Angle between the beam and flow; should be 60 degrees or less for velocity measurement, with the cursor aligned to local flow direction.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-m1-016",
+   "vasc-m1-018",
+   "vasc-m1-022",
+   "vasc-m1-023",
+   "vasc-m1-024",
+   "vasc-x-027",
+   "vasc-m2-031",
+   "vasc-m2-034",
+   "vasc-x-047",
+   "vasc-m3-006",
+   "vasc-m3-013",
+   "vasc-m3-038",
+   "vasc-m3-039",
+   "vasc-x-041",
+   "vasc-x-048",
+   "vasc-x-050",
+   "vasc-x-037"
+  ]
+ },
+ {
+  "term": "Duplex exam",
+  "aliases": [],
+  "definition": "Ultrasound combining B-mode imaging and Doppler for vascular assessment; used post-endarterectomy or for veins/arteries.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-009",
+   "vasc-m1-013",
+   "vasc-m1-037",
+   "vasc-m1-039",
+   "vasc-m1-040",
+   "vasc-m1-042",
+   "vasc-m1-064",
+   "vasc-m1-072",
+   "vasc-m2-077",
+   "vasc-x-001",
+   "vasc-x-004",
+   "vasc-x-005",
+   "vasc-x-007",
+   "vasc-x-069",
+   "vasc-x-225",
+   "vasc-x-150",
+   "vasc-x-162",
+   "vasc-m3-001",
+   "vasc-m3-004",
+   "vasc-m3-012",
+   "vasc-m3-049",
+   "vasc-m3-050",
+   "vasc-m3-079",
+   "vasc-m3-096",
+   "vasc-x-002",
+   "vasc-x-045",
+   "vasc-x-216",
+   "vasc-x-186"
+  ]
+ },
+ {
+  "term": "Dysarthria",
+  "aliases": [
+   "slurred speech"
+  ],
+  "definition": "Slurred or poorly articulated speech from impaired muscle control. A posterior circulation (vertebrobasilar) symptom when combined with vertigo, diplopia and ataxia.",
+  "category": "Symptom",
+  "questionIds": [
+   "vasc-m1-048",
+   "vasc-m3-047"
+  ]
+ },
+ {
+  "term": "Dysphagia",
+  "aliases": [],
+  "definition": "Difficulty swallowing. An aberrant right subclavian artery passing behind the esophagus can occasionally cause it.",
+  "category": "Symptom",
+  "questionIds": [
+   "vasc-m1-031"
+  ]
+ },
+ {
+  "term": "Dysphasia",
+  "aliases": [],
+  "definition": "Difficulty speaking, a hemispheric symptom from carotid territory ischemia.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Early systolic peak",
+  "aliases": [],
+  "definition": "Sharp upstroke in Doppler waveform; normal in renal segmental arteries, indicating no proximal stenosis.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Edema",
+  "aliases": [
+   "swelling"
+  ],
+  "definition": "Swelling from excess interstitial fluid. Nonspecific; causes include venous obstruction or insufficiency, lymphedema, heart failure and hypoproteinemia.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-m1-070",
+   "vasc-m1-077",
+   "vasc-m1-080",
+   "vasc-x-145",
+   "vasc-x-092",
+   "vasc-x-161",
+   "vasc-x-033",
+   "vasc-x-168",
+   "vasc-x-205",
+   "vasc-m2-016",
+   "vasc-m2-059",
+   "vasc-m2-061",
+   "vasc-m2-069",
+   "vasc-m2-070",
+   "vasc-x-127",
+   "vasc-x-138",
+   "vasc-x-141",
+   "vasc-x-085",
+   "vasc-x-146",
+   "vasc-x-150",
+   "vasc-x-166",
+   "vasc-m3-049",
+   "vasc-m3-057",
+   "vasc-m3-068",
+   "vasc-m3-073",
+   "vasc-m3-075",
+   "vasc-m3-084",
+   "vasc-x-139",
+   "vasc-x-197",
+   "vasc-x-167",
+   "vasc-x-170"
+  ]
+ },
+ {
+  "term": "Emboli",
+  "aliases": [],
+  "definition": "Clots or debris traveling in bloodstream; main cause of acute lower extremity ischemia or blue toe.",
+  "category": "Pathology",
+  "questionIds": [
+   "vasc-m1-044",
+   "vasc-m1-047",
+   "vasc-m1-049",
+   "vasc-m1-094",
+   "vasc-m1-096",
+   "vasc-x-080",
+   "vasc-x-145",
+   "vasc-x-171",
+   "vasc-m2-007",
+   "vasc-m2-019",
+   "vasc-m2-082",
+   "vasc-x-105",
+   "vasc-x-189",
+   "vasc-x-159"
+  ]
+ },
+ {
+  "term": "Embolism",
+  "aliases": [
+   "embolus",
+   "emboli"
+  ],
+  "definition": "Blockage by material carried in the bloodstream. Arterial emboli often come from the heart in atrial fibrillation and lodge at branch points such as the common femoral bifurcation.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-044",
+   "vasc-m1-047",
+   "vasc-m1-049",
+   "vasc-m1-077",
+   "vasc-m1-093",
+   "vasc-m1-094",
+   "vasc-m1-096",
+   "vasc-x-080",
+   "vasc-x-084",
+   "vasc-x-145",
+   "vasc-x-098",
+   "vasc-x-171",
+   "vasc-m2-007",
+   "vasc-m2-019",
+   "vasc-m2-082",
+   "vasc-x-105",
+   "vasc-x-085",
+   "vasc-x-189",
+   "vasc-x-022",
+   "vasc-x-159",
+   "vasc-m3-067",
+   "vasc-x-011"
+  ]
+ },
+ {
+  "term": "End-diastolic velocity (EDV)",
+  "aliases": [
+   "EDV",
+   "end-diastolic velocity"
+  ],
+  "definition": "Velocity at the end of diastole; an ICA EDV above about 100 cm/s supports a 70% or greater stenosis.",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-m1-008",
+   "vasc-x-030",
+   "vasc-x-207",
+   "vasc-m2-048",
+   "vasc-x-006",
+   "vasc-m3-001",
+   "vasc-m3-002",
+   "vasc-x-186",
+   "vasc-x-208"
+  ]
+ },
+ {
+  "term": "Endarterectomy",
+  "aliases": [],
+  "definition": "See Carotid endarterectomy; general term for plaque removal from arteries.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-009",
+   "vasc-m1-010",
+   "vasc-m1-042",
+   "vasc-m1-043",
+   "vasc-x-038",
+   "vasc-m2-007",
+   "vasc-x-012",
+   "vasc-m3-012",
+   "vasc-x-011",
+   "vasc-x-020"
+  ]
+ },
+ {
+  "term": "Endoleak",
+  "aliases": [
+   "endoleaks"
+  ],
+  "definition": "Persistent flow in the aneurysm sac outside an endograft after EVAR. Type I: attachment site; II: branch vessel backfilling; III: device defect; IV: graft porosity.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-177",
+   "vasc-x-178",
+   "vasc-x-223",
+   "vasc-m2-043",
+   "vasc-m2-044",
+   "vasc-m2-045",
+   "vasc-x-086"
+  ]
+ },
+ {
+  "term": "Endotension",
+  "aliases": [],
+  "definition": "Growth of the aneurysm sac after EVAR without a visible endoleak; requires further evaluation.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-178",
+   "vasc-m2-045"
+  ]
+ },
+ {
+  "term": "Endovascular aneurysm repair (EVAR)",
+  "aliases": [
+   "EVAR"
+  ],
+  "definition": "Repair of an aneurysm with a stent graft placed through the arteries. Success means a stable or shrinking sac with no flow outside the graft.",
+  "category": "Treatment",
+  "questionIds": [
+   "vasc-x-177",
+   "vasc-x-178",
+   "vasc-x-223",
+   "vasc-m2-043",
+   "vasc-m2-044",
+   "vasc-m2-045"
+  ]
+ },
+ {
+  "term": "Endovenous heat-induced thrombosis (EHIT)",
+  "aliases": [
+   "EHIT"
+  ],
+  "definition": "Thrombus extending from a thermally ablated superficial vein across the junction into the deep vein, checked on early post-ablation duplex.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m2-077",
+   "vasc-m2-078",
+   "vasc-m2-080",
+   "vasc-x-156"
+  ]
+ },
+ {
+  "term": "Endovenous thermal ablation",
+  "aliases": [
+   "thermal ablation",
+   "endothermal"
+  ],
+  "definition": "Closure of a refluxing superficial vein with a heat-generating catheter, guided by ultrasound.",
+  "category": "Treatment",
+  "questionIds": [
+   "vasc-x-152",
+   "vasc-m2-077",
+   "vasc-m2-078",
+   "vasc-m2-079",
+   "vasc-m2-080",
+   "vasc-m2-081",
+   "vasc-x-117",
+   "vasc-x-156",
+   "vasc-x-151"
+  ]
+ },
+ {
+  "term": "Ensemble length",
+  "aliases": [
+   "ensemble",
+   "packet"
+  ],
+  "definition": "Number of pulses per color line; longer ensembles improve slow-flow detection but lower frame rate.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-x-043",
+   "vasc-x-044",
+   "vasc-x-042"
+  ]
+ },
+ {
+  "term": "External carotid artery (ECA)",
+  "aliases": [
+   "ECA"
+  ],
+  "definition": "Supplies the face and scalp; high-resistance waveform with cervical branches, confirmed with a temporal tap.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-001",
+   "vasc-m1-006",
+   "vasc-m1-007",
+   "vasc-m1-011",
+   "vasc-m1-013",
+   "vasc-m1-015",
+   "vasc-m1-043",
+   "vasc-m1-047",
+   "vasc-x-024",
+   "vasc-m2-008",
+   "vasc-m2-009",
+   "vasc-m2-010",
+   "vasc-m2-012",
+   "vasc-x-005",
+   "vasc-x-006",
+   "vasc-x-028",
+   "vasc-m3-003",
+   "vasc-m3-015",
+   "vasc-x-040"
+  ]
+ },
+ {
+  "term": "External iliac artery endofibrosis",
+  "aliases": [
+   "endofibrosis"
+  ],
+  "definition": "Intimal fibrosis of the external iliac artery in endurance cyclists, causing symptoms and pressure drops only at maximal exertion.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-083"
+  ]
+ },
+ {
+  "term": "Facial swelling",
+  "aliases": [],
+  "definition": "Symptom of superior vena cava syndrome or central obstruction, with edema and dyspnea.",
+  "category": "Pathology",
+  "questionIds": []
+ },
+ {
+  "term": "Femoral vein",
+  "aliases": [],
+  "definition": "Deep vein in thigh; assessed for reflux or obstruction; valves are numerous here.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-046",
+   "vasc-m1-051",
+   "vasc-m1-052",
+   "vasc-m1-054",
+   "vasc-m1-059",
+   "vasc-m1-061",
+   "vasc-m1-064",
+   "vasc-m1-065",
+   "vasc-m1-069",
+   "vasc-m1-078",
+   "vasc-x-122",
+   "vasc-x-168",
+   "vasc-m2-065",
+   "vasc-m2-067",
+   "vasc-m2-077",
+   "vasc-m2-080",
+   "vasc-m2-083",
+   "vasc-x-115",
+   "vasc-x-140",
+   "vasc-x-134",
+   "vasc-x-150",
+   "vasc-x-156",
+   "vasc-x-162",
+   "vasc-m3-050",
+   "vasc-m3-051",
+   "vasc-m3-052",
+   "vasc-m3-056",
+   "vasc-m3-057",
+   "vasc-m3-059",
+   "vasc-m3-066",
+   "vasc-m3-067",
+   "vasc-x-135",
+   "vasc-x-109",
+   "vasc-x-136",
+   "vasc-x-133",
+   "vasc-x-124",
+   "vasc-x-148",
+   "vasc-x-167",
+   "vasc-x-170"
+  ]
+ },
+ {
+  "term": "Fibromuscular dysplasia",
+  "aliases": [],
+  "definition": "Nonatherosclerotic arterial disease causing beading/narrowing; commonly affects distal internal carotid or renal arteries.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-018",
+   "vasc-x-179",
+   "vasc-x-182",
+   "vasc-m2-050",
+   "vasc-x-009",
+   "vasc-x-010",
+   "vasc-m3-011",
+   "vasc-m3-087",
+   "vasc-x-032"
+  ]
+ },
+ {
+  "term": "Fibromuscular dysplasia (FMD)",
+  "aliases": [
+   "FMD",
+   "string-of-beads"
+  ],
+  "definition": "A nonatherosclerotic arteriopathy, usually in young to middle-aged women, giving a beaded (string-of-beads) appearance of the mid-to-distal renal or internal carotid artery.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-018",
+   "vasc-x-179",
+   "vasc-x-182",
+   "vasc-m2-050",
+   "vasc-x-009",
+   "vasc-x-010",
+   "vasc-m3-011",
+   "vasc-m3-087",
+   "vasc-x-032"
+  ]
+ },
+ {
+  "term": "Flow separation",
+  "aliases": [
+   "boundary layer"
+  ],
+  "definition": "A zone of transient reversed flow along the outer wall of the carotid bulb, a normal finding.",
+  "category": "Physiology",
+  "questionIds": [
+   "vasc-m1-002",
+   "vasc-m1-009",
+   "vasc-m1-014",
+   "vasc-m2-026"
+  ]
+ },
+ {
+  "term": "Free-floating thrombus",
+  "aliases": [
+   "free-floating"
+  ],
+  "definition": "A mobile thrombus tail not attached to the vein wall, with higher embolic risk; a critical finding to report.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-x-226",
+   "vasc-x-137",
+   "vasc-m3-064",
+   "vasc-m3-065",
+   "vasc-m3-066"
+  ]
+ },
+ {
+  "term": "Gaiter area",
+  "aliases": [],
+  "definition": "Lower medial leg region where venous ulcers often occur due to insufficiency.",
+  "category": "Pathology",
+  "questionIds": [
+   "vasc-m2-068"
+  ]
+ },
+ {
+  "term": "Gangrene",
+  "aliases": [
+   "venous gangrene"
+  ],
+  "definition": "Tissue death from loss of blood supply. Venous gangrene can follow phlegmasia cerulea dolens when venous outflow obstruction compromises arterial perfusion.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-m1-067",
+   "vasc-m1-077",
+   "vasc-m3-075"
+  ]
+ },
+ {
+  "term": "Gastrocnemius muscle",
+  "aliases": [],
+  "definition": "Calf muscle; can compress popliteal artery in entrapment syndromes.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m3-055",
+   "vasc-m3-073",
+   "vasc-x-139"
+  ]
+ },
+ {
+  "term": "Giacomini vein",
+  "aliases": [
+   "intersaphenous vein"
+  ],
+  "definition": "A thigh extension of the small saphenous vein that connects to the great saphenous vein and can carry reflux between them.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m3-053",
+   "vasc-x-164"
+  ]
+ },
+ {
+  "term": "Giant cell arteritis",
+  "aliases": [],
+  "definition": "Large-vessel vasculitis in patients over about 50 with headache, jaw claudication and high sedimentation rate. Duplex shows a noncompressible hypoechoic halo around the temporal artery lumen.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-033",
+   "vasc-x-079"
+  ]
+ },
+ {
+  "term": "Great saphenous vein",
+  "aliases": [],
+  "definition": "Long superficial leg vein; common source of reflux in venous insufficiency.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-051",
+   "vasc-m1-052",
+   "vasc-m1-053",
+   "vasc-m1-057",
+   "vasc-m1-069",
+   "vasc-m1-076",
+   "vasc-m1-079",
+   "vasc-m1-096",
+   "vasc-x-122",
+   "vasc-x-142",
+   "vasc-x-152",
+   "vasc-x-155",
+   "vasc-x-158",
+   "vasc-x-168",
+   "vasc-m2-067",
+   "vasc-m2-077",
+   "vasc-m2-079",
+   "vasc-m2-080",
+   "vasc-m2-083",
+   "vasc-x-115",
+   "vasc-x-117",
+   "vasc-x-140",
+   "vasc-x-123",
+   "vasc-x-156",
+   "vasc-m3-045",
+   "vasc-m3-050",
+   "vasc-m3-051",
+   "vasc-m3-052",
+   "vasc-m3-053",
+   "vasc-m3-055",
+   "vasc-m3-056",
+   "vasc-m3-057",
+   "vasc-m3-067",
+   "vasc-x-148",
+   "vasc-x-099",
+   "vasc-x-157",
+   "vasc-x-160",
+   "vasc-x-164"
+  ]
+ },
+ {
+  "term": "Great saphenous vein (GSV)",
+  "aliases": [
+   "GSV",
+   "great saphenous vein"
+  ],
+  "definition": "The longest superficial vein, starting anterior to the medial malleolus and joining the common femoral vein at the saphenofemoral junction.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-051",
+   "vasc-m1-052",
+   "vasc-m1-053",
+   "vasc-m1-057",
+   "vasc-m1-069",
+   "vasc-m1-076",
+   "vasc-m1-079",
+   "vasc-m1-096",
+   "vasc-x-122",
+   "vasc-x-142",
+   "vasc-x-152",
+   "vasc-x-155",
+   "vasc-x-158",
+   "vasc-x-168",
+   "vasc-m2-067",
+   "vasc-m2-077",
+   "vasc-m2-079",
+   "vasc-m2-080",
+   "vasc-m2-083",
+   "vasc-x-115",
+   "vasc-x-117",
+   "vasc-x-140",
+   "vasc-x-123",
+   "vasc-x-156",
+   "vasc-m3-045",
+   "vasc-m3-050",
+   "vasc-m3-051",
+   "vasc-m3-052",
+   "vasc-m3-053",
+   "vasc-m3-055",
+   "vasc-m3-056",
+   "vasc-m3-057",
+   "vasc-m3-067",
+   "vasc-x-148",
+   "vasc-x-099",
+   "vasc-x-157",
+   "vasc-x-160",
+   "vasc-x-164"
+  ]
+ },
+ {
+  "term": "Halo sign",
+  "aliases": [
+   "halo"
+  ],
+  "definition": "A hypoechoic ring of wall edema around the temporal artery lumen that does not disappear with compression; characteristic of giant cell arteritis.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-x-033"
+  ]
+ },
+ {
+  "term": "Headache",
+  "aliases": [],
+  "definition": "Head pain. A new temporal headache in an older patient suggests giant cell arteritis; a severe ipsilateral headache after endarterectomy suggests cerebral hyperperfusion syndrome.",
+  "category": "Symptom",
+  "questionIds": [
+   "vasc-x-033",
+   "vasc-x-038",
+   "vasc-m3-010"
+  ]
+ },
+ {
+  "term": "Hematoma",
+  "aliases": [],
+  "definition": "An extravascular collection of blood with no internal flow and no connection to the vessel.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-018",
+   "vasc-m1-045",
+   "vasc-m2-058",
+   "vasc-m3-073",
+   "vasc-m3-080",
+   "vasc-x-078",
+   "vasc-x-139",
+   "vasc-x-008",
+   "vasc-x-184"
+  ]
+ },
+ {
+  "term": "Hematuria",
+  "aliases": [],
+  "definition": "Blood in the urine. With left flank pain it can suggest nutcracker syndrome (left renal vein compression).",
+  "category": "Symptom",
+  "questionIds": [
+   "vasc-m3-087"
+  ]
+ },
+ {
+  "term": "Hemiparesis",
+  "aliases": [],
+  "definition": "Weakness on one body side; hemispheric symptom from carotid ischemia.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Hepatic vein",
+  "aliases": [],
+  "definition": "Drains liver to IVC; normal flow is hepatofugal, pulsatile due to cardiac influence.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-192",
+   "vasc-x-195",
+   "vasc-m3-063",
+   "vasc-m3-082",
+   "vasc-m3-083",
+   "vasc-x-194",
+   "vasc-x-197"
+  ]
+ },
+ {
+  "term": "Hepatic vein thrombosis",
+  "aliases": [],
+  "definition": "Clot in hepatic veins; causes Budd-Chiari-like symptoms but not aliasing post-biopsy.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Hepatocellular carcinoma",
+  "aliases": [],
+  "definition": "Liver cancer; can invade veins but less commonly IVC than renal cell carcinoma.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Hepatofugal",
+  "aliases": [],
+  "definition": "Flow away from the liver in the portal system, a sign of portal hypertension.",
+  "category": "Physiology",
+  "questionIds": [
+   "vasc-m2-054",
+   "vasc-m3-083",
+   "vasc-x-191"
+  ]
+ },
+ {
+  "term": "Hepatopetal",
+  "aliases": [],
+  "definition": "Flow toward the liver, the normal direction in the portal vein.",
+  "category": "Physiology",
+  "questionIds": [
+   "vasc-x-193",
+   "vasc-m2-054",
+   "vasc-m2-055",
+   "vasc-x-192",
+   "vasc-m3-063"
+  ]
+ },
+ {
+  "term": "Hepatoportal circulation",
+  "aliases": [],
+  "definition": "System involving portal and hepatic veins; normal portal flow is hepatopetal, non-pulsatile; hepatic is hepatofugal, pulsatile.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "High resistive flow",
+  "aliases": [],
+  "definition": "Waveform with little diastolic flow; seen in muscular arteries or proximal to occlusion.",
+  "category": "Doppler",
+  "questionIds": []
+ },
+ {
+  "term": "Hyperemia",
+  "aliases": [
+   "hyperemic"
+  ],
+  "definition": "Increased blood flow. On TCD, high MCA velocities with a Lindegaard ratio below 3 suggest hyperemia rather than vasospasm.",
+  "category": "Physiology",
+  "questionIds": [
+   "vasc-m1-086",
+   "vasc-x-021",
+   "vasc-m2-004",
+   "vasc-m2-005",
+   "vasc-m2-006",
+   "vasc-x-063",
+   "vasc-m3-005",
+   "vasc-m3-093",
+   "vasc-x-111",
+   "vasc-x-133",
+   "vasc-x-077",
+   "vasc-x-099"
+  ]
+ },
+ {
+  "term": "Hyperpigmentation",
+  "aliases": [
+   "pigmentation"
+  ],
+  "definition": "Brownish skin discoloration of the lower leg from hemosiderin deposition in chronic venous hypertension (CEAP C4a).",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-m1-071",
+   "vasc-m2-068",
+   "vasc-m2-069",
+   "vasc-x-153",
+   "vasc-m3-070"
+  ]
+ },
+ {
+  "term": "Hypothenar hammer syndrome",
+  "aliases": [],
+  "definition": "Ulnar artery aneurysm or thrombosis over the hook of the hamate from repeated blunt trauma to the heel of the hand, with emboli to the ring and little fingers.",
+  "category": "Syndrome",
+  "questionIds": [
+   "vasc-x-080",
+   "vasc-m2-019"
+  ]
+ },
+ {
+  "term": "ICA/CCA ratio",
+  "aliases": [
+   "ICA/CCA"
+  ],
+  "definition": "ICA PSV divided by distal CCA PSV. Helps when velocities are globally changed; about 2 to 4 suggests 50 to 69% and above 4 suggests 70% or greater stenosis (SRU).",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-m1-008",
+   "vasc-m1-014",
+   "vasc-m1-016",
+   "vasc-m3-001",
+   "vasc-m3-002",
+   "vasc-m3-013"
+  ]
+ },
+ {
+  "term": "In-stent restenosis",
+  "aliases": [],
+  "definition": "Renarrowing within a stent, often graded with higher velocity thresholds than for a native ICA.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m3-006",
+   "vasc-m3-046"
+  ]
+ },
+ {
+  "term": "Incomplete palmar arch",
+  "aliases": [],
+  "definition": "Partial hand arterial loop; causes no PPG change with radial compression if ulnar is occluded.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m2-018"
+  ]
+ },
+ {
+  "term": "Infected (mycotic) aneurysm",
+  "aliases": [
+   "mycotic",
+   "infected aneurysms"
+  ],
+  "definition": "An infected aneurysm or pseudoaneurysm, typically saccular and irregular with fever, positive blood cultures and inflamed surrounding tissue.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-092",
+   "vasc-m3-080"
+  ]
+ },
+ {
+  "term": "Inferior mesenteric artery (IMA)",
+  "aliases": [
+   "IMA"
+  ],
+  "definition": "Aortic branch supplying the distal colon; a common source of type II endoleak after EVAR.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-178",
+   "vasc-m2-043",
+   "vasc-m2-051",
+   "vasc-x-106",
+   "vasc-m3-078"
+  ]
+ },
+ {
+  "term": "Inferior vena cava (IVC)",
+  "aliases": [
+   "IVC"
+  ],
+  "definition": "Large vein returning blood from the lower body to the right atrium; its obstruction causes bilateral continuous, nonphasic femoral venous flow.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-060",
+   "vasc-m1-062",
+   "vasc-m1-066",
+   "vasc-x-147",
+   "vasc-x-226",
+   "vasc-m2-053",
+   "vasc-m2-064",
+   "vasc-m2-066",
+   "vasc-m2-073",
+   "vasc-m2-075",
+   "vasc-m2-082",
+   "vasc-x-119",
+   "vasc-x-134",
+   "vasc-x-201",
+   "vasc-x-166",
+   "vasc-x-169",
+   "vasc-m3-081",
+   "vasc-x-133",
+   "vasc-x-197",
+   "vasc-x-200"
+  ]
+ },
+ {
+  "term": "Inflow artery occlusion",
+  "aliases": [],
+  "definition": "Blockage of artery supplying an AVF; causes reduced flow but not edema.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Innominate vein",
+  "aliases": [],
+  "definition": "Another name for brachiocephalic vein.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Internal carotid artery (ICA)",
+  "aliases": [
+   "ICA"
+  ],
+  "definition": "Supplies the brain and eye; low-resistance waveform with continuous diastolic flow and no cervical branches.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-001",
+   "vasc-m1-003",
+   "vasc-m1-004",
+   "vasc-m1-005",
+   "vasc-m1-006",
+   "vasc-m1-007",
+   "vasc-m1-008",
+   "vasc-m1-009",
+   "vasc-m1-011",
+   "vasc-m1-014",
+   "vasc-m1-015",
+   "vasc-m1-016",
+   "vasc-m1-017",
+   "vasc-m1-018",
+   "vasc-m1-027",
+   "vasc-m1-039",
+   "vasc-m1-040",
+   "vasc-m1-043",
+   "vasc-m1-047",
+   "vasc-m1-050",
+   "vasc-x-013",
+   "vasc-x-024",
+   "vasc-x-027",
+   "vasc-x-030",
+   "vasc-x-038",
+   "vasc-m2-003",
+   "vasc-m2-004",
+   "vasc-m2-006",
+   "vasc-m2-008",
+   "vasc-m2-009",
+   "vasc-m2-010",
+   "vasc-m2-012",
+   "vasc-m2-037",
+   "vasc-m2-041",
+   "vasc-x-004",
+   "vasc-x-005",
+   "vasc-x-006",
+   "vasc-x-009",
+   "vasc-x-010",
+   "vasc-x-051",
+   "vasc-x-054",
+   "vasc-x-028",
+   "vasc-x-034",
+   "vasc-m3-001",
+   "vasc-m3-002",
+   "vasc-m3-003",
+   "vasc-m3-006",
+   "vasc-m3-008",
+   "vasc-m3-010",
+   "vasc-m3-011",
+   "vasc-m3-013",
+   "vasc-m3-015",
+   "vasc-m3-019",
+   "vasc-m3-043",
+   "vasc-x-003",
+   "vasc-x-050",
+   "vasc-x-011",
+   "vasc-x-020",
+   "vasc-x-023",
+   "vasc-x-026",
+   "vasc-x-032",
+   "vasc-x-037",
+   "vasc-x-040"
+  ]
+ },
+ {
+  "term": "Internal jugular vein",
+  "aliases": [],
+  "definition": "Major neck vein draining brain; obstruction doesn't cause continuous subclavian flow.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-145",
+   "vasc-x-147",
+   "vasc-m2-084",
+   "vasc-x-012",
+   "vasc-x-118",
+   "vasc-x-120"
+  ]
+ },
+ {
+  "term": "Internal jugular vein (IJ)",
+  "aliases": [
+   "internal jugular vein"
+  ],
+  "definition": "Major neck vein lateral to the carotid artery draining the brain and face; site of Lemierre syndrome and catheter thrombus.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-145",
+   "vasc-x-147",
+   "vasc-m2-063",
+   "vasc-m2-084",
+   "vasc-x-012",
+   "vasc-x-118",
+   "vasc-x-120"
+  ]
+ },
+ {
+  "term": "Intima-media thickness (IMT)",
+  "aliases": [
+   "IMT"
+  ],
+  "definition": "The thickness from the lumen-intima to the media-adventitia interface, measured on the far wall of the distal CCA (about 1 cm below the bulb), excluding plaque; a cardiovascular risk marker.",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-m1-003",
+   "vasc-x-029"
+  ]
+ },
+ {
+  "term": "Intrinsic compression",
+  "aliases": [],
+  "definition": "External pressure on vessels; not typical for blue toe but seen in syndromes like median arcuate.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Ipsilateral arm edema",
+  "aliases": [],
+  "definition": "Swelling on same side as AVF; indicates central venous obstruction.",
+  "category": "Pathology",
+  "questionIds": []
+ },
+ {
+  "term": "Ischemic rest pain",
+  "aliases": [
+   "rest pain"
+  ],
+  "definition": "Burning forefoot pain at rest, worse when supine and relieved by dangling the foot. Indicates severe arterial insufficiency (chronic limb-threatening ischemia).",
+  "category": "Symptom",
+  "questionIds": [
+   "vasc-m1-091",
+   "vasc-m3-089"
+  ]
+ },
+ {
+  "term": "Jaw claudication",
+  "aliases": [],
+  "definition": "Jaw pain with chewing. A classic symptom of giant cell (temporal) arteritis in patients over about 50.",
+  "category": "Symptom",
+  "questionIds": [
+   "vasc-x-033"
+  ]
+ },
+ {
+  "term": "Klippel-Trenaunay syndrome",
+  "aliases": [],
+  "definition": "Congenital capillary malformation, limb overgrowth and venous malformations, often with a persistent lateral marginal vein; no significant AV fistulas.",
+  "category": "Syndrome",
+  "questionIds": [
+   "vasc-x-164"
+  ]
+ },
+ {
+  "term": "Laminar flow",
+  "aliases": [
+   "laminar"
+  ],
+  "definition": "Orderly flow in layers, fastest at the center. Parabolic flow has a mean velocity half the centerline velocity.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-m2-023",
+   "vasc-m2-024",
+   "vasc-m2-031",
+   "vasc-m3-025",
+   "vasc-x-203"
+  ]
+ },
+ {
+  "term": "Lateral resolution",
+  "aliases": [],
+  "definition": "Ability to separate side-by-side structures; best at the focal zone where the beam is narrowest.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-m1-019",
+   "vasc-m1-020"
+  ]
+ },
+ {
+  "term": "Left ventricular assist device (LVAD)",
+  "aliases": [
+   "LVAD"
+  ],
+  "definition": "A pump supporting the heart; continuous-flow devices produce low-pulsatility, nearly continuous arterial waveforms.",
+  "category": "Treatment",
+  "questionIds": [
+   "vasc-x-002",
+   "vasc-x-003"
+  ]
+ },
+ {
+  "term": "Lemierre syndrome",
+  "aliases": [],
+  "definition": "Septic thrombophlebitis of the internal jugular vein after an oropharyngeal infection, often Fusobacterium, with risk of septic pulmonary emboli.",
+  "category": "Syndrome",
+  "questionIds": [
+   "vasc-x-145"
+  ]
+ },
+ {
+  "term": "Leriche syndrome",
+  "aliases": [
+   "aortoiliac occlusive disease"
+  ],
+  "definition": "Distal aortic or bilateral iliac occlusion causing buttock and thigh claudication, erectile dysfunction and absent or diminished femoral pulses.",
+  "category": "Syndrome",
+  "questionIds": [
+   "vasc-m1-098",
+   "vasc-x-083",
+   "vasc-m3-092"
+  ]
+ },
+ {
+  "term": "Lesser sac",
+  "aliases": [],
+  "definition": "Peritoneal space; not location of abdominal aorta.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Lindegaard ratio",
+  "aliases": [],
+  "definition": "MCA mean velocity divided by ipsilateral extracranial ICA mean velocity. Above 3 indicates vasospasm (above 6 severe); below 3 with high MCA velocity suggests hyperemia.",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-m2-004",
+   "vasc-m2-006"
+  ]
+ },
+ {
+  "term": "Lipodermatosclerosis",
+  "aliases": [],
+  "definition": "Chronic fibrosis of the skin and subcutaneous fat from venous hypertension, giving a hard, pigmented lower leg with an inverted champagne-bottle shape (CEAP C4b).",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-m1-073",
+   "vasc-m2-068",
+   "vasc-m2-069"
+  ]
+ },
+ {
+  "term": "Loss of phasicity",
+  "aliases": [],
+  "definition": "Absence of respiratory variation in venous Doppler; indicates proximal obstruction (e.g., partial iliac).",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-205",
+   "vasc-x-162"
+  ]
+ },
+ {
+  "term": "Low-resistance waveform",
+  "aliases": [],
+  "definition": "High diastolic flow; normal in brain/renal arteries or post-exercise; seen in AVFs.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-007",
+   "vasc-m2-001",
+   "vasc-m2-022",
+   "vasc-m3-003",
+   "vasc-x-188"
+  ]
+ },
+ {
+  "term": "Lymphedema",
+  "aliases": [],
+  "definition": "Swelling from impaired lymphatic drainage, e.g., after axillary surgery; not caused by venous obstruction.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-073",
+   "vasc-x-205",
+   "vasc-x-141",
+   "vasc-m3-075"
+  ]
+ },
+ {
+  "term": "Mastoid bone",
+  "aliases": [],
+  "definition": "Skull bone behind ear; not a transtemporal landmark for TCD.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "May-Thurner syndrome",
+  "aliases": [
+   "iliac vein compression"
+  ],
+  "definition": "Compression of the left common iliac vein by the overlying right common iliac artery, predisposing to left leg DVT and cross-pelvic collaterals.",
+  "category": "Syndrome",
+  "questionIds": [
+   "vasc-m1-065",
+   "vasc-x-147",
+   "vasc-x-161",
+   "vasc-m2-083",
+   "vasc-m3-068",
+   "vasc-m3-087",
+   "vasc-x-164"
+  ]
+ },
+ {
+  "term": "Mechanical index (MI)",
+  "aliases": [
+   "MI",
+   "mechanical index"
+  ],
+  "definition": "Indicator of nonthermal (cavitation) bioeffect risk; low MI preserves contrast microbubbles.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-x-223",
+   "vasc-m2-032",
+   "vasc-m2-036",
+   "vasc-x-222",
+   "vasc-x-055"
+  ]
+ },
+ {
+  "term": "Medial arcuate syndrome",
+  "aliases": [],
+  "definition": "Compression of celiac axis by median arcuate ligament; velocities change with breathing.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Medial malleolus",
+  "aliases": [],
+  "definition": "Inner ankle bone; PPG sensor placement above it for venous insufficiency testing.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-057",
+   "vasc-m1-071",
+   "vasc-x-163",
+   "vasc-m2-068",
+   "vasc-x-104",
+   "vasc-x-123",
+   "vasc-m3-018",
+   "vasc-m3-070"
+  ]
+ },
+ {
+  "term": "Medial wall calcification",
+  "aliases": [],
+  "definition": "Hardening of artery inner wall; associated with monophasic waveforms and high ABI (>1.3) in diabetics.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Median arcuate ligament syndrome",
+  "aliases": [
+   "median arcuate ligament"
+  ],
+  "definition": "Compression of the celiac artery by the median arcuate ligament, with velocities rising in expiration and falling in inspiration.",
+  "category": "Syndrome",
+  "questionIds": [
+   "vasc-m2-052",
+   "vasc-m3-087",
+   "vasc-x-186",
+   "vasc-x-188"
+  ]
+ },
+ {
+  "term": "Mesenteric ischemia",
+  "aliases": [],
+  "definition": "Inadequate intestinal blood flow; chronic disease causes postprandial pain and weight loss, usually with multivessel disease because of collaterals.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m3-078"
+  ]
+ },
+ {
+  "term": "Microembolic signal",
+  "aliases": [
+   "high-intensity transient signal",
+   "microembolic"
+  ],
+  "definition": "A short, unidirectional, high-intensity signal on TCD with a chirp or click, occurring randomly in the cardiac cycle; represents an embolus.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-m2-007",
+   "vasc-x-022"
+  ]
+ },
+ {
+  "term": "Middle cerebral artery (MCA)",
+  "aliases": [
+   "MCA"
+  ],
+  "definition": "Largest ICA terminal branch, insonated through the temporal window with flow toward the transducer.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-018",
+   "vasc-x-024",
+   "vasc-x-038",
+   "vasc-m2-001",
+   "vasc-m2-003",
+   "vasc-m2-004",
+   "vasc-m2-006",
+   "vasc-m2-007",
+   "vasc-m2-010",
+   "vasc-m2-012",
+   "vasc-x-022",
+   "vasc-x-025",
+   "vasc-m3-007",
+   "vasc-x-020",
+   "vasc-x-023",
+   "vasc-x-026"
+  ]
+ },
+ {
+  "term": "Middle cerebral artery M2 branch",
+  "aliases": [],
+  "definition": "Distal segment of MCA; landmark in transcranial Doppler for cerebral flow assessment.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Mirror-image artifact",
+  "aliases": [
+   "mirror artifact"
+  ],
+  "definition": "Duplicate of a structure placed deeper behind a strong specular reflector such as the pleura; a spectral mirror appears with a near 90-degree angle or high gain.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-m1-025",
+   "vasc-x-016",
+   "vasc-x-051"
+  ]
+ },
+ {
+  "term": "Monckeberg medial calcification",
+  "aliases": [
+   "Monckeberg",
+   "medial calcification"
+  ],
+  "definition": "Calcification of the arterial media, common in diabetes and renal failure, making tibial arteries noncompressible and ankle pressures (ABI) falsely high.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-100",
+   "vasc-x-065",
+   "vasc-m3-035",
+   "vasc-m3-090"
+  ]
+ },
+ {
+  "term": "Mondor disease",
+  "aliases": [],
+  "definition": "Superficial thrombophlebitis of a chest wall vein, presenting as a tender cord on the lateral chest or breast; usually self-limited.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-165"
+  ]
+ },
+ {
+  "term": "Monophasic",
+  "aliases": [],
+  "definition": "Single-phase waveform; indicates severe disease or calcification in arteries, or obstruction in veins.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-085",
+   "vasc-m2-014",
+   "vasc-m3-031",
+   "vasc-x-111",
+   "vasc-x-014",
+   "vasc-x-074",
+   "vasc-x-197"
+  ]
+ },
+ {
+  "term": "Monophasic waveform",
+  "aliases": [
+   "monophasic"
+  ],
+  "definition": "Single-direction waveform. A dampened monophasic signal with slow upstroke suggests proximal obstruction.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-m1-085",
+   "vasc-m2-014",
+   "vasc-m3-031",
+   "vasc-x-111",
+   "vasc-x-014",
+   "vasc-x-074",
+   "vasc-x-197"
+  ]
+ },
+ {
+  "term": "Morison pouch",
+  "aliases": [],
+  "definition": "Space between liver and kidney; not aorta location.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Myointimal hyperplasia",
+  "aliases": [
+   "neointimal hyperplasia"
+  ],
+  "definition": "Smooth muscle and fibrous tissue growth causing restenosis months after surgery or stenting.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-009",
+   "vasc-x-204",
+   "vasc-m3-012"
+  ]
+ },
+ {
+  "term": "NASCET method",
+  "aliases": [
+   "NASCET"
+  ],
+  "definition": "Percent stenosis = 1 minus residual lumen divided by the normal distal cervical ICA diameter; the angiographic standard many velocity criteria are based on.",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-m2-041"
+  ]
+ },
+ {
+  "term": "Native vessels",
+  "aliases": [],
+  "definition": "Original anatomical arteries/veins; compared to collaterals or grafts.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m3-006"
+  ]
+ },
+ {
+  "term": "Near occlusion",
+  "aliases": [
+   "string of flow"
+  ],
+  "definition": "A critically narrowed ICA with only a thin string of flow and a small distal ICA; velocities may be high, low or undetectable, so velocity criteria break down.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-005",
+   "vasc-m3-001",
+   "vasc-m3-043"
+  ]
+ },
+ {
+  "term": "Negative predictive value (NPV)",
+  "aliases": [
+   "NPV",
+   "negative predictive value"
+  ],
+  "definition": "Proportion of negative tests that are true negatives.",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-m1-080",
+   "vasc-x-218",
+   "vasc-m2-039",
+   "vasc-x-217",
+   "vasc-m3-094"
+  ]
+ },
+ {
+  "term": "Neovascularization",
+  "aliases": [],
+  "definition": "Growth of new small tortuous veins at a previous surgical ligation site, a common cause of varicose vein recurrence.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-158"
+  ]
+ },
+ {
+  "term": "Neurovascular compression syndrome",
+  "aliases": [],
+  "definition": "Entrapment of vessels/nerves; e.g., thoracic outlet, causing decreased pulses.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Nonatherosclerotic",
+  "aliases": [],
+  "definition": "Vessel narrowing not due to plaque; e.g., fibromuscular dysplasia or Takayasu arteritis.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m3-011"
+  ]
+ },
+ {
+  "term": "Nonhemispheric sign",
+  "aliases": [],
+  "definition": "Symptom from vertebrobasilar insufficiency, like syncope, not lateralized like hemiparesis.",
+  "category": "Pathology",
+  "questionIds": []
+ },
+ {
+  "term": "Nutcracker syndrome",
+  "aliases": [],
+  "definition": "Compression of the left renal vein between the SMA and aorta, causing flank pain, hematuria, and sometimes varicocele or pelvic congestion.",
+  "category": "Syndrome",
+  "questionIds": [
+   "vasc-m3-087"
+  ]
+ },
+ {
+  "term": "Nyquist limit",
+  "aliases": [
+   "Nyquist"
+  ],
+  "definition": "Half the PRF; Doppler shifts above it alias.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-m1-021",
+   "vasc-m1-022",
+   "vasc-m2-032",
+   "vasc-m2-034",
+   "vasc-x-043",
+   "vasc-x-049",
+   "vasc-m3-041",
+   "vasc-x-048"
+  ]
+ },
+ {
+  "term": "Oblique orientation",
+  "aliases": [],
+  "definition": "Angled imaging plane; not standard for vein compression.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Ophthalmic artery",
+  "aliases": [],
+  "definition": "First major branch of the ICA, supplying the eye; a key ECA-to-ICA collateral pathway when the ICA is occluded.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-007",
+   "vasc-m1-047",
+   "vasc-x-024",
+   "vasc-m2-001",
+   "vasc-m2-008",
+   "vasc-m2-009",
+   "vasc-m2-010",
+   "vasc-m2-012",
+   "vasc-x-005",
+   "vasc-m3-007",
+   "vasc-m3-015",
+   "vasc-x-040"
+  ]
+ },
+ {
+  "term": "Ovarian carcinoma",
+  "aliases": [],
+  "definition": "Ovarian cancer; can invade veins but less commonly IVC.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Paget von Schroetter disease",
+  "aliases": [],
+  "definition": "Effort thrombosis of axillary/subclavian vein; confirmed with upper extremity venous duplex; causes arm edema.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Paget-Schroetter syndrome",
+  "aliases": [
+   "effort thrombosis"
+  ],
+  "definition": "Effort thrombosis of the subclavian-axillary vein from repetitive overhead activity, often with venous thoracic outlet compression.",
+  "category": "Syndrome",
+  "questionIds": [
+   "vasc-x-145",
+   "vasc-m2-061",
+   "vasc-m3-068",
+   "vasc-m3-071",
+   "vasc-x-164"
+  ]
+ },
+ {
+  "term": "Pallor",
+  "aliases": [
+   "pale"
+  ],
+  "definition": "Paleness of the skin from reduced blood flow. Sudden pallor with pain suggests acute arterial occlusion; finger pallor in the cold suggests Raynaud phenomenon.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-m1-067",
+   "vasc-m1-093",
+   "vasc-m2-015",
+   "vasc-m2-016",
+   "vasc-m2-068",
+   "vasc-m3-075",
+   "vasc-x-212"
+  ]
+ },
+ {
+  "term": "Palmar arch",
+  "aliases": [
+   "superficial palmar arch"
+  ],
+  "definition": "Arterial arcades in the hand connecting the radial and ulnar arteries.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-080",
+   "vasc-x-110",
+   "vasc-x-068",
+   "vasc-m2-018",
+   "vasc-m2-059",
+   "vasc-x-102",
+   "vasc-m3-020"
+  ]
+ },
+ {
+  "term": "Parkes Weber syndrome",
+  "aliases": [],
+  "definition": "Congenital limb overgrowth with capillary malformation and significant arteriovenous fistulas producing arterialized venous flow.",
+  "category": "Syndrome",
+  "questionIds": [
+   "vasc-x-164"
+  ]
+ },
+ {
+  "term": "Patency",
+  "aliases": [],
+  "definition": "Openness of a vessel or graft; assessed via Doppler flow or compression.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m2-065",
+   "vasc-m3-034"
+  ]
+ },
+ {
+  "term": "Patent foramen ovale (PFO)",
+  "aliases": [
+   "PFO",
+   "foramen ovale"
+  ],
+  "definition": "An opening between the atria that can allow right-to-left shunting. Detected on TCD when agitated saline bubbles appear in the MCA.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-022"
+  ]
+ },
+ {
+  "term": "Peak systolic velocity (PSV)",
+  "aliases": [
+   "PSV",
+   "peak systolic velocity"
+  ],
+  "definition": "Highest velocity in systole; the main parameter for grading stenosis (e.g., ICA PSV 125 to 230 cm/s with plaque suggests 50 to 69% stenosis by SRU criteria).",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-m1-005",
+   "vasc-m1-008",
+   "vasc-m1-014",
+   "vasc-m1-016",
+   "vasc-m1-018",
+   "vasc-x-112",
+   "vasc-x-090",
+   "vasc-x-027",
+   "vasc-x-207",
+   "vasc-m2-014",
+   "vasc-m2-022",
+   "vasc-m2-031",
+   "vasc-m2-048",
+   "vasc-m2-052",
+   "vasc-m2-056",
+   "vasc-x-004",
+   "vasc-x-019",
+   "vasc-m3-001",
+   "vasc-m3-002",
+   "vasc-m3-013",
+   "vasc-m3-076",
+   "vasc-m3-077",
+   "vasc-m3-085",
+   "vasc-x-111",
+   "vasc-x-050",
+   "vasc-x-011",
+   "vasc-x-071",
+   "vasc-x-186",
+   "vasc-x-037"
+  ]
+ },
+ {
+  "term": "Pectoralis minor",
+  "aliases": [],
+  "definition": "Chest muscle; compresses axillary vessels in some thoracic outlet cases.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Pelvic congestion syndrome",
+  "aliases": [
+   "pelvic congestion"
+  ],
+  "definition": "Chronic pelvic pain from incompetent, usually left, ovarian veins with pelvic and vulvar varices.",
+  "category": "Syndrome",
+  "questionIds": [
+   "vasc-m2-066",
+   "vasc-m3-087"
+  ]
+ },
+ {
+  "term": "Perforating vein",
+  "aliases": [],
+  "definition": "Connects superficial to deep veins; responsible for reflux if thigh tourniquet normalizes refill time.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m3-069"
+  ]
+ },
+ {
+  "term": "Perforating veins",
+  "aliases": [
+   "perforator",
+   "perforators"
+  ],
+  "definition": "Veins connecting superficial to deep veins through the fascia; named groups include Dodd (distal thigh), Boyd (below the knee) and Cockett (lower medial leg).",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-070",
+   "vasc-x-122",
+   "vasc-m2-077",
+   "vasc-x-126",
+   "vasc-x-130",
+   "vasc-m3-052",
+   "vasc-m3-069"
+  ]
+ },
+ {
+  "term": "Peripheral artery disease (PAD)",
+  "aliases": [
+   "PAD"
+  ],
+  "definition": "Atherosclerotic narrowing or occlusion of limb arteries. In the leg it most often affects the distal SFA at the adductor canal; in diabetics it is mainly tibial.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-071",
+   "vasc-m1-090",
+   "vasc-m1-099",
+   "vasc-m1-100",
+   "vasc-m3-048"
+  ]
+ },
+ {
+  "term": "Peritoneal",
+  "aliases": [],
+  "definition": "Relating to the peritoneum cavity; not aorta location.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Peroneal vein",
+  "aliases": [],
+  "definition": "Deep calf vein; often singular in lower extremity venous system.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-068",
+   "vasc-m3-055"
+  ]
+ },
+ {
+  "term": "Phasic Doppler signal",
+  "aliases": [],
+  "definition": "Flow varying with respiration; normal in veins, lost with obstruction.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Phasicity",
+  "aliases": [
+   "phasic",
+   "respiratory phasicity"
+  ],
+  "definition": "Normal variation of venous flow with respiration; continuous nonphasic flow suggests obstruction central to the probe.",
+  "category": "Physiology",
+  "questionIds": [
+   "vasc-m1-059",
+   "vasc-m1-062",
+   "vasc-m1-064",
+   "vasc-m1-065",
+   "vasc-x-190",
+   "vasc-x-161",
+   "vasc-x-205",
+   "vasc-m2-054",
+   "vasc-m2-062",
+   "vasc-m2-063",
+   "vasc-m2-065",
+   "vasc-m2-066",
+   "vasc-m2-083",
+   "vasc-x-134",
+   "vasc-x-146",
+   "vasc-x-150",
+   "vasc-x-192",
+   "vasc-x-162",
+   "vasc-m3-057",
+   "vasc-x-133",
+   "vasc-x-167",
+   "vasc-x-170"
+  ]
+ },
+ {
+  "term": "Phlegmasia alba dolens",
+  "aliases": [],
+  "definition": "Extensive iliofemoral DVT with a painful, swollen, pale leg while arterial inflow is preserved.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-067",
+   "vasc-m3-075"
+  ]
+ },
+ {
+  "term": "Phlegmasia cerulea dolens",
+  "aliases": [],
+  "definition": "Massive venous outflow obstruction producing a painful, swollen, cyanotic limb that can compromise arterial inflow and progress to venous gangrene; a limb-threatening emergency.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-067",
+   "vasc-m1-077",
+   "vasc-m3-075"
+  ]
+ },
+ {
+  "term": "Photoplethysmography (PPG)",
+  "aliases": [
+   "PPG"
+  ],
+  "definition": "Infrared light sensor recording changes in skin blood content; used for digital arterial waveforms and venous refill time.",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-x-068",
+   "vasc-m2-015",
+   "vasc-m2-018",
+   "vasc-x-129",
+   "vasc-x-130",
+   "vasc-x-066",
+   "vasc-x-067",
+   "vasc-m3-033",
+   "vasc-x-082",
+   "vasc-x-094",
+   "vasc-x-077"
+  ]
+ },
+ {
+  "term": "Plaque ulceration",
+  "aliases": [
+   "ulceration",
+   "ulcerated plaque"
+  ],
+  "definition": "A crater or excavation in the plaque surface, ideally confirmed by color flow entering the defect. A potential source of emboli.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-002",
+   "vasc-m1-004",
+   "vasc-m1-070",
+   "vasc-m1-096",
+   "vasc-m2-069",
+   "vasc-x-127",
+   "vasc-x-010"
+  ]
+ },
+ {
+  "term": "Poiseuille's law",
+  "aliases": [
+   "Poiseuille"
+  ],
+  "definition": "Resistance = 8 x viscosity x length / (pi x radius to the fourth power); radius has the greatest effect.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-x-072",
+   "vasc-m2-027",
+   "vasc-m3-021"
+  ]
+ },
+ {
+  "term": "Popliteal artery entrapment syndrome",
+  "aliases": [
+   "popliteal artery entrapment"
+  ],
+  "definition": "Compression of the popliteal artery by an abnormal course medial to the medial head of the gastrocnemius or by an abnormal muscle slip; causes claudication in young active patients.",
+  "category": "Syndrome",
+  "questionIds": [
+   "vasc-m1-093",
+   "vasc-m1-095",
+   "vasc-m1-097",
+   "vasc-x-084",
+   "vasc-x-083",
+   "vasc-m3-032",
+   "vasc-m3-073"
+  ]
+ },
+ {
+  "term": "Popliteal vein",
+  "aliases": [],
+  "definition": "Vein behind knee; numerous valves; obstruction doesn't affect CFV augmentation if proximal.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-051",
+   "vasc-m1-052",
+   "vasc-m1-058",
+   "vasc-m1-068",
+   "vasc-m1-069",
+   "vasc-m1-078",
+   "vasc-m1-097",
+   "vasc-x-112",
+   "vasc-x-090",
+   "vasc-x-161",
+   "vasc-x-116",
+   "vasc-x-137",
+   "vasc-x-138",
+   "vasc-x-130",
+   "vasc-x-131",
+   "vasc-x-159",
+   "vasc-m3-030",
+   "vasc-m3-037",
+   "vasc-m3-055",
+   "vasc-m3-059",
+   "vasc-m3-060",
+   "vasc-m3-064",
+   "vasc-m3-072",
+   "vasc-m3-074",
+   "vasc-x-086",
+   "vasc-x-124",
+   "vasc-x-167"
+  ]
+ },
+ {
+  "term": "Portal hypertension",
+  "aliases": [],
+  "definition": "Increased portal venous pressure, usually from cirrhosis, with slow or reversed portal flow and portosystemic collaterals such as the left gastric vein and paraumbilical vein.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-190",
+   "vasc-m2-054",
+   "vasc-x-166",
+   "vasc-m3-082",
+   "vasc-x-191"
+  ]
+ },
+ {
+  "term": "Portal vein",
+  "aliases": [
+   "main portal vein"
+  ],
+  "definition": "Formed by the splenic and superior mesenteric veins behind the pancreatic neck. Normal flow is hepatopetal, mildly phasic, about 15 to 40 cm/s.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-190",
+   "vasc-x-193",
+   "vasc-x-196",
+   "vasc-x-199",
+   "vasc-m2-053",
+   "vasc-m2-054",
+   "vasc-m2-055",
+   "vasc-x-192",
+   "vasc-x-195",
+   "vasc-m3-063",
+   "vasc-m3-082",
+   "vasc-m3-084",
+   "vasc-x-194",
+   "vasc-x-197"
+  ]
+ },
+ {
+  "term": "Portal vein occlusion",
+  "aliases": [],
+  "definition": "Blockage of portal vein; not typically with aliasing post-liver biopsy.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m2-055"
+  ]
+ },
+ {
+  "term": "Positive predictive value (PPV)",
+  "aliases": [
+   "PPV",
+   "positive predictive value"
+  ],
+  "definition": "Proportion of positive tests that are true positives; depends on disease prevalence.",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-x-218",
+   "vasc-m2-037",
+   "vasc-m2-038",
+   "vasc-m2-039",
+   "vasc-m2-040",
+   "vasc-x-217",
+   "vasc-m3-094"
+  ]
+ },
+ {
+  "term": "Post-thrombotic syndrome",
+  "aliases": [],
+  "definition": "Chronic leg pain, swelling, skin changes and ulceration after DVT, caused by valve damage with reflux plus residual obstruction.",
+  "category": "Syndrome",
+  "questionIds": [
+   "vasc-m1-070"
+  ]
+ },
+ {
+  "term": "Posterior cerebral artery",
+  "aliases": [],
+  "definition": "Brain artery; distal segment used as landmark in TCD.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-024",
+   "vasc-m2-002",
+   "vasc-m2-003",
+   "vasc-m2-010",
+   "vasc-m2-011",
+   "vasc-m3-019",
+   "vasc-x-026"
+  ]
+ },
+ {
+  "term": "Posterior cerebral artery (PCA)",
+  "aliases": [
+   "P1 segment",
+   "posterior cerebral artery"
+  ],
+  "definition": "Terminal branch of the basilar artery; P1 normally flows toward a temporal transducer.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-024",
+   "vasc-m2-002",
+   "vasc-m2-003",
+   "vasc-m2-010",
+   "vasc-m2-011",
+   "vasc-m3-019",
+   "vasc-x-026"
+  ]
+ },
+ {
+  "term": "Posterior communicating artery",
+  "aliases": [
+   "PComm"
+  ],
+  "definition": "Connects the ICA with the posterior cerebral artery; can carry collateral flow from the posterior to the anterior circulation.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-024",
+   "vasc-m3-019"
+  ]
+ },
+ {
+  "term": "Posterior tibial vein",
+  "aliases": [],
+  "definition": "Deep calf vein accompanying posterior tibial artery; often paired.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Power Doppler",
+  "aliases": [],
+  "definition": "Displays Doppler signal strength; sensitive to slow flow, angle-independent and does not alias, but shows no direction or velocity.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-m1-024",
+   "vasc-m2-045"
+  ]
+ },
+ {
+  "term": "Priapism",
+  "aliases": [],
+  "definition": "Prolonged erection. High-flow (nonischemic) priapism follows trauma with an arterial jet; low-flow (ischemic) priapism is painful with little flow and is an emergency.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-207",
+   "vasc-x-209"
+  ]
+ },
+ {
+  "term": "Primary venous insufficiency",
+  "aliases": [],
+  "definition": "Valve incompetence without prior thrombosis; causes include congenital absence or damage.",
+  "category": "Pathology",
+  "questionIds": []
+ },
+ {
+  "term": "Profunda femoris vein",
+  "aliases": [],
+  "definition": "Deep thigh vein; complete occlusion doesn't cause CFV phasicity loss.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-052",
+   "vasc-x-115"
+  ]
+ },
+ {
+  "term": "Pseudoaneurysm",
+  "aliases": [
+   "false aneurysm"
+  ],
+  "definition": "A contained rupture with a perivascular sac connected to the artery by a neck. Shows swirling (yin-yang) flow in the sac and to-and-fro flow in the neck.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-009",
+   "vasc-m1-034",
+   "vasc-m1-045",
+   "vasc-x-110",
+   "vasc-x-114",
+   "vasc-x-092",
+   "vasc-m2-058",
+   "vasc-x-140",
+   "vasc-x-051",
+   "vasc-x-012",
+   "vasc-x-089",
+   "vasc-m3-014",
+   "vasc-m3-031",
+   "vasc-m3-044",
+   "vasc-x-078",
+   "vasc-x-108",
+   "vasc-x-109",
+   "vasc-x-213",
+   "vasc-x-097",
+   "vasc-x-160"
+  ]
+ },
+ {
+  "term": "Pseudoclaudication",
+  "aliases": [],
+  "definition": "Leg pain with walking that is not vascular, often from lumbar spinal stenosis. Suspected when exercise reproduces symptoms but ankle pressures do not fall.",
+  "category": "Symptom",
+  "questionIds": [
+   "vasc-x-062"
+  ]
+ },
+ {
+  "term": "Pulmonary embolism (PE)",
+  "aliases": [
+   "pulmonary embolism",
+   "PE"
+  ],
+  "definition": "Thrombus that travels to the pulmonary arteries, most often from proximal lower extremity DVT.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-077",
+   "vasc-x-171",
+   "vasc-x-159",
+   "vasc-m3-067"
+  ]
+ },
+ {
+  "term": "Pulsatile flow",
+  "aliases": [],
+  "definition": "Throbbing waveform synced to heartbeat; normal in arteries, abnormal in portal vein (indicates hypertension).",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-059",
+   "vasc-x-067"
+  ]
+ },
+ {
+  "term": "Pulsatility",
+  "aliases": [
+   "pulsatile"
+  ],
+  "definition": "Variation of flow with the cardiac cycle. Pulsatile leg venous flow suggests tricuspid regurgitation, heart failure or a local AV fistula.",
+  "category": "Physiology",
+  "questionIds": [
+   "vasc-m1-001",
+   "vasc-m1-006",
+   "vasc-m1-059",
+   "vasc-m1-061",
+   "vasc-m1-062",
+   "vasc-m1-063",
+   "vasc-m1-065",
+   "vasc-x-178",
+   "vasc-x-092",
+   "vasc-x-190",
+   "vasc-x-205",
+   "vasc-x-038",
+   "vasc-m2-010",
+   "vasc-m2-058",
+   "vasc-m2-062",
+   "vasc-m2-063",
+   "vasc-x-105",
+   "vasc-x-064",
+   "vasc-x-067",
+   "vasc-x-012",
+   "vasc-x-089",
+   "vasc-x-162",
+   "vasc-x-166",
+   "vasc-m3-008",
+   "vasc-m3-031",
+   "vasc-m3-057",
+   "vasc-m3-063",
+   "vasc-m3-068",
+   "vasc-x-002",
+   "vasc-x-003",
+   "vasc-x-086",
+   "vasc-x-133",
+   "vasc-x-023",
+   "vasc-x-167",
+   "vasc-x-170"
+  ]
+ },
+ {
+  "term": "Pulsatility index (PI)",
+  "aliases": [
+   "pulsatility index"
+  ],
+  "definition": "(PSV minus EDV) divided by mean velocity; a measure of downstream resistance used in TCD and peripheral studies.",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-x-038",
+   "vasc-m2-027"
+  ]
+ },
+ {
+  "term": "Pulse repetition frequency (PRF)",
+  "aliases": [
+   "PRF"
+  ],
+  "definition": "Number of pulses sent per second; sets the Nyquist limit and falls with greater sample depth.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-m1-021",
+   "vasc-m1-022",
+   "vasc-m2-034",
+   "vasc-m2-045",
+   "vasc-x-043",
+   "vasc-x-049",
+   "vasc-m3-040",
+   "vasc-m3-043",
+   "vasc-x-048",
+   "vasc-x-057"
+  ]
+ },
+ {
+  "term": "Pulse volume recording (PVR)",
+  "aliases": [
+   "PVR",
+   "pulse volume recordings"
+  ],
+  "definition": "Air plethysmography with a cuff inflated to about 60 to 65 mmHg recording limb volume change with each pulse; not affected by arterial calcification.",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-m1-088",
+   "vasc-x-065",
+   "vasc-x-064",
+   "vasc-m3-091",
+   "vasc-m3-092"
+  ]
+ },
+ {
+  "term": "Raynaud disease",
+  "aliases": [],
+  "definition": "Vasospasm of digits triggered by cold/stress, causing pallor, cyanosis, rubor; tested with PPG.",
+  "category": "Pathology",
+  "questionIds": []
+ },
+ {
+  "term": "Raynaud phenomenon",
+  "aliases": [
+   "Raynaud"
+  ],
+  "definition": "Episodic vasospasm of the digits triggered by cold or stress, causing color changes (pallor, cyanosis, redness). Primary Raynaud is vasospastic only; secondary has an underlying disease.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-095",
+   "vasc-x-080",
+   "vasc-x-068",
+   "vasc-m2-016",
+   "vasc-m2-017",
+   "vasc-m3-033",
+   "vasc-m3-093",
+   "vasc-x-094"
+  ]
+ },
+ {
+  "term": "Reactive hyperemia",
+  "aliases": [],
+  "definition": "Increased flow after a few minutes of thigh-cuff occlusion; an exercise alternative that lowers distal resistance to unmask lesions.",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-m1-086",
+   "vasc-x-063",
+   "vasc-m3-005",
+   "vasc-m3-093",
+   "vasc-x-077"
+  ]
+ },
+ {
+  "term": "Reflux",
+  "aliases": [
+   "venous reflux",
+   "retrograde flow"
+  ],
+  "definition": "Abnormal retrograde venous flow through incompetent valves. Common cutoffs: over 0.5 s in superficial veins and over 1 s in femoral and popliteal veins.",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-m1-002",
+   "vasc-m1-066",
+   "vasc-m1-070",
+   "vasc-m1-079",
+   "vasc-m1-096",
+   "vasc-x-147",
+   "vasc-x-152",
+   "vasc-x-155",
+   "vasc-x-158",
+   "vasc-m2-020",
+   "vasc-m2-065",
+   "vasc-m2-067",
+   "vasc-m2-071",
+   "vasc-m2-083",
+   "vasc-x-127",
+   "vasc-x-128",
+   "vasc-x-129",
+   "vasc-x-130",
+   "vasc-x-131",
+   "vasc-x-132",
+   "vasc-m3-048",
+   "vasc-m3-053",
+   "vasc-m3-057",
+   "vasc-m3-059",
+   "vasc-m3-060",
+   "vasc-m3-066",
+   "vasc-x-148",
+   "vasc-x-154",
+   "vasc-x-157",
+   "vasc-x-211"
+  ]
+ },
+ {
+  "term": "Renal allograft",
+  "aliases": [],
+  "definition": "Transplanted kidney; common complication is renal artery stenosis.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Renal artery",
+  "aliases": [],
+  "definition": "Supplies kidney; lowest resistive index among options; stenosis causes tardus parvus in segments.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-179",
+   "vasc-x-180",
+   "vasc-x-181",
+   "vasc-x-182",
+   "vasc-x-183",
+   "vasc-x-185",
+   "vasc-m2-021",
+   "vasc-m2-038",
+   "vasc-m2-047",
+   "vasc-m2-048",
+   "vasc-m2-049",
+   "vasc-m2-050",
+   "vasc-m2-056",
+   "vasc-m2-057",
+   "vasc-x-106",
+   "vasc-x-009",
+   "vasc-m3-076",
+   "vasc-m3-077",
+   "vasc-m3-087",
+   "vasc-x-220"
+  ]
+ },
+ {
+  "term": "Renal artery stenosis",
+  "aliases": [],
+  "definition": "Narrowing of the renal artery, usually atherosclerotic at the ostium or FMD in the mid-distal segment, a cause of renovascular hypertension.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-179",
+   "vasc-x-180",
+   "vasc-x-181",
+   "vasc-x-183",
+   "vasc-x-185",
+   "vasc-m2-050",
+   "vasc-m2-056",
+   "vasc-m2-057",
+   "vasc-m3-076",
+   "vasc-m3-077",
+   "vasc-x-220"
+  ]
+ },
+ {
+  "term": "Renal artery thrombosis",
+  "aliases": [],
+  "definition": "Clot in renal artery; less common than stenosis in allografts.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Renal cell carcinoma",
+  "aliases": [],
+  "definition": "Kidney cancer; most common to invade IVC via renal vein.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m2-064"
+  ]
+ },
+ {
+  "term": "Renal vein stenosis",
+  "aliases": [],
+  "definition": "Narrowing of renal vein; rare in transplants.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Renal vein thrombosis",
+  "aliases": [],
+  "definition": "Clot in renal vein; can occur post-transplant but less common.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-181",
+   "vasc-x-182",
+   "vasc-m2-047",
+   "vasc-m2-056",
+   "vasc-m2-057",
+   "vasc-m2-058"
+  ]
+ },
+ {
+  "term": "Renal-aortic ratio (RAR)",
+  "aliases": [
+   "RAR",
+   "renal-aortic ratio"
+  ],
+  "definition": "Renal artery PSV divided by aortic PSV at the renal level. A ratio above 3.5 with high renal PSV and post-stenotic turbulence indicates a stenosis of 60% or more.",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-m2-050",
+   "vasc-m3-076",
+   "vasc-m3-077"
+  ]
+ },
+ {
+  "term": "Renovascular hypertension",
+  "aliases": [],
+  "definition": "High blood pressure caused by renal artery stenosis. Normal main renal artery velocities do not fully exclude it because accessory arteries are often missed.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-180"
+  ]
+ },
+ {
+  "term": "Resistive index",
+  "aliases": [],
+  "definition": "Measure of vascular resistance (PSV - EDV)/PSV; lowest in renal arteries (low-resistance bed).",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-183",
+   "vasc-m2-048",
+   "vasc-m2-050",
+   "vasc-m3-084"
+  ]
+ },
+ {
+  "term": "Resistive index (RI)",
+  "aliases": [
+   "RI",
+   "resistive index"
+  ],
+  "definition": "(PSV minus EDV) divided by PSV. An elevated intrarenal RI reflects increased downstream resistance and is nonspecific.",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-x-180",
+   "vasc-x-183",
+   "vasc-m2-047",
+   "vasc-m2-048",
+   "vasc-m2-050",
+   "vasc-m3-084"
+  ]
+ },
+ {
+  "term": "Retroperitoneum",
+  "aliases": [],
+  "definition": "Space behind peritoneum where abdominal aorta and IVC lie.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-046",
+   "vasc-x-212"
+  ]
+ },
+ {
+  "term": "Reverberation artifact",
+  "aliases": [
+   "reverberation"
+  ],
+  "definition": "Evenly spaced false echoes from sound bouncing between strong reflectors, often in the near-field lumen.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-m1-003",
+   "vasc-x-053",
+   "vasc-x-137",
+   "vasc-x-007",
+   "vasc-x-010",
+   "vasc-x-045"
+  ]
+ },
+ {
+  "term": "Reynolds number",
+  "aliases": [
+   "Reynolds"
+  ],
+  "definition": "Density x velocity x diameter / viscosity; predicts when laminar flow becomes turbulent.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-m2-023"
+  ]
+ },
+ {
+  "term": "Rule of 6s",
+  "aliases": [],
+  "definition": "Dialysis fistula maturity criteria at about 6 weeks: flow at least 600 mL/min, vein diameter at least 6 mm and depth less than 6 mm from the skin.",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-x-202"
+  ]
+ },
+ {
+  "term": "Sagittal orientation",
+  "aliases": [],
+  "definition": "Imaging plane dividing body into left/right; used in vascular ultrasound but not for compression.",
+  "category": "Technique",
+  "questionIds": []
+ },
+ {
+  "term": "Sample volume",
+  "aliases": [],
+  "definition": "Size of Doppler gate; too large can cause artifacts in graft imaging.",
+  "category": "Doppler",
+  "questionIds": [
+   "vasc-x-027",
+   "vasc-m2-025",
+   "vasc-m2-031",
+   "vasc-m3-042",
+   "vasc-x-048",
+   "vasc-x-037"
+  ]
+ },
+ {
+  "term": "Saphenofemoral junction",
+  "aliases": [],
+  "definition": "Where the great saphenous vein joins the common femoral vein in the groin.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-054",
+   "vasc-m1-069",
+   "vasc-m1-076",
+   "vasc-m1-079",
+   "vasc-x-142",
+   "vasc-m2-077",
+   "vasc-m2-080",
+   "vasc-x-115",
+   "vasc-m3-061",
+   "vasc-m3-067",
+   "vasc-x-124",
+   "vasc-x-148",
+   "vasc-x-160"
+  ]
+ },
+ {
+  "term": "Saphenopopliteal junction",
+  "aliases": [],
+  "definition": "Where the small saphenous vein joins the popliteal vein, usually a few centimeters above the knee crease.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-051",
+   "vasc-m1-069",
+   "vasc-m2-067"
+  ]
+ },
+ {
+  "term": "Sartorius",
+  "aliases": [],
+  "definition": "Thigh muscle; not common in thoracic outlet compression.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m3-051"
+  ]
+ },
+ {
+  "term": "Scalene",
+  "aliases": [],
+  "definition": "Neck muscle; most frequent compressor in thoracic outlet syndrome.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Sclerotherapy",
+  "aliases": [
+   "sclerosant",
+   "sclerosants"
+  ],
+  "definition": "Injection of a sclerosant (e.g., polidocanol, sodium tetradecyl sulfate) that damages the endothelium so the vein closes and fibroses.",
+  "category": "Treatment",
+  "questionIds": [
+   "vasc-x-152",
+   "vasc-m2-081",
+   "vasc-m3-067",
+   "vasc-x-151"
+  ]
+ },
+ {
+  "term": "Segmental arteries",
+  "aliases": [],
+  "definition": "Intrarenal branches; waveforms assess for proximal stenosis (e.g., acceleration time).",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m2-047"
+  ]
+ },
+ {
+  "term": "Segmental pressures",
+  "aliases": [
+   "segmental limb pressures"
+  ],
+  "definition": "Systolic pressures at several cuff levels along the leg; a drop of more than about 20 to 30 mmHg between adjacent levels or sides localizes disease.",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-m1-081",
+   "vasc-m1-082",
+   "vasc-x-059",
+   "vasc-m2-013",
+   "vasc-x-058",
+   "vasc-x-060",
+   "vasc-m3-047",
+   "vasc-m3-048"
+  ]
+ },
+ {
+  "term": "Seizure",
+  "aliases": [],
+  "definition": "Abnormal electrical brain activity. After carotid revascularization it can be a sign of cerebral hyperperfusion syndrome.",
+  "category": "Symptom",
+  "questionIds": [
+   "vasc-x-038"
+  ]
+ },
+ {
+  "term": "Sensitivity",
+  "aliases": [],
+  "definition": "Proportion of patients with disease who test positive (true positives / all with disease).",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-m1-026",
+   "vasc-m1-080",
+   "vasc-x-218",
+   "vasc-m2-037",
+   "vasc-m2-038",
+   "vasc-m2-039",
+   "vasc-m2-040",
+   "vasc-x-043",
+   "vasc-x-217",
+   "vasc-x-219",
+   "vasc-m3-043",
+   "vasc-m3-094",
+   "vasc-x-042",
+   "vasc-x-045"
+  ]
+ },
+ {
+  "term": "Sickle cell anemia",
+  "aliases": [
+   "HbSS"
+  ],
+  "definition": "Inherited hemoglobin disorder. Children are screened with TCD using STOP criteria because high intracranial velocities predict stroke risk.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-018",
+   "vasc-x-036",
+   "vasc-x-019"
+  ]
+ },
+ {
+  "term": "Small saphenous vein",
+  "aliases": [],
+  "definition": "Superficial vein starting behind the lateral malleolus, ascending the posterior calf and usually joining the popliteal vein at the saphenopopliteal junction.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-051",
+   "vasc-m1-057",
+   "vasc-m1-069",
+   "vasc-x-163",
+   "vasc-m2-067",
+   "vasc-x-117",
+   "vasc-x-123",
+   "vasc-m3-052",
+   "vasc-m3-053",
+   "vasc-x-148"
+  ]
+ },
+ {
+  "term": "Soleal sinus veins",
+  "aliases": [
+   "soleal"
+  ],
+  "definition": "Large valveless muscle veins in the soleus draining into the posterior tibial and peroneal veins; a common site for DVT to start.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-053",
+   "vasc-x-116",
+   "vasc-m3-055",
+   "vasc-m3-074"
+  ]
+ },
+ {
+  "term": "Spaulding classification",
+  "aliases": [],
+  "definition": "Infection-control categories: noncritical devices (intact skin) need low-level disinfection, semicritical (mucous membranes) high-level disinfection.",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-m1-041"
+  ]
+ },
+ {
+  "term": "Specificity",
+  "aliases": [],
+  "definition": "Proportion of patients without disease who test negative (true negatives / all without disease).",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-x-218",
+   "vasc-m2-037",
+   "vasc-m2-038",
+   "vasc-m2-040",
+   "vasc-x-217",
+   "vasc-x-219",
+   "vasc-m3-094"
+  ]
+ },
+ {
+  "term": "Spectral broadening",
+  "aliases": [
+   "filled-in spectrum"
+  ],
+  "definition": "Widening of the range of velocities with filling of the spectral window, from disturbed or turbulent flow, or from a large sample volume or excess gain.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-m1-004",
+   "vasc-m2-014",
+   "vasc-m2-025",
+   "vasc-m3-025",
+   "vasc-m3-041",
+   "vasc-m3-042",
+   "vasc-x-048"
+  ]
+ },
+ {
+  "term": "Spectral Doppler",
+  "aliases": [],
+  "definition": "Ultrasound mode showing velocity spectrum over time; used for waveforms in hepatic/portal veins.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-045",
+   "vasc-x-052",
+   "vasc-x-095",
+   "vasc-m2-014",
+   "vasc-m2-025",
+   "vasc-m2-032",
+   "vasc-m2-034",
+   "vasc-m2-062",
+   "vasc-m2-064",
+   "vasc-x-132",
+   "vasc-x-162",
+   "vasc-m3-024",
+   "vasc-m3-031",
+   "vasc-m3-063",
+   "vasc-x-050",
+   "vasc-x-057",
+   "vasc-x-210"
+  ]
+ },
+ {
+  "term": "Spectral window",
+  "aliases": [],
+  "definition": "Clear area under the systolic peak of a spectral display, present with laminar or plug flow.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-m1-008",
+   "vasc-m2-025",
+   "vasc-m3-042"
+  ]
+ },
+ {
+  "term": "Sphenoid bone",
+  "aliases": [],
+  "definition": "Skull bone; landmark in transtemporal TCD window.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "SRU consensus criteria",
+  "aliases": [
+   "SRU"
+  ],
+  "definition": "Society of Radiologists in Ultrasound carotid criteria grading ICA stenosis mainly by PSV with visible plaque, supported by EDV and the ICA/CCA ratio.",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-m1-018",
+   "vasc-m3-001",
+   "vasc-m3-002"
+  ]
+ },
+ {
+  "term": "Steal phenomenon",
+  "aliases": [],
+  "definition": "Diversion of blood to AVF causing distal ischemia; not primary cause of edema in AVF patients.",
+  "category": "Pathology",
+  "questionIds": [
+   "vasc-x-008"
+  ]
+ },
+ {
+  "term": "STOP criteria",
+  "aliases": [
+   "STOP"
+  ],
+  "definition": "TCD screening for children with sickle cell anemia: TAMMV under 170 cm/s normal, 170 to 199 conditional, 200 or more abnormal (high stroke risk).",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-m1-087",
+   "vasc-m1-088",
+   "vasc-x-018",
+   "vasc-x-128",
+   "vasc-x-131",
+   "vasc-x-069",
+   "vasc-x-019",
+   "vasc-m3-058",
+   "vasc-x-212",
+   "vasc-x-109"
+  ]
+ },
+ {
+  "term": "Stroke",
+  "aliases": [],
+  "definition": "Permanent brain injury from interrupted blood supply (ischemia) or hemorrhage. Carotid plaque emboli are a major preventable cause.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-044",
+   "vasc-x-018",
+   "vasc-m2-009",
+   "vasc-x-004",
+   "vasc-x-010",
+   "vasc-x-019",
+   "vasc-x-022",
+   "vasc-x-031",
+   "vasc-x-023"
+  ]
+ },
+ {
+  "term": "Subclavian artery",
+  "aliases": [],
+  "definition": "Arm inflow artery; becomes the axillary artery at the lateral border of the first rib. Proximal left subclavian is the most common upper extremity atherosclerotic site.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-012",
+   "vasc-m1-015",
+   "vasc-m1-025",
+   "vasc-m1-029",
+   "vasc-m1-030",
+   "vasc-m1-031",
+   "vasc-m1-032",
+   "vasc-m1-033",
+   "vasc-x-080",
+   "vasc-x-175",
+   "vasc-x-068",
+   "vasc-x-013",
+   "vasc-x-070",
+   "vasc-x-016",
+   "vasc-x-098",
+   "vasc-m2-013",
+   "vasc-m2-014",
+   "vasc-m2-016",
+   "vasc-m2-019",
+   "vasc-x-100",
+   "vasc-x-082",
+   "vasc-x-017",
+   "vasc-x-035",
+   "vasc-x-040"
+  ]
+ },
+ {
+  "term": "Subclavian steal",
+  "aliases": [
+   "subclavian steal syndrome"
+  ],
+  "definition": "Reversal of vertebral artery flow to supply the arm beyond a proximal subclavian (or innominate) stenosis or occlusion. Partial steal shows mid-systolic deceleration or alternating flow; complete steal shows fully reversed flow.",
+  "category": "Syndrome",
+  "questionIds": [
+   "vasc-m1-012",
+   "vasc-m1-017",
+   "vasc-m1-049",
+   "vasc-x-024",
+   "vasc-m2-016",
+   "vasc-x-006",
+   "vasc-x-015",
+   "vasc-m3-004",
+   "vasc-m3-005",
+   "vasc-m3-014",
+   "vasc-x-008",
+   "vasc-x-014",
+   "vasc-x-039"
+  ]
+ },
+ {
+  "term": "Submandibular window",
+  "aliases": [
+   "submandibular"
+  ],
+  "definition": "TCD window below the jaw to insonate the distal extracranial ICA, used for the Lindegaard ratio.",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-m2-004"
+  ]
+ },
+ {
+  "term": "Suboccipital window",
+  "aliases": [
+   "suboccipital",
+   "transforaminal"
+  ],
+  "definition": "TCD window at the back of the neck through the foramen magnum to insonate the vertebral and basilar arteries.",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-m2-002",
+   "vasc-x-025",
+   "vasc-m3-007",
+   "vasc-x-035"
+  ]
+ },
+ {
+  "term": "Superficial femoral artery (SFA)",
+  "aliases": [
+   "SFA",
+   "superficial femoral artery"
+  ],
+  "definition": "Continues from the common femoral artery to the adductor hiatus; its distal segment at the adductor canal is the most common site of leg atherosclerosis.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-035",
+   "vasc-m1-036",
+   "vasc-m1-083",
+   "vasc-m1-094",
+   "vasc-m1-098",
+   "vasc-m1-099",
+   "vasc-x-084",
+   "vasc-x-095",
+   "vasc-x-105",
+   "vasc-x-093",
+   "vasc-m3-017",
+   "vasc-m3-032",
+   "vasc-m3-046",
+   "vasc-x-071"
+  ]
+ },
+ {
+  "term": "Superficial thrombophlebitis",
+  "aliases": [
+   "superficial vein thrombosis",
+   "thrombophlebitis"
+  ],
+  "definition": "Thrombus with inflammation in a superficial vein, presenting as a tender red cord. Coexisting DVT is common, and thrombus near a junction may need treatment like DVT.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-067",
+   "vasc-m1-076",
+   "vasc-m1-095",
+   "vasc-x-142",
+   "vasc-x-145",
+   "vasc-x-165",
+   "vasc-x-168",
+   "vasc-m2-061",
+   "vasc-x-141",
+   "vasc-x-143",
+   "vasc-m3-067",
+   "vasc-m3-073",
+   "vasc-m3-074"
+  ]
+ },
+ {
+  "term": "Superior mesenteric artery (SMA)",
+  "aliases": [
+   "SMA"
+  ],
+  "definition": "Aortic branch supplying the small bowel; high-resistance when fasting and low-resistance after a meal. A fasting PSV about 275 cm/s or more suggests 70% or greater stenosis.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-187",
+   "vasc-x-199",
+   "vasc-m2-021",
+   "vasc-m2-051",
+   "vasc-m2-052",
+   "vasc-x-119",
+   "vasc-x-106",
+   "vasc-x-189",
+   "vasc-x-198",
+   "vasc-m3-078",
+   "vasc-m3-079",
+   "vasc-m3-087",
+   "vasc-x-107",
+   "vasc-x-186",
+   "vasc-x-188"
+  ]
+ },
+ {
+  "term": "Superior vena cava (SVC)",
+  "aliases": [],
+  "definition": "Major vein to right atrium; obstruction causes facial/upper edema, continuous subclavian flow.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-145",
+   "vasc-m2-061",
+   "vasc-m2-063",
+   "vasc-m2-074",
+   "vasc-x-166"
+  ]
+ },
+ {
+  "term": "Superior vena cava syndrome",
+  "aliases": [],
+  "definition": "Obstruction of SVC causing upper body edema, dyspnea; often from malignancy.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-145",
+   "vasc-m2-061"
+  ]
+ },
+ {
+  "term": "Syncope",
+  "aliases": [],
+  "definition": "Fainting; nonhemispheric symptom indicating vertebrobasilar insufficiency.",
+  "category": "Pathology",
+  "questionIds": []
+ },
+ {
+  "term": "Takayasu arteritis",
+  "aliases": [],
+  "definition": "Large-vessel vasculitis of younger patients (often women) affecting the aorta and its major branches, with long, smooth, concentric wall thickening.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-179",
+   "vasc-x-033",
+   "vasc-x-079",
+   "vasc-x-032"
+  ]
+ },
+ {
+  "term": "Tardus parvus",
+  "aliases": [],
+  "definition": "Delayed (tardus) and reduced (parvus) systolic peak in waveforms; indicates proximal stenosis.",
+  "category": "Doppler",
+  "questionIds": [
+   "vasc-m1-006",
+   "vasc-m1-015",
+   "vasc-m1-017",
+   "vasc-m1-085",
+   "vasc-x-183",
+   "vasc-m2-014",
+   "vasc-m2-022",
+   "vasc-m2-047",
+   "vasc-m2-050",
+   "vasc-m2-056",
+   "vasc-m2-057",
+   "vasc-x-001",
+   "vasc-x-031",
+   "vasc-m3-024",
+   "vasc-m3-084",
+   "vasc-x-017"
+  ]
+ },
+ {
+  "term": "Tardus-parvus waveform",
+  "aliases": [
+   "tardus-parvus",
+   "tardus",
+   "parvus"
+  ],
+  "definition": "Delayed systolic upstroke (tardus) with low, rounded peak (parvus), indicating significant stenosis upstream of the sampling site.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-m1-006",
+   "vasc-m1-015",
+   "vasc-m1-017",
+   "vasc-m1-085",
+   "vasc-x-183",
+   "vasc-m2-014",
+   "vasc-m2-022",
+   "vasc-m2-047",
+   "vasc-m2-050",
+   "vasc-m2-056",
+   "vasc-m2-057",
+   "vasc-x-001",
+   "vasc-x-031",
+   "vasc-m3-024",
+   "vasc-m3-084",
+   "vasc-x-017"
+  ]
+ },
+ {
+  "term": "Telangiectasia",
+  "aliases": [
+   "telangiectasias"
+  ],
+  "definition": "Small dilated intradermal veins (spider veins), CEAP class C1 together with reticular veins.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-x-153",
+   "vasc-x-154"
+  ]
+ },
+ {
+  "term": "Temporal tap",
+  "aliases": [],
+  "definition": "Tapping the superficial temporal artery to produce oscillations in the ECA waveform, confirming vessel identity.",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-m1-007"
+  ]
+ },
+ {
+  "term": "Tennis leg",
+  "aliases": [],
+  "definition": "A tear of the medial gastrocnemius (often with hematoma between it and the soleus) after a sudden pop during push-off; a common DVT mimic.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m3-073"
+  ]
+ },
+ {
+  "term": "Thermal index (TI)",
+  "aliases": [
+   "thermal index",
+   "TIS",
+   "TIB",
+   "TIC"
+  ],
+  "definition": "Estimate of tissue heating; TIS for soft tissue, TIB for bone at the focus, TIC for cranial bone near the surface (TCD).",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-m2-036",
+   "vasc-x-055"
+  ]
+ },
+ {
+  "term": "Thoracic outlet syndrome",
+  "aliases": [
+   "thoracic outlet"
+  ],
+  "definition": "Compression of the subclavian artery, vein or brachial plexus at the thoracic outlet, often provoked by arm abduction and elevation. Tested with Doppler or PPG in neutral and provocative positions.",
+  "category": "Syndrome",
+  "questionIds": [
+   "vasc-x-080",
+   "vasc-m2-015",
+   "vasc-m2-016",
+   "vasc-m2-061",
+   "vasc-x-100",
+   "vasc-x-146",
+   "vasc-x-015",
+   "vasc-x-079",
+   "vasc-x-082"
+  ]
+ },
+ {
+  "term": "Thrombin injection",
+  "aliases": [
+   "thrombin"
+  ],
+  "definition": "Ultrasound-guided injection of thrombin into a pseudoaneurysm sac, away from the neck, to induce thrombosis.",
+  "category": "Treatment",
+  "questionIds": [
+   "vasc-x-225",
+   "vasc-m3-044",
+   "vasc-x-108",
+   "vasc-x-213"
+  ]
+ },
+ {
+  "term": "Thromboangiitis obliterans (Buerger disease)",
+  "aliases": [
+   "Buerger disease",
+   "thromboangiitis obliterans"
+  ],
+  "definition": "Inflammatory occlusive disease of small and medium distal arteries and veins in young heavy smokers, with migratory thrombophlebitis and corkscrew collaterals.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-095",
+   "vasc-x-080",
+   "vasc-x-093",
+   "vasc-m3-032"
+  ]
+ },
+ {
+  "term": "Time-averaged mean of the maximum velocity (TAMMV)",
+  "aliases": [
+   "TAMMV"
+  ],
+  "definition": "The maximum (peak envelope) velocity averaged over the cardiac cycle, used in TCD STOP criteria.",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-x-018",
+   "vasc-x-019"
+  ]
+ },
+ {
+  "term": "Tissue harmonic imaging",
+  "aliases": [
+   "harmonic"
+  ],
+  "definition": "Imaging with harmonic frequencies generated in tissue, reducing reverberation and side-lobe clutter.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-x-223",
+   "vasc-x-045"
+  ]
+ },
+ {
+  "term": "To-and-fro flow",
+  "aliases": [
+   "to-and-fro"
+  ],
+  "definition": "Flow going forward in systole and backward in diastole, seen in a pseudoaneurysm neck; oscillating to-and-fro flow intracranially indicates cerebral circulatory arrest.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-m1-045",
+   "vasc-x-021",
+   "vasc-m2-043",
+   "vasc-m2-058",
+   "vasc-x-012",
+   "vasc-m3-031"
+  ]
+ },
+ {
+  "term": "Toe-brachial index (TBI)",
+  "aliases": [
+   "TBI"
+  ],
+  "definition": "Toe pressure divided by brachial pressure; about 0.7 or greater is generally normal. Useful when tibial arteries are calcified.",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-m1-084",
+   "vasc-x-077"
+  ]
+ },
+ {
+  "term": "Transcranial Doppler (TCD)",
+  "aliases": [
+   "transcranial Doppler",
+   "TCD"
+  ],
+  "definition": "Low-frequency Doppler through cranial windows (temporal, orbital, suboccipital, submandibular) to measure intracranial velocities.",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-m1-049",
+   "vasc-x-018",
+   "vasc-x-021",
+   "vasc-x-024",
+   "vasc-x-036",
+   "vasc-x-038",
+   "vasc-m2-001",
+   "vasc-m2-003",
+   "vasc-m2-004",
+   "vasc-m2-005",
+   "vasc-m2-006",
+   "vasc-m2-007",
+   "vasc-m2-010",
+   "vasc-m2-036",
+   "vasc-x-047",
+   "vasc-x-019",
+   "vasc-x-022",
+   "vasc-x-025",
+   "vasc-m3-007",
+   "vasc-m3-008",
+   "vasc-m3-048",
+   "vasc-x-020",
+   "vasc-x-023",
+   "vasc-x-026",
+   "vasc-x-035"
+  ]
+ },
+ {
+  "term": "Transient ischemic attack (TIA)",
+  "aliases": [
+   "TIA"
+  ],
+  "definition": "A brief episode of neurologic deficit from focal ischemia that resolves completely. Hemispheric carotid TIAs cause symptoms on the side opposite the diseased artery.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-050"
+  ]
+ },
+ {
+  "term": "Transjugular intrahepatic portosystemic shunt (TIPS)",
+  "aliases": [
+   "TIPS"
+  ],
+  "definition": "A stent between a hepatic vein and portal vein to relieve portal hypertension. Intrahepatic portal branches normally flow toward the stent; reversion to hepatopetal flow suggests dysfunction.",
+  "category": "Treatment",
+  "questionIds": [
+   "vasc-x-193",
+   "vasc-m3-083",
+   "vasc-x-194"
+  ]
+ },
+ {
+  "term": "Transorbital window",
+  "aliases": [
+   "transorbital"
+  ],
+  "definition": "TCD window through the closed eyelid with reduced power to insonate the ophthalmic artery and carotid siphon.",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-m2-001",
+   "vasc-m2-008"
+  ]
+ },
+ {
+  "term": "Transstemporal approach",
+  "aliases": [],
+  "definition": "Skull window over temple for TCD to evaluate middle cerebral artery.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Transtemporal window",
+  "aliases": [
+   "temporal window",
+   "transtemporal"
+  ],
+  "definition": "Acoustic window through the thin temporal bone to insonate the MCA, ACA, PCA and terminal ICA.",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-m2-003",
+   "vasc-m2-010",
+   "vasc-x-025",
+   "vasc-m3-007"
+  ]
+ },
+ {
+  "term": "Transverse orientation",
+  "aliases": [],
+  "definition": "Cross-sectional imaging plane; standard for assessing vein compressibility.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Treadmill exercise test",
+  "aliases": [
+   "treadmill"
+  ],
+  "definition": "Constant-load walking (commonly 2 mph at 12% grade for up to 5 minutes) with ankle pressures measured afterward; a pressure drop confirms vascular claudication.",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-m1-086",
+   "vasc-m1-087",
+   "vasc-x-062",
+   "vasc-x-061",
+   "vasc-x-063",
+   "vasc-x-069",
+   "vasc-m3-027",
+   "vasc-m3-093"
+  ]
+ },
+ {
+  "term": "Trendelenburg position",
+  "aliases": [
+   "Trendelenburg"
+  ],
+  "definition": "Head-down tilt; empties leg veins. Reverse Trendelenburg (head up) distends them for mapping or reflux testing.",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-m2-071",
+   "vasc-m2-079",
+   "vasc-m3-045",
+   "vasc-m3-060"
+  ]
+ },
+ {
+  "term": "Tricuspid regurgitation",
+  "aliases": [],
+  "definition": "Backflow through the tricuspid valve raising right atrial pressure, making hepatic, portal and femoral venous signals markedly pulsatile.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-062",
+   "vasc-m1-065",
+   "vasc-x-190",
+   "vasc-x-134",
+   "vasc-m3-057",
+   "vasc-x-133"
+  ]
+ },
+ {
+  "term": "Tricuspid valve",
+  "aliases": [],
+  "definition": "Heart valve between right atrium and ventricle; overfilling before opening seen in hepatic vein waveforms.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Triphasic",
+  "aliases": [],
+  "definition": "Three-phase arterial waveform (forward, reverse, forward); normal in peripheral arteries.",
+  "category": "Doppler",
+  "questionIds": [
+   "vasc-m1-034",
+   "vasc-m1-089",
+   "vasc-x-187",
+   "vasc-m2-014",
+   "vasc-m2-022",
+   "vasc-x-192",
+   "vasc-m3-063",
+   "vasc-x-074",
+   "vasc-x-188"
+  ]
+ },
+ {
+  "term": "Triphasic waveform",
+  "aliases": [
+   "triphasic"
+  ],
+  "definition": "Normal high-resistance peripheral arterial waveform: forward systole, brief early diastolic reversal, then small forward flow.",
+  "category": "Physiology",
+  "questionIds": [
+   "vasc-m1-034",
+   "vasc-m1-089",
+   "vasc-x-187",
+   "vasc-m2-014",
+   "vasc-m2-022",
+   "vasc-x-192",
+   "vasc-m3-063",
+   "vasc-x-074",
+   "vasc-x-188"
+  ]
+ },
+ {
+  "term": "Tumescent anesthesia",
+  "aliases": [
+   "tumescent"
+  ],
+  "definition": "Dilute anesthetic fluid injected around the vein in its fascial compartment during ablation; it compresses the vein onto the catheter, numbs and absorbs heat.",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-x-152",
+   "vasc-m2-078",
+   "vasc-m2-079"
+  ]
+ },
+ {
+  "term": "Tumor invasion",
+  "aliases": [],
+  "definition": "Extension of cancer into vessels; e.g., renal cell carcinoma into IVC.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-182"
+  ]
+ },
+ {
+  "term": "Turbulence",
+  "aliases": [
+   "turbulent",
+   "post-stenotic turbulence"
+  ],
+  "definition": "Chaotic multidirectional flow, typically beyond a stenosis; generally appears when Reynolds number exceeds about 2000.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-m1-089",
+   "vasc-x-114",
+   "vasc-x-179",
+   "vasc-m2-023",
+   "vasc-m2-025",
+   "vasc-m2-026",
+   "vasc-m2-056",
+   "vasc-x-009",
+   "vasc-x-051",
+   "vasc-m3-011",
+   "vasc-m3-024",
+   "vasc-m3-025",
+   "vasc-m3-076",
+   "vasc-m3-085",
+   "vasc-x-011",
+   "vasc-x-186"
+  ]
+ },
+ {
+  "term": "Ulnar artery",
+  "aliases": [],
+  "definition": "Forearm artery; occlusion with incomplete palmar arch shows no PPG change on radial compression.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-x-080",
+   "vasc-m2-018",
+   "vasc-m2-019",
+   "vasc-x-102",
+   "vasc-m3-020"
+  ]
+ },
+ {
+  "term": "Valsalva maneuver",
+  "aliases": [
+   "Valsalva"
+  ],
+  "definition": "Bearing down to raise intra-abdominal pressure; normally stops leg venous flow, with a surge on release. Prolonged reversal indicates reflux.",
+  "category": "Technique",
+  "questionIds": [
+   "vasc-m1-055",
+   "vasc-m1-061",
+   "vasc-m2-009",
+   "vasc-m2-066",
+   "vasc-x-131",
+   "vasc-x-022",
+   "vasc-m3-005",
+   "vasc-m3-066",
+   "vasc-m3-093",
+   "vasc-x-160",
+   "vasc-x-211"
+  ]
+ },
+ {
+  "term": "Varicocele",
+  "aliases": [
+   "varicoceles"
+  ],
+  "definition": "Dilated veins of the pampiniform plexus, more common on the left because the left gonadal vein drains into the left renal vein.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m2-073",
+   "vasc-m3-087",
+   "vasc-x-210",
+   "vasc-x-211"
+  ]
+ },
+ {
+  "term": "Varicose veins",
+  "aliases": [
+   "varicosities",
+   "varicose"
+  ],
+  "definition": "Dilated, tortuous superficial veins, usually from valve incompetence and reflux. Classified as C2 in CEAP.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-149",
+   "vasc-x-158",
+   "vasc-m2-066",
+   "vasc-m2-067",
+   "vasc-m2-069",
+   "vasc-x-153",
+   "vasc-m3-049",
+   "vasc-m3-070",
+   "vasc-x-148",
+   "vasc-x-151",
+   "vasc-x-154",
+   "vasc-x-164"
+  ]
+ },
+ {
+  "term": "Varicosity",
+  "aliases": [],
+  "definition": "Dilated, tortuous vein; PPG sensor not placed over it for insufficiency testing.",
+  "category": "Anatomy",
+  "questionIds": []
+ },
+ {
+  "term": "Vasomotor reactivity",
+  "aliases": [
+   "hypercapnia"
+  ],
+  "definition": "Ability of cerebral arterioles to dilate in response to stimuli such as CO2; little MCA velocity rise with hypercapnia indicates impaired reserve.",
+  "category": "Physiology",
+  "questionIds": [
+   "vasc-x-023"
+  ]
+ },
+ {
+  "term": "Venae comitantes",
+  "aliases": [],
+  "definition": "Paired veins accompanying an artery, as in the tibial and peroneal veins of the calf.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-056"
+  ]
+ },
+ {
+  "term": "Venous insufficiency",
+  "aliases": [],
+  "definition": "Inability of veins to return blood; primary from valve damage, secondary from DVT; tested with refill time and PPG.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-073",
+   "vasc-m1-091",
+   "vasc-m2-070",
+   "vasc-m3-032",
+   "vasc-m3-058"
+  ]
+ },
+ {
+  "term": "Venous refill time",
+  "aliases": [
+   "refill time"
+  ],
+  "definition": "Time for calf veins to refill after exercise on PPG; normal is more than about 20 seconds, and a short time indicates reflux.",
+  "category": "Measurement",
+  "questionIds": [
+   "vasc-x-129",
+   "vasc-x-130",
+   "vasc-x-162"
+  ]
+ },
+ {
+  "term": "Venous reflux",
+  "aliases": [],
+  "definition": "Backward flow in veins due to incompetent valves; assessed with Doppler and tourniquets.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m2-020",
+   "vasc-m2-071",
+   "vasc-x-129",
+   "vasc-m3-048",
+   "vasc-m3-059"
+  ]
+ },
+ {
+  "term": "Venous ulcer",
+  "aliases": [
+   "venous leg ulcer"
+  ],
+  "definition": "A shallow, irregular ulcer, typically above the medial malleolus (gaiter area), caused by venous hypertension. Active ulcer is CEAP C6, healed ulcer C5.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-x-155",
+   "vasc-m2-068",
+   "vasc-m3-069",
+   "vasc-m3-070"
+  ]
+ },
+ {
+  "term": "Venous valves",
+  "aliases": [
+   "valves"
+  ],
+  "definition": "Bicuspid valves that prevent retrograde flow; more numerous distally, usually absent in the IVC and common iliac veins.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-060",
+   "vasc-m1-061",
+   "vasc-m1-064",
+   "vasc-m1-066",
+   "vasc-m1-070",
+   "vasc-x-149",
+   "vasc-m2-066",
+   "vasc-x-125",
+   "vasc-x-126",
+   "vasc-x-127",
+   "vasc-x-128",
+   "vasc-x-129",
+   "vasc-x-131",
+   "vasc-m3-058",
+   "vasc-m3-060",
+   "vasc-x-144"
+  ]
+ },
+ {
+  "term": "Vertebral artery",
+  "aliases": [],
+  "definition": "First branch of the subclavian artery, usually entering the C6 transverse foramen; joins the other vertebral to form the basilar artery.",
+  "category": "Anatomy",
+  "questionIds": [
+   "vasc-m1-012",
+   "vasc-m1-013",
+   "vasc-m1-025",
+   "vasc-m1-030",
+   "vasc-m1-032",
+   "vasc-m1-047",
+   "vasc-m1-050",
+   "vasc-x-013",
+   "vasc-x-016",
+   "vasc-m2-002",
+   "vasc-x-100",
+   "vasc-x-015",
+   "vasc-m3-004",
+   "vasc-m3-005",
+   "vasc-m3-013",
+   "vasc-m3-014",
+   "vasc-x-008",
+   "vasc-x-014",
+   "vasc-x-017",
+   "vasc-x-035",
+   "vasc-x-039",
+   "vasc-x-040"
+  ]
+ },
+ {
+  "term": "Vertebrobasilar duplex exam",
+  "aliases": [],
+  "definition": "Ultrasound of vertebral/basilar arteries; indicated for nonhemispheric symptoms like syncope.",
+  "category": "Technique",
+  "questionIds": []
+ },
+ {
+  "term": "Vertebrobasilar insufficiency",
+  "aliases": [
+   "posterior circulation"
+  ],
+  "definition": "Reduced flow in the vertebral-basilar (posterior) circulation, causing brainstem and cerebellar symptoms such as vertigo, diplopia, ataxia and dysarthria.",
+  "category": "Disease",
+  "questionIds": [
+   "vasc-m1-048",
+   "vasc-m1-049",
+   "vasc-x-024",
+   "vasc-m2-002",
+   "vasc-x-035",
+   "vasc-x-039"
+  ]
+ },
+ {
+  "term": "Vertigo",
+  "aliases": [],
+  "definition": "A spinning sensation. In vascular testing it suggests vertebrobasilar insufficiency, especially with diplopia, ataxia or dysarthria; it can also accompany vertebral dissection or subclavian steal.",
+  "category": "Symptom",
+  "questionIds": [
+   "vasc-m1-048",
+   "vasc-x-008"
+  ]
+ },
+ {
+  "term": "Virchow's triad",
+  "aliases": [
+   "Virchow"
+  ],
+  "definition": "Three factors promoting thrombosis: stasis, vessel wall injury and hypercoagulability.",
+  "category": "Physiology",
+  "questionIds": [
+   "vasc-m3-061"
+  ]
+ },
+ {
+  "term": "Wall filter",
+  "aliases": [],
+  "definition": "Removes low-frequency Doppler signals from wall motion; set too high it can eliminate slow flow.",
+  "category": "Physics",
+  "questionIds": [
+   "vasc-m1-022",
+   "vasc-m1-026",
+   "vasc-m2-032",
+   "vasc-m2-033",
+   "vasc-x-195",
+   "vasc-m3-039",
+   "vasc-m3-041",
+   "vasc-m3-042",
+   "vasc-m3-043",
+   "vasc-x-041",
+   "vasc-x-042",
+   "vasc-x-074"
+  ]
+ },
+ {
+  "term": "Waveform characteristic",
+  "aliases": [],
+  "definition": "Shape of Doppler signal; e.g., monophasic in disease, triphasic normal.",
+  "category": "Doppler",
+  "questionIds": []
+ },
+ {
+  "term": "Yin-yang sign",
+  "aliases": [
+   "yin-yang"
+  ],
+  "definition": "Swirling red-and-blue color flow within a pseudoaneurysm sac.",
+  "category": "Sign",
+  "questionIds": [
+   "vasc-m1-045",
+   "vasc-m2-058",
+   "vasc-x-089"
+  ]
+ }
+]

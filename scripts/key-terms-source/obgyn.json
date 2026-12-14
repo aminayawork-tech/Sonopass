@@ -1,0 +1,3123 @@
+[
+  {
+    "term": "3D coronal view",
+    "aliases": [
+      "3D coronal"
+    ],
+    "definition": "Reconstructed coronal plane of the uterus showing the cavity and external fundus; key for Mullerian anomalies and IUD position.",
+    "category": "Technique"
+  },
+  {
+    "term": "Abdominal circumference (AC)",
+    "aliases": [
+      "AC",
+      "abdominal circumference"
+    ],
+    "definition": "Measured in a round transverse section at the stomach and the umbilical vein at the portal sinus, without kidneys. Most sensitive single parameter for growth restriction.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Abdominal distension",
+    "aliases": [
+      "abdominal distension",
+      "bloating"
+    ],
+    "definition": "Swelling of the abdomen. After fertility treatment it suggests ovarian hyperstimulation syndrome; with an adnexal mass and ascites in an older woman it raises concern for ovarian cancer.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Achondroplasia",
+    "aliases": [
+      "achondroplasia"
+    ],
+    "definition": "Nonlethal skeletal dysplasia (heterozygous form) in which limb shortening usually becomes apparent only in the third trimester.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "ACOG",
+    "aliases": [
+      "ACOG"
+    ],
+    "definition": "American College of Obstetricians and Gynecologists; source of dating/redating rules and the 4 mm endometrial threshold for postmenopausal bleeding.",
+    "category": "Abbreviation"
+  },
+  {
+    "term": "Acrania-exencephaly sequence",
+    "aliases": [
+      "acrania",
+      "exencephaly"
+    ],
+    "definition": "Absent calvarium with exposed, disorganized brain tissue in the first trimester; the precursor of anencephaly.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Adenomyosis",
+    "aliases": [
+      "adenomyosis",
+      "adenomyoma"
+    ],
+    "definition": "Endometrial tissue within the myometrium: globular uterus, asymmetric wall thickening, myometrial cysts, venetian-blind shadowing and an ill-defined junctional zone.",
+    "category": "Disease"
+  },
+  {
+    "term": "Agenesis of the corpus callosum",
+    "aliases": [
+      "callosal agenesis",
+      "corpus callosum"
+    ],
+    "definition": "Absent corpus callosum: absent cavum septi pellucidi, parallel lateral ventricles and teardrop-shaped dilated occipital horns (colpocephaly).",
+    "category": "Anomaly"
+  },
+  {
+    "term": "AIUM",
+    "aliases": [
+      "AIUM"
+    ],
+    "definition": "American Institute of Ultrasound in Medicine; publishes safety guidance such as M-mode for embryonic heart rate and thermal index monitoring.",
+    "category": "Abbreviation"
+  },
+  {
+    "term": "ALARA",
+    "aliases": [
+      "ALARA"
+    ],
+    "definition": "As Low As Reasonably Achievable: use the lowest acoustic exposure and time needed for a diagnostic exam.",
+    "category": "Abbreviation"
+  },
+  {
+    "term": "Amenorrhea",
+    "aliases": [
+      "primary amenorrhea",
+      "secondary amenorrhea"
+    ],
+    "definition": "Absence of menstruation. Primary amenorrhea (never menstruated) with cyclic pain suggests outflow obstruction such as imperforate hymen; secondary amenorrhea after curettage suggests Asherman syndrome.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Amniocentesis",
+    "aliases": [
+      "amniocentesis"
+    ],
+    "definition": "Ultrasound-guided sampling of amniotic fluid from 15 weeks with continuous needle visualization; earlier procedures increase loss and talipes.",
+    "category": "Technique"
+  },
+  {
+    "term": "Amnion",
+    "aliases": [
+      "amnion",
+      "amniotic membrane",
+      "unfused amnion"
+    ],
+    "definition": "Thin inner membrane surrounding the embryo and amniotic fluid. It is normally unfused with the chorion in the first trimester; an enlarged empty amnion is suspicious for failure.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Amnioreduction",
+    "aliases": [
+      "amnioreduction"
+    ],
+    "definition": "Drainage of excess amniotic fluid to relieve polyhydramnios; does not treat the shared circulation in TTTS.",
+    "category": "Technique"
+  },
+  {
+    "term": "Amniotic band sequence",
+    "aliases": [
+      "amniotic band",
+      "amniotic bands"
+    ],
+    "definition": "Strands of ruptured amnion entangle fetal parts, causing asymmetric amputations, constriction rings and atypical clefts.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Amniotic fluid index (AFI)",
+    "aliases": [
+      "AFI",
+      "amniotic fluid index"
+    ],
+    "definition": "Sum of the deepest vertical pockets in four uterine quadrants, excluding cord and limbs. AFI of 5 cm or less is oligohydramnios; 24 cm or more is polyhydramnios.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Anencephaly",
+    "aliases": [
+      "anencephaly"
+    ],
+    "definition": "Absence of the calvarium and cerebral hemispheres above the orbits (frog-eye appearance); lethal, with elevated MSAFP and polyhydramnios.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Aneuploidy",
+    "aliases": [
+      "aneuploidy",
+      "chromosomal abnormality",
+      "chromosomal abnormalities"
+    ],
+    "definition": "An abnormal number of chromosomes, such as trisomies, monosomy X or triploidy.",
+    "category": "Disease"
+  },
+  {
+    "term": "Angle of insonation",
+    "aliases": [
+      "angle correction",
+      "angle of insonation"
+    ],
+    "definition": "Angle between the beam and flow. Doppler velocity depends on its cosine, so an uncorrected angle underestimates velocity; MCA PSV needs an angle near 0 degrees.",
+    "category": "Technique"
+  },
+  {
+    "term": "Anhydramnios",
+    "aliases": [
+      "anhydramnios"
+    ],
+    "definition": "Complete absence of amniotic fluid, e.g., with bilateral renal agenesis; leads to pulmonary hypoplasia.",
+    "category": "Disease"
+  },
+  {
+    "term": "Anti-D antibodies",
+    "aliases": [
+      "anti-D antibody",
+      "antibody screen"
+    ],
+    "definition": "Maternal antibodies against the Rh(D) antigen on fetal red cells. Rising titers indicate alloimmunization and risk of fetal anemia, monitored with MCA peak systolic velocity.",
+    "category": "Lab value"
+  },
+  {
+    "term": "Anti-Ro antibodies",
+    "aliases": [
+      "anti-Ro",
+      "anti-Ro/SSA"
+    ],
+    "definition": "Maternal autoantibodies (often with lupus) that cross the placenta and can damage the fetal conduction system, causing congenital complete heart block.",
+    "category": "Lab value"
+  },
+  {
+    "term": "Antral follicle count (AFC)",
+    "aliases": [
+      "antral follicle count"
+    ],
+    "definition": "Total 2 to 10 mm follicles in both ovaries on cycle days 2 to 5; estimates ovarian reserve. A high count increases OHSS risk.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Arcuate uterus",
+    "aliases": [
+      "arcuate"
+    ],
+    "definition": "Normal external fundus with a broad shallow internal indentation (under 1 cm, obtuse angle); generally a normal variant.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Ascites",
+    "aliases": [
+      "ascites"
+    ],
+    "definition": "Free peritoneal fluid; seen with OHSS, Meigs syndrome, fetal hydrops and peritoneal spread of ovarian cancer.",
+    "category": "Sign"
+  },
+  {
+    "term": "Asherman syndrome",
+    "aliases": [
+      "Asherman",
+      "intrauterine adhesions",
+      "synechiae"
+    ],
+    "definition": "Intrauterine adhesions after endometrial trauma such as curettage: echogenic bands bridging the cavity on sonohysterography, with amenorrhea and infertility.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "ASRM",
+    "aliases": [
+      "ASRM"
+    ],
+    "definition": "American Society for Reproductive Medicine; its 2021 classification defines arcuate versus septate uterus.",
+    "category": "Abbreviation"
+  },
+  {
+    "term": "Asymmetric growth restriction",
+    "aliases": [
+      "head sparing",
+      "head-sparing"
+    ],
+    "definition": "Small AC with relatively spared head (elevated HC/AC), typical of late-onset uteroplacental insufficiency such as from hypertension or preeclampsia.",
+    "category": "Disease"
+  },
+  {
+    "term": "Autosomal recessive polycystic kidney disease (ARPKD)",
+    "aliases": [
+      "ARPKD",
+      "autosomal recessive polycystic kidney disease"
+    ],
+    "definition": "Bilaterally enlarged, uniformly echogenic kidneys from innumerable tiny dilated tubules, without visible macrocysts, often with oligohydramnios.",
+    "category": "Disease"
+  },
+  {
+    "term": "Banana sign",
+    "aliases": [
+      "banana sign"
+    ],
+    "definition": "Cerebellum curved around the midbrain with an effaced cisterna magna, from hindbrain herniation in Chiari II; a sensitive marker of open spina bifida.",
+    "category": "Sign"
+  },
+  {
+    "term": "Beads-on-a-string sign",
+    "aliases": [
+      "beads on a string",
+      "beads-on-a-string"
+    ],
+    "definition": "Small mural nodules from flattened endosalpingeal folds in a chronic hydrosalpinx.",
+    "category": "Sign"
+  },
+  {
+    "term": "Beckwith-Wiedemann syndrome",
+    "aliases": [
+      "Beckwith-Wiedemann"
+    ],
+    "definition": "Overgrowth syndrome with omphalocele, macroglossia and organomegaly such as enlarged kidneys.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Bicornuate uterus",
+    "aliases": [
+      "bicornuate"
+    ],
+    "definition": "Two horns with an external fundal cleft (commonly over 1 cm) joining at a single cervix.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Bilateral renal agenesis",
+    "aliases": [
+      "renal agenesis",
+      "unilateral renal agenesis"
+    ],
+    "definition": "Absence of both kidneys: anhydramnios after about 16 weeks, no bladder, lying-down adrenals and absent renal arteries; lethal from pulmonary hypoplasia.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Biophysical profile (BPP)",
+    "aliases": [
+      "BPP",
+      "biophysical profile",
+      "modified biophysical profile"
+    ],
+    "definition": "Scores breathing, gross movement, tone and fluid (2 or 0 each) within 30 minutes plus the nonstress test. Modified BPP = NST plus fluid assessment.",
+    "category": "Technique"
+  },
+  {
+    "term": "Biparietal diameter (BPD)",
+    "aliases": [
+      "BPD",
+      "biparietal diameter"
+    ],
+    "definition": "Head width in the transthalamic plane, measured leading edge to leading edge (outer near skull to inner far skull). Falsely small with dolichocephaly.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Bladder flap hematoma",
+    "aliases": [
+      "bladder flap hematoma"
+    ],
+    "definition": "Post-cesarean collection in the vesicouterine space between the bladder and lower uterine segment at the hysterotomy.",
+    "category": "Disease"
+  },
+  {
+    "term": "Brain sparing",
+    "aliases": [
+      "brain sparing",
+      "brain-sparing"
+    ],
+    "definition": "Redistribution of fetal blood flow to the brain during hypoxia, shown by a low MCA PI and a cerebroplacental ratio under 1.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Brenner tumor",
+    "aliases": [
+      "Brenner"
+    ],
+    "definition": "Rare, usually benign solid epithelial ovarian tumor, often incidental.",
+    "category": "Disease"
+  },
+  {
+    "term": "Bronchopulmonary sequestration",
+    "aliases": [
+      "sequestration",
+      "bronchopulmonary sequestration"
+    ],
+    "definition": "Nonfunctioning lung tissue with a systemic arterial supply from the aorta; typically a solid, triangular echogenic mass in the left lower chest.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Cardiac axis",
+    "aliases": [
+      "cardiac axis"
+    ],
+    "definition": "Angle of the heart's septum from the anteroposterior midline, normally about 45 degrees to the left; deviation suggests conotruncal anomalies or chest masses.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Caudal regression syndrome",
+    "aliases": [
+      "caudal regression",
+      "sacral agenesis"
+    ],
+    "definition": "Sacral agenesis with abrupt lumbar spine truncation and hypoplastic lower limbs; the anomaly most specifically linked to pregestational diabetes.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Cavum septi pellucidi",
+    "aliases": [
+      "cavum septi pellucidi",
+      "CSP"
+    ],
+    "definition": "Midline fluid-filled space between the frontal horns; a landmark for the BPD/HC plane. Absence suggests agenesis of the corpus callosum or holoprosencephaly.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Cell-free DNA",
+    "aliases": [
+      "cell-free DNA"
+    ],
+    "definition": "Screening test analyzing fetal DNA fragments in maternal blood for aneuploidy. A high-risk result is confirmed by a diagnostic test such as CVS or amniocentesis.",
+    "category": "Lab value"
+  },
+  {
+    "term": "Cephalic index",
+    "aliases": [
+      "cephalic index",
+      "dolichocephaly"
+    ],
+    "definition": "BPD divided by OFD times 100, normally about 75 to 85. Below about 75 (dolichocephaly, e.g., breech) makes BPD unreliable, so HC is used.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Cerclage",
+    "aliases": [
+      "cerclage"
+    ],
+    "definition": "Suture placed around the cervix to reduce preterm birth risk in selected women with a short cervix; vaginal progesterone is another option.",
+    "category": "Technique"
+  },
+  {
+    "term": "Cerebroplacental ratio (CPR)",
+    "aliases": [
+      "cerebroplacental ratio"
+    ],
+    "definition": "MCA PI divided by umbilical artery PI; a value below 1 indicates brain-sparing redistribution.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Cervical carcinoma",
+    "aliases": [
+      "cervical carcinoma",
+      "cervical cancer"
+    ],
+    "definition": "Malignancy of the cervix, a bulky hypoechoic cervical mass; hydronephrosis indicates sidewall extension (FIGO stage IIIB).",
+    "category": "Disease"
+  },
+  {
+    "term": "Cervical ectopic pregnancy",
+    "aliases": [
+      "cervical ectopic"
+    ],
+    "definition": "Implantation in the cervix. The sac stays fixed with transducer pressure (negative sliding sign) and shows peritrophoblastic flow, unlike an abortion in progress.",
+    "category": "Disease"
+  },
+  {
+    "term": "Cervical length",
+    "aliases": [
+      "cervical length"
+    ],
+    "definition": "Length of the closed endocervical canal from internal to external os, measured transvaginally with an empty bladder; shortest of three good measurements is reported.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Cervical motion tenderness",
+    "aliases": [
+      "cervical motion tenderness"
+    ],
+    "definition": "Pain when the cervix is moved on pelvic examination; a classic clinical sign of pelvic inflammatory disease and tubo-ovarian abscess.",
+    "category": "Sign"
+  },
+  {
+    "term": "Cesarean delivery",
+    "aliases": [
+      "cesarean",
+      "hysterotomy"
+    ],
+    "definition": "Surgical delivery through a uterine incision; prior cesareans raise risk of accreta and scar ectopic and can leave a scar niche.",
+    "category": "Technique"
+  },
+  {
+    "term": "Cesarean scar defect",
+    "aliases": [
+      "niche",
+      "isthmocele",
+      "cesarean scar niche"
+    ],
+    "definition": "Wedge-shaped myometrial defect at the hysterotomy site communicating with the cavity; pooled blood causes postmenstrual spotting.",
+    "category": "Disease"
+  },
+  {
+    "term": "Cesarean scar ectopic pregnancy",
+    "aliases": [
+      "cesarean scar pregnancy",
+      "cesarean scar ectopic"
+    ],
+    "definition": "Sac implanted in the anterior lower uterine segment at a prior hysterotomy scar, with thin overlying myometrium and empty cavity and cervix; risks rupture and accreta.",
+    "category": "Disease"
+  },
+  {
+    "term": "Chiari II malformation",
+    "aliases": [
+      "Chiari II"
+    ],
+    "definition": "Downward herniation of the hindbrain associated with open spina bifida, producing the banana sign, obliterated cisterna magna and ventriculomegaly.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Chorioangioma",
+    "aliases": [
+      "chorioangioma"
+    ],
+    "definition": "Most common benign placental tumor; a vascular mass often near the cord insertion. Large ones can cause polyhydramnios, hydrops and heart failure from shunting.",
+    "category": "Disease"
+  },
+  {
+    "term": "Chorion",
+    "aliases": [
+      "chorion",
+      "chorionic"
+    ],
+    "definition": "Outer fetal membrane forming the gestational sac wall. The number of chorions (chorionicity) determines whether twins share a placenta.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Chorion frondosum",
+    "aliases": [
+      "chorion frondosum"
+    ],
+    "definition": "The villous part of the chorion at the implantation site that, with the decidua basalis, forms the placenta; it is sampled during CVS.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Chorionic villus sampling (CVS)",
+    "aliases": [
+      "CVS",
+      "chorionic villus sampling"
+    ],
+    "definition": "Sampling of chorion frondosum at 10 to 13 weeks, transcervically or transabdominally; before 10 weeks linked to limb reduction defects.",
+    "category": "Technique"
+  },
+  {
+    "term": "Chorionicity",
+    "aliases": [
+      "chorionicity",
+      "amnionicity"
+    ],
+    "definition": "Number of chorions (placentas) and amnions in a multiple pregnancy; best determined before 14 weeks using sac number and lambda/T signs.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Choroid plexus cyst",
+    "aliases": [
+      "choroid plexus cyst",
+      "choroid plexus cysts"
+    ],
+    "definition": "Cyst within the choroid plexus of the lateral ventricle; usually benign, but bilateral cysts with other anomalies suggest trisomy 18.",
+    "category": "Sign"
+  },
+  {
+    "term": "Circle of Willis",
+    "aliases": [
+      "circle of Willis"
+    ],
+    "definition": "Arterial ring at the base of the brain; the MCA is sampled just beyond it for peak systolic velocity.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Circumvallate placenta",
+    "aliases": [
+      "circumvallate"
+    ],
+    "definition": "Membranes fold back on the fetal surface to form a rolled-up shelf at the placental edge; distinguished from amniotic bands by its location at the margin.",
+    "category": "Disease"
+  },
+  {
+    "term": "Cisterna magna",
+    "aliases": [
+      "cisterna magna"
+    ],
+    "definition": "CSF space behind the cerebellum seen in the transcerebellar plane; normally up to about 10 mm. Obliterated in Chiari II.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Cleft lip",
+    "aliases": [
+      "cleft lip",
+      "facial cleft",
+      "facial clefts"
+    ],
+    "definition": "Gap in the upper lip, usually off midline, best shown on the coronal nose-lip view; associated with trisomy 13. Atypical clefts occur with amniotic bands.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Clenched hands",
+    "aliases": [
+      "clenched hands",
+      "overlapping fingers"
+    ],
+    "definition": "Persistently closed fists with overlapping fingers, the most specific sonographic clue to trisomy 18.",
+    "category": "Sign"
+  },
+  {
+    "term": "Cloverleaf skull",
+    "aliases": [
+      "cloverleaf skull",
+      "trilobed"
+    ],
+    "definition": "Trilobed skull contour from craniosynostosis, typical of thanatophoric dysplasia type II.",
+    "category": "Sign"
+  },
+  {
+    "term": "Cogwheel sign",
+    "aliases": [
+      "cogwheel"
+    ],
+    "definition": "Thickened endosalpingeal folds in cross-section of an acutely inflamed tube.",
+    "category": "Sign"
+  },
+  {
+    "term": "Colpocephaly",
+    "aliases": [
+      "colpocephaly"
+    ],
+    "definition": "Disproportionate dilation of the occipital horns giving a teardrop ventricle; a sign of agenesis of the corpus callosum.",
+    "category": "Sign"
+  },
+  {
+    "term": "Complete heart block",
+    "aliases": [
+      "complete heart block",
+      "heart block"
+    ],
+    "definition": "Atrioventricular dissociation with a slow ventricular rate; in the fetus usually caused by maternal anti-Ro antibodies (lupus).",
+    "category": "Disease"
+  },
+  {
+    "term": "Congenital diaphragmatic hernia (CDH)",
+    "aliases": [
+      "diaphragmatic hernia",
+      "Bochdalek",
+      "Morgagni hernia"
+    ],
+    "definition": "Defect in the diaphragm allowing abdominal contents into the chest; most are left posterolateral (Bochdalek), shifting the heart right. Prognosis is estimated by lung-to-head ratio.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Congenital pulmonary airway malformation (CPAM)",
+    "aliases": [
+      "CPAM",
+      "congenital pulmonary airway malformation"
+    ],
+    "definition": "Lung mass of abnormal airway tissue, often cystic (macrocystic or microcystic), supplied by the pulmonary artery.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Conjoined twins",
+    "aliases": [
+      "conjoined",
+      "thoracopagus",
+      "craniopagus",
+      "pygopagus"
+    ],
+    "definition": "Incomplete separation after about 13 days. Thoracopagus (joined at the chest, often sharing heart) is most common.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Cord entanglement",
+    "aliases": [
+      "entanglement"
+    ],
+    "definition": "Intertwining of the umbilical cords of monoamniotic twins, shown with color Doppler; nearly diagnostic of monoamnionicity and a major cause of mortality.",
+    "category": "Sign"
+  },
+  {
+    "term": "Cordocentesis",
+    "aliases": [
+      "cordocentesis"
+    ],
+    "definition": "Ultrasound-guided umbilical blood sampling, e.g., to confirm fetal anemia and allow transfusion.",
+    "category": "Technique"
+  },
+  {
+    "term": "Corpus luteum",
+    "aliases": [
+      "corpus luteum",
+      "corpus luteum cyst"
+    ],
+    "definition": "Thick-walled, sometimes crenulated ovarian cyst formed after ovulation, with a peripheral ring of low-resistance flow. It lies within the ovary, unlike a tubal ectopic ring.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Crown-rump length (CRL)",
+    "aliases": [
+      "CRL",
+      "crown-rump length"
+    ],
+    "definition": "Longest straight length of the embryo from crown to rump in a midsagittal, neutral view, excluding yolk sac and limbs. The most accurate dating method, within about 5 to 7 days before 14 weeks.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Cul-de-sac",
+    "aliases": [
+      "cul-de-sac"
+    ],
+    "definition": "The rectouterine pouch behind the uterus, the most dependent part of the pelvis where free fluid or blood first collects.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Cumulus oophorus",
+    "aliases": [
+      "cumulus oophorus"
+    ],
+    "definition": "Mound of cells around the oocyte inside a mature follicle; a sign of impending ovulation.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Cystic hygroma",
+    "aliases": [
+      "cystic hygroma",
+      "septated cystic hygroma"
+    ],
+    "definition": "Septated cystic lymphatic mass of the posterior neck. Large hygromas with hydrops are classically associated with Turner syndrome.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Cytomegalovirus (CMV)",
+    "aliases": [
+      "CMV",
+      "cytomegalovirus"
+    ],
+    "definition": "Most common congenital infection: periventricular calcifications, ventriculomegaly, microcephaly, echogenic bowel and symmetric growth restriction.",
+    "category": "Disease"
+  },
+  {
+    "term": "Dandy-Walker malformation",
+    "aliases": [
+      "Dandy-Walker"
+    ],
+    "definition": "Posterior fossa cyst continuous with a dilated fourth ventricle, absent or partial cerebellar vermis and enlarged posterior fossa with elevated tentorium.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Decidua",
+    "aliases": [
+      "decidua basalis",
+      "decidua capsularis",
+      "decidua parietalis",
+      "decidual"
+    ],
+    "definition": "The pregnancy-transformed endometrium. The decidua basalis forms the maternal placenta; the capsularis covers the sac and the parietalis lines the rest of the cavity.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Deepest vertical pocket (DVP)",
+    "aliases": [
+      "deepest vertical pocket",
+      "single deepest pocket",
+      "SDP",
+      "DVP",
+      "deepest pocket"
+    ],
+    "definition": "Vertical depth of the largest fluid pocket free of cord and fetal parts. Under 2 cm is oligohydramnios, 2 to 8 cm normal, 8 cm or more polyhydramnios.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Dermoid mesh",
+    "aliases": [
+      "dermoid mesh",
+      "dot-dash"
+    ],
+    "definition": "Linear echogenic lines and dots from hair floating in a dermoid cyst.",
+    "category": "Sign"
+  },
+  {
+    "term": "Dichorionic diamniotic twins (DCDA)",
+    "aliases": [
+      "DCDA",
+      "dichorionic"
+    ],
+    "definition": "Twins with separate chorions and amnions; thick four-layer membrane and lambda sign. All dizygotic twins and early-splitting monozygotic twins.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Dilation and curettage (D&C)",
+    "aliases": [
+      "dilation and curettage",
+      "curettage"
+    ],
+    "definition": "Surgical evacuation of the uterus; can cause Asherman syndrome and is dangerous with an arteriovenous malformation.",
+    "category": "Technique"
+  },
+  {
+    "term": "Dirty shadowing",
+    "aliases": [
+      "dirty shadowing"
+    ],
+    "definition": "Shadowing with reverberations behind gas; small gas foci in the postpartum cavity may be normal.",
+    "category": "Sign"
+  },
+  {
+    "term": "Discriminatory level",
+    "aliases": [
+      "discriminatory level"
+    ],
+    "definition": "The hCG value above which an intrauterine sac should be seen transvaginally. Cited values vary (about 1,500 to 3,500 mIU/mL), so many centers use the higher value; a single value should not be acted on alone.",
+    "category": "Lab value"
+  },
+  {
+    "term": "Dizygotic twins",
+    "aliases": [
+      "dizygotic"
+    ],
+    "definition": "Twins from two separately fertilized ova; always dichorionic diamniotic and may be different sexes.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Dominant follicle",
+    "aliases": [
+      "dominant follicle",
+      "lead follicle",
+      "lead follicles"
+    ],
+    "definition": "The follicle selected to ovulate, growing about 2 to 3 mm per day to about 18 to 25 mm; triggers are typically given at about 18 to 20 mm.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Double bubble sign",
+    "aliases": [
+      "double bubble"
+    ],
+    "definition": "Two fluid-filled structures (stomach and proximal duodenum) in the upper abdomen that connect; indicates duodenal atresia.",
+    "category": "Sign"
+  },
+  {
+    "term": "Double decidual sac sign",
+    "aliases": [
+      "double decidual sac sign",
+      "double decidual rings"
+    ],
+    "definition": "Two concentric echogenic rings (decidua capsularis with chorion, and decidua parietalis) around an early sac, separated by a thin fluid crescent; supports a true intrauterine pregnancy.",
+    "category": "Sign"
+  },
+  {
+    "term": "Ductus venosus",
+    "aliases": [
+      "ductus venosus",
+      "a-wave"
+    ],
+    "definition": "Fetal vein shunting blood to the heart. Absent or reversed a-wave reflects high central venous pressure and impending decompensation.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Duodenal atresia",
+    "aliases": [
+      "duodenal atresia",
+      "duodenal obstruction"
+    ],
+    "definition": "Obstruction of the duodenum producing the double bubble sign and polyhydramnios; about 30% of cases have trisomy 21.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Dysgerminoma",
+    "aliases": [
+      "dysgerminoma"
+    ],
+    "definition": "Most common malignant germ cell tumor in young women: large solid lobulated mass with vascular septa, often with elevated LDH.",
+    "category": "Disease"
+  },
+  {
+    "term": "Dysmenorrhea",
+    "aliases": [
+      "dysmenorrhea"
+    ],
+    "definition": "Painful menstruation. In sonography questions it points toward adenomyosis or endometriosis/endometrioma.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Echogenic bowel",
+    "aliases": [
+      "echogenic bowel"
+    ],
+    "definition": "Bowel as bright as bone; a soft marker linked to aneuploidy, cystic fibrosis, infection such as CMV, and growth restriction.",
+    "category": "Sign"
+  },
+  {
+    "term": "Ectopic pregnancy",
+    "aliases": [
+      "ectopic",
+      "tubal ectopic",
+      "tubal ring"
+    ],
+    "definition": "Implantation outside the endometrial cavity, most often in the ampulla of the tube. Classic finding: an empty uterus with an adnexal mass or ring separate from the ovary, sometimes with hemoperitoneum.",
+    "category": "Disease"
+  },
+  {
+    "term": "Embryo transfer",
+    "aliases": [
+      "embryo transfer",
+      "frozen embryo transfer"
+    ],
+    "definition": "Transabdominally guided placement of embryos about 1 to 2 cm below the fundus with a partially filled bladder. Endometrium under 7 mm lowers implantation.",
+    "category": "Technique"
+  },
+  {
+    "term": "Embryonic heart rate",
+    "aliases": [
+      "cardiac activity",
+      "heartbeat",
+      "embryonic heart rate"
+    ],
+    "definition": "Heart activity of the embryo, documented with M-mode. A rate under about 100 bpm before 7 weeks raises risk of loss; absent activity with CRL 7 mm or more indicates failure.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Encephalocele",
+    "aliases": [
+      "encephalocele"
+    ],
+    "definition": "Herniation of brain or meninges through a focal skull defect, often occipital; the rest of the calvarium is present.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Endometrial carcinoma",
+    "aliases": [
+      "endometrial carcinoma"
+    ],
+    "definition": "Most common gynecologic malignancy; postmenopausal bleeding with a thick heterogeneous endometrium, irregular vessels and disrupted junctional zone. Needs tissue sampling.",
+    "category": "Disease"
+  },
+  {
+    "term": "Endometrial hyperplasia",
+    "aliases": [
+      "hyperplasia"
+    ],
+    "definition": "Overgrowth of endometrium, typically from unopposed estrogen (anovulation, granulosa cell tumor, obesity); thickened endometrium and raised cancer risk.",
+    "category": "Disease"
+  },
+  {
+    "term": "Endometrial polyp",
+    "aliases": [
+      "polyp",
+      "polyps"
+    ],
+    "definition": "Focal echogenic intracavitary lesion arising from the endometrium, often with a single feeding vessel (pedicle artery sign); best shown with sonohysterography.",
+    "category": "Disease"
+  },
+  {
+    "term": "Endometrial thickness",
+    "aliases": [
+      "endometrial thickness"
+    ],
+    "definition": "Double-layer AP measurement at the thickest point in the midsagittal plane, excluding fluid (add single layers if fluid present).",
+    "category": "Measurement"
+  },
+  {
+    "term": "Endometrioma",
+    "aliases": [
+      "endometrioma",
+      "endometriomas",
+      "endometriosis"
+    ],
+    "definition": "Ovarian cyst of endometriosis with homogeneous low-level ground-glass echoes and echogenic wall foci; persists over time.",
+    "category": "Disease"
+  },
+  {
+    "term": "Endometritis",
+    "aliases": [
+      "endometritis"
+    ],
+    "definition": "Postpartum uterine infection, a clinical diagnosis (fever, tenderness). A little intracavitary gas can be normal after delivery.",
+    "category": "Disease"
+  },
+  {
+    "term": "Esophageal atresia",
+    "aliases": [
+      "esophageal atresia"
+    ],
+    "definition": "Interrupted esophagus preventing swallowed fluid from reaching the gut, causing polyhydramnios and a small or absent stomach.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Estimated fetal weight (EFW)",
+    "aliases": [
+      "EFW",
+      "estimated fetal weight",
+      "Hadlock"
+    ],
+    "definition": "Weight calculated from biometry with formulas such as Hadlock; error is about 10 to 15 percent, larger at weight extremes.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Estradiol",
+    "aliases": [
+      "estradiol"
+    ],
+    "definition": "Main estrogen produced by developing follicles. A very high or rapidly rising level during stimulation increases the risk of ovarian hyperstimulation syndrome.",
+    "category": "Lab value"
+  },
+  {
+    "term": "Expanded amnion sign",
+    "aliases": [
+      "expanded amnion sign"
+    ],
+    "definition": "A visible, enlarged amnion with no embryo inside; listed by SRU as suspicious for, but not diagnostic of, pregnancy failure.",
+    "category": "Sign"
+  },
+  {
+    "term": "Fallopian tube",
+    "aliases": [
+      "fallopian tube",
+      "ampulla",
+      "isthmic",
+      "ampullary"
+    ],
+    "definition": "Tube from uterine cornu to ovary: interstitial, isthmic, ampullary and fimbrial parts. The ampulla is the most common ectopic site.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Fat-fluid level",
+    "aliases": [
+      "fat-fluid level",
+      "fluid-fluid level"
+    ],
+    "definition": "Layering of fat over fluid within a cyst, characteristic of a dermoid.",
+    "category": "Sign"
+  },
+  {
+    "term": "Femur length (FL)",
+    "aliases": [
+      "FL",
+      "femur length"
+    ],
+    "definition": "Length of the ossified femoral diaphysis measured end to end with the beam near perpendicular, excluding the distal epiphysis.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Fetal anemia",
+    "aliases": [
+      "anemia"
+    ],
+    "definition": "Low fetal red cell mass (from alloimmunization, parvovirus, TAPS donor); raises MCA peak systolic velocity and may cause hydrops.",
+    "category": "Disease"
+  },
+  {
+    "term": "Fetal breathing movements",
+    "aliases": [
+      "fetal breathing"
+    ],
+    "definition": "BPP criterion: at least one episode of rhythmic breathing lasting 30 seconds or more within 30 minutes.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Fetal demise",
+    "aliases": [
+      "demise",
+      "fetal death"
+    ],
+    "definition": "Death of the fetus, confirmed by absent cardiac activity on real-time imaging; later signs include Spalding and Robert signs.",
+    "category": "Disease"
+  },
+  {
+    "term": "Fetal echocardiography",
+    "aliases": [
+      "fetal echocardiography",
+      "fetal echocardiogram"
+    ],
+    "definition": "Detailed fetal heart examination, recommended for increased NT, monochorionic twins, maternal diabetes and other risk factors.",
+    "category": "Technique"
+  },
+  {
+    "term": "Fetal goiter",
+    "aliases": [
+      "goiter"
+    ],
+    "definition": "Enlarged fetal thyroid seen as a symmetric anterior neck mass, linked to maternal thyroid disease or its treatment; may cause neck hyperextension and polyhydramnios.",
+    "category": "Disease"
+  },
+  {
+    "term": "Fetal growth restriction (FGR)",
+    "aliases": [
+      "FGR",
+      "growth restriction",
+      "growth-restricted"
+    ],
+    "definition": "Per SMFM, EFW or AC below the 10th percentile for gestational age; EFW below the 3rd percentile is severe FGR.",
+    "category": "Disease"
+  },
+  {
+    "term": "Fetal heart rate",
+    "aliases": [
+      "fetal heart rate"
+    ],
+    "definition": "Normal fetal rate is about 110 to 160 bpm; sustained tachycardia suggests SVT and bradycardia suggests heart block.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Fetal tone",
+    "aliases": [],
+    "definition": "BPP criterion: at least one episode of active extension with return to flexion of a limb or trunk, or hand opening and closing.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Fetomaternal hemorrhage",
+    "aliases": [
+      "fetomaternal hemorrhage"
+    ],
+    "definition": "Passage of fetal blood into the maternal circulation, e.g., during invasive procedures, which can sensitize an Rh-negative mother.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Fetoscopic laser photocoagulation",
+    "aliases": [
+      "fetoscopic"
+    ],
+    "definition": "Laser ablation of placental vascular anastomoses, the treatment addressing the cause of TTTS (stages II to IV before about 26 weeks).",
+    "category": "Technique"
+  },
+  {
+    "term": "Fever",
+    "aliases": [
+      "febrile",
+      "afebrile"
+    ],
+    "definition": "Elevated body temperature. With pelvic pain and a complex adnexal mass it suggests tubo-ovarian abscess; postpartum fever suggests endometritis, infected hematoma or ovarian vein thrombosis.",
+    "category": "Symptom"
+  },
+  {
+    "term": "FIGO leiomyoma classification",
+    "aliases": [
+      "FIGO"
+    ],
+    "definition": "Fibroid numbering by location: type 0 pedunculated intracavitary, 1 to 2 submucosal, 5 to 7 subserosal (7 pedunculated subserosal). FIGO also stages gynecologic cancers.",
+    "category": "Measurement"
+  },
+  {
+    "term": "FL/AC ratio",
+    "aliases": [
+      "FL/AC",
+      "femur length to abdominal circumference"
+    ],
+    "definition": "Femur length divided by abdominal circumference; a value below about 0.16 suggests a lethal skeletal dysplasia.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Four-chamber view",
+    "aliases": [
+      "four-chamber view"
+    ],
+    "definition": "Axial view of the fetal heart showing all four chambers; used to assess cardiac axis, size and septa. Outflow tract views are also needed to detect conotruncal anomalies.",
+    "category": "Technique"
+  },
+  {
+    "term": "Funneling",
+    "aliases": [
+      "funneling"
+    ],
+    "definition": "Membranes protruding into a dilated internal os, progressing T, Y, V, U as the cervix effaces; U is most advanced.",
+    "category": "Sign"
+  },
+  {
+    "term": "Gartner duct cyst",
+    "aliases": [
+      "Gartner duct"
+    ],
+    "definition": "Benign cyst of the anterolateral vaginal wall from a mesonephric duct remnant.",
+    "category": "Disease"
+  },
+  {
+    "term": "Gastroschisis",
+    "aliases": [
+      "gastroschisis"
+    ],
+    "definition": "Full-thickness paraumbilical defect, almost always right of a normal cord insertion, with free-floating uncovered bowel; associated with young maternal age and elevated MSAFP, rarely aneuploidy.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Gestational sac",
+    "aliases": [
+      "gestational sac"
+    ],
+    "definition": "The fluid-filled chorionic cavity of early pregnancy; the first sign of an intrauterine pregnancy, normally embedded eccentrically in the decidua.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Granulosa cell tumor",
+    "aliases": [
+      "granulosa cell"
+    ],
+    "definition": "Estrogen-producing sex cord-stromal tumor causing endometrial hyperplasia or carcinoma and postmenopausal bleeding.",
+    "category": "Disease"
+  },
+  {
+    "term": "Gross body movement",
+    "aliases": [
+      "gross body movement",
+      "body movements"
+    ],
+    "definition": "BPP criterion: three or more discrete body or limb movements within 30 minutes.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Ground-glass echoes",
+    "aliases": [
+      "ground-glass"
+    ],
+    "definition": "Homogeneous low-level internal echoes, classic for an endometrioma.",
+    "category": "Sign"
+  },
+  {
+    "term": "Growth discordance",
+    "aliases": [
+      "discordance"
+    ],
+    "definition": "Twin size difference: (larger EFW minus smaller EFW) divided by the larger EFW. About 20 to 25 percent or more is commonly considered significant.",
+    "category": "Measurement"
+  },
+  {
+    "term": "HC/AC ratio",
+    "aliases": [
+      "HC/AC"
+    ],
+    "definition": "Head circumference divided by abdominal circumference; elevated in asymmetric, head-sparing growth restriction.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Head circumference (HC)",
+    "aliases": [
+      "HC",
+      "head circumference"
+    ],
+    "definition": "Ellipse around the outer skull in the transthalamic plane, excluding scalp; independent of head shape, so preferred when the cephalic index is abnormal.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Hematometrocolpos",
+    "aliases": [
+      "hematometrocolpos",
+      "hematocolpos",
+      "hematometra"
+    ],
+    "definition": "Blood distending the vagina and uterus from outflow obstruction (imperforate hymen, vaginal septum), presenting with primary amenorrhea and cyclic pain.",
+    "category": "Disease"
+  },
+  {
+    "term": "Hemoperitoneum",
+    "aliases": [
+      "hemoperitoneum",
+      "echogenic free fluid",
+      "free fluid"
+    ],
+    "definition": "Blood in the peritoneal cavity, seen as echogenic free fluid. With a positive hCG it suggests ruptured ectopic; fluid reaching Morison pouch indicates a large volume.",
+    "category": "Sign"
+  },
+  {
+    "term": "Hemorrhagic cyst",
+    "aliases": [
+      "hemorrhagic cyst",
+      "hemorrhagic corpus luteum"
+    ],
+    "definition": "Bleeding into a functional cyst: lacy reticular (fishnet) pattern and retracting clot without internal flow; usually resolves in 6 to 12 weeks.",
+    "category": "Disease"
+  },
+  {
+    "term": "Heterotopic pregnancy",
+    "aliases": [
+      "heterotopic"
+    ],
+    "definition": "Coexisting intrauterine and ectopic pregnancy. Rare naturally but more common after assisted reproduction, so an IUP does not exclude ectopic in IVF patients.",
+    "category": "Disease"
+  },
+  {
+    "term": "High-level disinfection",
+    "aliases": [
+      "high-level disinfection",
+      "Spaulding"
+    ],
+    "definition": "Reprocessing required between patients for semicritical endocavitary probes even when a cover is used, because covers can perforate.",
+    "category": "Technique"
+  },
+  {
+    "term": "Hirsutism",
+    "aliases": [
+      "hirsutism",
+      "acne",
+      "virilization"
+    ],
+    "definition": "Excess male-pattern hair growth from androgen excess. Seen with polycystic ovary syndrome; virilization suggests an androgen-producing tumor such as a Sertoli-Leydig cell tumor.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Holoprosencephaly",
+    "aliases": [
+      "alobar holoprosencephaly",
+      "holoprosencephaly"
+    ],
+    "definition": "Failed division of the forebrain. Alobar form: single monoventricle, fused thalami, absent falx, often with midline facial anomalies; strongly associated with trisomy 13.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Human chorionic gonadotropin (hCG)",
+    "aliases": [
+      "hCG",
+      "hCG trigger",
+      "quantitative hCG"
+    ],
+    "definition": "Hormone produced by trophoblast; the basis of pregnancy tests. Rises rapidly in early pregnancy; very high levels suggest molar pregnancy, and hCG is also used as an ovulation trigger.",
+    "category": "Lab value"
+  },
+  {
+    "term": "Hydatidiform mole",
+    "aliases": [
+      "complete mole",
+      "partial mole",
+      "molar pregnancy",
+      "hydatidiform mole"
+    ],
+    "definition": "Gestational trophoblastic disease with markedly elevated hCG. Complete mole: echogenic tissue with many cysts, no fetus, usually 46,XX paternal. Partial mole: triploid with an abnormal fetus.",
+    "category": "Disease"
+  },
+  {
+    "term": "Hydronephrosis",
+    "aliases": [
+      "hydronephrosis",
+      "pyelectasis"
+    ],
+    "definition": "Dilation of the renal collecting system. In the fetus it suggests urinary obstruction; in cervical cancer it indicates ureteral obstruction and advanced stage.",
+    "category": "Disease"
+  },
+  {
+    "term": "Hydrops fetalis",
+    "aliases": [
+      "hydrops",
+      "nonimmune hydrops",
+      "immune hydrops"
+    ],
+    "definition": "Abnormal fluid in two or more fetal compartments (ascites, pleural or pericardial effusion, skin edema over 5 mm). Most cases are now nonimmune.",
+    "category": "Disease"
+  },
+  {
+    "term": "Hydrosalpinx",
+    "aliases": [
+      "hydrosalpinx"
+    ],
+    "definition": "Fluid-filled fallopian tube: tubular or C-shaped with incomplete septations and short folds (beads on a string); often after pelvic infection.",
+    "category": "Disease"
+  },
+  {
+    "term": "Hyperemesis",
+    "aliases": [
+      "hyperemesis",
+      "severe hyperemesis"
+    ],
+    "definition": "Severe, persistent nausea and vomiting of pregnancy. Markedly high hCG, as in a hydatidiform mole or multiple gestation, is associated.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Hypotension",
+    "aliases": [
+      "hypotensive",
+      "hypotension"
+    ],
+    "definition": "Low blood pressure. With a positive pregnancy test and free fluid it suggests ruptured ectopic hemorrhage; in late pregnancy, supine positioning can cause supine hypotensive syndrome.",
+    "category": "Sign"
+  },
+  {
+    "term": "Hysterosalpingo-contrast sonography (HyCoSy)",
+    "aliases": [
+      "HyCoSy",
+      "hysterosalpingo-contrast sonography"
+    ],
+    "definition": "Agitated saline or contrast instilled into the cavity to show tubal patency by free spill into the peritoneum.",
+    "category": "Technique"
+  },
+  {
+    "term": "Hysterosalpingography",
+    "aliases": [
+      "hysterosalpingography"
+    ],
+    "definition": "X-ray fluoroscopic contrast study of the uterine cavity and tubes; HyCoSy is the ultrasound alternative.",
+    "category": "Technique"
+  },
+  {
+    "term": "Imperforate hymen",
+    "aliases": [
+      "imperforate hymen"
+    ],
+    "definition": "Hymen without an opening, obstructing menstrual outflow and causing hematometrocolpos.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "In vitro fertilization (IVF)",
+    "aliases": [
+      "IVF",
+      "assisted reproduction"
+    ],
+    "definition": "Assisted reproduction with oocyte retrieval and embryo transfer; raises the risk of heterotopic pregnancy, multiples, OHSS and vasa previa.",
+    "category": "Technique"
+  },
+  {
+    "term": "Infertility",
+    "aliases": [
+      "infertility"
+    ],
+    "definition": "Inability to conceive after a period of regular unprotected intercourse. Sonographic workup looks at the uterine cavity, tubal patency, ovarian reserve and conditions such as fibroids, adhesions and endometriomas.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Intermenstrual bleeding",
+    "aliases": [
+      "intermenstrual bleeding"
+    ],
+    "definition": "Bleeding between normal periods; a common presentation of endometrial polyps.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Internal os",
+    "aliases": [
+      "internal os",
+      "external os"
+    ],
+    "definition": "The internal os is the upper opening of the cervical canal into the uterus; reference point for previa and cervical length. The external os opens into the vagina.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Interstitial ectopic pregnancy",
+    "aliases": [
+      "cornual"
+    ],
+    "definition": "Ectopic in the intramural tube: an eccentric sac with a thin myometrial mantle (commonly under 5 mm) and an interstitial line sign; high risk of severe hemorrhage.",
+    "category": "Disease"
+  },
+  {
+    "term": "Interstitial line sign",
+    "aliases": [
+      "interstitial line sign"
+    ],
+    "definition": "An echogenic line extending from the endometrium to an eccentric sac, indicating interstitial (cornual) ectopic pregnancy.",
+    "category": "Sign"
+  },
+  {
+    "term": "Intertwin membrane",
+    "aliases": [
+      "intertwin membrane",
+      "dividing membrane"
+    ],
+    "definition": "Membrane separating twin sacs: four layers and thick in DCDA, two thin amnion layers in MCDA, absent in monoamniotic twins.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Intracranial translucency",
+    "aliases": [
+      "intracranial translucency"
+    ],
+    "definition": "The fourth ventricle seen on the midsagittal NT view; its nonvisualization at 11 to 13 weeks suggests open spina bifida.",
+    "category": "Sign"
+  },
+  {
+    "term": "Intradecidual sign",
+    "aliases": [
+      "intradecidual sign"
+    ],
+    "definition": "An early gestational sac eccentrically embedded within the decidua beside an intact thin endometrial line, favoring a true intrauterine pregnancy over a pseudosac.",
+    "category": "Sign"
+  },
+  {
+    "term": "Intrauterine device (IUD)",
+    "aliases": [
+      "IUD"
+    ],
+    "definition": "Contraceptive device; position best confirmed on a 3D coronal view. If not seen in the uterus, an abdominal radiograph checks for perforation.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Junctional zone",
+    "aliases": [
+      "junctional zone",
+      "endometrial-myometrial junction",
+      "endometrial-myometrial interface"
+    ],
+    "definition": "Inner hypoechoic myometrial layer at the endometrial border; ill-defined in adenomyosis and disrupted by invasive endometrial cancer.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Karyotype",
+    "aliases": [
+      "karyotype",
+      "46,XX",
+      "69 chromosomes"
+    ],
+    "definition": "The chromosome complement of cells, obtained by CVS or amniocentesis. Examples: complete mole 46,XX paternal; partial mole triploid (69); Turner 45,X.",
+    "category": "Lab value"
+  },
+  {
+    "term": "Keyhole sign",
+    "aliases": [
+      "keyhole sign"
+    ],
+    "definition": "Dilated, thick-walled bladder with a dilated proximal urethra, classic for posterior urethral valves in a male fetus.",
+    "category": "Sign"
+  },
+  {
+    "term": "Krukenberg tumor",
+    "aliases": [
+      "Krukenberg"
+    ],
+    "definition": "Ovarian metastases, classically from stomach or colon, usually bilateral and solid.",
+    "category": "Disease"
+  },
+  {
+    "term": "Lactate dehydrogenase (LDH)",
+    "aliases": [
+      "lactate dehydrogenase",
+      "LDH"
+    ],
+    "definition": "Serum enzyme used as a tumor marker; elevated LDH in a young woman with a solid ovarian mass suggests dysgerminoma.",
+    "category": "Lab value"
+  },
+  {
+    "term": "Lambda sign",
+    "aliases": [
+      "lambda sign",
+      "twin peak",
+      "twin-peak"
+    ],
+    "definition": "Triangular projection of placental tissue into the base of the intertwin membrane; indicates dichorionic twins.",
+    "category": "Sign"
+  },
+  {
+    "term": "Large for gestational age (LGA)",
+    "aliases": [
+      "large for gestational age",
+      "large for dates"
+    ],
+    "definition": "EFW above the 90th percentile for gestational age; a percentile-based term, unlike macrosomia.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Last menstrual period (LMP)",
+    "aliases": [
+      "LMP"
+    ],
+    "definition": "First day of the last menstrual period, used for initial dating and compared with ultrasound measurements.",
+    "category": "Abbreviation"
+  },
+  {
+    "term": "Left lateral decubitus position",
+    "aliases": [
+      "left lateral decubitus"
+    ],
+    "definition": "Patient lying on her left side; relieves IVC compression in supine hypotensive syndrome.",
+    "category": "Technique"
+  },
+  {
+    "term": "Leiomyoma",
+    "aliases": [
+      "fibroid",
+      "fibroids",
+      "leiomyomas"
+    ],
+    "definition": "Most common uterine tumor: well-circumscribed hypoechoic mass with whorled pattern, edge shadowing and peripheral vascularity. Classified as submucosal, intramural or subserosal.",
+    "category": "Disease"
+  },
+  {
+    "term": "Leiomyosarcoma",
+    "aliases": [
+      "leiomyosarcoma",
+      "uterine sarcoma"
+    ],
+    "definition": "Malignant smooth muscle uterine tumor; suspected with a rapidly growing postmenopausal mass with irregular margins, necrosis and high vascularity.",
+    "category": "Disease"
+  },
+  {
+    "term": "Lemon sign",
+    "aliases": [
+      "lemon sign"
+    ],
+    "definition": "Inward scalloping of the frontal bones on an axial head view, seen in most fetuses with open spina bifida before about 24 weeks.",
+    "category": "Sign"
+  },
+  {
+    "term": "Leukocytosis",
+    "aliases": [
+      "elevated white count",
+      "leukocytosis"
+    ],
+    "definition": "Raised white blood cell count, indicating infection or inflammation, e.g., pelvic inflammatory disease or tubo-ovarian abscess.",
+    "category": "Lab value"
+  },
+  {
+    "term": "Limb-body wall complex",
+    "aliases": [
+      "limb-body wall complex"
+    ],
+    "definition": "Severe sporadic anomaly with a large body wall defect and limb abnormalities; a differential for abdominal wall defects.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Low-lying placenta",
+    "aliases": [
+      "low-lying"
+    ],
+    "definition": "Placental edge within 2 cm of the internal os without covering it; most resolve, so follow-up near 32 weeks is advised.",
+    "category": "Disease"
+  },
+  {
+    "term": "Lung-to-head ratio (LHR)",
+    "aliases": [
+      "lung-to-head ratio",
+      "observed to expected"
+    ],
+    "definition": "Contralateral lung area divided by head circumference, often as observed-to-expected; estimates pulmonary hypoplasia and survival in diaphragmatic hernia.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Lying-down adrenal sign",
+    "aliases": [
+      "lying-down adrenal",
+      "adrenal glands lie flat"
+    ],
+    "definition": "Flattened adrenal glands lying in the renal fossae when the kidney is absent; supports renal agenesis.",
+    "category": "Sign"
+  },
+  {
+    "term": "M-mode",
+    "aliases": [
+      "M-mode"
+    ],
+    "definition": "Motion mode with low time-averaged output; preferred over spectral Doppler to document embryonic heart rate (ALARA).",
+    "category": "Technique"
+  },
+  {
+    "term": "Macroglossia",
+    "aliases": [
+      "protruding tongue",
+      "macroglossia"
+    ],
+    "definition": "Enlarged, protruding tongue; with omphalocele and organomegaly it suggests Beckwith-Wiedemann syndrome.",
+    "category": "Sign"
+  },
+  {
+    "term": "Macrosomia",
+    "aliases": [
+      "macrosomia"
+    ],
+    "definition": "Large fetal size by absolute weight, usually defined as 4,000 g or 4,500 g regardless of age; common with maternal diabetes and linked to shoulder dystocia.",
+    "category": "Disease"
+  },
+  {
+    "term": "Marginal cord insertion",
+    "aliases": [
+      "battledore",
+      "marginal insertion",
+      "marginal (battledore)"
+    ],
+    "definition": "Cord inserts at the very edge of the placenta (within about 2 cm); generally of limited clinical significance.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Maternal serum alpha-fetoprotein (MSAFP)",
+    "aliases": [
+      "MSAFP",
+      "AFP",
+      "maternal serum AFP"
+    ],
+    "definition": "Fetal protein measured in maternal blood. Elevated levels are associated with open neural tube defects, anencephaly and abdominal wall defects such as gastroschisis and omphalocele.",
+    "category": "Lab value"
+  },
+  {
+    "term": "Mature cystic teratoma",
+    "aliases": [
+      "dermoid",
+      "teratoma"
+    ],
+    "definition": "Benign germ cell tumor (dermoid) with fat, hair and calcification: Rokitansky nodule, tip-of-the-iceberg shadowing, dot-dash lines and fat-fluid level. Common torsion lead point.",
+    "category": "Disease"
+  },
+  {
+    "term": "Mean sac diameter (MSD)",
+    "aliases": [
+      "MSD",
+      "mean sac diameter"
+    ],
+    "definition": "Average of three orthogonal sac diameters, used before an embryo is visible. Per SRU, MSD of 25 mm or more without an embryo is diagnostic of failure; 16 to 24 mm is suspicious.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Mechanical index (MI)",
+    "aliases": [
+      "mechanical index"
+    ],
+    "definition": "Estimate of nonthermal (cavitation) bioeffect risk.",
+    "category": "Technique"
+  },
+  {
+    "term": "Mega cisterna magna",
+    "aliases": [
+      "mega cisterna magna"
+    ],
+    "definition": "Enlarged cisterna magna with an intact vermis and normal fourth ventricle, distinguishing it from Dandy-Walker malformation.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Meigs syndrome",
+    "aliases": [
+      "Meigs"
+    ],
+    "definition": "Triad of a benign ovarian fibroma (or similar tumor), ascites and pleural effusion that resolves after removal.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Menorrhagia",
+    "aliases": [
+      "heavy bleeding",
+      "heavy periods"
+    ],
+    "definition": "Abnormally heavy or prolonged menstrual bleeding, classically caused by submucosal fibroids, adenomyosis, polyps or endometrial hyperplasia.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Methotrexate",
+    "aliases": [
+      "methotrexate"
+    ],
+    "definition": "Medication used to treat ectopic pregnancy medically; it should not be given on the basis of a single hCG value without a confirmed diagnosis.",
+    "category": "Technique"
+  },
+  {
+    "term": "Microcephaly",
+    "aliases": [
+      "microcephaly",
+      "small head"
+    ],
+    "definition": "Abnormally small head circumference; associated with congenital infection such as cytomegalovirus.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Micromelia",
+    "aliases": [
+      "micromelia",
+      "limb shortening"
+    ],
+    "definition": "Severe shortening of the entire limbs, seen in lethal skeletal dysplasias such as thanatophoric dysplasia.",
+    "category": "Sign"
+  },
+  {
+    "term": "Middle cerebral artery peak systolic velocity (MCA PSV)",
+    "aliases": [
+      "MCA PSV",
+      "MCA peak systolic velocity",
+      "middle cerebral artery peak systolic velocity"
+    ],
+    "definition": "Measured at the proximal MCA near the circle of Willis with angle near 0 degrees. Above 1.5 MoM predicts moderate to severe anemia; low values suggest polycythemia.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Monochorionic diamniotic twins (MCDA)",
+    "aliases": [
+      "MCDA",
+      "monochorionic diamniotic"
+    ],
+    "definition": "Twins sharing one placenta with separate amnions (split about days 4 to 8); thin membrane and T sign; risk of TTTS, TAPS and sFGR.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Monochorionic monoamniotic twins",
+    "aliases": [
+      "monoamniotic",
+      "monochorionic monoamniotic"
+    ],
+    "definition": "Twins sharing one chorion and amnion with no dividing membrane (split about days 8 to 12); cord entanglement is characteristic.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Monozygotic twins",
+    "aliases": [
+      "monozygotic"
+    ],
+    "definition": "Twins from one fertilized ovum; chorionicity depends on timing of division and they are virtually always the same sex.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Morison pouch",
+    "aliases": [
+      "Morison pouch",
+      "hepatorenal space"
+    ],
+    "definition": "The hepatorenal recess between the liver and right kidney; free fluid here in a patient with possible ectopic suggests significant hemoperitoneum.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Mucinous cystadenoma",
+    "aliases": [
+      "mucinous cystadenoma"
+    ],
+    "definition": "Large multiloculated cyst whose locules show varying echogenicity (stained glass); rupture can cause pseudomyxoma peritonei.",
+    "category": "Disease"
+  },
+  {
+    "term": "Mullerian duct anomaly",
+    "aliases": [
+      "Mullerian"
+    ],
+    "definition": "Congenital uterine malformations from abnormal Mullerian duct development or fusion; kidneys should be checked because renal anomalies often coexist.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Multicystic dysplastic kidney (MCDK)",
+    "aliases": [
+      "multicystic dysplastic kidney",
+      "MCDK"
+    ],
+    "definition": "Nonfunctioning kidney replaced by multiple noncommunicating cysts of varying size with no renal pelvis; usually unilateral.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Multiples of the median (MoM)",
+    "aliases": [
+      "MoM"
+    ],
+    "definition": "A way of expressing a value relative to the median for gestational age. An MCA peak systolic velocity above 1.5 MoM predicts moderate to severe fetal anemia.",
+    "category": "Abbreviation"
+  },
+  {
+    "term": "Nabothian cyst",
+    "aliases": [
+      "Nabothian"
+    ],
+    "definition": "Common benign retention cyst of obstructed endocervical glands; small simple anechoic cervical cysts needing no treatment.",
+    "category": "Disease"
+  },
+  {
+    "term": "Nasal bone",
+    "aliases": [
+      "nasal bone"
+    ],
+    "definition": "Ossified nasal bone seen on the midsagittal face at 11 to 13 weeks. Absence or hypoplasia is a marker for trisomy 21.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Neural tube defect",
+    "aliases": [
+      "neural tube defect"
+    ],
+    "definition": "Failure of neural tube closure, e.g., anencephaly, encephalocele and spina bifida; associated with elevated MSAFP and pregestational diabetes.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Nonstress test (NST)",
+    "aliases": [
+      "NST",
+      "nonstress test"
+    ],
+    "definition": "Fetal heart rate monitoring for accelerations; the fifth BPP component and part of the modified BPP.",
+    "category": "Technique"
+  },
+  {
+    "term": "Nuchal fold",
+    "aliases": [
+      "nuchal fold"
+    ],
+    "definition": "Skin thickness behind the occiput in the transcerebellar plane at about 15 to 20 weeks; 6 mm or more is a significant marker for trisomy 21.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Nuchal translucency (NT)",
+    "aliases": [
+      "NT",
+      "nuchal translucency"
+    ],
+    "definition": "Fluid space behind the fetal neck measured at 11w0d to 13w6d (CRL about 45 to 84 mm) in a midsagittal neutral view, inner-to-inner. Increased NT is linked to aneuploidy and heart defects.",
+    "category": "Measurement"
+  },
+  {
+    "term": "O-RADS US",
+    "aliases": [
+      "O-RADS"
+    ],
+    "definition": "Ultrasound risk stratification for adnexal lesions from 1 (normal) to 5 (high risk); ascites or peritoneal nodules with a lesion mean O-RADS 5.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Occipitofrontal diameter (OFD)",
+    "aliases": [
+      "OFD",
+      "occipitofrontal diameter"
+    ],
+    "definition": "Front-to-back head diameter, used with BPD to calculate the cephalic index.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Oligohydramnios",
+    "aliases": [
+      "oligohydramnios",
+      "low fluid"
+    ],
+    "definition": "Too little amniotic fluid: deepest vertical pocket under 2 cm (preferred by SMFM) or AFI of 5 cm or less. Causes include ruptured membranes, renal anomalies and placental insufficiency.",
+    "category": "Disease"
+  },
+  {
+    "term": "Oligomenorrhea",
+    "aliases": [
+      "oligomenorrhea"
+    ],
+    "definition": "Infrequent menstrual periods, typically from chronic anovulation; a key clinical feature of polycystic ovary syndrome.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Omphalocele",
+    "aliases": [
+      "omphalocele"
+    ],
+    "definition": "Midline abdominal wall defect at the cord insertion with herniated bowel and/or liver covered by a membrane; high association with aneuploidy (especially trisomy 18) and other anomalies.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Oocyte retrieval",
+    "aliases": [
+      "oocyte retrieval"
+    ],
+    "definition": "Transvaginal needle aspiration of follicles through the vaginal fornix in IVF.",
+    "category": "Technique"
+  },
+  {
+    "term": "Open spina bifida",
+    "aliases": [
+      "spina bifida",
+      "myelomeningocele"
+    ],
+    "definition": "Open neural tube defect of the spine. Causes the cranial lemon and banana signs (Chiari II) and ventriculomegaly, and elevated MSAFP.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Osteogenesis imperfecta",
+    "aliases": [
+      "osteogenesis imperfecta"
+    ],
+    "definition": "Brittle bone disorder; the perinatal lethal type II shows multiple fractures with angulated short bones, beaded ribs and a poorly mineralized, compressible skull.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Ovarian fibroma",
+    "aliases": [
+      "fibroma"
+    ],
+    "definition": "Benign solid hypoechoic shadowing ovarian tumor replacing the ovary; with ascites and pleural effusion it forms Meigs syndrome.",
+    "category": "Disease"
+  },
+  {
+    "term": "Ovarian fossa",
+    "aliases": [
+      "ovarian fossa"
+    ],
+    "definition": "Lateral pelvic wall recess where the ovary lies, bounded posteriorly by the ureter and internal iliac vessels.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Ovarian hyperstimulation syndrome (OHSS)",
+    "aliases": [
+      "OHSS",
+      "ovarian hyperstimulation"
+    ],
+    "definition": "Complication of ovarian stimulation after hCG: enlarged multicystic ovaries with ascites and sometimes pleural effusion. Risk rises with PCOS and many follicles.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Ovarian reserve",
+    "aliases": [
+      "ovarian reserve"
+    ],
+    "definition": "Size of the remaining follicle pool, assessed by antral follicle count; low reserve lowers OHSS risk.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Ovarian torsion",
+    "aliases": [
+      "torsion",
+      "adnexal torsion"
+    ],
+    "definition": "Twisting of the ovary on its pedicle: enlarged edematous ovary with peripheral follicles and whirlpool sign. Flow may persist, so it does not exclude torsion.",
+    "category": "Disease"
+  },
+  {
+    "term": "Ovarian vein thrombosis",
+    "aliases": [
+      "ovarian vein thrombosis"
+    ],
+    "definition": "Postpartum thrombosis, usually right-sided: a noncompressible tubular structure without flow extending toward the IVC, with fever and pain.",
+    "category": "Disease"
+  },
+  {
+    "term": "Ovarian volume",
+    "aliases": [
+      "ovarian volume",
+      "0.523",
+      "prolate ellipsoid"
+    ],
+    "definition": "Length times width times height times 0.523 (prolate ellipsoid formula); 10 mL or more meets polycystic morphology.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Ovulation induction",
+    "aliases": [
+      "ovulation induction",
+      "ovarian stimulation"
+    ],
+    "definition": "Medication to stimulate follicle growth, monitored by serial transvaginal scans; an hCG or GnRH-agonist trigger is given when lead follicles reach about 18 to 20 mm.",
+    "category": "Technique"
+  },
+  {
+    "term": "Papillary projections",
+    "aliases": [
+      "papillary projections"
+    ],
+    "definition": "Solid projections from a cyst wall; a feature raising malignancy risk (four or more qualify for O-RADS 5).",
+    "category": "Sign"
+  },
+  {
+    "term": "Paraovarian cyst",
+    "aliases": [
+      "paraovarian"
+    ],
+    "definition": "Simple cyst separate from the ovary that moves independently with transducer pressure.",
+    "category": "Disease"
+  },
+  {
+    "term": "Parvovirus B19",
+    "aliases": [
+      "parvovirus"
+    ],
+    "definition": "Virus infecting fetal red cell precursors, causing severe anemia and hydrops; exposure to children is a common source.",
+    "category": "Disease"
+  },
+  {
+    "term": "Pedicle artery sign",
+    "aliases": [
+      "pedicle artery sign",
+      "single feeding vessel"
+    ],
+    "definition": "A single feeding vessel entering the stalk of a focal endometrial lesion, characteristic of an endometrial polyp.",
+    "category": "Sign"
+  },
+  {
+    "term": "Pelvic inflammatory disease (PID)",
+    "aliases": [
+      "pelvic inflammatory disease",
+      "PID",
+      "pelvic infection",
+      "chlamydia"
+    ],
+    "definition": "Ascending genital tract infection (e.g., chlamydia) causing salpingitis, hydrosalpinx and tubo-ovarian abscess; contraindication to sonohysterography when active.",
+    "category": "Disease"
+  },
+  {
+    "term": "Pelvic pain",
+    "aliases": [
+      "acute pelvic pain",
+      "chronic pelvic pain",
+      "cyclic pelvic pain"
+    ],
+    "definition": "Pain in the lower abdomen or pelvis. Acute pain raises concern for ovarian torsion, ruptured ectopic pregnancy or hemorrhagic cyst; chronic cyclic pain suggests endometriosis or adenomyosis.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Pentalogy of Cantrell",
+    "aliases": [
+      "Pentalogy of Cantrell",
+      "ectopia cordis"
+    ],
+    "definition": "Omphalocele with ectopia cordis and sternal, diaphragmatic and pericardial defects.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Peritoneal inclusion cyst",
+    "aliases": [
+      "peritoneal inclusion"
+    ],
+    "definition": "Fluid trapped by adhesions after surgery or inflammation, conforming to pelvic spaces and surrounding the ovary without its own wall.",
+    "category": "Disease"
+  },
+  {
+    "term": "Periventricular calcifications",
+    "aliases": [
+      "periventricular echogenic foci",
+      "periventricular calcifications"
+    ],
+    "definition": "Echogenic foci around the lateral ventricles, characteristic of congenital cytomegalovirus infection.",
+    "category": "Sign"
+  },
+  {
+    "term": "Physiologic midgut herniation",
+    "aliases": [
+      "midgut herniation"
+    ],
+    "definition": "Normal herniation of bowel into the base of the cord at about 8 to 12 weeks, returning by about 12 weeks. Persistence later or liver in the sac suggests omphalocele.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Placenta accreta spectrum",
+    "aliases": [
+      "accreta",
+      "increta",
+      "percreta",
+      "placenta accreta"
+    ],
+    "definition": "Abnormal placental invasion: accreta attaches to myometrium, increta invades into it, percreta goes through serosa into organs. Strongest risk: previa over prior cesarean scar.",
+    "category": "Disease"
+  },
+  {
+    "term": "Placenta previa",
+    "aliases": [
+      "complete placenta previa"
+    ],
+    "definition": "Placenta covering the internal os; classically causes painless bleeding. Best assessed transvaginally; a full bladder or contraction can falsely suggest it.",
+    "category": "Disease"
+  },
+  {
+    "term": "Placental abruption",
+    "aliases": [
+      "abruption"
+    ],
+    "definition": "Premature separation of the placenta, causing painful bleeding and a tender uterus; risk factors include hypertension and cocaine. Sonography has low sensitivity, so diagnosis is clinical.",
+    "category": "Disease"
+  },
+  {
+    "term": "Placental lacunae",
+    "aliases": [
+      "lacunae",
+      "Swiss cheese",
+      "moth-eaten"
+    ],
+    "definition": "Multiple large irregular vascular spaces with turbulent flow in the placenta; a highly predictive sign of placenta accreta spectrum.",
+    "category": "Sign"
+  },
+  {
+    "term": "Placental lakes",
+    "aliases": [
+      "placental lakes",
+      "placental lake",
+      "venous lakes"
+    ],
+    "definition": "Smooth anechoic maternal blood pools with slow swirling flow; usually insignificant when fetal growth is normal.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Placentomegaly",
+    "aliases": [
+      "placentomegaly",
+      "thickened placenta"
+    ],
+    "definition": "Abnormally thick placenta (over about 4 cm in the second trimester); associated with diabetes, hydrops, anemia, infection and triploidy.",
+    "category": "Sign"
+  },
+  {
+    "term": "Pleural effusion",
+    "aliases": [
+      "pleural effusion",
+      "pleural effusions"
+    ],
+    "definition": "Fluid in the pleural space; seen in OHSS, Meigs syndrome and fetal hydrops.",
+    "category": "Sign"
+  },
+  {
+    "term": "Polycystic ovary syndrome (PCOS)",
+    "aliases": [
+      "PCOS",
+      "polycystic ovarian syndrome",
+      "polycystic ovary syndrome",
+      "polycystic ovarian morphology"
+    ],
+    "definition": "Anovulatory disorder with androgen excess. Polycystic morphology: follicle number per ovary 20 or more (2018 guideline) or ovarian volume 10 mL or more.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Polycythemia",
+    "aliases": [
+      "polycythemia"
+    ],
+    "definition": "Excess fetal red cells increasing blood viscosity; lowers MCA PSV and occurs in the TAPS recipient twin.",
+    "category": "Disease"
+  },
+  {
+    "term": "Polyhydramnios",
+    "aliases": [
+      "polyhydramnios"
+    ],
+    "definition": "Excess amniotic fluid: deepest vertical pocket of 8 cm or more or AFI of 24 cm or more. Causes include diabetes, impaired swallowing (GI atresias, anencephaly) and hydrops.",
+    "category": "Disease"
+  },
+  {
+    "term": "Portal sinus",
+    "aliases": [
+      "portal sinus",
+      "umbilical portion of the portal vein"
+    ],
+    "definition": "Junction of the intrahepatic umbilical vein with the portal system (J shape); a landmark for the correct AC plane.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Posterior urethral valves",
+    "aliases": [
+      "posterior urethral valves"
+    ],
+    "definition": "Obstructing membranes in the male posterior urethra: keyhole bladder, bilateral hydronephrosis and oligohydramnios. Echogenic cystic kidneys and anhydramnios mean poor prognosis.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Postmenopausal bleeding",
+    "aliases": [
+      "postmenopausal bleeding"
+    ],
+    "definition": "Any uterine bleeding after menopause. Sonography measures endometrial thickness; a thin endometrium (commonly 4 mm or less) makes endometrial carcinoma very unlikely, while thicker or persistent bleeding needs sampling.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Potter sequence",
+    "aliases": [
+      "Potter sequence"
+    ],
+    "definition": "Consequences of severe oligohydramnios or anhydramnios (e.g., renal agenesis), including pulmonary hypoplasia, limb deformities and facial compression.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Preeclampsia",
+    "aliases": [
+      "preeclampsia"
+    ],
+    "definition": "Pregnancy hypertensive disorder from abnormal placentation; associated with abnormal uterine artery Doppler, asymmetric FGR and a small placenta.",
+    "category": "Disease"
+  },
+  {
+    "term": "Pregestational diabetes",
+    "aliases": [
+      "diabetes",
+      "gestational diabetes",
+      "pregestational diabetes"
+    ],
+    "definition": "Maternal diabetes. Pregestational diabetes raises risk of anomalies (caudal regression, cardiac, NTD); poor control causes macrosomia and polyhydramnios.",
+    "category": "Disease"
+  },
+  {
+    "term": "Pregnancy failure",
+    "aliases": [
+      "failed pregnancy",
+      "early pregnancy failure"
+    ],
+    "definition": "A nonviable intrauterine pregnancy. SRU criteria: CRL of 7 mm or more without heartbeat, or MSD of 25 mm or more without embryo; lesser findings are only suspicious.",
+    "category": "Disease"
+  },
+  {
+    "term": "Pregnancy of unknown location",
+    "aliases": [
+      "pregnancy of unknown location"
+    ],
+    "definition": "Positive pregnancy test with no intrauterine or extrauterine pregnancy seen. Managed with serial hCG and follow-up sonography rather than treatment based on one value.",
+    "category": "Disease"
+  },
+  {
+    "term": "Prepubertal uterus",
+    "aliases": [
+      "before puberty"
+    ],
+    "definition": "Small tubular or spade-shaped uterus with cervix equal to or larger than the body and thin endometrium; becomes pear-shaped at puberty.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Preterm birth",
+    "aliases": [
+      "preterm birth"
+    ],
+    "definition": "Delivery before 37 weeks; a short cervix increases the risk of spontaneous preterm birth.",
+    "category": "Disease"
+  },
+  {
+    "term": "Probe cover",
+    "aliases": [
+      "probe cover",
+      "latex-free"
+    ],
+    "definition": "Sheath used on endocavitary transducers; use a latex-free cover for latex allergy. It does not replace high-level disinfection.",
+    "category": "Technique"
+  },
+  {
+    "term": "Proboscis",
+    "aliases": [
+      "proboscis"
+    ],
+    "definition": "A trunk-like nasal appendage above the orbits, a midline facial anomaly associated with alobar holoprosencephaly.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Proliferative phase",
+    "aliases": [
+      "proliferative phase",
+      "triple-line",
+      "trilaminar"
+    ],
+    "definition": "Estrogen-driven pre-ovulatory phase; the endometrium shows a triple-line (trilaminar) pattern. Early proliferative is ideal for sonohysterography.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Pseudogestational sac",
+    "aliases": [
+      "pseudosac",
+      "pseudogestational sac"
+    ],
+    "definition": "Fluid or blood centrally within the endometrial cavity that conforms to its shape, lacking a double decidual sac or yolk sac; seen with ectopic pregnancy.",
+    "category": "Sign"
+  },
+  {
+    "term": "Pseudomyxoma peritonei",
+    "aliases": [
+      "pseudomyxoma peritonei"
+    ],
+    "definition": "Spread of mucinous material through the peritoneum, e.g., after rupture of a mucinous ovarian tumor.",
+    "category": "Disease"
+  },
+  {
+    "term": "Pulmonary hypoplasia",
+    "aliases": [
+      "pulmonary hypoplasia"
+    ],
+    "definition": "Underdeveloped lungs; the lethal consequence of prolonged anhydramnios (e.g., renal agenesis), a narrow thorax in skeletal dysplasia, or diaphragmatic hernia.",
+    "category": "Disease"
+  },
+  {
+    "term": "Pulsatility index (PI)",
+    "aliases": [
+      "pulsatility index",
+      "PI",
+      "RI",
+      "resistance indices"
+    ],
+    "definition": "Doppler index of downstream resistance. Elevated umbilical or uterine artery PI suggests placental insufficiency; low MCA PI indicates brain sparing.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Pyosalpinx",
+    "aliases": [
+      "pyosalpinx",
+      "salpingitis"
+    ],
+    "definition": "Pus-filled inflamed tube with thick walls and a cogwheel appearance from thickened folds, seen in acute salpingitis.",
+    "category": "Disease"
+  },
+  {
+    "term": "Quintero staging",
+    "aliases": [
+      "Quintero"
+    ],
+    "definition": "TTTS stages: I fluid discordance; II donor bladder not visible; III critically abnormal Doppler; IV hydrops; V demise.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Red degeneration",
+    "aliases": [
+      "red (carneous) degeneration",
+      "carneous"
+    ],
+    "definition": "Hemorrhagic infarction of a fibroid in pregnancy causing acute pain and heterogeneous cystic change.",
+    "category": "Disease"
+  },
+  {
+    "term": "Redating",
+    "aliases": [
+      "redating",
+      "redate",
+      "due date"
+    ],
+    "definition": "Changing the due date to ultrasound dates. ACOG redates if CRL differs from LMP by more than 5 days before 9 weeks or more than 7 days at 9w0d to 13w6d; later biometry should not redate an early-dated pregnancy.",
+    "category": "Technique"
+  },
+  {
+    "term": "Reduced fetal movement",
+    "aliases": [
+      "reduced fetal movement",
+      "no fetal movement"
+    ],
+    "definition": "Maternal perception of decreased fetal activity; prompts assessment of fetal well-being (biophysical profile) and, if absent, evaluation for fetal demise.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Retained products of conception (RPOC)",
+    "aliases": [
+      "RPOC",
+      "retained products"
+    ],
+    "definition": "Placental or fetal tissue left after delivery or abortion; most suggested by an echogenic endometrial mass with internal color flow.",
+    "category": "Disease"
+  },
+  {
+    "term": "Reticular pattern",
+    "aliases": [
+      "fishnet",
+      "reticular"
+    ],
+    "definition": "Fine lacy internal echoes of fibrin strands, classic for a hemorrhagic cyst.",
+    "category": "Sign"
+  },
+  {
+    "term": "Retroplacental clear zone",
+    "aliases": [
+      "clear zone",
+      "retroplacental zone"
+    ],
+    "definition": "Normal hypoechoic band between placenta and myometrium; its loss suggests placenta accreta spectrum.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Retroplacental collection",
+    "aliases": [
+      "retroplacental collection",
+      "retroplacental"
+    ],
+    "definition": "Fluid or hematoma between placenta and myometrium supporting abruption; its absence does not exclude abruption.",
+    "category": "Sign"
+  },
+  {
+    "term": "Reversed end-diastolic flow",
+    "aliases": [
+      "reversed end-diastolic flow",
+      "absent end-diastolic flow",
+      "absent or reversed"
+    ],
+    "definition": "Umbilical artery flow that is absent or reverses in diastole, reflecting severe placental resistance; reversed flow carries high perinatal mortality.",
+    "category": "Sign"
+  },
+  {
+    "term": "Rh alloimmunization",
+    "aliases": [
+      "alloimmunization",
+      "alloimmunized",
+      "Rh-negative",
+      "Rh disease"
+    ],
+    "definition": "Maternal antibodies against fetal Rh-positive red cells causing hemolysis, anemia and immune hydrops; prevented by Rh immune globulin.",
+    "category": "Disease"
+  },
+  {
+    "term": "Rh immune globulin",
+    "aliases": [
+      "anti-D immune globulin",
+      "Rh immune globulin"
+    ],
+    "definition": "Anti-D given to unsensitized Rh-negative women after procedures or bleeding to prevent alloimmunization.",
+    "category": "Technique"
+  },
+  {
+    "term": "Rhombencephalon",
+    "aliases": [
+      "hindbrain vesicle",
+      "rhombencephalon"
+    ],
+    "definition": "The normal embryonic hindbrain, appearing as a cystic space in the posterior head at about 7 to 9 weeks; it later forms the fourth ventricle and should not be mistaken for an anomaly.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Ring of fire",
+    "aliases": [
+      "ring of fire",
+      "ring of flow",
+      "peripheral ring of vascularity"
+    ],
+    "definition": "Circumferential peripheral color Doppler flow around a cyst or mass; seen with a corpus luteum and also with an ectopic tubal ring.",
+    "category": "Sign"
+  },
+  {
+    "term": "Robert sign",
+    "aliases": [
+      "Robert sign"
+    ],
+    "definition": "Gas within fetal vessels or heart, a late sign of fetal death.",
+    "category": "Sign"
+  },
+  {
+    "term": "Rocker-bottom feet",
+    "aliases": [
+      "rocker-bottom"
+    ],
+    "definition": "Convex sole with prominent heel; associated with trisomy 18.",
+    "category": "Sign"
+  },
+  {
+    "term": "Rokitansky nodule",
+    "aliases": [
+      "Rokitansky",
+      "dermoid plug"
+    ],
+    "definition": "Echogenic shadowing mural nodule within a dermoid cyst.",
+    "category": "Sign"
+  },
+  {
+    "term": "Rotterdam criteria",
+    "aliases": [
+      "Rotterdam"
+    ],
+    "definition": "Diagnostic criteria for PCOS; the original follicle threshold of 12 was raised to 20 in the 2018 guideline because modern probes resolve more follicles.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Rupture of membranes",
+    "aliases": [
+      "rupture of membranes",
+      "PPROM",
+      "gush of fluid"
+    ],
+    "definition": "Leakage of amniotic fluid through ruptured membranes; the most common cause of oligohydramnios with normal fetal kidneys and bladder.",
+    "category": "Disease"
+  },
+  {
+    "term": "S/D ratio",
+    "aliases": [
+      "S/D",
+      "systolic to diastolic"
+    ],
+    "definition": "Umbilical artery peak systolic divided by end-diastolic velocity; it declines toward term as placental resistance falls. Rising values suggest placental insufficiency.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Secretory phase",
+    "aliases": [
+      "secretory phase",
+      "secretory endometrium"
+    ],
+    "definition": "Post-ovulatory progesterone phase; endometrium becomes thick and uniformly echogenic with posterior enhancement, losing the triple line.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Selective fetal growth restriction",
+    "aliases": [
+      "selective FGR",
+      "selective fetal growth restriction"
+    ],
+    "definition": "Growth restriction of one monochorionic twin from unequal placental sharing, without the fluid discordance of TTTS.",
+    "category": "Disease"
+  },
+  {
+    "term": "Septate uterus",
+    "aliases": [
+      "septate"
+    ],
+    "definition": "Two cavities divided by a septum with a normal convex or flat external fundus; septum can be resected hysteroscopically.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Serous cystadenocarcinoma",
+    "aliases": [
+      "serous cystadenocarcinoma",
+      "cystadenocarcinoma"
+    ],
+    "definition": "Most common ovarian malignancy; complex cystic mass with papillary projections, often bilateral.",
+    "category": "Disease"
+  },
+  {
+    "term": "Serous cystadenoma",
+    "aliases": [
+      "serous cystadenoma"
+    ],
+    "definition": "Benign epithelial tumor, usually unilocular or minimally septated with anechoic fluid; hormonally inactive.",
+    "category": "Disease"
+  },
+  {
+    "term": "Sertoli-Leydig cell tumor",
+    "aliases": [
+      "Sertoli-Leydig"
+    ],
+    "definition": "Androgen-producing ovarian tumor that causes virilization.",
+    "category": "Disease"
+  },
+  {
+    "term": "Short cervix",
+    "aliases": [
+      "short cervix"
+    ],
+    "definition": "Transvaginal cervical length under 25 mm before 24 weeks; increases spontaneous preterm birth risk. Normal midtrimester length is about 30 to 50 mm.",
+    "category": "Sign"
+  },
+  {
+    "term": "Shoulder dystocia",
+    "aliases": [
+      "shoulder dystocia"
+    ],
+    "definition": "Impaction of the fetal shoulders after delivery of the head; risk rises with diabetic macrosomia and can cause brachial plexus injury.",
+    "category": "Disease"
+  },
+  {
+    "term": "Simple cyst",
+    "aliases": [
+      "simple cyst"
+    ],
+    "definition": "Unilocular anechoic cyst with a thin smooth wall. Under O-RADS, premenopausal 3 cm or less is a normal follicle; larger simple cysts are almost certainly benign.",
+    "category": "Disease"
+  },
+  {
+    "term": "Single umbilical artery (SUA)",
+    "aliases": [
+      "single umbilical artery",
+      "two-vessel cord",
+      "SUA"
+    ],
+    "definition": "Cord with only one artery, confirmed with color Doppler beside the bladder; associated with renal and cardiac anomalies and growth restriction.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Skin edema",
+    "aliases": [
+      "skin edema",
+      "subcutaneous edema"
+    ],
+    "definition": "Thickened fetal skin (over 5 mm); one of the compartments counted in hydrops.",
+    "category": "Sign"
+  },
+  {
+    "term": "Sliding sign",
+    "aliases": [
+      "sliding sign"
+    ],
+    "definition": "Movement of a sac when gentle transducer pressure is applied. A sac that slides along the canal is passing (abortion); an implanted cervical ectopic does not slide.",
+    "category": "Sign"
+  },
+  {
+    "term": "SMFM",
+    "aliases": [
+      "SMFM"
+    ],
+    "definition": "Society for Maternal-Fetal Medicine; defines FGR (EFW or AC below the 10th percentile) and prefers DVP for oligohydramnios.",
+    "category": "Abbreviation"
+  },
+  {
+    "term": "Sonohysterography",
+    "aliases": [
+      "saline infusion sonohysterography",
+      "sonohysterography"
+    ],
+    "definition": "Saline distension of the cavity to separate focal lesions from diffuse thickening; best in the early proliferative phase. Contraindicated with pregnancy or active pelvic infection.",
+    "category": "Technique"
+  },
+  {
+    "term": "Spalding sign",
+    "aliases": [
+      "Spalding sign"
+    ],
+    "definition": "Overlapping fetal skull bones after fetal death from loss of brain support; appears days later and can be mimicked in labor.",
+    "category": "Sign"
+  },
+  {
+    "term": "Spiral arteries",
+    "aliases": [
+      "spiral arteries"
+    ],
+    "definition": "Maternal uterine arteries remodeled by trophoblast to lower resistance; failed remodeling causes preeclampsia and placental FGR.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Spontaneous abortion",
+    "aliases": [
+      "spontaneous abortion",
+      "abortion in progress"
+    ],
+    "definition": "Loss of pregnancy before viability. A sac passing through the cervix slides with transducer pressure and is usually avascular, unlike a cervical ectopic.",
+    "category": "Disease"
+  },
+  {
+    "term": "SRU",
+    "aliases": [
+      "SRU"
+    ],
+    "definition": "Society of Radiologists in Ultrasound; its 2013 consensus defines criteria for diagnosing early pregnancy failure.",
+    "category": "Abbreviation"
+  },
+  {
+    "term": "Strawberry skull",
+    "aliases": [
+      "strawberry-shaped skull",
+      "strawberry sign",
+      "strawberry skull"
+    ],
+    "definition": "Skull flattened at the occiput and pointed frontally, associated with trisomy 18.",
+    "category": "Sign"
+  },
+  {
+    "term": "Stuck twin",
+    "aliases": [
+      "stuck twin",
+      "fixed against the uterine wall"
+    ],
+    "definition": "The oligohydramniotic TTTS donor twin held against the uterine wall by its collapsed membrane.",
+    "category": "Sign"
+  },
+  {
+    "term": "Subchorionic hemorrhage",
+    "aliases": [
+      "subchorionic hemorrhage",
+      "subchorionic hematoma"
+    ],
+    "definition": "Crescent-shaped hypoechoic blood collection between the chorion and the uterine wall; a common cause of first-trimester bleeding, with larger collections linked to higher loss rates.",
+    "category": "Disease"
+  },
+  {
+    "term": "Subfascial hematoma",
+    "aliases": [
+      "subfascial hematoma"
+    ],
+    "definition": "Post-cesarean hematoma beneath the rectus fascia, anterior to the bladder.",
+    "category": "Disease"
+  },
+  {
+    "term": "Submucosal leiomyoma",
+    "aliases": [
+      "submucosal fibroid"
+    ],
+    "definition": "Fibroid distorting the endometrial cavity, covered by endometrium; causes heavy bleeding and infertility and can be removed hysteroscopically.",
+    "category": "Disease"
+  },
+  {
+    "term": "Succenturiate lobe",
+    "aliases": [
+      "succenturiate",
+      "bilobed placenta"
+    ],
+    "definition": "Accessory placental lobe joined to the main disc by membranous vessels; risks retained placenta and vasa previa.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Supine hypotensive syndrome",
+    "aliases": [
+      "supine hypotensive"
+    ],
+    "definition": "Dizziness and hypotension when a late-pregnant patient lies supine because the uterus compresses the IVC; relieved by turning her onto her left side.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Supraventricular tachycardia (SVT)",
+    "aliases": [
+      "supraventricular tachycardia"
+    ],
+    "definition": "Sustained fetal heart rate of about 220 to 300 bpm with 1:1 conduction; can cause heart failure and hydrops.",
+    "category": "Disease"
+  },
+  {
+    "term": "Symmetric growth restriction",
+    "aliases": [
+      "symmetric FGR",
+      "symmetric growth restriction",
+      "symmetric restriction"
+    ],
+    "definition": "Proportional reduction of all measurements from an early insult such as aneuploidy or congenital infection.",
+    "category": "Disease"
+  },
+  {
+    "term": "T sign",
+    "aliases": [
+      "T sign"
+    ],
+    "definition": "Thin intertwin membrane meeting the placenta at a right angle without a tissue wedge; indicates monochorionic diamniotic twins.",
+    "category": "Sign"
+  },
+  {
+    "term": "Talipes",
+    "aliases": [
+      "talipes"
+    ],
+    "definition": "Clubfoot deformity; associated with early amniocentesis before 15 weeks.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Tamoxifen",
+    "aliases": [
+      "tamoxifen"
+    ],
+    "definition": "Breast cancer drug with weak estrogenic effect on the uterus: thick endometrium with subendometrial cysts and increased risk of polyps, hyperplasia and cancer.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Telephone-receiver femur",
+    "aliases": [
+      "telephone-receiver"
+    ],
+    "definition": "Short, curved femur shape typical of thanatophoric dysplasia type I.",
+    "category": "Sign"
+  },
+  {
+    "term": "Tetralogy of Fallot",
+    "aliases": [
+      "Tetralogy of Fallot"
+    ],
+    "definition": "Malaligned VSD, overriding aorta and right ventricular outflow obstruction with a small pulmonary artery; RV hypertrophy usually develops after birth.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Thanatophoric dysplasia",
+    "aliases": [
+      "thanatophoric dysplasia"
+    ],
+    "definition": "Most common lethal skeletal dysplasia: severe micromelia, narrow thorax, macrocephaly; type I has curved telephone-receiver femurs and type II a cloverleaf skull.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Theca lutein cysts",
+    "aliases": [
+      "theca lutein"
+    ],
+    "definition": "Large, bilateral, multiloculated ovarian cysts caused by very high hCG (molar pregnancy, multiples, ovarian stimulation); they regress after hCG falls.",
+    "category": "Disease"
+  },
+  {
+    "term": "Thermal index (TI)",
+    "aliases": [
+      "TIB",
+      "TIS",
+      "TIC",
+      "thermal index"
+    ],
+    "definition": "Estimate of tissue heating. TIS is monitored before about 10 weeks; TIB after fetal bone ossifies; TIC when bone is near the transducer.",
+    "category": "Technique"
+  },
+  {
+    "term": "Tip-of-the-iceberg sign",
+    "aliases": [
+      "tip-of-the-iceberg"
+    ],
+    "definition": "Dense shadowing from a dermoid's echogenic contents that obscures the deep portion of the mass.",
+    "category": "Sign"
+  },
+  {
+    "term": "Transabdominal sonography",
+    "aliases": [
+      "transabdominal"
+    ],
+    "definition": "Scanning through the abdominal wall, using a full bladder as an acoustic window in gynecologic imaging; a lower frequency improves penetration in obesity.",
+    "category": "Technique"
+  },
+  {
+    "term": "Transcerebellar diameter",
+    "aliases": [
+      "transcerebellar diameter",
+      "transcerebellar plane"
+    ],
+    "definition": "Cerebellar width measured in the transcerebellar plane; in mm it roughly equals weeks of gestation from 14 to 22 weeks and is relatively spared in growth restriction.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Translabial sonography",
+    "aliases": [
+      "translabial"
+    ],
+    "definition": "Transducer placed on the labia/perineum; an alternative view of the cervix and lower vagina.",
+    "category": "Technique"
+  },
+  {
+    "term": "Transposition of the great arteries",
+    "aliases": [
+      "D-transposition"
+    ],
+    "definition": "Aorta arises from the right ventricle and pulmonary artery from the left, so the great arteries run parallel; the four-chamber view is often normal.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Transthalamic plane",
+    "aliases": [
+      "transthalamic"
+    ],
+    "definition": "Axial head plane showing the thalami, cavum septi pellucidi and midline falx without the cerebellum; used for BPD and HC.",
+    "category": "Technique"
+  },
+  {
+    "term": "Transvaginal sonography (TVS)",
+    "aliases": [
+      "transvaginal"
+    ],
+    "definition": "Endocavitary high-frequency scanning with an empty bladder; best for early pregnancy, cervix, placental edge and adnexa.",
+    "category": "Technique"
+  },
+  {
+    "term": "TRAP sequence",
+    "aliases": [
+      "TRAP",
+      "acardiac twin",
+      "acardiac",
+      "twin reversed arterial perfusion"
+    ],
+    "definition": "An acardiac twin is perfused by the pump twin through artery-to-artery anastomoses with reversed umbilical artery flow; the pump twin risks high-output failure.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Triploidy",
+    "aliases": [
+      "triploid",
+      "triploidy"
+    ],
+    "definition": "Three complete chromosome sets (69). Causes partial mole with an early growth-restricted, anomalous fetus.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Trisomy 13",
+    "aliases": [
+      "trisomy 13"
+    ],
+    "definition": "Aneuploidy most associated with holoprosencephaly, midline facial anomalies, facial clefts and polydactyly.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Trisomy 18",
+    "aliases": [
+      "Edwards syndrome",
+      "trisomy 18"
+    ],
+    "definition": "Aneuploidy with early growth restriction, clenched hands, strawberry skull, choroid plexus cysts, rocker-bottom feet, heart defects and omphalocele.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Trisomy 21",
+    "aliases": [
+      "Down syndrome",
+      "trisomy 21"
+    ],
+    "definition": "Most common aneuploidy. Markers include increased NT, absent nasal bone, thick nuchal fold (6 mm or more) and duodenal atresia.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Tubo-ovarian abscess (TOA)",
+    "aliases": [
+      "TOA",
+      "tubo-ovarian abscess"
+    ],
+    "definition": "Complication of PID in which tube and ovary merge into a thick-walled complex mass with debris, with fever and leukocytosis.",
+    "category": "Disease"
+  },
+  {
+    "term": "Turner syndrome",
+    "aliases": [
+      "45,X",
+      "Turner syndrome"
+    ],
+    "definition": "Monosomy X. Large septated cystic hygroma with hydrops, coarctation and horseshoe kidney.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Twin A",
+    "aliases": [
+      "twin A",
+      "presenting twin"
+    ],
+    "definition": "The presenting twin whose sac lies closest to the cervix; each twin also gets a consistent location label for follow-up.",
+    "category": "Technique"
+  },
+  {
+    "term": "Twin anemia-polycythemia sequence (TAPS)",
+    "aliases": [
+      "TAPS",
+      "twin anemia-polycythemia"
+    ],
+    "definition": "Tiny anastomoses in monochorionic twins cause anemia in one twin (high MCA PSV) and polycythemia in the other (low MCA PSV) without fluid discordance.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Twin-twin transfusion syndrome (TTTS)",
+    "aliases": [
+      "TTTS",
+      "twin-twin transfusion"
+    ],
+    "definition": "Unbalanced placental anastomoses in MCDA twins: donor DVP under 2 cm (stuck twin) and recipient DVP of 8 cm or more (10 cm after 20 weeks). Scanned every 2 weeks from 16 weeks.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Umbilical artery Doppler",
+    "aliases": [
+      "umbilical artery Doppler",
+      "umbilical artery"
+    ],
+    "definition": "Assesses placental resistance, sampled in a free cord loop. Resistance normally falls with gestation; absent or reversed end-diastolic flow is ominous.",
+    "category": "Technique"
+  },
+  {
+    "term": "Umbilical vein varix",
+    "aliases": [
+      "umbilical vein varix"
+    ],
+    "definition": "Focal dilation of the intra-abdominal umbilical vein with venous flow; can thrombose, so surveillance is advised.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Unicornuate uterus",
+    "aliases": [
+      "unicornuate"
+    ],
+    "definition": "Single horn from one Mullerian duct; often with ipsilateral renal agenesis.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Unopposed estrogen",
+    "aliases": [
+      "unopposed estrogen"
+    ],
+    "definition": "Estrogen stimulation without progesterone (anovulation, obesity, estrogen-producing tumors), causing endometrial hyperplasia and cancer risk.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Ureteropelvic junction obstruction (UPJ)",
+    "aliases": [
+      "ureteropelvic junction obstruction",
+      "ureteropelvic junction"
+    ],
+    "definition": "Obstruction at the renal pelvis outlet causing a dilated pelvis with communicating calyces and a normal bladder.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Uterine arteriovenous malformation",
+    "aliases": [
+      "arteriovenous malformation"
+    ],
+    "definition": "Tangled myometrial vessels with high-velocity, low-resistance turbulent flow, often after instrumentation; curettage can cause severe bleeding.",
+    "category": "Disease"
+  },
+  {
+    "term": "Uterine artery Doppler",
+    "aliases": [
+      "uterine artery Doppler",
+      "uterine artery",
+      "diastolic notch",
+      "notching"
+    ],
+    "definition": "Maternal uterine artery waveform. Persistent early diastolic notch and high PI after midpregnancy indicate failed spiral artery remodeling and risk of preeclampsia and FGR.",
+    "category": "Technique"
+  },
+  {
+    "term": "Uterine flexion",
+    "aliases": [
+      "anteflexed",
+      "retroflexed"
+    ],
+    "definition": "Angle of the uterine body relative to the cervix: anteflexed (forward) or retroflexed (backward).",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Uterine synechia (amniotic sheet)",
+    "aliases": [
+      "amniotic sheet",
+      "synechia"
+    ],
+    "definition": "Thick sheet of tissue covered by membranes crossing the cavity, around which the fetus moves freely without entrapment; distinct from amniotic bands.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Uterine version",
+    "aliases": [
+      "anteverted",
+      "retroverted"
+    ],
+    "definition": "Angle of the cervix relative to the vagina: anteverted or retroverted.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Uteroplacental insufficiency",
+    "aliases": [
+      "placental insufficiency",
+      "uteroplacental insufficiency"
+    ],
+    "definition": "Inadequate placental supply of oxygen and nutrients, causing asymmetric growth restriction, oligohydramnios and abnormal Doppler.",
+    "category": "Disease"
+  },
+  {
+    "term": "Uterus didelphys",
+    "aliases": [
+      "didelphys"
+    ],
+    "definition": "Complete failure of Mullerian fusion: two uterine bodies and two cervices, often with a vaginal septum.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Vaginal bleeding",
+    "aliases": [
+      "bleeding",
+      "spotting",
+      "painless bleeding",
+      "painful vaginal bleeding"
+    ],
+    "definition": "Blood loss from the vagina. In early pregnancy it suggests threatened loss, ectopic pregnancy or subchorionic hemorrhage; painless third-trimester bleeding suggests previa, painful bleeding suggests abruption.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Vanishing twin",
+    "aliases": [
+      "vanishing twin"
+    ],
+    "definition": "Early demise and resorption of one twin, leaving a collapsed sac remnant beside the survivor.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Vasa previa",
+    "aliases": [
+      "vasa previa"
+    ],
+    "definition": "Unprotected fetal vessels running through the membranes over or near the internal os, usually from velamentous insertion or a succenturiate/bilobed placenta; diagnosed by transvaginal color Doppler.",
+    "category": "Disease"
+  },
+  {
+    "term": "Velamentous cord insertion",
+    "aliases": [
+      "velamentous"
+    ],
+    "definition": "Cord inserts into the membranes beyond the placental edge, with vessels unprotected by Wharton jelly; risks vasa previa, vessel rupture and growth restriction.",
+    "category": "Disease"
+  },
+  {
+    "term": "Venetian-blind shadowing",
+    "aliases": [
+      "venetian-blind",
+      "fan-shaped"
+    ],
+    "definition": "Thin linear fan-shaped shadows through the myometrium, characteristic of adenomyosis.",
+    "category": "Sign"
+  },
+  {
+    "term": "Ventricular septal defect (VSD)",
+    "aliases": [
+      "ventricular septal defect"
+    ],
+    "definition": "Hole in the interventricular septum; common in aneuploidy such as trisomy 18 and part of tetralogy of Fallot.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Ventriculomegaly",
+    "aliases": [
+      "ventriculomegaly"
+    ],
+    "definition": "Enlarged lateral ventricles: atrial width of 10 mm or more; over 15 mm is severe. Measured at the glomus of the choroid plexus.",
+    "category": "Anomaly"
+  },
+  {
+    "term": "Wharton jelly",
+    "aliases": [
+      "Wharton jelly"
+    ],
+    "definition": "Gelatinous connective tissue surrounding and protecting the umbilical vessels.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Whirlpool sign",
+    "aliases": [
+      "whirlpool sign"
+    ],
+    "definition": "Twisted vascular pedicle seen as a swirl on color Doppler; the most specific sign of ovarian torsion.",
+    "category": "Sign"
+  },
+  {
+    "term": "Yolk sac",
+    "aliases": [
+      "secondary yolk sac",
+      "yolk sac"
+    ],
+    "definition": "First structure seen within the gestational sac (about 5 to 5.5 weeks transvaginally), confirming an intrauterine pregnancy. Normally about 3 to 5 mm; one above about 6 mm is linked to poorer outcome.",
+    "category": "Anatomy"
+  }
+]

@@ -1,0 +1,1842 @@
+[
+ {
+  "term": "Abdominal aortic aneurysm (AAA)",
+  "aliases": [
+   "abdominal aortic aneurysm",
+   "AAA"
+  ],
+  "definition": "Aortic diameter 3.0 cm or more, usually infrarenal and fusiform. Elective repair threshold is commonly 5.5 cm in men, or rapid growth.",
+  "category": "Disease"
+ },
+ {
+  "term": "Acalculous cholecystitis",
+  "aliases": [
+   "acute acalculous cholecystitis"
+  ],
+  "definition": "Gallbladder inflammation without stones in critically ill, fasting or TPN patients from bile stasis and ischemia.",
+  "category": "Disease"
+ },
+ {
+  "term": "Acceleration time",
+  "aliases": [],
+  "definition": "Time from start of systole to peak; prolonged (commonly over 0.07 s) in intrarenal arteries suggests proximal stenosis.",
+  "category": "Measurement"
+ },
+ {
+  "term": "Accessory spleen",
+  "aliases": [
+   "splenule",
+   "accessory spleens"
+  ],
+  "definition": "Small round nodule of normal splenic tissue, usually near the hilum and isoechoic to spleen; can hypertrophy after splenectomy.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Acholic stools",
+  "aliases": [],
+  "definition": "Pale, clay-colored stools lacking bile pigment; in an infant with persistent jaundice they suggest biliary atresia.",
+  "category": "Symptom"
+ },
+ {
+  "term": "ACR TI-RADS",
+  "aliases": [
+   "TI-RADS"
+  ],
+  "definition": "Point-based thyroid nodule system scoring composition, echogenicity, shape, margin and echogenic foci into TR1-TR5 with size thresholds for FNA or follow-up.",
+  "category": "Technique"
+ },
+ {
+  "term": "Acute appendicitis",
+  "aliases": [
+   "appendicitis"
+  ],
+  "definition": "Inflamed appendix: noncompressible, blind-ending, outer diameter over 6 mm, with periappendiceal fat inflammation and hyperemia.",
+  "category": "Disease"
+ },
+ {
+  "term": "Acute calculous cholecystitis",
+  "aliases": [
+   "acute cholecystitis"
+  ],
+  "definition": "Gallbladder inflammation from an obstructing stone; gallstones plus positive sonographic Murphy sign is most predictive, with wall thickening and pericholecystic fluid.",
+  "category": "Disease"
+ },
+ {
+  "term": "Acute cholangitis",
+  "aliases": [
+   "acute bacterial cholangitis",
+   "cholangitis"
+  ],
+  "definition": "Infection of an obstructed bile duct; Charcot triad, dilated duct with debris and wall thickening. Needs urgent decompression.",
+  "category": "Disease"
+ },
+ {
+  "term": "Acute diverticulitis",
+  "aliases": [
+   "diverticulitis"
+  ],
+  "definition": "Inflamed colonic diverticulum, usually sigmoid, with segmental wall thickening and surrounding inflamed fat.",
+  "category": "Disease"
+ },
+ {
+  "term": "Acute hepatitis",
+  "aliases": [
+   "hepatitis"
+  ],
+  "definition": "Liver inflammation (often viral) causing hepatocyte edema; liver may appear hypoechoic with bright portal walls (starry sky) and the gallbladder wall may thicken.",
+  "category": "Disease"
+ },
+ {
+  "term": "Acute pancreatitis",
+  "aliases": [
+   "acute edematous pancreatitis",
+   "interstitial edematous pancreatitis"
+  ],
+  "definition": "Pancreatic inflammation most often from gallstones or alcohol; elevated lipase; gland may be enlarged and hypoechoic with peripancreatic fluid, or look normal.",
+  "category": "Disease"
+ },
+ {
+  "term": "Acute pyelonephritis",
+  "aliases": [
+   "acute focal pyelonephritis",
+   "lobar nephronia",
+   "pyelonephritis"
+  ],
+  "definition": "Renal infection; may show a wedge-shaped area of altered echogenicity and reduced flow, or a normal kidney.",
+  "category": "Disease"
+ },
+ {
+  "term": "Adenomyomatosis",
+  "aliases": [],
+  "definition": "Benign gallbladder wall thickening with Rokitansky-Aschoff sinuses containing cholesterol crystals, producing V-shaped comet-tail artifacts.",
+  "category": "Disease"
+ },
+ {
+  "term": "Adrenal myelolipoma",
+  "aliases": [
+   "myelolipoma"
+  ],
+  "definition": "Benign echogenic fat- and marrow-containing adrenal mass, usually incidental.",
+  "category": "Disease"
+ },
+ {
+  "term": "Alanine aminotransferase (ALT)",
+  "aliases": [
+   "liver function tests",
+   "liver enzymes"
+  ],
+  "definition": "Liver enzyme released with hepatocyte injury; together with AST and other liver function tests it is elevated in hepatitis and after hepatocellular damage such as graft injury.",
+  "category": "Lab value"
+ },
+ {
+  "term": "ALARA",
+  "aliases": [],
+  "definition": "As low as reasonably achievable: use the lowest output and shortest scan time for diagnostic images.",
+  "category": "Technique"
+ },
+ {
+  "term": "Aldosterone",
+  "aliases": [
+   "plasma aldosterone"
+  ],
+  "definition": "Adrenal cortical hormone; high aldosterone with suppressed renin indicates primary hyperaldosteronism (Conn syndrome).",
+  "category": "Lab value"
+ },
+ {
+  "term": "Aliasing",
+  "aliases": [],
+  "definition": "Color or spectral Doppler wraparound when velocity exceeds the Nyquist limit; focal aliasing suggests high-velocity flow (stenosis, AV fistula).",
+  "category": "Physiology"
+ },
+ {
+  "term": "Alkaline phosphatase (ALP)",
+  "aliases": [
+   "alkaline phosphatase"
+  ],
+  "definition": "Enzyme that rises with biliary obstruction or cholestasis, e.g., choledocholithiasis or primary sclerosing cholangitis.",
+  "category": "Lab value"
+ },
+ {
+  "term": "Alpha-fetoprotein (AFP)",
+  "aliases": [
+   "alpha-fetoprotein",
+   "AFP"
+  ],
+  "definition": "Serum tumor marker classically elevated in hepatocellular carcinoma and hepatoblastoma (also germ cell tumors); used with ultrasound for HCC surveillance in cirrhosis.",
+  "category": "Lab value"
+ },
+ {
+  "term": "Amebic abscess",
+  "aliases": [
+   "amebic liver abscess"
+  ],
+  "definition": "Liver abscess from Entamoeba histolytica after travel to endemic areas; typically peripheral, round, with homogeneous low-level echoes.",
+  "category": "Disease"
+ },
+ {
+  "term": "Ampulla of Vater",
+  "aliases": [
+   "ampulla"
+  ],
+  "definition": "Where the common bile duct and pancreatic duct enter the duodenum; common site of stone impaction.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Amylase",
+  "aliases": [
+   "serum amylase"
+  ],
+  "definition": "Enzyme from the pancreas and salivary glands; elevated in acute pancreatitis and pancreatic trauma but less specific than lipase.",
+  "category": "Lab value"
+ },
+ {
+  "term": "Anemia",
+  "aliases": [],
+  "definition": "Low hemoglobin or red cell mass; with jaundice and gallstones in a child suggests hemolysis (e.g., hereditary spherocytosis, sickle cell disease).",
+  "category": "Symptom"
+ },
+ {
+  "term": "Angiomyolipoma",
+  "aliases": [],
+  "definition": "Benign fat-containing renal tumor, markedly echogenic; multiple in tuberous sclerosis; lesions over about 4 cm risk hemorrhage.",
+  "category": "Disease"
+ },
+ {
+  "term": "Anterior pararenal space",
+  "aliases": [],
+  "definition": "Retroperitoneal compartment containing the pancreas, duodenum (parts 2-4) and ascending/descending colon; pancreatitis fluid tracks here.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Aortic dissection",
+  "aliases": [
+   "intimal flap"
+  ],
+  "definition": "Intimal flap dividing the aorta into true and false lumens with differing flow.",
+  "category": "Disease"
+ },
+ {
+  "term": "Appendicolith",
+  "aliases": [
+   "fecalith"
+  ],
+  "definition": "Calcified stone in the appendix lumen with clean shadowing; increases risk of appendicitis and perforation.",
+  "category": "Disease"
+ },
+ {
+  "term": "Ascites",
+  "aliases": [],
+  "definition": "Free fluid in the peritoneal cavity. Simple ascites is anechoic with freely floating bowel; septations, debris and matted bowel suggest malignant or inflammatory ascites.",
+  "category": "Sign"
+ },
+ {
+  "term": "Aspartate aminotransferase (AST)",
+  "aliases": [
+   "aspartate aminotransferase"
+  ],
+  "definition": "Enzyme released from injured hepatocytes (and muscle); part of liver function testing, not a pancreatic or biliary-specific marker.",
+  "category": "Lab value"
+ },
+ {
+  "term": "Autoimmune pancreatitis",
+  "aliases": [],
+  "definition": "IgG4-related pancreatitis with a diffusely enlarged sausage-shaped hypoechoic gland, capsule-like rim and narrowed duct; responds to steroids.",
+  "category": "Disease"
+ },
+ {
+  "term": "Autosomal dominant polycystic kidney disease (ADPKD)",
+  "aliases": [
+   "autosomal dominant polycystic kidney disease"
+  ],
+  "definition": "Inherited disease with enlarged kidneys full of cysts, liver cysts and intracranial berry aneurysms.",
+  "category": "Disease"
+ },
+ {
+  "term": "Autosplenectomy",
+  "aliases": [],
+  "definition": "Small, echogenic, calcified spleen from repeated infarction in sickle cell disease.",
+  "category": "Disease"
+ },
+ {
+  "term": "Biliary atresia",
+  "aliases": [],
+  "definition": "Obliteration of the extrahepatic bile ducts in infants causing persistent conjugated jaundice and acholic stools; triangular cord sign and small/absent gallbladder.",
+  "category": "Disease"
+ },
+ {
+  "term": "Biliary colic",
+  "aliases": [],
+  "definition": "Episodic RUQ or epigastric pain caused by a gallstone transiently obstructing the cystic or common bile duct.",
+  "category": "Symptom"
+ },
+ {
+  "term": "Biliary sludge",
+  "aliases": [
+   "sludge",
+   "tumefactive sludge"
+  ],
+  "definition": "Dependent, layering, nonshadowing echogenic bile that shifts slowly; tumefactive sludge can mimic a mass but is avascular and moves.",
+  "category": "Disease"
+ },
+ {
+  "term": "Bilious vomiting",
+  "aliases": [
+   "bilious"
+  ],
+  "definition": "Green (bile-stained) vomiting indicating obstruction beyond the ampulla; in a neonate it suggests malrotation with midgut volvulus, a surgical emergency.",
+  "category": "Symptom"
+ },
+ {
+  "term": "Bilirubin",
+  "aliases": [
+   "direct bilirubin",
+   "hyperbilirubinemia",
+   "conjugated hyperbilirubinemia",
+   "serum bilirubin"
+  ],
+  "definition": "Bile pigment from hemoglobin breakdown. Elevated direct (conjugated) bilirubin indicates obstruction or cholestasis; unconjugated elevation occurs in hemolysis and physiologic newborn jaundice.",
+  "category": "Lab value"
+ },
+ {
+  "term": "Bosniak classification",
+  "aliases": [
+   "Bosniak"
+  ],
+  "definition": "System grading cystic renal masses (I, II, IIF, III, IV) by complexity; IV contains enhancing soft tissue and is likely malignant.",
+  "category": "Technique"
+ },
+ {
+  "term": "Budd-Chiari syndrome",
+  "aliases": [],
+  "definition": "Obstruction of hepatic venous outflow (hepatic veins or IVC) causing absent/reversed hepatic vein flow, hepatomegaly, ascites and caudate hypertrophy.",
+  "category": "Syndrome"
+ },
+ {
+  "term": "CA 19-9",
+  "aliases": [],
+  "definition": "Serum tumor marker most commonly used for pancreatic ductal adenocarcinoma and biliary cancers, to support diagnosis and monitor treatment.",
+  "category": "Lab value"
+ },
+ {
+  "term": "Calcitonin",
+  "aliases": [
+   "serum calcitonin"
+  ],
+  "definition": "Hormone from thyroid parafollicular C cells; elevated in medullary thyroid carcinoma.",
+  "category": "Lab value"
+ },
+ {
+  "term": "Carcinoembryonic antigen (CEA)",
+  "aliases": [
+   "CEA"
+  ],
+  "definition": "Serum tumor marker associated mainly with colorectal cancer.",
+  "category": "Lab value"
+ },
+ {
+  "term": "Caroli disease",
+  "aliases": [],
+  "definition": "Saccular dilatation of intrahepatic bile ducts (Todani type V) with the central dot sign; predisposes to cholangitis and stones.",
+  "category": "Disease"
+ },
+ {
+  "term": "Caudate lobe",
+  "aliases": [],
+  "definition": "Couinaud segment I, draining directly into the IVC by short veins; hypertrophies in cirrhosis and Budd-Chiari.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Cavernous hemangioma",
+  "aliases": [
+   "hemangioma"
+  ],
+  "definition": "Most common benign liver tumor; typically a small, well-defined homogeneous hyperechoic mass. On CEUS shows peripheral nodular enhancement with centripetal fill-in.",
+  "category": "Disease"
+ },
+ {
+  "term": "Cavernous transformation of the portal vein",
+  "aliases": [
+   "cavernous transformation"
+  ],
+  "definition": "Network of collateral veins replacing a chronically thrombosed portal vein at the porta hepatis.",
+  "category": "Disease"
+ },
+ {
+  "term": "Celiac trunk",
+  "aliases": [
+   "celiac artery",
+   "celiac axis"
+  ],
+  "definition": "First unpaired anterior branch of the abdominal aorta; branches into common hepatic, splenic and left gastric arteries.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Central dot sign",
+  "aliases": [],
+  "definition": "Portal radicle surrounded by a dilated bile duct, seen as a dot with flow inside a saccular duct; characteristic of Caroli disease.",
+  "category": "Sign"
+ },
+ {
+  "term": "Charcot triad",
+  "aliases": [],
+  "definition": "Fever, jaundice and right upper quadrant pain, indicating acute cholangitis.",
+  "category": "Sign"
+ },
+ {
+  "term": "Cholecystectomy",
+  "aliases": [
+   "laparoscopic cholecystectomy"
+  ],
+  "definition": "Surgical removal of the gallbladder; afterward the CBD may measure up to about 10 mm.",
+  "category": "Treatment"
+ },
+ {
+  "term": "Choledochal cyst",
+  "aliases": [],
+  "definition": "Congenital cystic dilatation of the bile ducts, classified by Todani; type I (fusiform extrahepatic) is most common. Classic triad: pain, jaundice, mass.",
+  "category": "Disease"
+ },
+ {
+  "term": "Choledocholithiasis",
+  "aliases": [],
+  "definition": "Stones in the common bile duct, usually lodging distally near the ampulla; shadowing focus with duct dilatation and obstructive jaundice.",
+  "category": "Disease"
+ },
+ {
+  "term": "Cholelithiasis",
+  "aliases": [
+   "gallstones",
+   "gallstone"
+  ],
+  "definition": "Stones in the gallbladder; mobile, echogenic, with clean posterior shadowing. Main risk factor for cholecystitis and gallbladder carcinoma.",
+  "category": "Disease"
+ },
+ {
+  "term": "Chronic cholecystitis",
+  "aliases": [],
+  "definition": "Long-standing gallbladder inflammation with stones and a contracted, smoothly thickened wall.",
+  "category": "Disease"
+ },
+ {
+  "term": "Chronic medical renal disease",
+  "aliases": [
+   "chronic renal disease",
+   "chronic kidney disease"
+  ],
+  "definition": "Small echogenic kidneys with cortical thinning and poor corticomedullary differentiation.",
+  "category": "Disease"
+ },
+ {
+  "term": "Chronic mesenteric ischemia",
+  "aliases": [
+   "mesenteric ischemia"
+  ],
+  "definition": "Usually atherosclerotic stenosis of at least two mesenteric arteries, causing postprandial pain, food fear and weight loss.",
+  "category": "Disease"
+ },
+ {
+  "term": "Chronic pancreatitis",
+  "aliases": [
+   "chronic calcific pancreatitis"
+  ],
+  "definition": "Long-standing pancreatic inflammation with fibrosis, atrophy, calcifications and an irregular beaded duct; can cause steatorrhea.",
+  "category": "Disease"
+ },
+ {
+  "term": "Cirrhosis",
+  "aliases": [],
+  "definition": "End-stage chronic liver disease with fibrosis and nodules; caudate lobe hypertrophy, nodular surface, portal hypertension and risk of hepatocellular carcinoma.",
+  "category": "Disease"
+ },
+ {
+  "term": "Claw sign",
+  "aliases": [],
+  "definition": "Renal parenchyma stretched around a mass, showing the mass arises from the kidney (e.g., Wilms tumor).",
+  "category": "Sign"
+ },
+ {
+  "term": "Column of Bertin",
+  "aliases": [],
+  "definition": "Normal hypertrophied cortex projecting into the renal sinus, isoechoic and continuous with cortex; a pseudotumor.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Comet-tail artifact",
+  "aliases": [
+   "comet-tail"
+  ],
+  "definition": "Reverberation artifact tapering behind a small strong reflector; seen in adenomyomatosis, biliary hamartomas and colloid in thyroid nodules (0 TI-RADS points).",
+  "category": "Sign"
+ },
+ {
+  "term": "Common bile duct (CBD)",
+  "aliases": [
+   "common bile duct",
+   "CBD"
+  ],
+  "definition": "Extrahepatic bile duct; normal up to about 6 mm in adults, with allowances for age and up to about 10 mm after cholecystectomy.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Common hepatic duct",
+  "aliases": [],
+  "definition": "Duct formed by right and left hepatic ducts, joined by the cystic duct to form the CBD.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Conn syndrome",
+  "aliases": [
+   "primary hyperaldosteronism"
+  ],
+  "definition": "Primary hyperaldosteronism, usually from an adrenal cortical adenoma, with hypertension, hypokalemia and suppressed renin.",
+  "category": "Syndrome"
+ },
+ {
+  "term": "Contrast-enhanced ultrasound (CEUS)",
+  "aliases": [
+   "contrast-enhanced ultrasound",
+   "CEUS",
+   "microbubble"
+  ],
+  "definition": "Imaging with intravascular microbubble contrast at low mechanical index; not nephrotoxic. HCC shows arterial enhancement with late mild washout.",
+  "category": "Technique"
+ },
+ {
+  "term": "Couinaud classification",
+  "aliases": [
+   "Couinaud"
+  ],
+  "definition": "Division of the liver into eight segments by hepatic veins (vertical) and portal vein plane (horizontal); caudate lobe is segment I.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Courvoisier sign",
+  "aliases": [
+   "Courvoisier gallbladder"
+  ],
+  "definition": "Palpable, nontender, enlarged gallbladder with painless jaundice, suggesting slow malignant obstruction of the distal common bile duct (e.g., pancreatic head cancer).",
+  "category": "Sign"
+ },
+ {
+  "term": "Crohn disease",
+  "aliases": [],
+  "definition": "Transmural inflammatory bowel disease often of the terminal ileum with wall thickening, creeping fat, strictures and fistulas.",
+  "category": "Disease"
+ },
+ {
+  "term": "Cullen sign",
+  "aliases": [],
+  "definition": "Periumbilical bruising from retroperitoneal or intra-abdominal hemorrhage, e.g., hemorrhagic pancreatitis.",
+  "category": "Sign"
+ },
+ {
+  "term": "Currant jelly stools",
+  "aliases": [],
+  "definition": "Stools mixed with blood and mucus, a classic sign of intussusception in toddlers.",
+  "category": "Symptom"
+ },
+ {
+  "term": "Cystic duct",
+  "aliases": [],
+  "definition": "Duct connecting the gallbladder neck to the common hepatic duct.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Cystic fibrosis",
+  "aliases": [],
+  "definition": "Inherited disease with thick secretions obstructing pancreatic ducts, causing a small, markedly echogenic fatty pancreas and exocrine insufficiency.",
+  "category": "Disease"
+ },
+ {
+  "term": "Dirty shadowing",
+  "aliases": [
+   "dirty posterior shadowing"
+  ],
+  "definition": "Hazy posterior shadowing with reverberation caused by gas, as opposed to the clean shadowing of stones or calcification.",
+  "category": "Sign"
+ },
+ {
+  "term": "Doppler angle",
+  "aliases": [
+   "angle correction",
+   "angle of insonation"
+  ],
+  "definition": "Angle between beam and flow; keep 60 degrees or less with cursor parallel to flow for accurate velocities.",
+  "category": "Technique"
+ },
+ {
+  "term": "Double duct sign",
+  "aliases": [],
+  "definition": "Dilatation of both the common bile duct and main pancreatic duct, suggesting a pancreatic head or ampullary mass.",
+  "category": "Sign"
+ },
+ {
+  "term": "Dromedary hump",
+  "aliases": [],
+  "definition": "Normal bulge of the left lateral renal contour from splenic impression.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Duplex collecting system",
+  "aliases": [
+   "duplex",
+   "Weigert-Meyer rule"
+  ],
+  "definition": "Duplicated renal collecting system; per Weigert-Meyer, the upper pole ureter inserts ectopically and obstructs (ureterocele) and the lower pole refluxes.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Echinococcal (hydatid) cyst",
+  "aliases": [
+   "hydatid cyst",
+   "echinococcal",
+   "Echinococcus"
+  ],
+  "definition": "Parasitic liver cyst; daughter cysts inside a mother cyst (cyst within a cyst) and the water lily sign are characteristic.",
+  "category": "Disease"
+ },
+ {
+  "term": "Ellipsoid formula",
+  "aliases": [
+   "prolate ellipsoid",
+   "postvoid residual"
+  ],
+  "definition": "Volume estimate = length x width x height x 0.52; used for bladder volume and postvoid residual.",
+  "category": "Measurement"
+ },
+ {
+  "term": "Emphysematous cholecystitis",
+  "aliases": [],
+  "definition": "Gas-forming gallbladder wall infection, often in diabetics; bright echoes with dirty shadowing and reverberation. Surgical emergency.",
+  "category": "Disease"
+ },
+ {
+  "term": "Emphysematous pyelonephritis",
+  "aliases": [],
+  "definition": "Gas-forming renal parenchymal infection in diabetics; echogenic foci with dirty shadowing. Surgical emergency.",
+  "category": "Disease"
+ },
+ {
+  "term": "Endoleak",
+  "aliases": [],
+  "definition": "Persistent flow in the aneurysm sac after endovascular repair; type II (retrograde from lumbar or inferior mesenteric arteries) is most common.",
+  "category": "Disease"
+ },
+ {
+  "term": "Endoscopic retrograde cholangiopancreatography (ERCP)",
+  "aliases": [
+   "ERCP"
+  ],
+  "definition": "Endoscopic procedure to image and treat bile and pancreatic ducts; can cause pancreatitis.",
+  "category": "Treatment"
+ },
+ {
+  "term": "Epigastric pain",
+  "aliases": [
+   "epigastric pain radiating to the back",
+   "epigastric"
+  ],
+  "definition": "Upper central abdominal pain; severe pain radiating to the back suggests acute pancreatitis, while sudden severe pain can signal a perforated peptic ulcer.",
+  "category": "Symptom"
+ },
+ {
+  "term": "Epiploic appendagitis",
+  "aliases": [],
+  "definition": "Torsion or thrombosis of a colonic fat appendage: small noncompressible hyperechoic ovoid lesion with a hypoechoic rim.",
+  "category": "Disease"
+ },
+ {
+  "term": "Erythrocyte sedimentation rate (ESR)",
+  "aliases": [
+   "erythrocyte sedimentation rate"
+  ],
+  "definition": "Nonspecific blood marker of inflammation; elevated with an inflammatory abdominal aortic aneurysm.",
+  "category": "Lab value"
+ },
+ {
+  "term": "Extrarenal pelvis",
+  "aliases": [],
+  "definition": "Normal variant renal pelvis lying outside the sinus, prominent but without calyceal dilatation.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "FAST exam",
+  "aliases": [
+   "FAST",
+   "focused assessment with sonography for trauma"
+  ],
+  "definition": "Trauma exam looking for free fluid in hepatorenal, perisplenic, pelvic and pericardial views.",
+  "category": "Technique"
+ },
+ {
+  "term": "Fatty infiltration",
+  "aliases": [
+   "steatosis",
+   "fatty liver"
+  ],
+  "definition": "Fat accumulation making the liver echogenic; graded mild to severe, with severe (grade 3) obscuring the diaphragm and posterior liver.",
+  "category": "Disease"
+ },
+ {
+  "term": "Fever",
+  "aliases": [
+   "febrile",
+   "afebrile"
+  ],
+  "definition": "Elevated body temperature; together with imaging findings it points toward infection such as abscess, cholangitis, cholecystitis or pyelonephritis.",
+  "category": "Symptom"
+ },
+ {
+  "term": "Fibromuscular dysplasia",
+  "aliases": [],
+  "definition": "Nonatherosclerotic arterial disease of young women affecting the mid-to-distal renal artery with a string-of-beads appearance.",
+  "category": "Disease"
+ },
+ {
+  "term": "Flank pain",
+  "aliases": [
+   "flank pain radiating to the groin"
+  ],
+  "definition": "Pain in the side/back between ribs and pelvis; acute flank pain radiating to the groin with hematuria suggests a ureteral stone. Also seen with pyelonephritis and renal vein thrombosis.",
+  "category": "Symptom"
+ },
+ {
+  "term": "Floating aorta sign",
+  "aliases": [],
+  "definition": "Aorta lifted anteriorly from the spine by bulky retroperitoneal lymph nodes, commonly in lymphoma.",
+  "category": "Sign"
+ },
+ {
+  "term": "Focal fatty sparing",
+  "aliases": [],
+  "definition": "Geographic hypoechoic area of normal liver within a fatty liver, typically near the gallbladder fossa, with no mass effect and normal vessels.",
+  "category": "Disease"
+ },
+ {
+  "term": "Focal nodular hyperplasia (FNH)",
+  "aliases": [
+   "focal nodular hyperplasia"
+  ],
+  "definition": "Second most common benign liver tumor, often nearly isoechoic, with a central scar and spoke-wheel arterial pattern; rarely bleeds.",
+  "category": "Disease"
+ },
+ {
+  "term": "Gallbladder carcinoma",
+  "aliases": [],
+  "definition": "Malignancy usually in older women with gallstones; mass replacing the lumen, engulfing stones, or irregular wall thickening invading the liver.",
+  "category": "Disease"
+ },
+ {
+  "term": "Gallbladder perforation",
+  "aliases": [],
+  "definition": "Rupture of the gallbladder wall; hole sign, extraluminal stones and pericholecystic abscess are specific findings.",
+  "category": "Disease"
+ },
+ {
+  "term": "Gallbladder polyp",
+  "aliases": [
+   "polyp"
+  ],
+  "definition": "Wall-attached, nonmobile, nonshadowing lesion. Larger size, sessile shape, internal vascularity and adjacent wall thickening raise concern for malignancy.",
+  "category": "Disease"
+ },
+ {
+  "term": "Gallbladder wall thickness",
+  "aliases": [],
+  "definition": "Normal fasting wall is 3 mm or less, measured on the anterior wall; thickening has many gallbladder and systemic causes.",
+  "category": "Measurement"
+ },
+ {
+  "term": "Gangrenous cholecystitis",
+  "aliases": [],
+  "definition": "Necrotic complication of acute cholecystitis with intraluminal membranes, asymmetric striated wall; Murphy sign may be absent.",
+  "category": "Disease"
+ },
+ {
+  "term": "Gastrin",
+  "aliases": [
+   "serum gastrin"
+  ],
+  "definition": "Hormone stimulating gastric acid; markedly elevated fasting gastrin indicates a gastrinoma (Zollinger-Ellison syndrome).",
+  "category": "Lab value"
+ },
+ {
+  "term": "Gastrinoma",
+  "aliases": [
+   "gastrinoma triangle"
+  ],
+  "definition": "Gastrin-secreting neuroendocrine tumor causing Zollinger-Ellison syndrome; most lie in the gastrinoma triangle near the duodenum and pancreatic head.",
+  "category": "Disease"
+ },
+ {
+  "term": "Gastroduodenal artery (GDA)",
+  "aliases": [
+   "gastroduodenal artery"
+  ],
+  "definition": "Branch of the common hepatic artery marking the anterolateral pancreatic head.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Graded compression",
+  "aliases": [],
+  "definition": "Gradual transducer pressure in the RLQ to displace bowel gas and test appendix compressibility.",
+  "category": "Technique"
+ },
+ {
+  "term": "Graves disease",
+  "aliases": [],
+  "definition": "Autoimmune hyperthyroidism with a diffusely enlarged, hypervascular gland (thyroid inferno).",
+  "category": "Disease"
+ },
+ {
+  "term": "Grey Turner sign",
+  "aliases": [],
+  "definition": "Bruising of the flanks from retroperitoneal bleeding, classically hemorrhagic pancreatitis.",
+  "category": "Sign"
+ },
+ {
+  "term": "Gut signature",
+  "aliases": [
+   "five-layer"
+  ],
+  "definition": "Five alternating bowel wall layers: echogenic mucosal interface, hypoechoic deep mucosa, echogenic submucosa, hypoechoic muscularis propria, echogenic serosa.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Hashimoto thyroiditis",
+  "aliases": [
+   "chronic lymphocytic"
+  ],
+  "definition": "Autoimmune thyroiditis and common cause of hypothyroidism; heterogeneous hypoechoic gland with micronodules and septations. Risk of thyroid lymphoma.",
+  "category": "Disease"
+ },
+ {
+  "term": "Hematocrit",
+  "aliases": [],
+  "definition": "Percentage of blood volume made of red cells; a falling hematocrit suggests active bleeding (e.g., hemorrhagic hepatic adenoma).",
+  "category": "Lab value"
+ },
+ {
+  "term": "Hematuria",
+  "aliases": [
+   "microscopic hematuria",
+   "painless hematuria"
+  ],
+  "definition": "Blood in the urine. Painful hematuria suggests stones; painless hematuria in an older smoker raises concern for urothelial (bladder) carcinoma or renal cell carcinoma.",
+  "category": "Symptom"
+ },
+ {
+  "term": "Hemoglobin",
+  "aliases": [],
+  "definition": "Oxygen-carrying blood protein; a falling value suggests hemorrhage (e.g., iliopsoas hematoma) or splenic sequestration.",
+  "category": "Lab value"
+ },
+ {
+  "term": "Hemoperitoneum",
+  "aliases": [
+   "intraperitoneal hemorrhage"
+  ],
+  "definition": "Blood in the peritoneal cavity, often echogenic fluid; seen after splenic rupture, trauma or biopsy. Kehr sign may accompany it.",
+  "category": "Sign"
+ },
+ {
+  "term": "Hepatic adenoma",
+  "aliases": [
+   "hemorrhagic hepatic adenoma"
+  ],
+  "definition": "Benign liver tumor of young women linked to oral contraceptives and glycogen storage disease; risk of hemorrhage and malignant transformation.",
+  "category": "Disease"
+ },
+ {
+  "term": "Hepatic metastases",
+  "aliases": [
+   "metastases",
+   "metastasis"
+  ],
+  "definition": "Secondary liver tumors, often multiple and of varying size; target lesions are typical. Hyperechoic metastases are classic from colon primaries.",
+  "category": "Disease"
+ },
+ {
+  "term": "Hepatic veins",
+  "aliases": [
+   "middle hepatic vein",
+   "right hepatic vein",
+   "left hepatic vein"
+  ],
+  "definition": "Veins draining the liver into the IVC, running between Couinaud segments; normally triphasic on Doppler.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Hepatoblastoma",
+  "aliases": [],
+  "definition": "Most common primary liver malignancy in young children (under about 3 years); large solid, often calcified mass with markedly elevated AFP.",
+  "category": "Disease"
+ },
+ {
+  "term": "Hepatocellular carcinoma (HCC)",
+  "aliases": [
+   "hepatocellular carcinoma",
+   "HCC"
+  ],
+  "definition": "Most common primary liver malignancy, usually in cirrhosis; associated with elevated AFP and may invade the portal vein (tumor thrombus).",
+  "category": "Disease"
+ },
+ {
+  "term": "Hepatofugal flow",
+  "aliases": [
+   "hepatofugal"
+  ],
+  "definition": "Portal venous flow directed away from the liver; abnormal in the main portal vein, suggesting portal hypertension.",
+  "category": "Physiology"
+ },
+ {
+  "term": "Hepatomegaly",
+  "aliases": [],
+  "definition": "Enlarged liver; commonly suggested when midclavicular length exceeds about 15.5 cm (some sources use 16 cm).",
+  "category": "Sign"
+ },
+ {
+  "term": "Hepatopetal flow",
+  "aliases": [
+   "hepatopetal"
+  ],
+  "definition": "Normal portal venous flow directed toward the liver.",
+  "category": "Physiology"
+ },
+ {
+  "term": "Horseshoe kidney",
+  "aliases": [],
+  "definition": "Kidneys fused usually at the lower poles by an isthmus anterior to the aorta and IVC, below the IMA.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Hydronephrosis",
+  "aliases": [
+   "hydroureteronephrosis"
+  ],
+  "definition": "Dilatation of the renal collecting system, usually from obstruction; calyces connect to a dilated pelvis.",
+  "category": "Disease"
+ },
+ {
+  "term": "Hypercalcemia",
+  "aliases": [],
+  "definition": "Elevated serum calcium, commonly from primary hyperparathyroidism; can cause medullary nephrocalcinosis.",
+  "category": "Lab value"
+ },
+ {
+  "term": "Hypertension",
+  "aliases": [
+   "hypertensive"
+  ],
+  "definition": "High blood pressure. Secondary causes studied with ultrasound include renal artery stenosis, fibromuscular dysplasia, pheochromocytoma and Conn syndrome.",
+  "category": "Symptom"
+ },
+ {
+  "term": "Hypertrophic pyloric stenosis",
+  "aliases": [
+   "pyloric stenosis"
+  ],
+  "definition": "Thickened pyloric muscle in infants 2-12 weeks old causing projectile nonbilious vomiting; muscle 3 mm or more and channel about 15-17 mm or more.",
+  "category": "Disease"
+ },
+ {
+  "term": "Hypoalbuminemia",
+  "aliases": [
+   "serum albumin"
+  ],
+  "definition": "Low serum albumin, lowering oncotic pressure and causing third-spacing; a nonsurgical cause of gallbladder wall thickening and ascites.",
+  "category": "Lab value"
+ },
+ {
+  "term": "Hypoglycemia",
+  "aliases": [
+   "fasting hypoglycemia"
+  ],
+  "definition": "Low blood sugar; episodic fasting hypoglycemia suggests an insulinoma.",
+  "category": "Symptom"
+ },
+ {
+  "term": "Hypokalemia",
+  "aliases": [],
+  "definition": "Low serum potassium; with resistant hypertension it suggests primary hyperaldosteronism (Conn syndrome).",
+  "category": "Lab value"
+ },
+ {
+  "term": "Hypotension",
+  "aliases": [
+   "hypotensive",
+   "falling blood pressure"
+  ],
+  "definition": "Low blood pressure; with abdominal pain or new fluid it suggests hemorrhage (ruptured AAA, post-biopsy bleed) or sepsis.",
+  "category": "Symptom"
+ },
+ {
+  "term": "IgG4",
+  "aliases": [],
+  "definition": "Immunoglobulin subclass elevated in autoimmune (IgG4-related) pancreatitis.",
+  "category": "Lab value"
+ },
+ {
+  "term": "Inferior epigastric vessels",
+  "aliases": [
+   "inferior epigastric"
+  ],
+  "definition": "Vessels under the rectus muscles; landmark separating direct and indirect inguinal hernias and to avoid during paracentesis.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Inferior vena cava (IVC)",
+  "aliases": [
+   "inferior vena cava",
+   "IVC"
+  ],
+  "definition": "Large vein returning blood to the right atrium; normally collapses more than 50% with a sniff. Dilated and noncollapsing in elevated right atrial pressure.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Inguinal hernia",
+  "aliases": [
+   "indirect inguinal hernia",
+   "direct inguinal hernia"
+  ],
+  "definition": "Groin hernia above the inguinal ligament; indirect arises lateral and direct medial to the inferior epigastric vessels.",
+  "category": "Disease"
+ },
+ {
+  "term": "Insulinoma",
+  "aliases": [],
+  "definition": "Most common functioning pancreatic neuroendocrine tumor; small, hypoechoic, hypervascular, causing fasting hypoglycemia.",
+  "category": "Disease"
+ },
+ {
+  "term": "International normalized ratio (INR)",
+  "aliases": [
+   "INR",
+   "prothrombin time"
+  ],
+  "definition": "Standardized measure of blood clotting time; an elevated INR (e.g., warfarin) increases bleeding risk and is reviewed with platelets before biopsy.",
+  "category": "Lab value"
+ },
+ {
+  "term": "Intraductal papillary mucinous neoplasm (IPMN)",
+  "aliases": [
+   "IPMN",
+   "intraductal papillary mucinous neoplasm"
+  ],
+  "definition": "Mucin-producing tumor arising from ductal epithelium that communicates with the pancreatic duct; more common in older men.",
+  "category": "Disease"
+ },
+ {
+  "term": "Intussusception",
+  "aliases": [
+   "ileocolic intussusception"
+  ],
+  "definition": "Telescoping of bowel into bowel; target sign transversely and pseudokidney longitudinally. Ileocolic type is typical in children 3 months to 3 years.",
+  "category": "Disease"
+ },
+ {
+  "term": "Jaundice",
+  "aliases": [
+   "obstructive jaundice"
+  ],
+  "definition": "Yellowing of skin and eyes from elevated bilirubin. Painless jaundice suggests malignant distal duct obstruction (e.g., pancreatic head cancer); jaundice with pain and fever suggests stones or cholangitis.",
+  "category": "Symptom"
+ },
+ {
+  "term": "Kehr sign",
+  "aliases": [],
+  "definition": "Left shoulder pain from diaphragmatic irritation by blood, classically after splenic rupture with hemoperitoneum.",
+  "category": "Sign"
+ },
+ {
+  "term": "Kidney length",
+  "aliases": [],
+  "definition": "Normal adult kidney is about 10-12 cm long; under about 9 cm suggests chronic disease.",
+  "category": "Measurement"
+ },
+ {
+  "term": "Klatskin tumor",
+  "aliases": [
+   "hilar cholangiocarcinoma",
+   "cholangiocarcinoma"
+  ],
+  "definition": "Cholangiocarcinoma at the hepatic duct confluence; dilated right and left ducts that fail to join, with a normal extrahepatic duct.",
+  "category": "Disease"
+ },
+ {
+  "term": "Left lateral decubitus",
+  "aliases": [
+   "lateral decubitus"
+  ],
+  "definition": "Patient lying on the left side; relieves supine hypotensive syndrome and helps show free air or a retrocecal appendix.",
+  "category": "Technique"
+ },
+ {
+  "term": "Left renal vein",
+  "aliases": [],
+  "definition": "Crosses anterior to the aorta and posterior to the SMA to join the IVC.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Left upper quadrant (LUQ) pain",
+  "aliases": [
+   "left upper quadrant"
+  ],
+  "definition": "Pain in the left upper abdomen, prompting evaluation of the spleen (infarct, abscess, rupture), pancreatic tail and left kidney.",
+  "category": "Symptom"
+ },
+ {
+  "term": "Lesser sac",
+  "aliases": [],
+  "definition": "Peritoneal recess between the stomach and pancreas; the most common site of pancreatic pseudocysts.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Leukocytosis",
+  "aliases": [
+   "white blood cell count"
+  ],
+  "definition": "Elevated white blood cell count, a marker of infection or inflammation (e.g., acute cholecystitis, abscess, infected necrosis).",
+  "category": "Lab value"
+ },
+ {
+  "term": "Ligamentum teres",
+  "aliases": [],
+  "definition": "Remnant of the fetal umbilical vein in the free edge of the falciform ligament; contains the paraumbilical vein.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Lipase",
+  "aliases": [
+   "serum lipase"
+  ],
+  "definition": "Pancreatic enzyme; more specific than amylase for acute pancreatitis and stays elevated longer.",
+  "category": "Lab value"
+ },
+ {
+  "term": "Lymphoma",
+  "aliases": [],
+  "definition": "Most common splenic malignancy; splenomegaly, hypoechoic nodules or diffuse infiltration, and retroperitoneal adenopathy (floating aorta).",
+  "category": "Disease"
+ },
+ {
+  "term": "Main pancreatic duct",
+  "aliases": [
+   "pancreatic duct"
+  ],
+  "definition": "Duct running within the pancreatic parenchyma with no color flow; generally dilated if over about 3 mm (thresholds vary).",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Main portal vein",
+  "aliases": [
+   "portal vein"
+  ],
+  "definition": "Vein carrying blood from bowel and spleen to the liver; normal flow is hepatopetal and continuous with mild phasicity.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Main portal vein diameter",
+  "aliases": [],
+  "definition": "Over about 13 mm in a fasting adult during quiet respiration supports portal hypertension.",
+  "category": "Measurement"
+ },
+ {
+  "term": "Malrotation with midgut volvulus",
+  "aliases": [
+   "midgut volvulus",
+   "malrotation"
+  ],
+  "definition": "Abnormal bowel rotation with twisting around the SMA; SMV left of SMA and whirlpool sign; bilious vomiting in neonates.",
+  "category": "Disease"
+ },
+ {
+  "term": "Mechanical index (MI)",
+  "aliases": [
+   "mechanical index"
+  ],
+  "definition": "Displayed index estimating nonthermal (cavitation) bioeffect risk; CEUS uses low MI to avoid destroying microbubbles.",
+  "category": "Technique"
+ },
+ {
+  "term": "Median arcuate ligament syndrome",
+  "aliases": [],
+  "definition": "Compression of the celiac artery origin by the diaphragmatic ligament in expiration, with high velocity that normalizes on inspiration.",
+  "category": "Syndrome"
+ },
+ {
+  "term": "Medullary nephrocalcinosis",
+  "aliases": [
+   "nephrocalcinosis"
+  ],
+  "definition": "Calcium deposits in the renal pyramids making them echogenic; causes include hyperparathyroidism, renal tubular acidosis and medullary sponge kidney.",
+  "category": "Disease"
+ },
+ {
+  "term": "Melena",
+  "aliases": [],
+  "definition": "Black, tarry stool from upper gastrointestinal bleeding; part of Quincke triad of hemobilia with biliary colic and jaundice.",
+  "category": "Symptom"
+ },
+ {
+  "term": "Metanephrines",
+  "aliases": [
+   "urine metanephrines",
+   "catecholamine metabolites"
+  ],
+  "definition": "Breakdown products of catecholamines; elevated levels indicate pheochromocytoma (or neuroblastoma in children).",
+  "category": "Lab value"
+ },
+ {
+  "term": "Mirizzi syndrome",
+  "aliases": [],
+  "definition": "Stone in the gallbladder neck or cystic duct compressing the common hepatic duct, dilating ducts above with a normal distal CBD.",
+  "category": "Syndrome"
+ },
+ {
+  "term": "Morison pouch",
+  "aliases": [
+   "hepatorenal recess",
+   "hepatorenal"
+  ],
+  "definition": "Space between the liver and right kidney; most dependent upper abdominal space in a supine patient and first FAST view.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Mucinous cystic neoplasm",
+  "aliases": [],
+  "definition": "Macrocystic pancreatic tumor, usually body/tail of middle-aged women, not communicating with the duct; malignant potential.",
+  "category": "Disease"
+ },
+ {
+  "term": "Necrotizing pancreatitis",
+  "aliases": [
+   "acute necrotizing pancreatitis",
+   "infected necrosis"
+  ],
+  "definition": "Severe pancreatitis with tissue necrosis; gas in a necrotic collection with fever indicates infected necrosis.",
+  "category": "Disease"
+ },
+ {
+  "term": "Nephrotic syndrome",
+  "aliases": [],
+  "definition": "Kidney disorder with heavy protein loss and hypoalbuminemia; a hypercoagulable state predisposing to renal vein thrombosis.",
+  "category": "Syndrome"
+ },
+ {
+  "term": "Neuroblastoma",
+  "aliases": [],
+  "definition": "Pediatric adrenal/sympathetic chain tumor, often calcified, encasing vessels, with elevated catecholamine metabolites.",
+  "category": "Disease"
+ },
+ {
+  "term": "Nutcracker syndrome",
+  "aliases": [
+   "nutcracker"
+  ],
+  "definition": "Compression of the left renal vein between the SMA and aorta, causing hematuria, flank pain and pelvic congestion.",
+  "category": "Syndrome"
+ },
+ {
+  "term": "Painless jaundice",
+  "aliases": [],
+  "definition": "Jaundice without pain, classically from slowly progressive malignant obstruction of the distal common bile duct such as pancreatic head or periampullary carcinoma, often with a distended gallbladder (Courvoisier sign).",
+  "category": "Symptom"
+ },
+ {
+  "term": "Pancreatic adenocarcinoma",
+  "aliases": [
+   "pancreatic ductal adenocarcinoma",
+   "pancreatic head adenocarcinoma"
+  ],
+  "definition": "Most common pancreatic malignancy, usually in the head; ill-defined hypoechoic mass with painless jaundice and the double duct sign. SMA encasement over 180 degrees suggests unresectability.",
+  "category": "Disease"
+ },
+ {
+  "term": "Pancreatic pseudocyst",
+  "aliases": [
+   "pseudocyst"
+  ],
+  "definition": "Encapsulated fluid collection with a fibrous wall and little solid material, usually after 4 weeks of interstitial pancreatitis; most often in the lesser sac.",
+  "category": "Disease"
+ },
+ {
+  "term": "Papillary thyroid carcinoma",
+  "aliases": [],
+  "definition": "Most common thyroid cancer; microcalcifications; metastatic nodes may be cystic with microcalcifications.",
+  "category": "Disease"
+ },
+ {
+  "term": "Paracentesis",
+  "aliases": [],
+  "definition": "Needle drainage of ascites, usually lateral to the rectus in a lower quadrant avoiding inferior epigastric vessels.",
+  "category": "Treatment"
+ },
+ {
+  "term": "Parallel channel sign",
+  "aliases": [
+   "double-barrel sign",
+   "too many tubes"
+  ],
+  "definition": "Dilated intrahepatic bile ducts running beside portal vein branches; color Doppler shows no flow in the duct channel.",
+  "category": "Sign"
+ },
+ {
+  "term": "Parapelvic cysts",
+  "aliases": [
+   "parapelvic cyst"
+  ],
+  "definition": "Cysts in the renal sinus that do not communicate with each other, mimicking hydronephrosis.",
+  "category": "Disease"
+ },
+ {
+  "term": "Peak systolic velocity (PSV)",
+  "aliases": [
+   "peak systolic velocity"
+  ],
+  "definition": "Highest velocity in systole on spectral Doppler; used to grade stenosis.",
+  "category": "Measurement"
+ },
+ {
+  "term": "Pericholecystic fluid",
+  "aliases": [],
+  "definition": "Fluid around the gallbladder; supports acute cholecystitis but is nonspecific.",
+  "category": "Sign"
+ },
+ {
+  "term": "Pheochromocytoma",
+  "aliases": [],
+  "definition": "Catecholamine-secreting adrenal medullary tumor causing episodic hypertension, headache, palpitations, sweating and elevated metanephrines.",
+  "category": "Disease"
+ },
+ {
+  "term": "Phrygian cap",
+  "aliases": [],
+  "definition": "Normal variant fold of the gallbladder fundus that can mimic a septation or mass.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Pneumobilia",
+  "aliases": [],
+  "definition": "Air in the bile ducts, often after sphincterotomy; bright foci with ring-down concentrated centrally near the porta hepatis.",
+  "category": "Sign"
+ },
+ {
+  "term": "Pneumoperitoneum",
+  "aliases": [
+   "free intraperitoneal air"
+  ],
+  "definition": "Free air in the peritoneal cavity, usually from a perforated viscus; seen as a bright line with reverberation anterior to the liver that shifts with position.",
+  "category": "Sign"
+ },
+ {
+  "term": "Porcelain gallbladder",
+  "aliases": [],
+  "definition": "Calcified gallbladder wall producing a curvilinear echogenic line with clean shadowing; associated with chronic inflammation and carcinoma risk.",
+  "category": "Disease"
+ },
+ {
+  "term": "Porta hepatis",
+  "aliases": [],
+  "definition": "Liver hilum where the portal vein, hepatic artery and bile duct enter or exit.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Portal confluence",
+  "aliases": [
+   "portal-splenic confluence"
+  ],
+  "definition": "Junction of splenic vein and SMV forming the main portal vein, directly posterior to the pancreatic neck.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Portal hypertension",
+  "aliases": [
+   "left-sided portal hypertension",
+   "sinistral"
+  ],
+  "definition": "Elevated portal venous pressure (often cirrhosis) causing splenomegaly, ascites, collaterals and hepatofugal flow; a main portal vein over about 13 mm supports it.",
+  "category": "Disease"
+ },
+ {
+  "term": "Portal vein thrombosis",
+  "aliases": [
+   "tumor thrombus",
+   "bland thrombus"
+  ],
+  "definition": "Clot in the portal vein. Arterial flow within the thrombus indicates tumor thrombus (e.g., HCC); bland thrombus is avascular.",
+  "category": "Disease"
+ },
+ {
+  "term": "Portal venous gas",
+  "aliases": [],
+  "definition": "Gas in the portal vein carried to the liver periphery, seen as moving echogenic foci and Doppler spikes; raises concern for bowel ischemia.",
+  "category": "Sign"
+ },
+ {
+  "term": "Posterior acoustic enhancement",
+  "aliases": [
+   "posterior enhancement"
+  ],
+  "definition": "Increased brightness deep to a structure that attenuates little, typically fluid-filled cysts; occurs with both simple and complex fluid.",
+  "category": "Sign"
+ },
+ {
+  "term": "Postprandial pain",
+  "aliases": [
+   "postprandial abdominal pain",
+   "postprandial epigastric pain"
+  ],
+  "definition": "Abdominal pain after eating; with food fear and weight loss it suggests chronic mesenteric ischemia; also seen in median arcuate ligament syndrome.",
+  "category": "Symptom"
+ },
+ {
+  "term": "Primary sclerosing cholangitis (PSC)",
+  "aliases": [
+   "primary sclerosing cholangitis"
+  ],
+  "definition": "Chronic inflammatory stricturing of bile ducts with beaded dilatation and thick walls; strongly associated with ulcerative colitis.",
+  "category": "Disease"
+ },
+ {
+  "term": "Projectile vomiting",
+  "aliases": [
+   "nonbilious vomiting",
+   "projectile, nonbilious vomiting"
+  ],
+  "definition": "Forceful nonbilious vomiting in an infant 2-12 weeks old, classic for hypertrophic pyloric stenosis.",
+  "category": "Symptom"
+ },
+ {
+  "term": "Pseudoaneurysm",
+  "aliases": [],
+  "definition": "Contained arterial leak forming a sac with swirling to-and-fro (yin-yang) flow; can mimic a pseudocyst after pancreatitis.",
+  "category": "Disease"
+ },
+ {
+  "term": "Pseudokidney sign",
+  "aliases": [
+   "pseudokidney"
+  ],
+  "definition": "Longitudinal appearance of intussusception or thickened bowel that resembles a kidney.",
+  "category": "Sign"
+ },
+ {
+  "term": "Pyogenic liver abscess",
+  "aliases": [
+   "pyogenic abscess"
+  ],
+  "definition": "Bacterial liver abscess, often seeded from bowel infection via the portal vein; complex lesion with thick walls, debris and possibly gas.",
+  "category": "Disease"
+ },
+ {
+  "term": "Pyonephrosis",
+  "aliases": [],
+  "definition": "Infected urine in an obstructed collecting system with dependent echoes or a fluid-debris level; urologic emergency.",
+  "category": "Disease"
+ },
+ {
+  "term": "Pyuria",
+  "aliases": [],
+  "definition": "White blood cells (pus) in the urine, indicating urinary tract infection such as pyelonephritis.",
+  "category": "Symptom"
+ },
+ {
+  "term": "Recanalized paraumbilical vein",
+  "aliases": [
+   "paraumbilical vein",
+   "Cruveilhier-Baumgarten"
+  ],
+  "definition": "Portosystemic collateral running in the ligamentum teres from the left portal vein to the umbilicus; highly specific for portal hypertension.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Renal artery stenosis",
+  "aliases": [],
+  "definition": "Narrowing of the renal artery causing hypertension; high PSV (about 180-200 cm/s) and RAR over 3.5 suggest 60% or greater stenosis, with tardus parvus downstream.",
+  "category": "Disease"
+ },
+ {
+  "term": "Renal cell carcinoma (RCC)",
+  "aliases": [
+   "renal cell carcinoma"
+  ],
+  "definition": "Most common adult renal malignancy; may invade the renal vein and IVC; risk increased in acquired cystic kidney disease and von Hippel-Lindau.",
+  "category": "Disease"
+ },
+ {
+  "term": "Renal vein thrombosis",
+  "aliases": [],
+  "definition": "Clot in the renal vein causing an enlarged kidney, absent venous flow and reversed diastolic arterial flow; associated with nephrotic syndrome.",
+  "category": "Disease"
+ },
+ {
+  "term": "Renal-to-aortic ratio (RAR)",
+  "aliases": [
+   "renal-aortic ratio",
+   "RAR"
+  ],
+  "definition": "Renal artery PSV divided by aortic PSV; over 3.5 suggests 60% or greater renal artery stenosis.",
+  "category": "Measurement"
+ },
+ {
+  "term": "Resistive index (RI)",
+  "aliases": [
+   "resistive index",
+   "RI"
+  ],
+  "definition": "(PSV minus EDV) divided by PSV, measuring downstream resistance; low RI with tardus parvus suggests upstream stenosis.",
+  "category": "Measurement"
+ },
+ {
+  "term": "Revised Atlanta classification",
+  "aliases": [
+   "Atlanta"
+  ],
+  "definition": "System naming pancreatitis collections by timing (before/after 4 weeks), presence of a wall and presence of necrotic solid material.",
+  "category": "Technique"
+ },
+ {
+  "term": "Riedel lobe",
+  "aliases": [],
+  "definition": "Normal variant tongue-like inferior extension of the right hepatic lobe, more common in women; may be palpable.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Right heart failure",
+  "aliases": [
+   "congestive heart failure"
+  ],
+  "definition": "Elevated right-sided pressure producing a dilated noncollapsing IVC, distended hepatic veins and pulsatile portal flow.",
+  "category": "Disease"
+ },
+ {
+  "term": "Right lower quadrant (RLQ) pain",
+  "aliases": [
+   "right lower quadrant pain",
+   "right lower quadrant"
+  ],
+  "definition": "Pain in the right lower abdomen; classic for appendicitis, but also mesenteric adenitis, Crohn disease and gynecologic causes.",
+  "category": "Symptom"
+ },
+ {
+  "term": "Right upper quadrant (RUQ) pain",
+  "aliases": [
+   "right upper quadrant pain"
+  ],
+  "definition": "Pain under the right ribs; common presentation of gallbladder, biliary and liver disease such as cholecystitis, choledocholithiasis, abscess or hepatitis.",
+  "category": "Symptom"
+ },
+ {
+  "term": "Ring-down artifact",
+  "aliases": [
+   "ring-down"
+  ],
+  "definition": "Continuous reverberation streak behind gas bubbles; with dirty shadowing it indicates gas (pneumobilia, emphysematous infection).",
+  "category": "Sign"
+ },
+ {
+  "term": "Serous cystadenoma",
+  "aliases": [
+   "microcystic"
+  ],
+  "definition": "Benign microcystic pancreatic tumor of older women ('grandmother lesion') with honeycomb cysts and a central scar that may calcify.",
+  "category": "Disease"
+ },
+ {
+  "term": "Shear wave elastography",
+  "aliases": [
+   "elastography"
+  ],
+  "definition": "Measurement of liver stiffness to stage fibrosis; intercostal right lobe, neutral breath-hold, box 1.5-2 cm below the capsule.",
+  "category": "Technique"
+ },
+ {
+  "term": "Sickle cell disease",
+  "aliases": [
+   "sickle cell anemia"
+  ],
+  "definition": "Inherited hemoglobinopathy causing vaso-occlusion; can lead to splenic sequestration in children and autosplenectomy later.",
+  "category": "Disease"
+ },
+ {
+  "term": "Small-bowel obstruction",
+  "aliases": [
+   "mechanical small-bowel obstruction"
+  ],
+  "definition": "Dilated fluid-filled small bowel with to-and-fro peristalsis and a collapsed colon, commonly from adhesions.",
+  "category": "Disease"
+ },
+ {
+  "term": "Sonographic Murphy sign",
+  "aliases": [
+   "Murphy sign"
+  ],
+  "definition": "Maximal tenderness when the transducer presses directly over the gallbladder. With gallstones it is highly predictive of acute cholecystitis; it may be absent in gangrenous cholecystitis.",
+  "category": "Sign"
+ },
+ {
+  "term": "Splenic infarct",
+  "aliases": [],
+  "definition": "Peripheral wedge-shaped hypoechoic avascular area with its base at the capsule.",
+  "category": "Disease"
+ },
+ {
+  "term": "Splenic length",
+  "aliases": [],
+  "definition": "Longest dimension in a coronal oblique plane through the hilum; normal up to about 12-13 cm.",
+  "category": "Measurement"
+ },
+ {
+  "term": "Splenic vein",
+  "aliases": [],
+  "definition": "Runs along the posterior pancreatic body and tail, a key landmark, joining the SMV at the portal confluence.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Splenomegaly",
+  "aliases": [],
+  "definition": "Enlarged spleen; commonly suggested when adult length exceeds about 13 cm or the tip extends below the left kidney's lower pole. Causes include portal hypertension, infection, lymphoma and hemolysis.",
+  "category": "Sign"
+ },
+ {
+  "term": "Splenosis",
+  "aliases": [],
+  "definition": "Autotransplantation of splenic tissue onto peritoneal surfaces after traumatic rupture, producing scattered nodules.",
+  "category": "Disease"
+ },
+ {
+  "term": "Spoke-wheel pattern",
+  "aliases": [
+   "spoke-wheel"
+  ],
+  "definition": "Arteries radiating outward from a central scar on color Doppler; characteristic of focal nodular hyperplasia.",
+  "category": "Sign"
+ },
+ {
+  "term": "Starry sky appearance",
+  "aliases": [
+   "starry sky"
+  ],
+  "definition": "Hypoechoic edematous liver with bright portal venule walls, associated with acute hepatitis.",
+  "category": "Sign"
+ },
+ {
+  "term": "Steatorrhea",
+  "aliases": [],
+  "definition": "Fatty, foul-smelling stools caused by pancreatic exocrine insufficiency, seen in chronic pancreatitis and cystic fibrosis.",
+  "category": "Symptom"
+ },
+ {
+  "term": "Subcapsular hematoma",
+  "aliases": [],
+  "definition": "Crescentic blood collection beneath an organ capsule that flattens or indents the underlying parenchyma.",
+  "category": "Disease"
+ },
+ {
+  "term": "Superior mesenteric artery (SMA)",
+  "aliases": [
+   "superior mesenteric artery",
+   "SMA"
+  ],
+  "definition": "Second anterior aortic branch, about 1 cm below the celiac; high-resistance when fasting, low-resistance after meals.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Superior mesenteric vein (SMV)",
+  "aliases": [
+   "superior mesenteric vein",
+   "SMV"
+  ],
+  "definition": "Vein to the right of the SMA that joins the splenic vein behind the pancreatic neck to form the portal vein; SMV left of SMA suggests malrotation.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Tardus parvus",
+  "aliases": [
+   "tardus parvus waveform"
+  ],
+  "definition": "Downstream arterial waveform with slow systolic rise and low, rounded peak, indicating a significant upstream stenosis (e.g., renal or hepatic artery).",
+  "category": "Sign"
+ },
+ {
+  "term": "Target lesion",
+  "aliases": [
+   "bull's-eye"
+  ],
+  "definition": "Lesion with a hypoechoic rim around an echogenic center; in the liver suggests metastases, in bowel suggests intussusception (doughnut sign).",
+  "category": "Sign"
+ },
+ {
+  "term": "Thrombocytopenia",
+  "aliases": [
+   "platelet count"
+  ],
+  "definition": "Low platelet count, increasing bleeding risk; must be reviewed before biopsy. Recurrence after splenectomy for ITP suggests a hypertrophied accessory spleen.",
+  "category": "Lab value"
+ },
+ {
+  "term": "Total parenteral nutrition (TPN)",
+  "aliases": [
+   "total parenteral nutrition",
+   "TPN"
+  ],
+  "definition": "Intravenous nutrition; prolonged use is a risk factor for acalculous cholecystitis.",
+  "category": "Treatment"
+ },
+ {
+  "term": "Transjugular intrahepatic portosystemic shunt (TIPS)",
+  "aliases": [
+   "TIPS"
+  ],
+  "definition": "Stent connecting a portal vein to a hepatic vein to treat portal hypertension; intrahepatic portal branches normally flow toward the shunt. Reversal suggests dysfunction.",
+  "category": "Treatment"
+ },
+ {
+  "term": "Triangular cord sign",
+  "aliases": [],
+  "definition": "Echogenic fibrous band anterior to the portal vein at the porta hepatis, strongly suggesting biliary atresia in a jaundiced infant.",
+  "category": "Sign"
+ },
+ {
+  "term": "Triphasic waveform",
+  "aliases": [
+   "triphasic"
+  ],
+  "definition": "Normal hepatic vein Doppler pattern reflecting right atrial pressure changes; also describes high-resistance peripheral arterial flow.",
+  "category": "Physiology"
+ },
+ {
+  "term": "Tuberous sclerosis",
+  "aliases": [
+   "tuberous sclerosis complex"
+  ],
+  "definition": "Inherited syndrome associated with multiple bilateral renal angiomyolipomas.",
+  "category": "Syndrome"
+ },
+ {
+  "term": "Twinkling artifact",
+  "aliases": [
+   "twinkling"
+  ],
+  "definition": "Rapidly changing colors behind a rough, highly reflective surface on color Doppler; strongly suggests a calculus.",
+  "category": "Sign"
+ },
+ {
+  "term": "Ulcerative colitis",
+  "aliases": [],
+  "definition": "Mucosal inflammatory bowel disease of the colon and rectum; associated with primary sclerosing cholangitis.",
+  "category": "Disease"
+ },
+ {
+  "term": "Uncinate process",
+  "aliases": [],
+  "definition": "Hook-shaped medial extension of the pancreatic head lying posterior to the superior mesenteric vein.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Ureteral jet",
+  "aliases": [
+   "ureteral jets"
+  ],
+  "definition": "Color Doppler flow of urine entering the bladder from each ureter; absent jet on the side of hydronephrosis supports obstruction.",
+  "category": "Physiology"
+ },
+ {
+  "term": "Ureterocele",
+  "aliases": [],
+  "definition": "Cystic dilatation of the intravesical distal ureter with a 'cobra head' appearance in the bladder.",
+  "category": "Disease"
+ },
+ {
+  "term": "Ureteropelvic junction (UPJ) obstruction",
+  "aliases": [
+   "ureteropelvic junction",
+   "UPJ"
+  ],
+  "definition": "Obstruction where the renal pelvis meets the ureter, causing a dilated pelvis and calyces with a normal ureter.",
+  "category": "Disease"
+ },
+ {
+  "term": "Ureterovesical junction (UVJ)",
+  "aliases": [
+   "ureterovesical junction",
+   "UVJ"
+  ],
+  "definition": "Junction of ureter and bladder; the narrowest point and most common site of ureteral stone impaction.",
+  "category": "Anatomy"
+ },
+ {
+  "term": "Urothelial carcinoma",
+  "aliases": [
+   "transitional cell carcinoma"
+  ],
+  "definition": "Bladder/urinary tract cancer in older smokers with painless hematuria; fixed vascular mass arising from the bladder wall.",
+  "category": "Disease"
+ },
+ {
+  "term": "Valsalva maneuver",
+  "aliases": [
+   "Valsalva"
+  ],
+  "definition": "Forced exhalation against a closed airway; used to show hernias and enlarge varicoceles.",
+  "category": "Technique"
+ },
+ {
+  "term": "Varices",
+  "aliases": [
+   "esophageal varices",
+   "gastric varices",
+   "gastric fundal varices"
+  ],
+  "definition": "Dilated collateral veins (esophageal or gastric) from portal hypertension that may bleed.",
+  "category": "Disease"
+ },
+ {
+  "term": "von Hippel-Lindau disease",
+  "aliases": [],
+  "definition": "Inherited syndrome with CNS hemangioblastomas, renal cell carcinomas, pheochromocytomas and pancreatic cysts/tumors.",
+  "category": "Syndrome"
+ },
+ {
+  "term": "Wall-echo-shadow (WES) sign",
+  "aliases": [
+   "WES sign",
+   "wall-echo-shadow"
+  ],
+  "definition": "Gallbladder wall, then bright echo from stones, then dense shadowing; indicates a contracted gallbladder packed with stones. Also called the double-arc sign.",
+  "category": "Sign"
+ },
+ {
+  "term": "Walled-off necrosis",
+  "aliases": [],
+  "definition": "Revised Atlanta term for an encapsulated collection containing solid necrotic debris, maturing after about 4 weeks of necrotizing pancreatitis.",
+  "category": "Disease"
+ },
+ {
+  "term": "Weight loss",
+  "aliases": [],
+  "definition": "Unintended loss of body weight; a red flag for malignancy (pancreatic, gallbladder cancer, lymphoma) or chronic mesenteric ischemia (food fear).",
+  "category": "Symptom"
+ },
+ {
+  "term": "Whirlpool sign",
+  "aliases": [
+   "swirl"
+  ],
+  "definition": "Twisting of mesentery and vessels (midgut volvulus) or of the spermatic cord (testicular torsion) seen on gray scale/color Doppler.",
+  "category": "Sign"
+ },
+ {
+  "term": "Wilms tumor",
+  "aliases": [],
+  "definition": "Most common pediatric renal malignancy (ages 2-5); arises in the kidney (claw sign) and may invade the renal vein and IVC.",
+  "category": "Disease"
+ },
+ {
+  "term": "Zollinger-Ellison syndrome",
+  "aliases": [],
+  "definition": "Refractory peptic ulcers and diarrhea from gastrin excess due to a gastrinoma.",
+  "category": "Syndrome"
+ }
+]

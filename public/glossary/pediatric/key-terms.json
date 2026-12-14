@@ -1,0 +1,3241 @@
+[
+ {
+  "term": "A-lines",
+  "aliases": [],
+  "definition": "Horizontal reverberation lines parallel to the pleural line; with lung sliding they indicate normally aerated lung.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-087",
+   "ps-x-031"
+  ]
+ },
+ {
+  "term": "Absent cremasteric reflex",
+  "aliases": [
+   "cremasteric reflex"
+  ],
+  "definition": "Loss of the reflex elevation of the testis when the inner thigh is stroked; a clinical sign strongly associated with testicular torsion.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m2-084"
+  ]
+ },
+ {
+  "term": "Abusive head trauma",
+  "aliases": [
+   "non-accidental trauma",
+   "abusive injury"
+  ],
+  "definition": "Inflicted injury; CT/MRI preferred for head imaging. Sonographers document objectively and report per protocol as mandated reporters.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-056",
+   "ps-m1-064",
+   "ps-m2-134"
+  ]
+ },
+ {
+  "term": "Acholic stools",
+  "aliases": [
+   "acholic"
+  ],
+  "definition": "Pale, clay-colored stools lacking bile pigment, seen when bile cannot reach the bowel, as in biliary atresia.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m2-020"
+  ]
+ },
+ {
+  "term": "Acute pyelonephritis",
+  "aliases": [
+   "pyelonephritis"
+  ],
+  "definition": "Kidney infection; sonography is often normal but may show a wedge-shaped area of altered echogenicity with reduced power Doppler flow.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-124",
+   "ps-x-018",
+   "ps-m2-062",
+   "ps-m2-070",
+   "ps-m2-073",
+   "ps-m2-075"
+  ]
+ },
+ {
+  "term": "Acute scrotum",
+  "aliases": [
+   "acute scrotal pain"
+  ],
+  "definition": "Sudden painful scrotal swelling. Main causes are testicular torsion, torsion of the appendix testis and epididymitis; Doppler comparison of both testes is key.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m1-093",
+   "ps-m2-148"
+  ]
+ },
+ {
+  "term": "Adrenal gland",
+  "aliases": [
+   "neonatal adrenal"
+  ],
+  "definition": "Relatively large in neonates with thick hypoechoic fetal cortex and thin echogenic medulla; shrinks over the first weeks.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ps-m1-100",
+   "ps-m1-108",
+   "ps-m1-135",
+   "ps-x-020",
+   "ps-x-035"
+  ]
+ },
+ {
+  "term": "Adrenal hemorrhage",
+  "aliases": [],
+  "definition": "Neonatal adrenal bleed that evolves from echogenic to cystic and shrinks over weeks with no internal flow; growth or flow suggests neuroblastoma.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-060",
+   "ps-m1-084",
+   "ps-m1-100",
+   "ps-m2-069",
+   "ps-x-020"
+  ]
+ },
+ {
+  "term": "Agenesis of the corpus callosum",
+  "aliases": [
+   "callosal agenesis"
+  ],
+  "definition": "Absent corpus callosum: parallel widely spaced lateral ventricles, colpocephaly, high-riding third ventricle and sunburst sulci.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-065",
+   "ps-m1-073",
+   "ps-m1-121",
+   "ps-m2-006"
+  ]
+ },
+ {
+  "term": "Air bronchogram",
+  "aliases": [
+   "air bronchograms"
+  ],
+  "definition": "Branching echogenic air in bronchi within consolidated lung; dynamic (moving) air bronchograms favor pneumonia over atelectasis.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-087",
+   "ps-m2-120",
+   "ps-m2-124"
+  ]
+ },
+ {
+  "term": "ALARA",
+  "aliases": [],
+  "definition": "As Low As Reasonably Achievable: minimize output power and dwell time while obtaining a diagnostic study.",
+  "category": "Abbreviation",
+  "questionIds": [
+   "ps-m1-040"
+  ]
+ },
+ {
+  "term": "Aliasing",
+  "aliases": [],
+  "definition": "Wraparound of the Doppler signal when the frequency shift exceeds the Nyquist limit (half the PRF); corrected by raising the scale or lowering the baseline.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-085",
+   "ps-m2-028",
+   "ps-m2-141",
+   "ps-x-039"
+  ]
+ },
+ {
+  "term": "Alpha angle",
+  "aliases": [],
+  "definition": "Graf angle of the bony acetabular roof: 60 degrees or more is normal (type I); 50–59 is type II; below 43 suggests decentering.",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-m1-070",
+   "ps-m1-078",
+   "ps-m1-086",
+   "ps-m2-099",
+   "ps-m2-103"
+  ]
+ },
+ {
+  "term": "Alpha-fetoprotein (AFP)",
+  "aliases": [
+   "alpha-fetoprotein",
+   "AFP"
+  ],
+  "definition": "Tumor marker markedly elevated in hepatoblastoma, hepatocellular carcinoma and yolk sac tumor; normal in mesenchymal hamartoma.",
+  "category": "Abbreviation",
+  "questionIds": [
+   "ps-m1-050",
+   "ps-m1-066",
+   "ps-m1-125",
+   "ps-x-006",
+   "ps-x-008",
+   "ps-m2-027",
+   "ps-m2-038",
+   "ps-m2-079",
+   "ps-m2-087"
+  ]
+ },
+ {
+  "term": "Ambiguous genitalia",
+  "aliases": [],
+  "definition": "External genitalia not clearly male or female; in a 46,XX infant with salt-wasting, congenital adrenal hyperplasia is a classic cause.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m2-090"
+  ]
+ },
+ {
+  "term": "Angiomyolipoma",
+  "aliases": [],
+  "definition": "Fat-containing, markedly hyperechoic renal mass; multiple bilateral lesions are characteristic of tuberous sclerosis.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-148"
+  ]
+ },
+ {
+  "term": "Anterior fontanelle",
+  "aliases": [],
+  "definition": "Largest, longest-patent fontanelle; the primary window for coronal and sagittal neonatal head sonography.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ps-m1-001",
+   "ps-m1-009",
+   "ps-m1-136",
+   "ps-m1-137",
+   "ps-m2-004",
+   "ps-m2-010",
+   "ps-m2-011",
+   "ps-m2-017",
+   "ps-m2-019"
+  ]
+ },
+ {
+  "term": "Anterior meningocele",
+  "aliases": [
+   "anterior sacral meningocele"
+  ],
+  "definition": "CSF-filled sac protruding anteriorly through a sacral defect, communicating with the spinal canal.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-045",
+   "ps-m1-135"
+  ]
+ },
+ {
+  "term": "Antral nipple sign",
+  "aliases": [],
+  "definition": "Redundant, thickened pyloric mucosa protruding into the fluid-filled antrum in hypertrophic pyloric stenosis.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-043"
+  ]
+ },
+ {
+  "term": "Appendicitis",
+  "aliases": [
+   "acute appendicitis"
+  ],
+  "definition": "Inflamed appendix: noncompressible blind-ending tube with outer diameter over 6 mm, echogenic periappendiceal fat and possibly an appendicolith.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-083",
+   "ps-m1-147",
+   "ps-x-013",
+   "ps-m2-042",
+   "ps-m2-046",
+   "ps-m2-047",
+   "ps-m2-048",
+   "ps-m2-050",
+   "ps-m2-051",
+   "ps-x-015"
+  ]
+ },
+ {
+  "term": "Appendicolith",
+  "aliases": [],
+  "definition": "A calcified concretion in the appendix, echogenic with posterior shadowing; raises perforation risk.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-091",
+   "ps-m2-046"
+  ]
+ },
+ {
+  "term": "Appendix diameter",
+  "aliases": [
+   "outer diameter"
+  ],
+  "definition": "Outer wall to outer wall under compression; greater than 6 mm is the commonly taught threshold for appendicitis.",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-m1-083",
+   "ps-m2-046"
+  ]
+ },
+ {
+  "term": "Aqueductal stenosis",
+  "aliases": [],
+  "definition": "Narrowing of the cerebral aqueduct causing dilated lateral and third ventricles with a normal fourth ventricle.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-065",
+   "ps-m1-105",
+   "ps-m1-113",
+   "ps-m2-006",
+   "ps-m2-012"
+  ]
+ },
+ {
+  "term": "Autosomal dominant polycystic kidney disease (ADPKD)",
+  "aliases": [
+   "ADPKD",
+   "autosomal dominant polycystic kidney disease"
+  ],
+  "definition": "Inherited cystic kidney disease usually presenting later with discrete cysts; an affected parent usually has cysts.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-068",
+   "ps-m2-065"
+  ]
+ },
+ {
+  "term": "Autosomal recessive polycystic kidney disease (ARPKD)",
+  "aliases": [
+   "ARPKD",
+   "autosomal recessive polycystic kidney disease"
+  ],
+  "definition": "Bilaterally enlarged echogenic kidneys from dilated collecting tubules too small to resolve as cysts; associated with congenital hepatic fibrosis and oligohydramnios.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-068",
+   "ps-m1-124",
+   "ps-m2-063",
+   "ps-m2-065",
+   "ps-m2-066",
+   "ps-m2-068"
+  ]
+ },
+ {
+  "term": "B-lines",
+  "aliases": [],
+  "definition": "Vertical echogenic artifacts from the pleural line indicating interstitial fluid; confluent B-lines (white lung) are seen in respiratory distress syndrome.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-x-031",
+   "ps-x-032",
+   "ps-m2-122",
+   "ps-m2-132"
+  ]
+ },
+ {
+  "term": "Barlow maneuver",
+  "aliases": [
+   "Barlow"
+  ],
+  "definition": "Adduction with posterior pressure to test whether a hip can be dislocated.",
+  "category": "Technique",
+  "questionIds": [
+   "ps-m1-110",
+   "ps-m2-106"
+  ]
+ },
+ {
+  "term": "Beckwith-Wiedemann",
+  "aliases": [],
+  "definition": "Overgrowth syndrome (with hemihypertrophy) carrying increased risk of Wilms tumor; requires surveillance sonography.",
+  "category": "Syndrome",
+  "questionIds": [
+   "ps-m2-068"
+  ]
+ },
+ {
+  "term": "Bell clapper deformity",
+  "aliases": [
+   "bell clapper"
+  ],
+  "definition": "Tunica vaginalis completely encloses the testis and epididymis, allowing intravaginal torsion in adolescents.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-069"
+  ]
+ },
+ {
+  "term": "Beta angle",
+  "aliases": [],
+  "definition": "Graf angle of the cartilaginous roof through the labrum; used to separate type IIc (77 degrees or less) from type D.",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-m1-086",
+   "ps-m2-099"
+  ]
+ },
+ {
+  "term": "Biliary atresia",
+  "aliases": [],
+  "definition": "Progressive obliteration of the extrahepatic bile ducts in infancy causing cholestasis; sonography shows a small/absent irregular gallbladder and a triangular cord sign. Treated with the Kasai procedure.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-002",
+   "ps-m1-010",
+   "ps-m1-034",
+   "ps-m1-130",
+   "ps-x-007",
+   "ps-m2-020",
+   "ps-m2-022",
+   "ps-m2-023",
+   "ps-m2-024",
+   "ps-m2-026",
+   "ps-m2-056",
+   "ps-m2-066"
+  ]
+ },
+ {
+  "term": "Biliary sludge",
+  "aliases": [
+   "sludge"
+  ],
+  "definition": "Layering, mobile, nonshadowing echoes in the gallbladder from stasis, e.g., with prolonged fasting and total parenteral nutrition.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-010",
+   "ps-x-007"
+  ]
+ },
+ {
+  "term": "Bilious vomiting",
+  "aliases": [
+   "bilious"
+  ],
+  "definition": "Green vomit indicating obstruction distal to the ampulla; in a newborn it suggests malrotation with midgut volvulus, a surgical emergency, or duodenal/jejunal atresia.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m1-019",
+   "ps-m2-049",
+   "ps-x-014"
+  ]
+ },
+ {
+  "term": "Bradycardia",
+  "aliases": [],
+  "definition": "Abnormally slow heart rate; in a neonate it can be triggered by excessive fontanelle pressure (vagal response). Stop scanning and alert the nurse.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m1-136",
+   "ps-m2-143",
+   "ps-x-040"
+  ]
+ },
+ {
+  "term": "Branchial cleft cyst",
+  "aliases": [
+   "second branchial cleft cyst"
+  ],
+  "definition": "Lateral neck cyst; the second branchial cleft type lies anterior to the SCM near the angle of the mandible, lateral to the carotid.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-007",
+   "ps-m1-015",
+   "ps-m1-031",
+   "ps-m2-115",
+   "ps-m2-116",
+   "ps-m2-118"
+  ]
+ },
+ {
+  "term": "Bronchopulmonary sequestration",
+  "aliases": [],
+  "definition": "Nonfunctioning lung tissue with systemic arterial supply from the aorta, usually in the left lower lobe.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m2-120"
+  ]
+ },
+ {
+  "term": "Caroli disease",
+  "aliases": [],
+  "definition": "Todani type V: multiple saccular dilatations of the intrahepatic bile ducts, with the central dot sign.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-034"
+  ]
+ },
+ {
+  "term": "Caudal regression syndrome",
+  "aliases": [
+   "caudal regression"
+  ],
+  "definition": "Sacral agenesis with a high, blunt wedge-shaped conus; strongly associated with maternal diabetes.",
+  "category": "Syndrome",
+  "questionIds": [
+   "ps-m2-098"
+  ]
+ },
+ {
+  "term": "Caudothalamic groove",
+  "aliases": [],
+  "definition": "Groove between caudate head and thalamus where residual germinal matrix lies; the site of grade I hemorrhage.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ps-m1-017",
+   "ps-m1-033",
+   "ps-m1-121",
+   "ps-x-002",
+   "ps-x-003",
+   "ps-m2-001",
+   "ps-m2-016",
+   "ps-m2-150"
+  ]
+ },
+ {
+  "term": "Cavernous transformation of the portal vein",
+  "aliases": [
+   "cavernous transformation"
+  ],
+  "definition": "Network of periportal collateral veins replacing an occluded portal vein, e.g., after umbilical venous catheter-related thrombosis.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-106"
+  ]
+ },
+ {
+  "term": "Cavum septi pellucidi",
+  "aliases": [
+   "cavum septum pellucidum"
+  ],
+  "definition": "Normal midline CSF space between the leaves of the septum pellucidum, between the frontal horns; closes over the first months.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ps-m1-089",
+   "ps-m2-006",
+   "ps-m2-150"
+  ]
+ },
+ {
+  "term": "Central dot sign",
+  "aliases": [
+   "central echogenic dot"
+  ],
+  "definition": "A portal vein radicle surrounded by dilated intrahepatic bile ducts, characteristic of Caroli disease.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-034"
+  ]
+ },
+ {
+  "term": "Chiari II malformation",
+  "aliases": [
+   "Chiari II"
+  ],
+  "definition": "Small posterior fossa with downward herniation of vermis and brainstem and beaked tectum; almost always associated with open myelomeningocele.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-057",
+   "ps-m1-073",
+   "ps-m2-005",
+   "ps-m2-007",
+   "ps-x-004"
+  ]
+ },
+ {
+  "term": "Choledochal cyst",
+  "aliases": [],
+  "definition": "Congenital cystic dilatation of the bile ducts classified by Todani; type I (fusiform extrahepatic dilatation) is most common. Must connect with the bile ducts, separate from the gallbladder.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-026",
+   "ps-m1-042",
+   "ps-m1-090",
+   "ps-m1-106",
+   "ps-m1-139",
+   "ps-m2-020",
+   "ps-m2-023",
+   "ps-m2-025",
+   "ps-m2-026",
+   "ps-m2-035"
+  ]
+ },
+ {
+  "term": "Cholelithiasis",
+  "aliases": [
+   "gallstones"
+  ],
+  "definition": "Gallstones; in school-age children strongly associated with chronic hemolysis (e.g., sickle cell disease) producing pigment stones.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-130",
+   "ps-m2-037"
+  ]
+ },
+ {
+  "term": "Choroid plexus",
+  "aliases": [],
+  "definition": "Echogenic CSF-producing tissue in ventricle bodies, atria (glomus) and temporal horns, not in frontal or occipital horns.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ps-m1-041",
+   "ps-m1-097",
+   "ps-x-001",
+   "ps-m2-002",
+   "ps-m2-008",
+   "ps-m2-009",
+   "ps-m2-016",
+   "ps-m2-017",
+   "ps-m2-019",
+   "ps-m2-150"
+  ]
+ },
+ {
+  "term": "Claw sign",
+  "aliases": [],
+  "definition": "A beak of renal parenchyma wrapping around a mass, showing the mass arises from the kidney (e.g., Wilms tumor) rather than the adrenal.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-084",
+   "ps-x-035"
+  ]
+ },
+ {
+  "term": "Colpocephaly",
+  "aliases": [],
+  "definition": "Disproportionate dilatation of the occipital horns, associated with agenesis of the corpus callosum.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-065",
+   "ps-m2-006"
+  ]
+ },
+ {
+  "term": "Common bile duct (CBD)",
+  "aliases": [
+   "CBD",
+   "common bile duct"
+  ],
+  "definition": "Normal infant diameter generally about 2 mm or less, increasing with age.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ps-m1-026",
+   "ps-m1-076",
+   "ps-m2-025",
+   "ps-x-009"
+  ]
+ },
+ {
+  "term": "Congenital adrenal hyperplasia",
+  "aliases": [],
+  "definition": "Adrenal enzyme defect (usually 21-hydroxylase) virilizing 46,XX infants; adrenals enlarged with a cerebriform pattern.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m2-090",
+   "ps-m2-094",
+   "ps-x-020"
+  ]
+ },
+ {
+  "term": "Congenital cytomegalovirus infection",
+  "aliases": [
+   "CMV",
+   "cytomegalovirus"
+  ],
+  "definition": "Most common congenital infection: periventricular calcifications, lenticulostriate vasculopathy, microcephaly and sensorineural hearing loss.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-121",
+   "ps-m2-014",
+   "ps-m2-052"
+  ]
+ },
+ {
+  "term": "Congenital hepatic fibrosis",
+  "aliases": [
+   "hepatic fibrosis"
+  ],
+  "definition": "Liver fibrosis associated with ARPKD, causing portal hypertension (splenomegaly, varices).",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-068",
+   "ps-m2-066"
+  ]
+ },
+ {
+  "term": "Congenital hypothyroidism",
+  "aliases": [
+   "hypothyroidism"
+  ],
+  "definition": "Thyroid hormone deficiency at birth, often from thyroid dysgenesis such as ectopic thyroid; detected by newborn TSH screening.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-023",
+   "ps-m2-130",
+   "ps-m2-131"
+  ]
+ },
+ {
+  "term": "Connatal cysts",
+  "aliases": [],
+  "definition": "Small cysts at the superolateral margins of the frontal horns, anterior to the foramen of Monro; a benign normal variant.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-x-002"
+  ]
+ },
+ {
+  "term": "Conus medullaris",
+  "aliases": [
+   "conus"
+  ],
+  "definition": "Tapered end of the spinal cord; normally at or above L2–L3 in term infants. L3 or lower is low-lying.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ps-m1-014",
+   "ps-m1-022",
+   "ps-m1-030",
+   "ps-m1-054",
+   "ps-m2-098",
+   "ps-m2-101"
+  ]
+ },
+ {
+  "term": "Cortical vein sign",
+  "aliases": [],
+  "definition": "Vessels crossing extra-axial fluid, placing it in the subarachnoid space; supports benign enlargement of subarachnoid spaces rather than subdural collection.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m2-015"
+  ]
+ },
+ {
+  "term": "Crescent-in-doughnut sign",
+  "aliases": [],
+  "definition": "Transverse appearance of intussusception in which echogenic mesenteric fat forms a crescent within the bowel rings.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-043"
+  ]
+ },
+ {
+  "term": "Crohn disease",
+  "aliases": [],
+  "definition": "Transmural inflammatory bowel disease usually involving the terminal ileum, with wall thickening, hyperemia and creeping fat.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m2-050",
+   "ps-m2-051",
+   "ps-m2-127",
+   "ps-x-015"
+  ]
+ },
+ {
+  "term": "Cryptorchidism",
+  "aliases": [
+   "undescended testis",
+   "undescended testes"
+  ],
+  "definition": "Testis not in the scrotum, most often in the inguinal canal; raises risk of malignancy and infertility even after orchiopexy.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-101",
+   "ps-m1-109",
+   "ps-x-019"
+  ]
+ },
+ {
+  "term": "Currant jelly stool",
+  "aliases": [
+   "currant-jelly stool"
+  ],
+  "definition": "Dark red stool of blood and mucus from congested bowel mucosa; with colicky pain and legs drawn up, it is a classic sign of intussusception.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m2-042"
+  ]
+ },
+ {
+  "term": "Cyclic pelvic pain",
+  "aliases": [],
+  "definition": "Monthly recurring pelvic pain suggesting menstrual blood trapped behind an obstruction, such as an imperforate hymen or obstructed hemivagina.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m1-053",
+   "ps-m2-082"
+  ]
+ },
+ {
+  "term": "Cystic fibrosis",
+  "aliases": [],
+  "definition": "Genetic disease of thick secretions; causes meconium ileus and fatty replacement making the pancreas diffusely echogenic.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-082",
+   "ps-m1-098",
+   "ps-x-011",
+   "ps-m2-034"
+  ]
+ },
+ {
+  "term": "Dandy-Walker malformation",
+  "aliases": [
+   "Dandy-Walker"
+  ],
+  "definition": "Posterior fossa cyst communicating with the fourth ventricle, vermian hypoplasia and an enlarged posterior fossa with elevated torcula.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-057",
+   "ps-m1-065",
+   "ps-m1-113",
+   "ps-m2-005",
+   "ps-m2-007",
+   "ps-x-004"
+  ]
+ },
+ {
+  "term": "Daughter cyst sign",
+  "aliases": [
+   "daughter cyst"
+  ],
+  "definition": "A small eccentric cyst (follicle) in the wall of a neonatal pelvic cyst, indicating ovarian origin.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-149"
+  ]
+ },
+ {
+  "term": "Developmental dysplasia of the hip (DDH)",
+  "aliases": [
+   "DDH",
+   "developmental dysplasia of the hip"
+  ],
+  "definition": "Spectrum from immature or unstable hip to dislocation. Risk factors: breech, female sex, family history, first-born, oligohydramnios.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-102",
+   "ps-m1-118",
+   "ps-m1-126",
+   "ps-x-026",
+   "ps-m2-106"
+  ]
+ },
+ {
+  "term": "Diastematomyelia",
+  "aliases": [
+   "split cord malformation"
+  ],
+  "definition": "Split spinal cord into two hemicords, sometimes separated by a bony or cartilaginous septum; often with tethering.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-054",
+   "ps-m2-097"
+  ]
+ },
+ {
+  "term": "Direct hyperbilirubinemia",
+  "aliases": [
+   "conjugated jaundice",
+   "hyperbilirubinemia"
+  ],
+  "definition": "Elevated conjugated bilirubin indicating cholestasis; in an infant it prompts a fasting sonogram to evaluate for biliary atresia or choledochal cyst.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m2-020",
+   "ps-m2-022"
+  ]
+ },
+ {
+  "term": "Dorsal dermal sinus",
+  "aliases": [],
+  "definition": "Epithelium-lined tract from a high midline dimple toward the dura; can cause meningitis and needs MRI and excision.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m2-096"
+  ]
+ },
+ {
+  "term": "Double bubble sign",
+  "aliases": [
+   "double bubble"
+  ],
+  "definition": "Fluid-distended stomach and proximal duodenum with no distal bowel content, classic for duodenal atresia (associated with trisomy 21).",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m2-057",
+   "ps-x-014"
+  ]
+ },
+ {
+  "term": "Double lung point",
+  "aliases": [],
+  "definition": "A sharp boundary between dense B-lines in the lower lung and fewer B-lines above, characteristic of transient tachypnea of the newborn.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-x-032",
+   "ps-m2-122"
+  ]
+ },
+ {
+  "term": "Duodenal atresia",
+  "aliases": [],
+  "definition": "Congenital absence of the duodenal lumen producing the double bubble sign; strongly associated with trisomy 21.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-027",
+   "ps-m2-040",
+   "ps-m2-057",
+   "ps-x-014"
+  ]
+ },
+ {
+  "term": "Duplex kidney",
+  "aliases": [
+   "duplex"
+  ],
+  "definition": "Kidney with two collecting systems; per the Weigert-Meyer rule the upper pole ureter obstructs and the lower pole ureter refluxes.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-116",
+   "ps-x-016",
+   "ps-m2-061",
+   "ps-m2-071"
+  ]
+ },
+ {
+  "term": "Ectopic pregnancy",
+  "aliases": [],
+  "definition": "Pregnancy outside the uterus: positive hCG, empty uterus, extraovarian adnexal ring and echogenic free fluid.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-x-022"
+  ]
+ },
+ {
+  "term": "Enema reduction",
+  "aliases": [
+   "saline enema",
+   "air enema"
+  ],
+  "definition": "Nonsurgical intussusception reduction; complete when the mass disappears and fluid flows into the terminal ileum. Contraindicated with peritonitis or free air.",
+  "category": "Treatment",
+  "questionIds": [
+   "ps-m1-067",
+   "ps-m1-075",
+   "ps-m2-043",
+   "ps-m2-045"
+  ]
+ },
+ {
+  "term": "Enteric duplication cyst",
+  "aliases": [
+   "duplication cyst"
+  ],
+  "definition": "Congenital cyst attached to bowel, most often near the ileum, with a characteristic gut signature wall.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-042",
+   "ps-m1-090",
+   "ps-m1-131",
+   "ps-m1-139",
+   "ps-x-012",
+   "ps-m2-025",
+   "ps-m2-042",
+   "ps-m2-083"
+  ]
+ },
+ {
+  "term": "Epididymitis",
+  "aliases": [
+   "epididymo-orchitis"
+  ],
+  "definition": "Inflammation of the epididymis: enlarged hyperemic epididymis with normal or increased testicular flow; recurrent cases in young boys suggest urinary tract anomaly.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-061",
+   "ps-m1-141",
+   "ps-m2-084",
+   "ps-m2-087",
+   "ps-x-024"
+  ]
+ },
+ {
+  "term": "Extravaginal torsion",
+  "aliases": [
+   "perinatal torsion"
+  ],
+  "definition": "Torsion of the testis together with the tunica vaginalis in neonates, before the tunica fixes to the scrotal wall.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-069",
+   "ps-m1-077",
+   "ps-m2-088"
+  ]
+ },
+ {
+  "term": "Femoral head coverage",
+  "aliases": [
+   "Morin",
+   "Terjesen"
+  ],
+  "definition": "Percentage of femoral head covered by the bony acetabulum; at least about 50 percent is generally normal.",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-m1-094"
+  ]
+ },
+ {
+  "term": "Fibromatosis colli",
+  "aliases": [],
+  "definition": "Benign fusiform enlargement of the sternocleidomastoid in infants about 2–4 weeks old, often after difficult delivery; causes torticollis.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-007",
+   "ps-m1-039",
+   "ps-m1-055"
+  ]
+ },
+ {
+  "term": "Filum terminale",
+  "aliases": [
+   "filum"
+  ],
+  "definition": "Thin echogenic strand from the conus; thicker than about 2 mm is abnormal and suggests tethering.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ps-m1-030",
+   "ps-m1-038",
+   "ps-m2-098"
+  ]
+ },
+ {
+  "term": "Gallbladder hydrops",
+  "aliases": [
+   "hydrops"
+  ],
+  "definition": "Acute acalculous distension of the gallbladder without wall thickening; associated with Kawasaki disease.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-x-007",
+   "ps-m2-026"
+  ]
+ },
+ {
+  "term": "Germinal matrix",
+  "aliases": [],
+  "definition": "Fragile vascular subependymal tissue in preterm brains, persisting last at the caudothalamic groove; source of most intracranial hemorrhage.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ps-m1-017",
+   "ps-m1-033",
+   "ps-m1-121",
+   "ps-x-002",
+   "ps-m2-009",
+   "ps-m2-014",
+   "ps-m2-016",
+   "ps-m2-019"
+  ]
+ },
+ {
+  "term": "Germinal matrix hemorrhage",
+  "aliases": [
+   "intraventricular hemorrhage",
+   "IVH"
+  ],
+  "definition": "Bleeding from the fragile germinal matrix at the caudothalamic groove in preterm infants, graded I–IV (Papile).",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-025",
+   "ps-m1-033",
+   "ps-m1-097",
+   "ps-m1-121",
+   "ps-x-002",
+   "ps-m2-004",
+   "ps-m2-008",
+   "ps-m2-009",
+   "ps-m2-014",
+   "ps-m2-016",
+   "ps-m2-017",
+   "ps-m2-019"
+  ]
+ },
+ {
+  "term": "Graded compression",
+  "aliases": [],
+  "definition": "Gradual transducer pressure to displace bowel gas and test compressibility of the appendix.",
+  "category": "Technique",
+  "questionIds": [
+   "ps-m1-032",
+   "ps-x-013",
+   "ps-m2-046",
+   "ps-m2-144"
+  ]
+ },
+ {
+  "term": "Graf method",
+  "aliases": [
+   "Graf"
+  ],
+  "definition": "Static coronal hip sonography with alpha and beta angles; requires a straight iliac line, inferior tip of ilium and labrum in the image.",
+  "category": "Technique",
+  "questionIds": [
+   "ps-m1-070",
+   "ps-m1-078",
+   "ps-m1-086",
+   "ps-m1-126",
+   "ps-m2-099",
+   "ps-m2-102",
+   "ps-m2-103",
+   "ps-m2-114"
+  ]
+ },
+ {
+  "term": "Graf type IIa",
+  "aliases": [
+   "type IIa"
+  ],
+  "definition": "Alpha angle 50–59 degrees in an infant under 3 months: physiologic immaturity, usually followed.",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-m1-078",
+   "ps-m2-099"
+  ]
+ },
+ {
+  "term": "Graf type IIc",
+  "aliases": [
+   "type IIc",
+   "critical hip"
+  ],
+  "definition": "Alpha angle 43–49 degrees with a centered head and beta angle 77 or less: critical hip requiring treatment.",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-m1-078",
+   "ps-m2-099"
+  ]
+ },
+ {
+  "term": "Graves disease",
+  "aliases": [],
+  "definition": "Autoimmune hyperthyroidism: diffusely enlarged thyroid with intense hypervascularity (thyroid inferno).",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m2-117",
+   "ps-m2-130"
+  ]
+ },
+ {
+  "term": "Gut signature",
+  "aliases": [
+   "gut-signature",
+   "gut signature wall"
+  ],
+  "definition": "Bowel-wall layering (inner echogenic mucosa, outer hypoechoic muscle) in a cyst wall, identifying an enteric duplication cyst.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-042",
+   "ps-m1-090",
+   "ps-m1-091",
+   "ps-m1-139",
+   "ps-m1-149",
+   "ps-x-012",
+   "ps-m2-025",
+   "ps-x-015"
+  ]
+ },
+ {
+  "term": "Hashimoto thyroiditis",
+  "aliases": [],
+  "definition": "Autoimmune thyroiditis with heterogeneous hypoechoic gland, micronodules and echogenic septa, positive anti-TPO; common cause of acquired hypothyroidism.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m2-130"
+  ]
+ },
+ {
+  "term": "Hematocolpos",
+  "aliases": [],
+  "definition": "Vagina distended with retained menstrual blood (echogenic fluid), e.g., behind an imperforate hymen.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-053",
+   "ps-m2-082",
+   "ps-x-025"
+  ]
+ },
+ {
+  "term": "Hematuria",
+  "aliases": [],
+  "definition": "Blood in the urine. In a neonate with an enlarged kidney and low platelets it suggests renal vein thrombosis; in toddlers it may accompany bladder rhabdomyosarcoma.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m1-140",
+   "ps-m2-070",
+   "ps-m2-126"
+  ]
+ },
+ {
+  "term": "Hemolytic uremic syndrome",
+  "aliases": [],
+  "definition": "Anemia, thrombocytopenia and acute kidney injury after Shiga toxin E. coli diarrhea; echogenic kidneys with reduced or absent diastolic flow.",
+  "category": "Syndrome",
+  "questionIds": [
+   "ps-m2-070"
+  ]
+ },
+ {
+  "term": "Hemorrhagic ovarian cyst",
+  "aliases": [
+   "hemorrhagic cyst"
+  ],
+  "definition": "Ovarian cyst with a lacy reticular internal pattern and no internal flow; usually resolves.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-x-021",
+   "ps-m2-081"
+  ]
+ },
+ {
+  "term": "Henoch-Schonlein purpura",
+  "aliases": [
+   "IgA vasculitis"
+  ],
+  "definition": "Small-vessel vasculitis with palpable purpura, arthralgia and abdominal pain; intramural bowel hemorrhage can cause ileoileal intussusception.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m2-056"
+  ]
+ },
+ {
+  "term": "Hepatic artery thrombosis",
+  "aliases": [],
+  "definition": "Absent hepatic arterial flow after liver transplant; the most serious early vascular complication, more frequent in children.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m2-028",
+   "ps-x-034"
+  ]
+ },
+ {
+  "term": "Hepatic steatosis",
+  "aliases": [
+   "fatty infiltration"
+  ],
+  "definition": "Fatty liver: increased echogenicity, posterior attenuation and obscured vessel walls; now the most common chronic pediatric liver disease.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-122"
+  ]
+ },
+ {
+  "term": "Hepatoblastoma",
+  "aliases": [],
+  "definition": "Most common primary liver malignancy in children under about 3 years; solid, often calcified mass with markedly elevated AFP.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-050",
+   "ps-m1-058",
+   "ps-m1-066",
+   "ps-m1-095",
+   "ps-m1-109",
+   "ps-m1-125",
+   "ps-x-006",
+   "ps-x-008",
+   "ps-m2-027",
+   "ps-m2-038",
+   "ps-m2-052",
+   "ps-m2-066",
+   "ps-m2-069"
+  ]
+ },
+ {
+  "term": "Holoprosencephaly",
+  "aliases": [
+   "alobar holoprosencephaly",
+   "lobar holoprosencephaly",
+   "semilobar"
+  ],
+  "definition": "Failed division of the forebrain. Alobar form: monoventricle, fused thalami, absent falx and interhemispheric fissure.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-065",
+   "ps-m1-129",
+   "ps-m2-006",
+   "ps-m2-012"
+  ]
+ },
+ {
+  "term": "Horseshoe kidney",
+  "aliases": [],
+  "definition": "Kidneys fused at the lower poles by an isthmus crossing anterior to the aorta; common in Turner syndrome, with risk of UPJ obstruction, stones and Wilms tumor.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-x-016",
+   "ps-m2-061"
+  ]
+ },
+ {
+  "term": "Hydranencephaly",
+  "aliases": [],
+  "definition": "Destruction of the cerebral hemispheres (ACA and MCA territories) leaving fluid with a preserved falx, thalami and posterior fossa but no cortical mantle.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-129",
+   "ps-m2-012",
+   "ps-m2-018"
+  ]
+ },
+ {
+  "term": "Hydrocele",
+  "aliases": [
+   "communicating hydrocele"
+  ],
+  "definition": "Fluid around the testis; a communicating hydrocele changes size with crying through a patent processus vaginalis.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-061",
+   "ps-m1-085",
+   "ps-m1-117",
+   "ps-m2-085",
+   "ps-m2-086",
+   "ps-m2-088",
+   "ps-m2-091",
+   "ps-m2-095"
+  ]
+ },
+ {
+  "term": "Hydrocephalus",
+  "aliases": [
+   "communicating hydrocephalus",
+   "ventriculomegaly"
+  ],
+  "definition": "Ventricular enlargement from CSF obstruction. Communicating type enlarges all ventricles; aqueductal stenosis spares the fourth ventricle.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-081",
+   "ps-m1-113",
+   "ps-m2-003",
+   "ps-m2-004",
+   "ps-m2-007",
+   "ps-m2-009",
+   "ps-m2-012",
+   "ps-m2-014",
+   "ps-m2-019",
+   "ps-x-004",
+   "ps-x-005"
+  ]
+ },
+ {
+  "term": "Hydrometrocolpos",
+  "aliases": [],
+  "definition": "Distension of the vagina and uterus with retained secretions behind an obstruction, forming a midline mass posterior to the bladder in a newborn girl.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-045",
+   "ps-m2-083"
+  ]
+ },
+ {
+  "term": "Hydronephrosis",
+  "aliases": [
+   "pelvicaliectasis"
+  ],
+  "definition": "Dilatation of the renal collecting system; graded in children by the SFU system.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-004",
+   "ps-m1-028",
+   "ps-m1-036",
+   "ps-m1-052",
+   "ps-m1-109",
+   "ps-m1-128",
+   "ps-x-017",
+   "ps-m2-060",
+   "ps-m2-075"
+  ]
+ },
+ {
+  "term": "Hypertrophic pyloric stenosis (HPS)",
+  "aliases": [
+   "pyloric stenosis",
+   "HPS"
+  ],
+  "definition": "Thickened pyloric muscle obstructing gastric outflow in infants about 2–8 weeks old; commonly cited criteria are muscle thickness 3 mm or more and channel length about 15–17 mm or more, with no fluid passage.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-003",
+   "ps-m1-011",
+   "ps-m1-019",
+   "ps-m1-027",
+   "ps-m1-043",
+   "ps-m1-115",
+   "ps-m1-130",
+   "ps-m1-131",
+   "ps-m2-039",
+   "ps-m2-040",
+   "ps-m2-041",
+   "ps-m2-049",
+   "ps-m2-056",
+   "ps-m2-057",
+   "ps-m2-134",
+   "ps-x-014"
+  ]
+ },
+ {
+  "term": "Hypoxic-ischemic injury",
+  "aliases": [
+   "hypoxic-ischemic",
+   "asphyxia"
+  ],
+  "definition": "Brain injury from oxygen deprivation; in term infants diffuse edema with slit-like ventricles; low RI from loss of autoregulation suggests poor outcome.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-081",
+   "ps-m2-003"
+  ]
+ },
+ {
+  "term": "Ileocolic intussusception",
+  "aliases": [
+   "ileocolic"
+  ],
+  "definition": "Most common pediatric intussusception (ileum into colon), usually about 3 cm or larger in the right abdomen; treated by enema reduction.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-051",
+   "ps-m1-067",
+   "ps-m1-075",
+   "ps-m1-115",
+   "ps-x-012",
+   "ps-m2-042",
+   "ps-m2-043",
+   "ps-m2-044",
+   "ps-m2-045",
+   "ps-m2-048",
+   "ps-m2-050"
+  ]
+ },
+ {
+  "term": "Imperforate hymen",
+  "aliases": [],
+  "definition": "Hymen without an opening, causing hydrometrocolpos in newborns or hematocolpos with primary amenorrhea in adolescents.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-013",
+   "ps-m1-045",
+   "ps-m1-053",
+   "ps-m2-082",
+   "ps-x-025"
+  ]
+ },
+ {
+  "term": "Incarcerated inguinal hernia",
+  "aliases": [
+   "inguinal hernia"
+  ],
+  "definition": "Irreducible hernia with bowel (thick wall, no peristalsis) in the inguinal canal, risking strangulation.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m2-086",
+   "ps-m2-091"
+  ]
+ },
+ {
+  "term": "Infantile hemangioma",
+  "aliases": [],
+  "definition": "Vascular tumor appearing shortly after birth, proliferating in infancy and later involuting; solid and highly vascular. Most common parotid mass in infants.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-142",
+   "ps-m1-143",
+   "ps-m2-035",
+   "ps-m2-105",
+   "ps-m2-110",
+   "ps-m2-111",
+   "ps-m2-119"
+  ]
+ },
+ {
+  "term": "Infantile hepatic hemangioma",
+  "aliases": [],
+  "definition": "Vascular liver tumor of infancy; large lesions can shunt blood causing high-output cardiac failure and a tapering aorta below the celiac axis.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-058",
+   "ps-x-006",
+   "ps-m2-027",
+   "ps-m2-069"
+  ]
+ },
+ {
+  "term": "Intravaginal torsion",
+  "aliases": [],
+  "definition": "Testicular torsion within the tunica vaginalis due to bell clapper deformity; peaks in adolescence.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-069",
+   "ps-m1-077"
+  ]
+ },
+ {
+  "term": "Intussusception",
+  "aliases": [],
+  "definition": "Telescoping of bowel into adjacent bowel; usually ileocolic and idiopathic in children about 3 months to 3 years. Shows target and pseudokidney signs.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-043",
+   "ps-m1-051",
+   "ps-m1-059",
+   "ps-m1-067",
+   "ps-m1-075",
+   "ps-m1-115",
+   "ps-m1-130",
+   "ps-m1-147",
+   "ps-x-012",
+   "ps-m2-036",
+   "ps-m2-042",
+   "ps-m2-043",
+   "ps-m2-044",
+   "ps-m2-045",
+   "ps-m2-048",
+   "ps-m2-050",
+   "ps-m2-056",
+   "ps-m2-144"
+  ]
+ },
+ {
+  "term": "Jaundice",
+  "aliases": [
+   "jaundiced",
+   "cholestasis",
+   "cholestatic"
+  ],
+  "definition": "Yellowing from elevated bilirubin. Persistent conjugated (direct) jaundice in a young infant is cholestasis and requires evaluation for biliary atresia.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m1-010",
+   "ps-m2-020",
+   "ps-m2-021",
+   "ps-m2-022",
+   "ps-m2-025"
+  ]
+ },
+ {
+  "term": "Jejunal atresia",
+  "aliases": [],
+  "definition": "Congenital obstruction of the jejunum causing dilated stomach, duodenum and proximal jejunal loops (triple bubble) with collapsed distal bowel.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m2-057",
+   "ps-x-014"
+  ]
+ },
+ {
+  "term": "Kasai procedure",
+  "aliases": [
+   "Kasai",
+   "hepatoportoenterostomy"
+  ],
+  "definition": "Surgery for biliary atresia connecting the porta hepatis to a jejunal limb; best results when done early.",
+  "category": "Treatment",
+  "questionIds": [
+   "ps-m2-023"
+  ]
+ },
+ {
+  "term": "Kawasaki disease",
+  "aliases": [],
+  "definition": "Childhood vasculitis with fever, conjunctival injection, strawberry tongue and swollen hands; can cause gallbladder hydrops.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-x-007",
+   "ps-m2-026"
+  ]
+ },
+ {
+  "term": "Keyhole sign",
+  "aliases": [
+   "keyhole"
+  ],
+  "definition": "Dilated bladder with dilated posterior urethra resembling a keyhole, typical of posterior urethral valves in boys.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-044",
+   "ps-m1-059"
+  ]
+ },
+ {
+  "term": "Koff formula",
+  "aliases": [],
+  "definition": "Expected bladder capacity in children: (age in years + 2) x 30 mL.",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-m2-076"
+  ]
+ },
+ {
+  "term": "Lemon and banana signs",
+  "aliases": [
+   "lemon and banana"
+  ],
+  "definition": "Prenatal signs of Chiari II: a lemon-shaped skull and banana-shaped cerebellum, prompting a search for an open spinal defect.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-073"
+  ]
+ },
+ {
+  "term": "Lenticulostriate vasculopathy",
+  "aliases": [],
+  "definition": "Linear branching echogenic stripes in the thalami and basal ganglia; a nonspecific marker classically linked to congenital infection such as CMV.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-121",
+   "ps-m2-014"
+  ]
+ },
+ {
+  "term": "Levene ventricular index",
+  "aliases": [],
+  "definition": "Distance from the falx to the lateral wall of the lateral ventricle at the foramen of Monro on coronal view, plotted against gestational age.",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-x-003"
+  ]
+ },
+ {
+  "term": "Lipomyelomeningocele",
+  "aliases": [],
+  "definition": "Skin-covered dysraphism in which an intraspinal lipoma joins the neural placode and subcutaneous fat; a cause of tethered cord.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-054",
+   "ps-m2-097",
+   "ps-m2-100"
+  ]
+ },
+ {
+  "term": "Liver abscess",
+  "aliases": [
+   "pyogenic liver abscess",
+   "abscess"
+  ],
+  "definition": "Complex collection with thick wall, debris, avascular center and peripheral hyperemia; children with chronic granulomatous disease are prone.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-055",
+   "ps-m1-147",
+   "ps-x-021",
+   "ps-x-008",
+   "ps-m2-038",
+   "ps-m2-042",
+   "ps-m2-047",
+   "ps-m2-079",
+   "ps-m2-096",
+   "ps-m2-109",
+   "ps-m2-119",
+   "ps-x-029"
+  ]
+ },
+ {
+  "term": "Lung point",
+  "aliases": [],
+  "definition": "The point where normal lung sliding meets absent sliding; highly specific for pneumothorax.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-x-032",
+   "ps-m2-122",
+   "ps-m2-132"
+  ]
+ },
+ {
+  "term": "Lung sliding",
+  "aliases": [],
+  "definition": "To-and-fro movement of the pleural line with respiration; its presence excludes pneumothorax at that spot.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-087",
+   "ps-x-031",
+   "ps-m2-132"
+  ]
+ },
+ {
+  "term": "Lying-down adrenal sign",
+  "aliases": [],
+  "definition": "An elongated, flat adrenal lying parallel to the spine in an empty renal fossa, indicating renal agenesis or ectopia.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-x-020"
+  ]
+ },
+ {
+  "term": "Lymphatic malformation",
+  "aliases": [
+   "cystic hygroma",
+   "lymphatic malformations"
+  ],
+  "definition": "Multiloculated thin-septated cystic lesion, commonly in the posterior neck triangle; hemorrhage causes fluid-fluid levels; flow only in septa.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-007",
+   "ps-m1-015",
+   "ps-m1-039",
+   "ps-m1-139",
+   "ps-m1-142",
+   "ps-x-012",
+   "ps-m2-110",
+   "ps-m2-125",
+   "ps-x-033"
+  ]
+ },
+ {
+  "term": "Lymphoma",
+  "aliases": [
+   "Burkitt lymphoma",
+   "Hodgkin lymphoma"
+  ],
+  "definition": "Lymphoid malignancy; nodes are markedly hypoechoic, rounded, may look pseudocystic. Burkitt lymphoma grows extremely fast with bowel/mesenteric masses and high LDH.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-071",
+   "ps-m1-103",
+   "ps-m2-044",
+   "ps-m2-121",
+   "ps-m2-125",
+   "ps-m2-127"
+  ]
+ },
+ {
+  "term": "Macrocephaly",
+  "aliases": [
+   "macrocephalic",
+   "enlarging head circumference"
+  ],
+  "definition": "Abnormally large head size. In infants it may reflect hydrocephalus, hydranencephaly or benign enlargement of the subarachnoid spaces.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m2-012",
+   "ps-m2-015"
+  ]
+ },
+ {
+  "term": "Malrotation",
+  "aliases": [],
+  "definition": "Abnormal intestinal rotation with a short mesenteric base, predisposing to midgut volvulus. Sonographic clue: SMV to the left of or anterior to the SMA.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-019",
+   "ps-m1-107",
+   "ps-m1-115",
+   "ps-m1-123",
+   "ps-m2-049",
+   "ps-x-014"
+  ]
+ },
+ {
+  "term": "Mastoid fontanelle",
+  "aliases": [],
+  "definition": "Window behind the ear giving close views of the posterior fossa: cerebellum, vermis, fourth ventricle and cisterna magna.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ps-m1-001",
+   "ps-x-003",
+   "ps-m2-010",
+   "ps-x-004"
+  ]
+ },
+ {
+  "term": "Mature cystic teratoma",
+  "aliases": [
+   "dermoid"
+  ],
+  "definition": "Most common ovarian neoplasm in children; contains fat, hair and calcification (dermoid plug, tip-of-the-iceberg) and can lead to torsion.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-015",
+   "ps-m1-037",
+   "ps-m1-053",
+   "ps-m1-135",
+   "ps-x-021",
+   "ps-m2-080",
+   "ps-m2-081",
+   "ps-m2-096",
+   "ps-x-033"
+  ]
+ },
+ {
+  "term": "Mechanical index (MI)",
+  "aliases": [
+   "mechanical index"
+  ],
+  "definition": "Estimates the likelihood of nonthermal effects such as cavitation; most relevant near gas (lungs, bowel).",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-m1-048",
+   "ps-x-036"
+  ]
+ },
+ {
+  "term": "Meckel diverticulum",
+  "aliases": [
+   "Meckel"
+  ],
+  "definition": "Remnant of the omphalomesenteric duct on the antimesenteric border of the distal ileum; may contain ectopic gastric mucosa causing painless bleeding, or act as an intussusception lead point.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-067",
+   "ps-m2-044",
+   "ps-m2-055",
+   "ps-x-015"
+  ]
+ },
+ {
+  "term": "Meconium ileus",
+  "aliases": [],
+  "definition": "Obstruction of the distal ileum by thick echogenic meconium with a microcolon; strongly associated with cystic fibrosis.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-131",
+   "ps-x-011"
+  ]
+ },
+ {
+  "term": "Meconium peritonitis",
+  "aliases": [],
+  "definition": "Chemical peritonitis from in utero bowel perforation, with peritoneal calcifications and sometimes a meconium pseudocyst.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m2-052"
+  ]
+ },
+ {
+  "term": "Medullary pyramids",
+  "aliases": [
+   "pyramids"
+  ],
+  "definition": "Hypoechoic and prominent in neonatal kidneys; echogenic pyramids suggest nephrocalcinosis or transient Tamm-Horsfall protein.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ps-m1-004",
+   "ps-m1-012",
+   "ps-m1-124",
+   "ps-x-018",
+   "ps-m2-062"
+  ]
+ },
+ {
+  "term": "Mesenchymal hamartoma",
+  "aliases": [],
+  "definition": "Benign, predominantly multicystic liver mass in children under about 2 years with normal or mildly raised AFP.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-034",
+   "ps-m1-058",
+   "ps-m1-066",
+   "ps-x-006",
+   "ps-m2-027",
+   "ps-m2-035",
+   "ps-m2-038"
+  ]
+ },
+ {
+  "term": "Mesenteric adenitis",
+  "aliases": [],
+  "definition": "Clustered enlarged mesenteric lymph nodes with a normal appendix; a common mimic of appendicitis.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-147",
+   "ps-m2-046",
+   "ps-m2-048",
+   "ps-m2-127",
+   "ps-x-015"
+  ]
+ },
+ {
+  "term": "Mesoblastic nephroma",
+  "aliases": [
+   "congenital mesoblastic nephroma"
+  ],
+  "definition": "Most common solid renal tumor in the first 3 months of life; usually benign.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-084",
+   "ps-m1-140",
+   "ps-m1-148"
+  ]
+ },
+ {
+  "term": "Midgut volvulus",
+  "aliases": [
+   "volvulus"
+  ],
+  "definition": "Twisting of the bowel around the SMA complicating malrotation; presents with bilious vomiting and shows the whirlpool sign. Surgical emergency.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-019",
+   "ps-m1-043",
+   "ps-m1-067",
+   "ps-m1-115",
+   "ps-m1-147",
+   "ps-m2-040",
+   "ps-m2-049",
+   "ps-m2-056"
+  ]
+ },
+ {
+  "term": "Mullerian agenesis",
+  "aliases": [
+   "Mayer-Rokitansky-Kuster-Hauser syndrome"
+  ],
+  "definition": "Absent uterus and upper vagina with normal ovaries and normal secondary sex characteristics; check the kidneys for associated anomalies.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m2-078",
+   "ps-x-025"
+  ]
+ },
+ {
+  "term": "Multicystic dysplastic kidney (MCDK)",
+  "aliases": [
+   "multicystic dysplastic kidney",
+   "MCDK"
+  ],
+  "definition": "Nonfunctioning kidney replaced by noncommunicating cysts of varying size with no renal pelvis. Contralateral anomalies (most often VUR, then UPJ obstruction) are common.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-044",
+   "ps-m1-052",
+   "ps-m1-060",
+   "ps-m1-140",
+   "ps-m2-063",
+   "ps-m2-064"
+  ]
+ },
+ {
+  "term": "Myelomeningocele",
+  "aliases": [
+   "myelomeningocele"
+  ],
+  "definition": "Open neural tube defect with herniated neural tissue and meninges, usually lumbosacral; nearly always associated with Chiari II.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-073",
+   "ps-m2-007",
+   "ps-m2-067",
+   "ps-m2-100"
+  ]
+ },
+ {
+  "term": "Necrotizing enterocolitis (NEC)",
+  "aliases": [
+   "necrotizing enterocolitis",
+   "NEC"
+  ],
+  "definition": "Ischemic bowel inflammation mainly in premature infants, with pneumatosis and portal venous gas; complex ascites suggests perforation.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-115",
+   "ps-m1-131",
+   "ps-m2-052",
+   "ps-m2-053"
+  ]
+ },
+ {
+  "term": "Neonatal hepatitis",
+  "aliases": [],
+  "definition": "Inflammatory cholestasis in infants; a normal gallbladder that contracts after feeding favors it over biliary atresia.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-010",
+   "ps-m2-020"
+  ]
+ },
+ {
+  "term": "Nephroblastomatosis",
+  "aliases": [
+   "nephrogenic rests"
+  ],
+  "definition": "Persistent nephrogenic rests, a Wilms tumor precursor; diffuse form appears as a hypoechoic subcapsular rind in enlarged kidneys.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m2-068"
+  ]
+ },
+ {
+  "term": "Nephrocalcinosis",
+  "aliases": [],
+  "definition": "Calcium deposition in the kidney, typically echogenic medullary pyramids; in preterm infants often due to long-term furosemide.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-004",
+   "ps-m1-012",
+   "ps-m1-109",
+   "ps-m1-124",
+   "ps-m2-062"
+  ]
+ },
+ {
+  "term": "Neuroblastoma",
+  "aliases": [],
+  "definition": "Most common extracranial solid malignancy of childhood, usually from the adrenal medulla; encases vessels, crosses midline, often calcifies; urinary VMA/HVA elevated.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-050",
+   "ps-m1-084",
+   "ps-m1-092",
+   "ps-m1-095",
+   "ps-m1-100",
+   "ps-m1-135",
+   "ps-m2-038",
+   "ps-m2-069",
+   "ps-m2-120",
+   "ps-m2-127",
+   "ps-x-020",
+   "ps-x-035"
+  ]
+ },
+ {
+  "term": "Neurogenic bladder",
+  "aliases": [],
+  "definition": "Bladder dysfunction from disrupted innervation (e.g., myelomeningocele) causing thick trabeculated wall, diverticula, large residual and upper tract dilatation.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-x-017",
+   "ps-m2-067",
+   "ps-x-019"
+  ]
+ },
+ {
+  "term": "Neutropenic enterocolitis",
+  "aliases": [
+   "typhlitis"
+  ],
+  "definition": "Necrotizing inflammation of the cecum and right colon in profoundly neutropenic patients; marked bowel wall thickening.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m2-050"
+  ]
+ },
+ {
+  "term": "Nonbilious vomiting",
+  "aliases": [
+   "nonbilious"
+  ],
+  "definition": "Vomit without green bile, meaning the obstruction is proximal to the ampulla of Vater, as in hypertrophic pyloric stenosis.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m1-019",
+   "ps-m2-039",
+   "ps-m2-049"
+  ]
+ },
+ {
+  "term": "OHVIRA",
+  "aliases": [
+   "Herlyn-Werner-Wunderlich",
+   "obstructed hemivagina"
+  ],
+  "definition": "Obstructed hemivagina and ipsilateral renal agenesis with uterine didelphys; cyclic pain despite normal menses.",
+  "category": "Syndrome",
+  "questionIds": [
+   "ps-m2-082"
+  ]
+ },
+ {
+  "term": "Oligohydramnios",
+  "aliases": [],
+  "definition": "Too little amniotic fluid, often from absent or poor fetal urine output; associated with ARPKD, pulmonary hypoplasia and a risk factor for DDH.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m1-118",
+   "ps-m2-065"
+  ]
+ },
+ {
+  "term": "Ortolani maneuver",
+  "aliases": [
+   "Ortolani"
+  ],
+  "definition": "Abduction maneuver that reduces a dislocated hip.",
+  "category": "Technique",
+  "questionIds": [
+   "ps-m1-110"
+  ]
+ },
+ {
+  "term": "Osgood-Schlatter disease",
+  "aliases": [],
+  "definition": "Traction apophysitis of the tibial tuberosity in active adolescents: fragmented tubercle and distal patellar tendon thickening.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-x-027",
+   "ps-m2-108"
+  ]
+ },
+ {
+  "term": "Ovarian torsion",
+  "aliases": [],
+  "definition": "Twisting of the ovary: enlarged ovary with peripherally displaced follicles and twisted pedicle; preserved arterial flow does not exclude it.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-021",
+   "ps-m1-029",
+   "ps-m1-045",
+   "ps-m1-069",
+   "ps-m1-109",
+   "ps-x-021",
+   "ps-m2-036",
+   "ps-m2-046",
+   "ps-m2-078",
+   "ps-m2-081",
+   "ps-m2-092"
+  ]
+ },
+ {
+  "term": "Palpable olive",
+  "aliases": [
+   "olive"
+  ],
+  "definition": "A firm, olive-shaped epigastric mass felt on exam, representing the hypertrophied pyloric muscle in hypertrophic pyloric stenosis.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m2-039"
+  ]
+ },
+ {
+  "term": "Pancreatic pseudocyst",
+  "aliases": [
+   "pseudocyst"
+  ],
+  "definition": "Walled fluid collection, often in the lesser sac, forming weeks after pancreatitis or blunt (e.g., handlebar) trauma.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-090",
+   "ps-m2-025",
+   "ps-m2-052"
+  ]
+ },
+ {
+  "term": "Pancreatitis",
+  "aliases": [
+   "acute pancreatitis"
+  ],
+  "definition": "Pancreatic inflammation; acute form shows an enlarged hypoechoic gland with peripancreatic fluid. Causes in children include trauma and L-asparaginase.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-098",
+   "ps-m2-034"
+  ]
+ },
+ {
+  "term": "Papile classification",
+  "aliases": [
+   "Papile"
+  ],
+  "definition": "Grades of preterm hemorrhage: I subependymal; II intraventricular without dilatation; III with ventricular dilatation; IV parenchymal (periventricular hemorrhagic infarction).",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-m1-025",
+   "ps-m2-001"
+  ]
+ },
+ {
+  "term": "Papillary thyroid carcinoma",
+  "aliases": [
+   "papillary carcinoma"
+  ],
+  "definition": "Most common pediatric thyroid cancer; suspicious features are solid, hypoechoic, taller than wide, microcalcifications and irregular margin. Pediatric nodules have higher malignancy rates than adult ones.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-111",
+   "ps-m2-117",
+   "ps-m2-129"
+  ]
+ },
+ {
+  "term": "Patent processus vaginalis",
+  "aliases": [
+   "processus vaginalis"
+  ],
+  "definition": "Persistent connection between peritoneum and scrotum, causing a communicating hydrocele or inguinal hernia.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-117"
+  ]
+ },
+ {
+  "term": "Pavlik harness",
+  "aliases": [],
+  "definition": "Hip abduction harness for DDH; sonography confirms the femoral head is reduced in the harness.",
+  "category": "Treatment",
+  "questionIds": [
+   "ps-m2-104"
+  ]
+ },
+ {
+  "term": "Perforated appendicitis",
+  "aliases": [],
+  "definition": "Ruptured appendix: loss of the echogenic submucosal layer and a loculated periappendiceal fluid collection/abscess.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-147",
+   "ps-m2-042",
+   "ps-m2-047",
+   "ps-m2-048"
+  ]
+ },
+ {
+  "term": "Peritrigonal blush",
+  "aliases": [],
+  "definition": "Normal mild white-matter echogenicity behind the trigones in preterm infants; less echogenic than choroid plexus and fades on posterior fontanelle views.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-x-001"
+  ]
+ },
+ {
+  "term": "Periventricular hemorrhagic infarction",
+  "aliases": [],
+  "definition": "Grade IV hemorrhage: venous infarction of periventricular white matter, typically evolving into a porencephalic cyst.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m2-001",
+   "ps-m2-008"
+  ]
+ },
+ {
+  "term": "Periventricular leukomalacia (PVL)",
+  "aliases": [
+   "periventricular leukomalacia",
+   "PVL",
+   "cystic PVL"
+  ],
+  "definition": "Ischemic white-matter injury of prematurity: early echogenicity equal to or greater than choroid plexus, with cysts about 2–6 weeks later.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-041",
+   "ps-m1-049",
+   "ps-x-001",
+   "ps-x-002",
+   "ps-m2-002",
+   "ps-m2-003",
+   "ps-m2-008",
+   "ps-m2-009",
+   "ps-m2-019"
+  ]
+ },
+ {
+  "term": "Pneumatosis",
+  "aliases": [
+   "intramural gas"
+  ],
+  "definition": "Gas within the bowel wall, seen as bright foci; a hallmark of necrotizing enterocolitis.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-131",
+   "ps-m2-053"
+  ]
+ },
+ {
+  "term": "Pneumoperitoneum",
+  "aliases": [
+   "free air",
+   "free intraperitoneal air"
+  ],
+  "definition": "Free intraperitoneal gas, seen as an echogenic line with reverberation between the abdominal wall and liver; indicates perforation and contraindicates enema reduction.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m2-045",
+   "ps-m2-054",
+   "ps-m2-122",
+   "ps-m2-123"
+  ]
+ },
+ {
+  "term": "Pneumothorax",
+  "aliases": [],
+  "definition": "Air in the pleural space: absent lung sliding and no B-lines; a lung point is highly specific.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-x-031",
+   "ps-x-032",
+   "ps-m2-122",
+   "ps-m2-124",
+   "ps-m2-132"
+  ]
+ },
+ {
+  "term": "Polycystic ovary syndrome (PCOS)",
+  "aliases": [
+   "PCOS"
+  ],
+  "definition": "Endocrine disorder; ultrasound is not used for diagnosis within 8 years of menarche because multifollicular ovaries are common in adolescents.",
+  "category": "Syndrome",
+  "questionIds": [
+   "ps-m2-092"
+  ]
+ },
+ {
+  "term": "Porencephalic cyst",
+  "aliases": [
+   "porencephalic"
+  ],
+  "definition": "Cavity from destroyed brain tissue, usually communicating with the ventricle; typical evolution of grade IV hemorrhage.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-089",
+   "ps-x-002",
+   "ps-m2-002",
+   "ps-m2-008",
+   "ps-m2-018"
+  ]
+ },
+ {
+  "term": "Portal hypertension",
+  "aliases": [],
+  "definition": "Raised portal venous pressure; signs include hepatofugal flow, collaterals such as a recanalized paraumbilical vein, and splenomegaly.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-114",
+   "ps-m2-029",
+   "ps-m2-066",
+   "ps-x-010"
+  ]
+ },
+ {
+  "term": "Portal venous gas",
+  "aliases": [],
+  "definition": "Moving echogenic foci in the portal veins; seen in necrotizing enterocolitis.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-131",
+   "ps-m2-052",
+   "ps-m2-054"
+  ]
+ },
+ {
+  "term": "Post-transplant lymphoproliferative disorder (PTLD)",
+  "aliases": [
+   "post-transplant lymphoproliferative disorder"
+  ],
+  "definition": "EBV-driven lymphoid proliferation in immunosuppressed transplant recipients; hypoechoic masses (often at the porta hepatis) and nodes.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-x-034"
+  ]
+ },
+ {
+  "term": "Posterior fontanelle",
+  "aliases": [],
+  "definition": "Supplemental window for the occipital horns; also helps distinguish peritrigonal blush from PVL.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ps-m1-001",
+   "ps-x-001"
+  ]
+ },
+ {
+  "term": "Posterior urethral valves (PUV)",
+  "aliases": [
+   "posterior urethral valves"
+  ],
+  "definition": "Obstructing membranes in the posterior urethra of boys causing a thick trabeculated bladder, keyhole sign and bilateral hydroureteronephrosis.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-036",
+   "ps-m1-044",
+   "ps-x-017",
+   "ps-m2-062",
+   "ps-m2-067",
+   "ps-x-019"
+  ]
+ },
+ {
+  "term": "Postvoid residual",
+  "aliases": [
+   "postvoid"
+  ],
+  "definition": "Urine remaining in the bladder after voiding; a large residual suggests poor emptying, as in neurogenic bladder.",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-m1-128",
+   "ps-m2-067",
+   "ps-m2-074"
+  ]
+ },
+ {
+  "term": "Precocious puberty",
+  "aliases": [],
+  "definition": "Onset of pubertal development unusually early; sonography may show a pear-shaped uterus with endometrial echo or a hormone-secreting testicular tumor.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m1-013",
+   "ps-m2-078",
+   "ps-m2-089"
+  ]
+ },
+ {
+  "term": "Prepubertal uterus",
+  "aliases": [],
+  "definition": "Small tubular uterus with cervix equal to or larger than the fundus; becomes pear-shaped with estrogen at puberty. Neonatal uterus is larger from maternal hormones.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ps-m1-005",
+   "ps-m2-078"
+  ]
+ },
+ {
+  "term": "Primary amenorrhea",
+  "aliases": [
+   "amenorrhea"
+  ],
+  "definition": "Absence of menarche by the expected age. In pediatric sonography it raises concern for obstruction (imperforate hymen with hematocolpos) or Mullerian agenesis.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m1-053",
+   "ps-m2-082",
+   "ps-x-025"
+  ]
+ },
+ {
+  "term": "Primary obstructive megaureter",
+  "aliases": [
+   "megaureter"
+  ],
+  "definition": "Dilated ureter down to the bladder due to an adynamic distal segment at the UVJ, with a normal bladder.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-x-017"
+  ]
+ },
+ {
+  "term": "Projectile vomiting",
+  "aliases": [],
+  "definition": "Forceful vomiting that shoots out of the mouth; nonbilious projectile vomiting in a 2–8-week-old infant is the classic presentation of hypertrophic pyloric stenosis.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m1-019"
+  ]
+ },
+ {
+  "term": "Prune belly syndrome",
+  "aliases": [
+   "Eagle-Barrett"
+  ],
+  "definition": "Triad of deficient abdominal wall muscles, bilateral cryptorchidism and urinary tract dilation with a large smooth-walled bladder.",
+  "category": "Syndrome",
+  "questionIds": [
+   "ps-m1-036",
+   "ps-x-019"
+  ]
+ },
+ {
+  "term": "Pseudokidney sign",
+  "aliases": [
+   "pseudokidney",
+   "reniform"
+  ],
+  "definition": "Kidney-like appearance of intussusception (layered bowel and mesentery) on a longitudinal view.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-043",
+   "ps-m1-059",
+   "ps-m2-042"
+  ]
+ },
+ {
+  "term": "Pyloric channel length",
+  "aliases": [
+   "channel length"
+  ],
+  "definition": "Length of the pyloric canal; about 15–17 mm or more supports HPS, though thresholds vary.",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-m1-011",
+   "ps-m2-039",
+   "ps-m2-040"
+  ]
+ },
+ {
+  "term": "Pyloric muscle thickness",
+  "aliases": [
+   "muscle wall thickness"
+  ],
+  "definition": "Single pyloric muscle wall measured on a long-axis view; 3 mm or more is the standard HPS criterion.",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-m1-003",
+   "ps-m2-039",
+   "ps-m2-040"
+  ]
+ },
+ {
+  "term": "Pylorospasm",
+  "aliases": [],
+  "definition": "Transient pyloric thickening that changes over minutes and allows fluid passage; distinguished from HPS by real-time observation.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-027",
+   "ps-m2-039",
+   "ps-m2-040"
+  ]
+ },
+ {
+  "term": "Renal artery stenosis",
+  "aliases": [],
+  "definition": "Narrowing of the renal artery causing renovascular hypertension; intrarenal tardus parvus waveforms. In children often from NF1 or fibromuscular dysplasia.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m2-070",
+   "ps-m2-075"
+  ]
+ },
+ {
+  "term": "Renal length",
+  "aliases": [],
+  "definition": "Normal term newborn kidney is about 4–5 cm; use age-based charts.",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-m1-132",
+   "ps-m2-074"
+  ]
+ },
+ {
+  "term": "Renal vein thrombosis",
+  "aliases": [],
+  "definition": "Neonatal clot in the renal vein (risk factors: dehydration, maternal diabetes, catheters) causing an enlarged echogenic kidney, hematuria and thrombocytopenia.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-012",
+   "ps-m1-140",
+   "ps-m2-065",
+   "ps-m2-068",
+   "ps-m2-070",
+   "ps-m2-075"
+  ]
+ },
+ {
+  "term": "Resistive index (RI)",
+  "aliases": [
+   "resistive index",
+   "RI"
+  ],
+  "definition": "(PSV − EDV)/PSV; in neonatal cerebral arteries, low RI suggests loss of autoregulation, and RI rising with fontanelle pressure suggests raised intracranial pressure.",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-m1-081",
+   "ps-m1-136",
+   "ps-m2-004",
+   "ps-x-039"
+  ]
+ },
+ {
+  "term": "Respiratory distress syndrome",
+  "aliases": [],
+  "definition": "Surfactant deficiency in preterm infants: white lung with confluent B-lines, thick irregular pleural line and subpleural consolidations.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-x-032",
+   "ps-m2-132"
+  ]
+ },
+ {
+  "term": "Rhabdomyosarcoma",
+  "aliases": [
+   "embryonal rhabdomyosarcoma",
+   "botryoid"
+  ],
+  "definition": "Most common pediatric soft tissue sarcoma, often in head and neck or genitourinary tract; botryoid bladder form shows grape-like polypoid masses.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-095",
+   "ps-m1-127",
+   "ps-m1-142",
+   "ps-m2-067",
+   "ps-m2-125",
+   "ps-m2-126",
+   "ps-x-028"
+  ]
+ },
+ {
+  "term": "Sacrococcygeal teratoma",
+  "aliases": [],
+  "definition": "Most common newborn tumor: mixed solid and cystic mass arising from the coccyx, often calcified.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-135",
+   "ps-m2-100"
+  ]
+ },
+ {
+  "term": "Schizencephaly",
+  "aliases": [
+   "open-lip schizencephaly"
+  ],
+  "definition": "Transmantle cleft lined by gray matter connecting the ventricle to the subarachnoid space.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m2-012",
+   "ps-m2-018"
+  ]
+ },
+ {
+  "term": "SFU grading",
+  "aliases": [
+   "Society for Fetal Urology",
+   "SFU"
+  ],
+  "definition": "Hydronephrosis grading: grade 3 is dilated pelvis and all calyces with normal parenchyma; grade 4 adds parenchymal thinning.",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-m1-020",
+   "ps-m1-028"
+  ]
+ },
+ {
+  "term": "Sickle cell disease",
+  "aliases": [
+   "sickle cell anemia"
+  ],
+  "definition": "Hemolytic anemia causing pigment gallstones and repeated splenic infarcts leading to a small echogenic spleen (autosplenectomy).",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-130",
+   "ps-m1-138",
+   "ps-m2-037"
+  ]
+ },
+ {
+  "term": "Spinal dysraphism",
+  "aliases": [
+   "occult spinal dysraphism",
+   "spinal dysraphism"
+  ],
+  "definition": "Incomplete fusion of midline spinal structures. Cutaneous markers (hairy tuft, hemangioma, high or large dimple) prompt infant spinal sonography.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-046",
+   "ps-m2-007",
+   "ps-m2-067"
+  ]
+ },
+ {
+  "term": "Splenic length",
+  "aliases": [],
+  "definition": "Age-dependent; about 12 cm is enlarged for a toddler, whose upper limit is roughly 8–9 cm by common references.",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-m2-030"
+  ]
+ },
+ {
+  "term": "Splenomegaly",
+  "aliases": [],
+  "definition": "Enlarged spleen. Normal pediatric splenic length is age-dependent; causes include portal hypertension and infection.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m1-138",
+   "ps-m2-029",
+   "ps-m2-030",
+   "ps-m2-066",
+   "ps-x-010"
+  ]
+ },
+ {
+  "term": "Stage MS neuroblastoma",
+  "aliases": [
+   "stage MS",
+   "4S"
+  ],
+  "definition": "Neuroblastoma in infants under 18 months with spread limited to liver, skin and minimal marrow; favorable prognosis and may regress.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m2-069"
+  ]
+ },
+ {
+  "term": "Starry sky pattern",
+  "aliases": [
+   "starry sky"
+  ],
+  "definition": "Hypoechoic parenchyma with bright foci; describes the normal infant thymus texture and the liver in acute hepatitis.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-063",
+   "ps-m1-122"
+  ]
+ },
+ {
+  "term": "Subdural hematoma",
+  "aliases": [
+   "subdural"
+  ],
+  "definition": "Blood between dura and arachnoid; displaces cortical veins against the brain. Small convexity collections may be missed by sonography.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-064",
+   "ps-m2-011",
+   "ps-m2-015"
+  ]
+ },
+ {
+  "term": "Sunburst pattern",
+  "aliases": [
+   "sunburst"
+  ],
+  "definition": "Medial cerebral sulci radiating perpendicular to the third ventricle on midline sagittal view, seen with agenesis of the corpus callosum.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-059",
+   "ps-m1-065",
+   "ps-m2-006"
+  ]
+ },
+ {
+  "term": "Superior mesenteric artery (SMA)",
+  "aliases": [
+   "SMA",
+   "superior mesenteric artery"
+  ],
+  "definition": "Aortic branch to the midgut; the SMV normally lies to its right.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ps-m1-076",
+   "ps-m1-084",
+   "ps-m1-107",
+   "ps-m1-115",
+   "ps-m1-123",
+   "ps-m2-024",
+   "ps-m2-049",
+   "ps-x-014"
+  ]
+ },
+ {
+  "term": "Superior mesenteric vein (SMV)",
+  "aliases": [
+   "SMV",
+   "superior mesenteric vein"
+  ],
+  "definition": "Lies to the right of the SMA normally; reversed position suggests malrotation.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ps-m1-107",
+   "ps-m1-115",
+   "ps-m1-123",
+   "ps-m2-032",
+   "ps-m2-049",
+   "ps-x-014"
+  ]
+ },
+ {
+  "term": "Tamm-Horsfall protein",
+  "aliases": [],
+  "definition": "Urinary protein whose transient precipitation causes temporarily echogenic pyramids in newborns that resolve spontaneously.",
+  "category": "Physiology",
+  "questionIds": [
+   "ps-m1-012"
+  ]
+ },
+ {
+  "term": "Tardus parvus",
+  "aliases": [],
+  "definition": "Delayed systolic upstroke and low, rounded peak in a downstream artery, indicating upstream stenosis (e.g., renal artery stenosis).",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m2-075"
+  ]
+ },
+ {
+  "term": "Target sign",
+  "aliases": [
+   "doughnut sign",
+   "target appearance"
+  ],
+  "definition": "Concentric alternating hypoechoic and echogenic rings of bowel-within-bowel on a transverse view, classic for intussusception.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-043",
+   "ps-m1-059",
+   "ps-m1-138",
+   "ps-m2-042"
+  ]
+ },
+ {
+  "term": "Testicular microlithiasis",
+  "aliases": [
+   "microlithiasis"
+  ],
+  "definition": "Multiple tiny nonshadowing echogenic foci in the testis, usually five or more per image.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-093",
+   "ps-m1-133",
+   "ps-m2-089"
+  ]
+ },
+ {
+  "term": "Testicular torsion",
+  "aliases": [
+   "torsion"
+  ],
+  "definition": "Twisting of the spermatic cord causing absent or reduced intratesticular flow; surgical emergency with salvage best within about 6 hours.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-021",
+   "ps-m1-029",
+   "ps-m1-045",
+   "ps-m1-061",
+   "ps-m1-069",
+   "ps-m1-077",
+   "ps-m1-085",
+   "ps-m1-093",
+   "ps-m1-109",
+   "ps-m1-141",
+   "ps-x-021",
+   "ps-m2-036",
+   "ps-m2-046",
+   "ps-m2-078",
+   "ps-m2-080",
+   "ps-m2-081",
+   "ps-m2-083",
+   "ps-m2-084",
+   "ps-m2-085",
+   "ps-m2-086",
+   "ps-m2-088",
+   "ps-m2-089",
+   "ps-m2-091",
+   "ps-m2-092",
+   "ps-m2-093",
+   "ps-x-024"
+  ]
+ },
+ {
+  "term": "Testicular volume",
+  "aliases": [],
+  "definition": "Prepubertal testes are about 1–2 mL; about 4 mL marks the onset of puberty.",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-x-023"
+  ]
+ },
+ {
+  "term": "Tethered cord",
+  "aliases": [
+   "tethering"
+  ],
+  "definition": "Abnormal fixation of the spinal cord: low-lying conus (L3 or lower), thickened filum (over about 2 mm) and reduced cord motion.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-014",
+   "ps-m1-030",
+   "ps-m1-038",
+   "ps-m2-097",
+   "ps-m2-098",
+   "ps-m2-100"
+  ]
+ },
+ {
+  "term": "Thermal index (TI)",
+  "aliases": [
+   "thermal index",
+   "TI"
+  ],
+  "definition": "Ratio estimating possible tissue temperature rise; TI of 1.0 suggests a modeled worst-case rise of about 1 degree Celsius.",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-m1-048",
+   "ps-x-036",
+   "ps-m2-129",
+   "ps-m2-136"
+  ]
+ },
+ {
+  "term": "Thymus",
+  "aliases": [],
+  "definition": "Normal infant thymus: homogeneous hypoechoic with echogenic foci (starry sky), soft, molds around vessels and changes shape with breathing.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ps-m1-063",
+   "ps-m1-071"
+  ]
+ },
+ {
+  "term": "Thyroglossal duct cyst",
+  "aliases": [],
+  "definition": "Midline neck cyst near the hyoid that moves with tongue protrusion; confirm a normal thyroid before removal.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-015",
+   "ps-m1-023",
+   "ps-m1-039",
+   "ps-m1-055",
+   "ps-m2-116",
+   "ps-m2-118",
+   "ps-m2-147",
+   "ps-x-033"
+  ]
+ },
+ {
+  "term": "Tip-of-the-iceberg sign",
+  "aliases": [
+   "tip-of-the-iceberg"
+  ],
+  "definition": "Strong posterior shadowing that hides the back of a mature cystic teratoma (dermoid), showing only its front surface.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m2-080"
+  ]
+ },
+ {
+  "term": "Todani classification",
+  "aliases": [
+   "Todani"
+  ],
+  "definition": "Classification of choledochal cysts: type I extrahepatic dilatation (most common), II diverticulum, III choledochocele, V Caroli disease (intrahepatic cysts).",
+  "category": "Measurement",
+  "questionIds": [
+   "ps-m1-026",
+   "ps-m1-034",
+   "ps-m2-025"
+  ]
+ },
+ {
+  "term": "TORCH infections",
+  "aliases": [
+   "TORCH"
+  ],
+  "definition": "Group of congenital infections (toxoplasmosis, other, rubella, CMV, herpes) causing brain calcifications and other anomalies.",
+  "category": "Abbreviation",
+  "questionIds": [
+   "ps-m1-121"
+  ]
+ },
+ {
+  "term": "Torsion of the appendix testis",
+  "aliases": [
+   "appendix testis"
+  ],
+  "definition": "Most common cause of acute scrotum in prepubertal boys: small avascular nodule near the upper pole with surrounding hyperemia and normal testicular flow.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-093",
+   "ps-m1-141",
+   "ps-m2-089",
+   "ps-m2-091",
+   "ps-x-024"
+  ]
+ },
+ {
+  "term": "Torticollis",
+  "aliases": [],
+  "definition": "Head tilt from a shortened neck muscle; in a young infant it is commonly caused by fibromatosis colli of the sternocleidomastoid.",
+  "category": "Symptom",
+  "questionIds": [
+   "ps-m1-007"
+  ]
+ },
+ {
+  "term": "Transient synovitis",
+  "aliases": [],
+  "definition": "Self-limited hip effusion in children; cannot be reliably distinguished from septic arthritis by sonography.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-134",
+   "ps-x-027"
+  ]
+ },
+ {
+  "term": "Transient tachypnea of the newborn",
+  "aliases": [],
+  "definition": "Retained fetal lung fluid in term newborns (often after cesarean): double lung point with normal sliding.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-x-032",
+   "ps-m2-122"
+  ]
+ },
+ {
+  "term": "Triangular cord sign",
+  "aliases": [
+   "triangular cord"
+  ],
+  "definition": "Echogenic fibrous tissue anterior to the portal vein bifurcation in biliary atresia; a thickness of about 4 mm or more is the most widely taught cutoff.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-002",
+   "ps-m2-020",
+   "ps-m2-021"
+  ]
+ },
+ {
+  "term": "Triple bubble",
+  "aliases": [],
+  "definition": "Dilated stomach, duodenum and proximal jejunum with collapsed distal bowel, suggesting jejunal atresia.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-x-014"
+  ]
+ },
+ {
+  "term": "Trisomy 21",
+  "aliases": [
+   "Down syndrome"
+  ],
+  "definition": "Chromosomal syndrome strongly associated with duodenal atresia.",
+  "category": "Syndrome",
+  "questionIds": [
+   "ps-x-011",
+   "ps-m2-057"
+  ]
+ },
+ {
+  "term": "Tuberous sclerosis",
+  "aliases": [],
+  "definition": "Genetic syndrome with multiple bilateral renal angiomyolipomas and cysts.",
+  "category": "Syndrome",
+  "questionIds": [
+   "ps-m2-014",
+   "ps-m2-072"
+  ]
+ },
+ {
+  "term": "Turner syndrome",
+  "aliases": [],
+  "definition": "45,X syndrome associated with horseshoe kidney.",
+  "category": "Syndrome",
+  "questionIds": [
+   "ps-m2-061",
+   "ps-x-025"
+  ]
+ },
+ {
+  "term": "Twinkling artifact",
+  "aliases": [],
+  "definition": "Rapidly alternating color signal behind a rough reflective surface, increasing sensitivity for small urinary stones that may not shadow.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m2-058"
+  ]
+ },
+ {
+  "term": "Urachal remnant",
+  "aliases": [
+   "urachus",
+   "urachal cyst",
+   "patent urachus"
+  ],
+  "definition": "Persistent fetal tract between bladder dome and umbilicus. A patent urachus leaks urine at the umbilicus; a urachal cyst is a closed collection along the tract.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-045",
+   "ps-m1-149",
+   "ps-m2-059"
+  ]
+ },
+ {
+  "term": "Ureterocele",
+  "aliases": [],
+  "definition": "Cystic dilatation of the distal ureter bulging into the bladder, often associated with an obstructed upper pole moiety of a duplex kidney.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-044",
+   "ps-m1-116",
+   "ps-m2-071",
+   "ps-m2-126"
+  ]
+ },
+ {
+  "term": "Ureteropelvic junction obstruction (UPJ)",
+  "aliases": [
+   "UPJ obstruction",
+   "ureteropelvic junction",
+   "UPJ"
+  ],
+  "definition": "Most common cause of significant congenital hydronephrosis: dilated pelvis and calyces with a normal ureter and bladder.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-036",
+   "ps-m1-044",
+   "ps-m1-060",
+   "ps-m1-140",
+   "ps-x-017",
+   "ps-m2-060",
+   "ps-m2-061",
+   "ps-m2-063",
+   "ps-m2-064"
+  ]
+ },
+ {
+  "term": "Ureterovesical junction obstruction (UVJ)",
+  "aliases": [
+   "UVJ obstruction",
+   "ureterovesical junction",
+   "UVJ"
+  ],
+  "definition": "Obstruction where the ureter enters the bladder, causing a dilated ureter (e.g., primary obstructive megaureter).",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-036",
+   "ps-x-017"
+  ]
+ },
+ {
+  "term": "Varicocele",
+  "aliases": [],
+  "definition": "Dilated pampiniform veins, usually left-sided; an isolated right or nondecompressing varicocele warrants abdominal imaging for a mass.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-085",
+   "ps-m1-117",
+   "ps-m1-141",
+   "ps-m2-077",
+   "ps-x-023"
+  ]
+ },
+ {
+  "term": "Vein of Galen malformation",
+  "aliases": [
+   "vein of Galen"
+  ],
+  "definition": "Midline arteriovenous malformation posterior to the third ventricle with turbulent flow and dilated draining sinuses; can cause high-output cardiac failure.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m1-073",
+   "ps-m2-011",
+   "ps-m2-013"
+  ]
+ },
+ {
+  "term": "Venous malformation",
+  "aliases": [],
+  "definition": "Compressible, slow-flow vascular channels that enlarge when dependent and may contain phleboliths.",
+  "category": "Anomaly",
+  "questionIds": [
+   "ps-m2-107",
+   "ps-m2-110",
+   "ps-m2-111"
+  ]
+ },
+ {
+  "term": "Ventriculitis",
+  "aliases": [],
+  "definition": "Infection of the ventricles with thick irregular echogenic ependyma, debris and septations, often after meningitis.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m2-009"
+  ]
+ },
+ {
+  "term": "Ventriculus terminalis",
+  "aliases": [],
+  "definition": "Mild fusiform dilatation of the central canal at the conus; a normal variant in infants.",
+  "category": "Anatomy",
+  "questionIds": [
+   "ps-m1-030",
+   "ps-m1-054",
+   "ps-m2-096"
+  ]
+ },
+ {
+  "term": "Vesicoureteral reflux (VUR)",
+  "aliases": [
+   "vesicoureteral reflux",
+   "reflux"
+  ],
+  "definition": "Retrograde flow of urine from bladder to ureter/kidney; detected by VCUG or contrast-enhanced voiding urosonography.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-060",
+   "ps-m1-116",
+   "ps-m2-039",
+   "ps-m2-064",
+   "ps-m2-071",
+   "ps-m2-073",
+   "ps-m2-074"
+  ]
+ },
+ {
+  "term": "VMA and HVA",
+  "aliases": [
+   "vanillylmandelic acid",
+   "VMA",
+   "HVA"
+  ],
+  "definition": "Urinary catecholamine metabolites elevated in neuroblastoma.",
+  "category": "Abbreviation",
+  "questionIds": [
+   "ps-m1-050",
+   "ps-m1-092"
+  ]
+ },
+ {
+  "term": "Voiding cystourethrography (VCUG)",
+  "aliases": [
+   "VCUG",
+   "voiding cystourethrography"
+  ],
+  "definition": "Fluoroscopic study for vesicoureteral reflux and urethral anatomy.",
+  "category": "Technique",
+  "questionIds": [
+   "ps-m2-055",
+   "ps-m2-073",
+   "ps-m2-074",
+   "ps-m2-131"
+  ]
+ },
+ {
+  "term": "Weigert-Meyer rule",
+  "aliases": [],
+  "definition": "In a complete duplex kidney, the upper pole ureter inserts ectopically inferomedially and tends to obstruct (often with ureterocele); the lower pole ureter inserts laterally and tends to reflux.",
+  "category": "Physiology",
+  "questionIds": [
+   "ps-m1-116",
+   "ps-m2-071"
+  ]
+ },
+ {
+  "term": "Whirlpool sign",
+  "aliases": [],
+  "definition": "Spiral twisting of vessels/tissue around an axis: the SMV and mesentery wrapping clockwise around the SMA in midgut volvulus, or a twisted spermatic cord in testicular torsion.",
+  "category": "Sign",
+  "questionIds": [
+   "ps-m1-043",
+   "ps-m1-085",
+   "ps-m1-115",
+   "ps-m2-049"
+  ]
+ },
+ {
+  "term": "Wilms tumor",
+  "aliases": [],
+  "definition": "Most common primary renal malignancy of childhood, peaking around 3–4 years; intrarenal (claw sign), displaces vessels; check the renal vein and IVC for tumor extension.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-060",
+   "ps-m1-068",
+   "ps-m1-076",
+   "ps-m1-084",
+   "ps-m1-092",
+   "ps-m1-095",
+   "ps-m1-148",
+   "ps-m2-061",
+   "ps-m2-064",
+   "ps-m2-068",
+   "ps-m2-069",
+   "ps-x-035"
+  ]
+ },
+ {
+  "term": "Yolk sac tumor",
+  "aliases": [],
+  "definition": "Most common malignant testicular tumor in boys under 3 years; secretes AFP.",
+  "category": "Disease",
+  "questionIds": [
+   "ps-m1-125",
+   "ps-m2-079",
+   "ps-m2-088"
+  ]
+ }
+]

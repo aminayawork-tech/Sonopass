@@ -1,0 +1,1811 @@
+[
+  {
+    "term": "A1 pulley",
+    "aliases": [],
+    "definition": "First annular finger pulley at the MCP joint; thickening causes trigger finger.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "A2 pulley",
+    "aliases": [],
+    "definition": "Annular pulley over the proximal phalanx; most commonly injured pulley in climbers, causing bowstringing.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Abscess",
+    "aliases": [],
+    "definition": "Focal pus collection with debris that swirls on compression and peripheral hyperemia; may need drainage.",
+    "category": "Disease"
+  },
+  {
+    "term": "Accessory navicular",
+    "aliases": [],
+    "definition": "Ossicle at the posterior tibial tendon insertion; stress across its synchondrosis causes medial midfoot pain.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Achilles tendon",
+    "aliases": [
+      "Achilles"
+    ],
+    "definition": "Tendon of gastrocnemius and soleus inserting on the posterior calcaneus; has a paratenon rather than a synovial sheath.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Achilles tendon rupture",
+    "aliases": [
+      "Achilles rupture"
+    ],
+    "definition": "Complete tear typically in the midportion; gentle plantar flexion shows whether ends appose, guiding treatment. The intact plantaris may mimic residual fibers.",
+    "category": "Injury"
+  },
+  {
+    "term": "Acoustic shadowing",
+    "aliases": [
+      "posterior shadowing",
+      "shadowing",
+      "clean shadowing"
+    ],
+    "definition": "Dark band deep to a strongly reflecting or attenuating structure such as calcification, bone or wood.",
+    "category": "Artifact"
+  },
+  {
+    "term": "Acromioclavicular joint",
+    "aliases": [
+      "acromioclavicular"
+    ],
+    "definition": "Joint between the acromion and distal clavicle; widening with superior clavicle displacement indicates separation.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Acromioclavicular joint separation",
+    "aliases": [
+      "acromioclavicular separation"
+    ],
+    "definition": "Widened AC joint with superiorly displaced clavicle and increased coracoclavicular distance after a fall on the shoulder.",
+    "category": "Injury"
+  },
+  {
+    "term": "Adductor aponeurosis",
+    "aliases": [
+      "adductor pollicis aponeurosis"
+    ],
+    "definition": "Thumb aponeurosis that can become interposed between a torn UCL and its insertion (Stener lesion).",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Adhesive capsulitis",
+    "aliases": [],
+    "definition": "Painful loss of passive shoulder motion, especially external rotation, with thickened coracohumeral ligament and hyperemic rotator interval tissue.",
+    "category": "Disease"
+  },
+  {
+    "term": "Anconeus epitrochlearis",
+    "aliases": [],
+    "definition": "Accessory muscle replacing the cubital tunnel retinaculum that may compress the ulnar nerve.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Anisotropy",
+    "aliases": [],
+    "definition": "Angle-dependent loss of echogenicity in fibrillar structures (tendons, ligaments) when the beam is not perpendicular, mimicking tendinosis or tear. Corrected by heel-toe rocking or toggling. Nerves are less anisotropic than tendons.",
+    "category": "Artifact"
+  },
+  {
+    "term": "Anterior drawer",
+    "aliases": [
+      "anterior drawer maneuver"
+    ],
+    "definition": "Forward stress of the foot on the tibia used dynamically to show anterior talofibular ligament laxity.",
+    "category": "Technique"
+  },
+  {
+    "term": "Anterior inferior iliac spine",
+    "aliases": [
+      "AIIS"
+    ],
+    "definition": "Origin of the direct head of the rectus femoris; avulses in kicking athletes.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Anterior inferior tibiofibular ligament",
+    "aliases": [],
+    "definition": "Syndesmotic ligament between tibia and fibula injured in external rotation (high ankle) sprains.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Anterior interosseous nerve",
+    "aliases": [],
+    "definition": "Pure motor median branch supplying FPL, index FDP and pronator quadratus; injury prevents the OK sign.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Anterior superior iliac spine",
+    "aliases": [
+      "ASIS"
+    ],
+    "definition": "Origin of the sartorius and tensor fasciae latae; site of apophyseal avulsion and near the lateral femoral cutaneous nerve.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Anterior talofibular ligament",
+    "aliases": [
+      "ATFL"
+    ],
+    "definition": "Weakest lateral ankle ligament, first injured in inversion sprains; scanned axially from lateral malleolus to talus with plantar flexion and slight inversion.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Arcade of Frohse",
+    "aliases": [],
+    "definition": "Fibrous proximal edge of the supinator; most common entrapment site of the posterior interosseous nerve.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Articular-sided tear",
+    "aliases": [
+      "articular-sided"
+    ],
+    "definition": "Partial cuff tear on the deep (joint) surface sparing the bursal surface; most common partial tear type.",
+    "category": "Injury"
+  },
+  {
+    "term": "Aspiration",
+    "aliases": [
+      "aspirated"
+    ],
+    "definition": "Needle withdrawal of fluid from a joint, bursa, cyst or abscess; required to exclude septic arthritis because fluid appearance cannot.",
+    "category": "Procedure"
+  },
+  {
+    "term": "Athletic pubalgia",
+    "aliases": [
+      "sports hernia",
+      "core muscle injury"
+    ],
+    "definition": "Injury of the rectus abdominis-adductor longus aponeurosis at the pubis; not a true hernia.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Baker cyst",
+    "aliases": [
+      "popliteal cyst"
+    ],
+    "definition": "Distended gastrocnemius-semimembranosus bursa with a neck between the medial gastrocnemius and semimembranosus. Rupture mimics DVT.",
+    "category": "Disease"
+  },
+  {
+    "term": "Barbotage",
+    "aliases": [
+      "lavage",
+      "needle lavage"
+    ],
+    "definition": "Ultrasound-guided needle lavage to fragment and aspirate calcific deposits in refractory calcific tendinopathy, usually followed by subacromial steroid injection.",
+    "category": "Procedure"
+  },
+  {
+    "term": "Barlow maneuver",
+    "aliases": [
+      "Barlow"
+    ],
+    "definition": "Adduction of the flexed infant hip with gentle posterior pressure to test whether a located femoral head can be subluxated or dislocated.",
+    "category": "Technique"
+  },
+  {
+    "term": "Bayonet artifact",
+    "aliases": [],
+    "definition": "Apparent bend of a straight needle at a fat-muscle interface due to the slower speed of sound in fat.",
+    "category": "Artifact"
+  },
+  {
+    "term": "Bell-clapper appearance",
+    "aliases": [
+      "bell-clapper"
+    ],
+    "definition": "Retracted muscle end floating in a hematoma-filled gap in a grade 3 (complete) muscle strain.",
+    "category": "Sign"
+  },
+  {
+    "term": "Biceps femoris",
+    "aliases": [],
+    "definition": "Lateral hamstring; the long head is the most commonly strained hamstring, typically at its myotendinous junction.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Bicipital groove",
+    "aliases": [],
+    "definition": "Groove between the greater and lesser tuberosities containing the long head of the biceps tendon; an empty groove means rupture or dislocation.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Bifid median nerve",
+    "aliases": [
+      "bifid"
+    ],
+    "definition": "Normal variant median nerve split into two bundles, often with a persistent median artery; sum both CSAs when measuring.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Bone erosion",
+    "aliases": [
+      "erosion"
+    ],
+    "definition": "Per OMERACT, intra-articular cortical discontinuity seen in two perpendicular planes; seen in rheumatoid arthritis and gout.",
+    "category": "Disease"
+  },
+  {
+    "term": "Boutonniere deformity",
+    "aliases": [
+      "boutonniere"
+    ],
+    "definition": "PIP flexion deformity from central slip disruption.",
+    "category": "Injury"
+  },
+  {
+    "term": "Bowstringing",
+    "aliases": [
+      "bowstring"
+    ],
+    "definition": "Flexor tendons lifting away from the phalanx during resisted flexion, with increased tendon-to-bone distance; indicates finger pulley rupture, most often A2.",
+    "category": "Sign"
+  },
+  {
+    "term": "Bursal-sided tear",
+    "aliases": [
+      "bursal-sided"
+    ],
+    "definition": "Partial cuff tear on the bursal surface, associated with extrinsic subacromial impingement.",
+    "category": "Injury"
+  },
+  {
+    "term": "Calcaneofibular ligament",
+    "aliases": [
+      "CFL"
+    ],
+    "definition": "Lateral ankle ligament deep to the peroneal tendons, second injured in inversion sprain; tightened by dorsiflexion.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Calcific tendinopathy",
+    "aliases": [],
+    "definition": "Calcium hydroxyapatite deposition in tendon, especially the rotator cuff. Formative deposits are hard and shadowing; resorptive deposits are soft, nonshadowing and hyperemic with acute pain.",
+    "category": "Disease"
+  },
+  {
+    "term": "Calcium pyrophosphate deposition disease",
+    "aliases": [
+      "CPPD",
+      "pseudogout",
+      "calcium pyrophosphate"
+    ],
+    "definition": "Crystal deposition within the middle of hyaline cartilage and in fibrocartilage such as menisci.",
+    "category": "Disease"
+  },
+  {
+    "term": "Capsule-to-neck distance",
+    "aliases": [
+      "capsule-to-neck"
+    ],
+    "definition": "Anterior hip recess measurement from femoral neck cortex to capsule; more than about 7 mm, or more than 2 mm larger than the other side, suggests effusion.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Carpal tunnel",
+    "aliases": [],
+    "definition": "Volar wrist passage for the median nerve and flexor tendons, roofed by the flexor retinaculum. Median nerve CSA is measured at its inlet (pisiform level).",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Carpal tunnel syndrome",
+    "aliases": [],
+    "definition": "Median nerve compression at the wrist: numbness of thumb, index and middle fingers, CSA above about 10 mm2 at the inlet, notch sign and loss of fascicular pattern.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Cartilage interface sign",
+    "aliases": [],
+    "definition": "Accentuated bright line on the humeral head cartilage under a fluid-filled cuff defect; a secondary sign of full-thickness rotator cuff tear.",
+    "category": "Sign"
+  },
+  {
+    "term": "Cellulitis",
+    "aliases": [],
+    "definition": "Skin and subcutaneous infection with thickened hyperechoic fat and cobblestone fluid strands, without a focal collection.",
+    "category": "Disease"
+  },
+  {
+    "term": "Cobblestone pattern",
+    "aliases": [
+      "cobblestone",
+      "cobblestoned"
+    ],
+    "definition": "Hyperechoic fat lobules separated by branching fluid strands; seen in cellulitis and soft tissue edema without a focal collection.",
+    "category": "Sign"
+  },
+  {
+    "term": "Common extensor tendon",
+    "aliases": [
+      "common extensor origin",
+      "common extensor"
+    ],
+    "definition": "Tendon origin of the forearm extensors at the lateral epicondyle; has no synovial sheath. Site of lateral epicondylitis.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Common flexor-pronator tendon",
+    "aliases": [
+      "flexor-pronator",
+      "common flexor tendon"
+    ],
+    "definition": "Origin of the forearm flexors and pronator at the medial epicondyle; involved in medial epicondylitis.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Common peroneal nerve",
+    "aliases": [
+      "common peroneal (fibular) nerve",
+      "peroneal nerve"
+    ],
+    "definition": "Nerve wrapping around the fibular neck, vulnerable to trauma and intraneural ganglia; injury causes foot drop.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Corticosteroid injection",
+    "aliases": [
+      "steroid injection",
+      "corticosteroid"
+    ],
+    "definition": "Anti-inflammatory injection; superficial deposition can cause fat atrophy and skin depigmentation, and intratendinous or repeated injections weaken tendons and fascia.",
+    "category": "Procedure"
+  },
+  {
+    "term": "Crepitus",
+    "aliases": [],
+    "definition": "A grating or crackling felt with motion; seen in intersection syndrome and Achilles paratenonitis.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Cross-sectional area",
+    "aliases": [
+      "CSA"
+    ],
+    "definition": "Nerve area traced just inside the hyperechoic epineurium in a true short-axis plane. Median nerve CSA above about 10 mm2 at the carpal tunnel inlet supports carpal tunnel syndrome.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Cubital tunnel",
+    "aliases": [],
+    "definition": "Passage for the ulnar nerve between the medial epicondyle and olecranon, roofed by the Osborne ligament.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Cubital tunnel syndrome",
+    "aliases": [
+      "ulnar neuropathy"
+    ],
+    "definition": "Ulnar nerve compression at the elbow: fourth and fifth finger numbness with focal hypoechoic nerve enlargement (about 10 mm2 or more) at the medial epicondyle.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "De Quervain tenosynovitis",
+    "aliases": [
+      "De Quervain"
+    ],
+    "definition": "Tenosynovitis of the APL and EPB in the first dorsal compartment at the radial styloid; positive Finkelstein test.",
+    "category": "Disease"
+  },
+  {
+    "term": "Deep transverse metatarsal ligament",
+    "aliases": [],
+    "definition": "Ligament between metatarsal heads; Morton neuroma lies plantar and intermetatarsal bursitis dorsal to it.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Deep vein thrombosis",
+    "aliases": [
+      "DVT",
+      "deep venous thrombosis"
+    ],
+    "definition": "DVT: clot in deep veins; must be excluded with compression sonography when a ruptured Baker cyst is suspected.",
+    "category": "Abbreviation"
+  },
+  {
+    "term": "Deltoid ligament",
+    "aliases": [],
+    "definition": "Medial ankle ligament fanning from the medial malleolus to navicular, talus and calcaneus; injured by eversion.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Denervation",
+    "aliases": [
+      "denervated"
+    ],
+    "definition": "Loss of nerve supply; chronic denervation makes muscle hyperechoic and atrophic, while acute changes may look nearly normal.",
+    "category": "Disease"
+  },
+  {
+    "term": "Developmental dysplasia of the hip",
+    "aliases": [
+      "dislocated hip"
+    ],
+    "definition": "Infant hip instability or shallow acetabulum assessed with Graf coronal view and Barlow/Ortolani dynamic maneuvers, usually at 4-6 weeks.",
+    "category": "Disease"
+  },
+  {
+    "term": "Diabetic myonecrosis",
+    "aliases": [
+      "diabetic muscle infarction"
+    ],
+    "definition": "Painful swollen thigh muscle in poorly controlled diabetes with preserved architecture, no abscess and reduced flow.",
+    "category": "Disease"
+  },
+  {
+    "term": "Direct inguinal hernia",
+    "aliases": [],
+    "definition": "Hernia protruding medial to the inferior epigastric vessels through Hesselbach triangle.",
+    "category": "Disease"
+  },
+  {
+    "term": "Distal biceps tendon",
+    "aliases": [
+      "distal biceps"
+    ],
+    "definition": "Inserts on the radial tuberosity; supination helps anterior viewing and pronation allows a posterior approach.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Distal clavicular osteolysis",
+    "aliases": [],
+    "definition": "Resorption and erosion of the distal clavicle from repetitive loading in weightlifters, sparing the acromion.",
+    "category": "Disease"
+  },
+  {
+    "term": "Double contour sign",
+    "aliases": [],
+    "definition": "Irregular hyperechoic band on the surface of hyaline cartilage, parallel to bone and independent of beam angle, from urate crystals in gout.",
+    "category": "Sign"
+  },
+  {
+    "term": "Dynamic imaging",
+    "aliases": [
+      "dynamic",
+      "dynamic maneuver"
+    ],
+    "definition": "Scanning during joint motion or muscle contraction to show findings absent at rest, such as tendon or nerve subluxation, snapping, impingement, hernias and tendon gap apposition.",
+    "category": "Technique"
+  },
+  {
+    "term": "Enthesis",
+    "aliases": [
+      "enthesophyte",
+      "enthesitis"
+    ],
+    "definition": "Tendon or ligament attachment to bone. Doppler signal within about 2 mm of cortex indicates active enthesitis; enthesophytes and erosions reflect chronic damage.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Entrapment neuropathy",
+    "aliases": [
+      "entrapment"
+    ],
+    "definition": "Nerve compression with hypoechoic swelling proximal to the site and abrupt caliber change at the entrapment.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Epidermal inclusion cyst",
+    "aliases": [],
+    "definition": "Superficial dermal lesion with internal keratin echoes, posterior enhancement and a tract to the skin.",
+    "category": "Disease"
+  },
+  {
+    "term": "Extended field-of-view imaging",
+    "aliases": [
+      "panoramic",
+      "extended field-of-view"
+    ],
+    "definition": "Stitches sequential frames into one long image to display and measure structures longer than the transducer, such as large tears or retraction gaps.",
+    "category": "Technique"
+  },
+  {
+    "term": "Extensor carpi radialis brevis",
+    "aliases": [
+      "ECRB"
+    ],
+    "definition": "Forms the deep anterior part of the common extensor tendon and is the component most affected in lateral epicondylitis.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Extensor carpi ulnaris",
+    "aliases": [],
+    "definition": "Dorsal ulnar wrist tendon held in its groove by a subsheath; subsheath injury causes snapping instability.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Fascicular pattern",
+    "aliases": [
+      "fascicular"
+    ],
+    "definition": "The visible fascicles within a nerve; loss of the pattern with hypoechoic swelling suggests neuropathy such as entrapment.",
+    "category": "Sign"
+  },
+  {
+    "term": "Fatty atrophy",
+    "aliases": [
+      "fatty infiltration"
+    ],
+    "definition": "Muscle replaced by fat after chronic tear or denervation; appears smaller and hyperechoic with lost pennate pattern.",
+    "category": "Disease"
+  },
+  {
+    "term": "Femoral hernia",
+    "aliases": [],
+    "definition": "Hernia below the inguinal ligament medial to the femoral vein; more common in older women.",
+    "category": "Disease"
+  },
+  {
+    "term": "Fibrillar pattern",
+    "aliases": [
+      "fibrillar"
+    ],
+    "definition": "Normal long-axis tendon appearance of tightly packed parallel hyperechoic lines when insonated perpendicularly; lost in tendinosis and tears.",
+    "category": "Sign"
+  },
+  {
+    "term": "Finkelstein test",
+    "aliases": [],
+    "definition": "Thumb flexed into the palm with ulnar wrist deviation; pain over the radial styloid suggests De Quervain tenosynovitis.",
+    "category": "Technique"
+  },
+  {
+    "term": "First dorsal compartment",
+    "aliases": [
+      "first dorsal extensor compartment"
+    ],
+    "definition": "Wrist extensor compartment at the radial styloid containing the APL and EPB; involved in De Quervain tenosynovitis. An intracompartmental septum may divide it.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Flexor hallucis longus",
+    "aliases": [
+      "FHL"
+    ],
+    "definition": "Most posterior tarsal tunnel tendon; its sheath may communicate with the ankle joint, so sheath fluid may reflect joint effusion.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Flexor retinaculum",
+    "aliases": [
+      "transverse carpal ligament"
+    ],
+    "definition": "Band forming the roof of the carpal tunnel (or the tarsal tunnel at the ankle).",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Foot drop",
+    "aliases": [
+      "slapping gait",
+      "foot slap",
+      "weakness of ankle dorsiflexion"
+    ],
+    "definition": "Inability to dorsiflex the ankle, causing the foot to slap. Classically from common peroneal nerve injury at the fibular neck; tibialis anterior tendon rupture or L5 radiculopathy can mimic it.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Foreign body",
+    "aliases": [],
+    "definition": "Retained object; wood is radiolucent but hyperechoic with shadowing, while glass and metal cause reverberation. A hypoechoic halo forms within days.",
+    "category": "Injury"
+  },
+  {
+    "term": "Full-thickness tear",
+    "aliases": [
+      "full-thickness"
+    ],
+    "definition": "Tendon defect extending from the bursal to the articular surface, often fluid-filled or with nonvisualization of tendon; secondary signs include cartilage interface sign and contour sagging.",
+    "category": "Injury"
+  },
+  {
+    "term": "Gamekeeper thumb",
+    "aliases": [
+      "gamekeeper"
+    ],
+    "definition": "Tear of the thumb MCP ulnar collateral ligament from forced abduction.",
+    "category": "Injury"
+  },
+  {
+    "term": "Ganglion cyst",
+    "aliases": [
+      "ganglion",
+      "ganglia"
+    ],
+    "definition": "Well-defined anechoic or hypoechoic, often lobulated, avascular cyst with posterior enhancement and a neck to a joint or tendon sheath. Internal flow excludes it.",
+    "category": "Disease"
+  },
+  {
+    "term": "Geyser phenomenon",
+    "aliases": [],
+    "definition": "Superficial AC joint cyst from glenohumeral fluid escaping through a chronic massive cuff tear and degenerated AC joint.",
+    "category": "Sign"
+  },
+  {
+    "term": "Glenoid labrum",
+    "aliases": [
+      "labrum",
+      "posterior labrum"
+    ],
+    "definition": "Fibrocartilage rim deepening the glenoid (or acetabulum, in the hip); appears as a homogeneous hyperechoic triangle. Tears can form paralabral cysts.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Glomus tumor",
+    "aliases": [],
+    "definition": "Small, hypervascular hypoechoic subungual nodule with pain, cold sensitivity and point tenderness; may scallop bone.",
+    "category": "Disease"
+  },
+  {
+    "term": "Gout",
+    "aliases": [
+      "gouty"
+    ],
+    "definition": "Monosodium urate crystal arthropathy; double contour sign, tophi and erosions, often at the first MTP joint.",
+    "category": "Disease"
+  },
+  {
+    "term": "Graf method",
+    "aliases": [
+      "Graf"
+    ],
+    "definition": "Infant hip classification on the coronal view using the alpha angle: 60 degrees or more is type I (mature); 50-59 degrees under 3 months is type IIa (immature); types III and IV are decentered or dislocated.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Greater trochanter",
+    "aliases": [],
+    "definition": "Lateral femoral prominence with anterior (gluteus minimus), lateral and superoposterior (gluteus medius) and posterior (bare, covered by trochanteric bursa) facets.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Greater trochanteric pain syndrome",
+    "aliases": [],
+    "definition": "Lateral hip pain most often from gluteus medius and minimus tendinopathy or tear rather than isolated bursitis.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Greater tuberosity",
+    "aliases": [],
+    "definition": "Lateral humeral prominence with superior, middle and inferior facets for the supraspinatus, infraspinatus and teres minor; forms the lateral wall of the bicipital groove.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Guyon canal",
+    "aliases": [],
+    "definition": "Tunnel between the pisiform and hook of hamate containing the ulnar nerve and artery.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Haglund syndrome",
+    "aliases": [],
+    "definition": "Prominent posterosuperior calcaneus with retrocalcaneal and superficial bursitis and insertional Achilles tendinopathy.",
+    "category": "Disease"
+  },
+  {
+    "term": "Heel-toe maneuver",
+    "aliases": [
+      "heel-toe",
+      "heel-toe rocking"
+    ],
+    "definition": "Rocking the transducer along its long axis to make the beam perpendicular to tendon fibers and eliminate anisotropy.",
+    "category": "Technique"
+  },
+  {
+    "term": "Honeycomb pattern",
+    "aliases": [
+      "honeycomb"
+    ],
+    "definition": "Normal short-axis nerve appearance: round hypoechoic fascicles within hyperechoic perineurium and epineurium.",
+    "category": "Sign"
+  },
+  {
+    "term": "Horizontal cleavage tear",
+    "aliases": [],
+    "definition": "Meniscal tear parallel to the plateau, most often associated with parameniscal cysts.",
+    "category": "Injury"
+  },
+  {
+    "term": "Hydrodissection",
+    "aliases": [],
+    "definition": "Injecting fluid around a nerve to separate it from adjacent tissue, freeing adhesions and creating a safe needle path, e.g. for carpal tunnel syndrome.",
+    "category": "Procedure"
+  },
+  {
+    "term": "Hyperemia",
+    "aliases": [],
+    "definition": "Increased Doppler flow indicating active inflammation, e.g. in synovitis, tenosynovitis, resorptive calcific tendinopathy or abscess wall.",
+    "category": "Sign"
+  },
+  {
+    "term": "Hypoechoic halo",
+    "aliases": [
+      "halo",
+      "hypoechoic rim"
+    ],
+    "definition": "Dark rim around a retained foreign body from edema, inflammation or granulation tissue; makes the object easier to find.",
+    "category": "Sign"
+  },
+  {
+    "term": "Iliopsoas bursa",
+    "aliases": [],
+    "definition": "Bursa anterior to the hip joint, deep to the iliopsoas tendon and lateral to the femoral vessels; may communicate with the hip and mimic a groin mass.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Iliopsoas tendon",
+    "aliases": [
+      "iliopsoas"
+    ],
+    "definition": "Hip flexor tendon crossing the anterior hip; abrupt movement causes internal snapping hip.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Iliotibial band",
+    "aliases": [],
+    "definition": "Lateral thigh fascial band inserting on Gerdy tubercle; causes external snapping hip and friction syndrome at the lateral femoral epicondyle.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "In-plane approach",
+    "aliases": [
+      "in-plane"
+    ],
+    "definition": "Needle inserted within the plane of the beam so the entire shaft and tip are visible throughout the procedure.",
+    "category": "Procedure"
+  },
+  {
+    "term": "Inability to lift the arm",
+    "aliases": [
+      "cannot actively abduct",
+      "difficulty raising the arm",
+      "weakness of abduction"
+    ],
+    "definition": "Loss of active shoulder abduction or elevation; suggests a large or massive full-thickness rotator cuff tear, or denervation such as spinal accessory or suprascapular nerve injury.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Indirect inguinal hernia",
+    "aliases": [],
+    "definition": "Hernia entering the deep inguinal ring lateral to the inferior epigastric vessels and following the canal.",
+    "category": "Disease"
+  },
+  {
+    "term": "Inferior calcaneal nerve",
+    "aliases": [
+      "Baxter nerve"
+    ],
+    "definition": "First branch of the lateral plantar nerve supplying the abductor digiti minimi; entrapment causes heel pain and fatty atrophy of that muscle.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Infraspinatus",
+    "aliases": [],
+    "definition": "Posterior rotator cuff muscle supplied by the suprascapular nerve; isolated atrophy suggests compression at the spinoglenoid notch.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Intermetatarsal bursitis",
+    "aliases": [],
+    "definition": "Compressible fluid dorsal to the deep transverse metatarsal ligament; differs from Morton neuroma.",
+    "category": "Disease"
+  },
+  {
+    "term": "Intersection syndrome",
+    "aliases": [],
+    "definition": "Friction tenosynovitis where APL and EPB cross the radial wrist extensors about 4-8 cm proximal to Lister tubercle; common in rowers.",
+    "category": "Disease"
+  },
+  {
+    "term": "Intraneural ganglion",
+    "aliases": [
+      "intraneural ganglia"
+    ],
+    "definition": "Cyst within a nerve sheath, classically the common peroneal nerve, tracking from the proximal tibiofibular joint via its articular branch.",
+    "category": "Disease"
+  },
+  {
+    "term": "Jumper's knee",
+    "aliases": [
+      "patellar tendinopathy"
+    ],
+    "definition": "Proximal patellar tendinopathy at the inferior pole, especially deep posterior fibers, with hypoechoic thickening and neovascularity.",
+    "category": "Disease"
+  },
+  {
+    "term": "Kocher criteria",
+    "aliases": [
+      "Kocher"
+    ],
+    "definition": "Clinical predictors of septic hip in children: fever, inability to bear weight, elevated ESR and elevated WBC. Meeting several warrants urgent aspiration.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Lacertus fibrosus",
+    "aliases": [
+      "bicipital aponeurosis"
+    ],
+    "definition": "Aponeurosis from the distal biceps to forearm fascia; when intact it limits retraction of a torn distal biceps tendon.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Lateral epicondylitis",
+    "aliases": [
+      "lateral epicondylopathy"
+    ],
+    "definition": "Common extensor tendinopathy, mainly ECRB, with thickening, hypoechogenicity, neovascularity and enthesis irregularity.",
+    "category": "Disease"
+  },
+  {
+    "term": "Lateral femoral cutaneous nerve",
+    "aliases": [],
+    "definition": "Purely sensory nerve passing near the ASIS under the inguinal ligament; entrapment causes meralgia paresthetica.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Lipohemarthrosis",
+    "aliases": [],
+    "definition": "Fat floating above blood in a joint (fat-fluid level) indicating an intra-articular fracture.",
+    "category": "Injury"
+  },
+  {
+    "term": "Lipoma",
+    "aliases": [],
+    "definition": "Soft, compressible, oval mass parallel to the skin, iso- to hyperechoic to fat with thin echogenic striations and little flow.",
+    "category": "Disease"
+  },
+  {
+    "term": "Lipoma arborescens",
+    "aliases": [],
+    "definition": "Fatty villous synovial proliferation: hyperechoic fronds floating in an effusion, usually the suprapatellar recess.",
+    "category": "Disease"
+  },
+  {
+    "term": "Lister tubercle",
+    "aliases": [],
+    "definition": "Dorsal distal radius prominence separating the second (ECRL/ECRB) and third (EPL) extensor compartments.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Long head of the biceps tendon",
+    "aliases": [
+      "long head biceps",
+      "long head of the biceps"
+    ],
+    "definition": "Intra-articular tendon in the bicipital groove whose sheath communicates with the glenohumeral joint; marks the anterior edge of the supraspinatus in the rotator interval.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Mallet finger",
+    "aliases": [],
+    "definition": "Drooping fingertip with inability to extend the DIP joint from terminal extensor tendon disruption.",
+    "category": "Injury"
+  },
+  {
+    "term": "Medial collateral ligament",
+    "aliases": [
+      "MCL"
+    ],
+    "definition": "Medial knee ligament; deep layer attaches to the medial meniscus. Sprains most often involve the proximal femoral portion.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Medial epicondylitis",
+    "aliases": [
+      "golfer's elbow"
+    ],
+    "definition": "Tendinopathy of the common flexor-pronator origin at the medial epicondyle.",
+    "category": "Disease"
+  },
+  {
+    "term": "Median nerve",
+    "aliases": [],
+    "definition": "Nerve through the carpal tunnel, lying between FDS and FDP in the forearm; supplies thumb, index and middle finger sensation.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Meniscal extrusion",
+    "aliases": [
+      "extrusion"
+    ],
+    "definition": "Displacement of the medial meniscus beyond the tibial plateau margin measured coronally at the MCL; more than 3 mm is significant and associated with root tears and osteoarthritis.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Meniscus",
+    "aliases": [
+      "menisci",
+      "meniscal"
+    ],
+    "definition": "Fibrocartilage wedge appearing as a homogeneous hyperechoic triangle at the joint line; hypoechoic clefts suggest tears.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Meralgia paresthetica",
+    "aliases": [],
+    "definition": "Lateral femoral cutaneous nerve entrapment near the ASIS causing anterolateral thigh numbness, often from tight belts or obesity.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Metacarpophalangeal joint",
+    "aliases": [
+      "MCP"
+    ],
+    "definition": "MCP: knuckle joint; site of A1 pulley, rheumatoid erosions and thumb UCL injuries.",
+    "category": "Abbreviation"
+  },
+  {
+    "term": "Metatarsophalangeal joint",
+    "aliases": [
+      "MTP"
+    ],
+    "definition": "MTP: toe joint; first MTP is classic for gout, second for plantar plate tears.",
+    "category": "Abbreviation"
+  },
+  {
+    "term": "Modified Crass position",
+    "aliases": [
+      "Crass position"
+    ],
+    "definition": "Palm on the ipsilateral back pocket with the elbow directed posteriorly; extends and internally rotates the shoulder to bring the supraspinatus out from under the acromion.",
+    "category": "Technique"
+  },
+  {
+    "term": "Morel-Lavallee lesion",
+    "aliases": [],
+    "definition": "Closed degloving injury: shear separates subcutaneous fat from fascia, forming a collection, often over the greater trochanter.",
+    "category": "Injury"
+  },
+  {
+    "term": "Morton neuroma",
+    "aliases": [],
+    "definition": "Perineural fibrosis of the common plantar digital nerve, most often in the third intermetatarsal space; hypoechoic, noncompressible, plantar to the deep transverse metatarsal ligament.",
+    "category": "Disease"
+  },
+  {
+    "term": "Mulder sign",
+    "aliases": [
+      "Mulder click",
+      "Mulder"
+    ],
+    "definition": "A palpable click when the forefoot is squeezed side to side while scanning, as the mass displaces plantarly; supports Morton neuroma.",
+    "category": "Sign"
+  },
+  {
+    "term": "Muscle hernia",
+    "aliases": [],
+    "definition": "Muscle bulging through a fascial defect during contraction, commonly the tibialis anterior.",
+    "category": "Injury"
+  },
+  {
+    "term": "Muscle strain",
+    "aliases": [
+      "strain"
+    ],
+    "definition": "Muscle fiber injury usually at the myotendinous junction. Grade 1: edema, intact architecture; grade 2: partial fiber disruption; grade 3: complete tear with retraction.",
+    "category": "Injury"
+  },
+  {
+    "term": "Myositis ossificans",
+    "aliases": [],
+    "definition": "Posttraumatic heterotopic bone maturing from the periphery inward (zonal pattern); peripheral calcification is seen before radiographs.",
+    "category": "Disease"
+  },
+  {
+    "term": "Myotendinous junction",
+    "aliases": [
+      "musculotendinous junction"
+    ],
+    "definition": "Transition zone between muscle and tendon; the weakest point in adults and the usual site of muscle strains.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Naked tuberosity sign",
+    "aliases": [
+      "bare lateral facet"
+    ],
+    "definition": "Uncovered bony tendon footprint (e.g. greater tuberosity or trochanter facet) indicating full-thickness tendon tear with retraction.",
+    "category": "Sign"
+  },
+  {
+    "term": "Necrotizing fasciitis",
+    "aliases": [],
+    "definition": "Surgical emergency: fluid along the deep fascia and soft tissue gas with dirty shadowing in a septic patient.",
+    "category": "Disease"
+  },
+  {
+    "term": "Needle tenotomy",
+    "aliases": [
+      "tenotomy",
+      "fenestration"
+    ],
+    "definition": "Repeated needle passes through tendinotic tendon to create controlled injury that stimulates a new healing response.",
+    "category": "Procedure"
+  },
+  {
+    "term": "Neovascularity",
+    "aliases": [
+      "neovessels",
+      "intratendinous Doppler"
+    ],
+    "definition": "New vessels within a tendon on Doppler, seen with tendinopathy such as lateral epicondylitis, jumper's knee and Achilles tendinopathy.",
+    "category": "Sign"
+  },
+  {
+    "term": "Neuralgic amyotrophy",
+    "aliases": [
+      "Parsonage-Turner syndrome"
+    ],
+    "definition": "Acute severe shoulder pain followed by weakness, often after viral illness, with denervation changes and no compressive lesion.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Neurofibroma",
+    "aliases": [],
+    "definition": "Nerve sheath tumor central to and inseparable from the nerve; target sign more common.",
+    "category": "Disease"
+  },
+  {
+    "term": "Neuroma in continuity",
+    "aliases": [],
+    "definition": "Fusiform swelling of an injured but still continuous nerve.",
+    "category": "Injury"
+  },
+  {
+    "term": "Notch sign",
+    "aliases": [],
+    "definition": "Abrupt narrowing of the median nerve under the flexor retinaculum with swelling just proximal, seen in long axis in carpal tunnel syndrome.",
+    "category": "Sign"
+  },
+  {
+    "term": "Numbness",
+    "aliases": [
+      "numb",
+      "paresthesias",
+      "tingling"
+    ],
+    "definition": "Loss or altered skin sensation, often tingling or burning. Its distribution points to the involved nerve, e.g. thumb-to-middle fingers in carpal tunnel syndrome, fourth and fifth fingers in ulnar neuropathy.",
+    "category": "Symptom"
+  },
+  {
+    "term": "OMERACT",
+    "aliases": [],
+    "definition": "Outcome Measures in Rheumatology: group that standardized sonographic definitions such as synovial hypertrophy, effusion and erosion (cortical discontinuity seen in two perpendicular planes).",
+    "category": "Abbreviation"
+  },
+  {
+    "term": "Ortolani maneuver",
+    "aliases": [
+      "Ortolani"
+    ],
+    "definition": "Abduction of the flexed infant hip with an anterior lift of the femur to reduce a dislocated femoral head back into the acetabulum.",
+    "category": "Technique"
+  },
+  {
+    "term": "Osborne ligament",
+    "aliases": [
+      "cubital tunnel retinaculum"
+    ],
+    "definition": "Band from medial epicondyle to olecranon forming the cubital tunnel roof; can compress the ulnar nerve.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Osgood-Schlatter disease",
+    "aliases": [],
+    "definition": "Traction apophysitis of the tibial tuberosity in adolescents with fragmentation and distal patellar tendon thickening.",
+    "category": "Disease"
+  },
+  {
+    "term": "Out-of-plane approach",
+    "aliases": [
+      "out-of-plane"
+    ],
+    "definition": "Needle crosses the beam and appears as an echogenic dot, which may be the shaft rather than the tip; track the tip with a walk-down technique.",
+    "category": "Procedure"
+  },
+  {
+    "term": "Pain out of proportion",
+    "aliases": [
+      "pain out of proportion"
+    ],
+    "definition": "Severe pain greater than the visible skin findings suggest; a red flag for necrotizing fasciitis.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Painful arc",
+    "aliases": [],
+    "definition": "Shoulder pain during mid-range abduction as the cuff and bursa pass under the acromion; a clinical feature of subacromial impingement.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Paralabral cyst",
+    "aliases": [],
+    "definition": "Cyst arising from a labral tear; at the spinoglenoid notch it compresses the suprascapular nerve.",
+    "category": "Disease"
+  },
+  {
+    "term": "Parameniscal cyst",
+    "aliases": [
+      "meniscal cyst"
+    ],
+    "definition": "Cyst beside the meniscus formed by fluid pumped through a tear, most often horizontal cleavage.",
+    "category": "Disease"
+  },
+  {
+    "term": "Paratenon",
+    "aliases": [],
+    "definition": "Peritendinous envelope around the Achilles instead of a true synovial sheath; its inflammation is paratenonitis.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Paratenonitis",
+    "aliases": [],
+    "definition": "Inflammation of the Achilles paratenon with peritendinous thickening and hyperemia while the tendon is normal.",
+    "category": "Disease"
+  },
+  {
+    "term": "Patella alta",
+    "aliases": [
+      "high-riding patella",
+      "patella sits higher"
+    ],
+    "definition": "An abnormally high patella; occurs with complete patellar tendon rupture. A low patella instead suggests quadriceps tendon rupture.",
+    "category": "Sign"
+  },
+  {
+    "term": "Patellar tendon",
+    "aliases": [],
+    "definition": "Tendon from the inferior patellar pole to the tibial tubercle; site of jumper's knee, Osgood-Schlatter and Sinding-Larsen-Johansson disease.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Pectoralis major",
+    "aliases": [],
+    "definition": "Chest muscle; bench-press tears usually involve the sternal head at its humeral insertion or myotendinous junction, with loss of the anterior axillary fold.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Pellegrini-Stieda lesion",
+    "aliases": [
+      "Pellegrini-Stieda"
+    ],
+    "definition": "Calcification or ossification along the proximal MCL after an old injury.",
+    "category": "Injury"
+  },
+  {
+    "term": "Peroneal tendons",
+    "aliases": [
+      "peroneus brevis",
+      "peroneus longus"
+    ],
+    "definition": "Lateral ankle tendons behind the lateral malleolus; the brevis lies against the fibula with the longus posterolateral.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Pes anserine bursitis",
+    "aliases": [],
+    "definition": "Fluid deep to the pes anserinus tendons at the anteromedial proximal tibia.",
+    "category": "Disease"
+  },
+  {
+    "term": "Pes anserinus",
+    "aliases": [
+      "pes anserine"
+    ],
+    "definition": "Sartorius, gracilis and semitendinosus tendons inserting on the anteromedial proximal tibia; pes anserine bursitis lies deep to them.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Plantar fascia",
+    "aliases": [],
+    "definition": "Fibrous band from the medial calcaneal tubercle to the forefoot; thickened at the origin in fasciitis, nodular mid-fascia in fibromatosis.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Plantar fascia thickness",
+    "aliases": [],
+    "definition": "Measured at the calcaneal origin; greater than about 4 mm, often hypoechoic, supports plantar fasciitis.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Plantar fasciitis",
+    "aliases": [],
+    "definition": "Thickened (>4 mm), hypoechoic proximal plantar fascia at the calcaneal origin; first-step morning heel pain.",
+    "category": "Disease"
+  },
+  {
+    "term": "Plantar fibromatosis",
+    "aliases": [
+      "Ledderhose disease",
+      "plantar fibroma"
+    ],
+    "definition": "Fusiform hypoechoic nodules in the mid-plantar fascia sparing the calcaneal origin; associated with Dupuytren contracture.",
+    "category": "Disease"
+  },
+  {
+    "term": "Plantar plate",
+    "aliases": [],
+    "definition": "Fibrocartilaginous MTP stabilizer deep to the flexor tendons; tears most common at the second MTP joint.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Plantaris tendon",
+    "aliases": [
+      "plantaris"
+    ],
+    "definition": "Thin tendon along the medial Achilles, often intact in Achilles rupture and can mimic residual fibers.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Popeye deformity",
+    "aliases": [
+      "Popeye bulge",
+      "bulge in the lower anterior arm"
+    ],
+    "definition": "Bulging of the distal upper arm from a retracted biceps muscle belly after rupture of the long head of the biceps tendon.",
+    "category": "Sign"
+  },
+  {
+    "term": "Popliteal artery aneurysm",
+    "aliases": [],
+    "definition": "Dilated popliteal artery that can look cystic; Doppler is required. Often bilateral and associated with AAA.",
+    "category": "Disease"
+  },
+  {
+    "term": "Posterior acoustic enhancement",
+    "aliases": [
+      "posterior enhancement"
+    ],
+    "definition": "Brighter tissue deep to a structure that attenuates sound less than its surroundings, typically fluid. Homogeneous solid lesions such as schwannomas can also show it, so it does not prove a cyst.",
+    "category": "Artifact"
+  },
+  {
+    "term": "Posterior interosseous nerve",
+    "aliases": [],
+    "definition": "Purely motor deep branch of the radial nerve entering the supinator under the arcade of Frohse; compression causes finger drop without sensory loss.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Posterior tibial tendon",
+    "aliases": [
+      "tibialis posterior"
+    ],
+    "definition": "Most anterior tendon behind the medial malleolus, normally about twice the diameter of the FDL.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Posterior tibial tendon dysfunction",
+    "aliases": [],
+    "definition": "Degeneration and tearing of the posterior tibial tendon; leading cause of adult acquired flatfoot.",
+    "category": "Disease"
+  },
+  {
+    "term": "Power Doppler",
+    "aliases": [],
+    "definition": "Doppler mode encoding signal amplitude; more sensitive to slow flow and less angle dependent than color Doppler, but shows no direction. Use low PRF, low wall filter and light pressure.",
+    "category": "Technique"
+  },
+  {
+    "term": "Prepatellar bursa",
+    "aliases": [],
+    "definition": "Bursa superficial to the patella, not communicating with the joint; distended by repetitive kneeling.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Prepatellar bursitis",
+    "aliases": [
+      "housemaid's knee"
+    ],
+    "definition": "Distension of the bursa superficial to the patella from repetitive kneeling.",
+    "category": "Disease"
+  },
+  {
+    "term": "Pronator quadratus",
+    "aliases": [],
+    "definition": "Distal forearm muscle; reference level for the wrist-to-forearm median nerve ratio and supplied by the anterior interosseous nerve.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Quadriceps tendon",
+    "aliases": [],
+    "definition": "Trilaminar tendon: rectus femoris superficial, vastus medialis and lateralis middle, vastus intermedius deep.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Quadrilateral space",
+    "aliases": [],
+    "definition": "Posterior shoulder space transmitting the axillary nerve; compression causes isolated teres minor atrophy (quadrilateral space syndrome).",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Quadrilateral space syndrome",
+    "aliases": [],
+    "definition": "Axillary nerve compression causing isolated teres minor atrophy.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Radial nerve",
+    "aliases": [],
+    "definition": "Runs in the spiral groove of the humerus; injury causes wrist drop. Divides into the posterior interosseous and superficial radial nerves.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Refraction shadowing",
+    "aliases": [
+      "edge shadowing",
+      "refractive shadowing",
+      "refraction"
+    ],
+    "definition": "Thin shadows from the curved edges of a rounded structure (e.g. Achilles in short axis or retracted tendon stumps); can mimic tears but helps localize torn ends.",
+    "category": "Artifact"
+  },
+  {
+    "term": "Retrocalcaneal bursa",
+    "aliases": [],
+    "definition": "Bursa between the distal Achilles and posterosuperior calcaneus; distended in Haglund syndrome.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Reverberation artifact",
+    "aliases": [
+      "reverberation",
+      "comet-tail",
+      "comet-tail artifact"
+    ],
+    "definition": "Multiple bright parallel echoes deep to a strong smooth reflector such as metal, glass or a needle.",
+    "category": "Artifact"
+  },
+  {
+    "term": "Rim-rent tear",
+    "aliases": [],
+    "definition": "Articular-sided partial tear at the anterior supraspinatus footprint next to the cartilage.",
+    "category": "Injury"
+  },
+  {
+    "term": "Rotator interval",
+    "aliases": [],
+    "definition": "Triangular space between the supraspinatus and subscapularis containing the long head biceps tendon, coracohumeral ligament and superior glenohumeral ligament.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Sagging peribursal fat sign",
+    "aliases": [
+      "concave sagging",
+      "sagging"
+    ],
+    "definition": "Loss of the normal convex cuff contour with the bursa and deltoid sagging into the defect; a secondary sign of full-thickness rotator cuff tear.",
+    "category": "Sign"
+  },
+  {
+    "term": "Scapholunate ligament",
+    "aliases": [],
+    "definition": "Intercarpal ligament just distal to Lister tubercle; most common origin of dorsal wrist ganglia. Tears widen the interval on fist clenching.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Scapular winging",
+    "aliases": [
+      "winging"
+    ],
+    "definition": "Prominence of the scapula off the chest wall; caused by spinal accessory (trapezius) or long thoracic (serratus anterior) nerve injury.",
+    "category": "Sign"
+  },
+  {
+    "term": "Schwannoma",
+    "aliases": [],
+    "definition": "Nerve sheath tumor growing eccentrically and displacing fascicles; may show posterior enhancement and tail sign.",
+    "category": "Disease"
+  },
+  {
+    "term": "Sciatic nerve",
+    "aliases": [],
+    "definition": "Large nerve just lateral to the hamstring origin; divides into tibial and common peroneal nerves near the apex of the popliteal fossa.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Septic arthritis",
+    "aliases": [],
+    "definition": "Joint infection; effusion echogenicity cannot distinguish it from sterile fluid, so aspiration is needed.",
+    "category": "Disease"
+  },
+  {
+    "term": "Shear wave elastography",
+    "aliases": [
+      "elastography",
+      "shear wave velocity"
+    ],
+    "definition": "Measures tissue stiffness from shear wave speed; tendinopathic tendons usually appear softer with lower shear wave velocity.",
+    "category": "Technique"
+  },
+  {
+    "term": "Sinding-Larsen-Johansson disease",
+    "aliases": [],
+    "definition": "Traction apophysitis of the inferior patellar pole in adolescents with proximal patellar tendon thickening.",
+    "category": "Disease"
+  },
+  {
+    "term": "Snapping",
+    "aliases": [
+      "snap",
+      "snapping",
+      "clunk",
+      "click"
+    ],
+    "definition": "A palpable or audible snap during motion, usually from a tendon, nerve or band moving abruptly over bone. Static images may look normal, so dynamic scanning during the provoking motion is required.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Snapping hip",
+    "aliases": [
+      "coxa saltans"
+    ],
+    "definition": "Internal: iliopsoas tendon flipping over the iliopectineal eminence. External: iliotibial band or gluteus maximus snapping over the greater trochanter.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Snapping triceps syndrome",
+    "aliases": [],
+    "definition": "Medial head of the triceps dislocating over the medial epicondyle with the ulnar nerve during elbow flexion, producing two snaps.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Soft tissue sarcoma",
+    "aliases": [
+      "sarcoma"
+    ],
+    "definition": "Malignant mass; red flags are size over 5 cm, deep to fascia, growth, heterogeneity and internal vascularity. Requires MRI and referral before biopsy.",
+    "category": "Disease"
+  },
+  {
+    "term": "Sonopalpation",
+    "aliases": [],
+    "definition": "Pressing with the transducer over a structure to see whether it reproduces the patient's pain.",
+    "category": "Technique"
+  },
+  {
+    "term": "Spatial compound imaging",
+    "aliases": [
+      "spatial compounding",
+      "compounding"
+    ],
+    "definition": "Averages frames from multiple beam angles to reduce speckle and anisotropy, but can fill in useful shadowing behind calcifications and enhancement behind cysts.",
+    "category": "Technique"
+  },
+  {
+    "term": "Spigelian hernia",
+    "aliases": [],
+    "definition": "Hernia through the semilunar line at the lateral rectus margin, often hidden under the external oblique aponeurosis.",
+    "category": "Disease"
+  },
+  {
+    "term": "Spinoglenoid notch",
+    "aliases": [],
+    "definition": "Notch at the scapular spine base where a paralabral cyst can compress the suprascapular nerve, causing isolated infraspinatus atrophy.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Split tear",
+    "aliases": [
+      "longitudinal split"
+    ],
+    "definition": "Longitudinal tear dividing a tendon; a peroneus brevis split tear looks C- or boomerang-shaped around the longus.",
+    "category": "Injury"
+  },
+  {
+    "term": "Spring ligament",
+    "aliases": [
+      "plantar calcaneonavicular"
+    ],
+    "definition": "Ligament from sustentaculum tali to navicular deep to the posterior tibial tendon supporting the talar head; often torn with flatfoot.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Starry-sky pattern",
+    "aliases": [
+      "starry-sky"
+    ],
+    "definition": "Normal short-axis muscle: hypoechoic fibers with scattered bright dots of fibroadipose septa. Long axis shows a pennate or feathery pattern.",
+    "category": "Sign"
+  },
+  {
+    "term": "Stener lesion",
+    "aliases": [],
+    "definition": "Torn thumb MCP ulnar collateral ligament displaced superficial to the adductor aponeurosis; blocks healing and usually needs surgery.",
+    "category": "Injury"
+  },
+  {
+    "term": "Stoplight appearance",
+    "aliases": [
+      "traffic light appearance",
+      "stoplight"
+    ],
+    "definition": "Vertically stacked round hypoechoic C5-C7 roots between the anterior and middle scalenes at the interscalene level.",
+    "category": "Sign"
+  },
+  {
+    "term": "Stress fracture",
+    "aliases": [],
+    "definition": "Bone stress injury showing periosteal elevation, hypoechoic cuff, cortical irregularity and hyperemia before radiographic change.",
+    "category": "Injury"
+  },
+  {
+    "term": "Stump neuroma",
+    "aliases": [
+      "end-bulb",
+      "terminal neuroma",
+      "traumatic neuroma"
+    ],
+    "definition": "Bulbous hypoechoic mass at the end of a transected nerve from disorganized axonal regrowth.",
+    "category": "Injury"
+  },
+  {
+    "term": "Subacromial impingement",
+    "aliases": [
+      "impingement"
+    ],
+    "definition": "Bursa and cuff bunching against the lateral acromion during abduction instead of gliding smoothly; shown dynamically.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Subacromial-subdeltoid bursa",
+    "aliases": [
+      "subacromial bursa",
+      "subacromial-subdeltoid"
+    ],
+    "definition": "Bursa between the deltoid/acromion and rotator cuff; normally a thin hypoechoic line under 2 mm between fat layers. Does not normally communicate with the biceps sheath unless the cuff is torn.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Subscapularis tendon",
+    "aliases": [
+      "subscapularis"
+    ],
+    "definition": "Anterior cuff tendon inserting on the lesser tuberosity; viewed with external rotation. Tears allow medial dislocation of the biceps tendon.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Superior peroneal retinaculum",
+    "aliases": [],
+    "definition": "Band holding peroneal tendons in the retromalleolar groove; tears allow anterior dislocation, sometimes with a fibular cortical fragment.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Suprapatellar recess",
+    "aliases": [
+      "suprapatellar"
+    ],
+    "definition": "Largest knee joint recess, deep to the quadriceps tendon between fat pads; scanned sagittally with 20-30 degrees flexion to detect effusion.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Suprascapular nerve",
+    "aliases": [],
+    "definition": "Supplies the supraspinatus and infraspinatus; compressible at the suprascapular or spinoglenoid notch.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Suprascapular notch",
+    "aliases": [],
+    "definition": "Notch on the superior scapula; compression here affects both supraspinatus and infraspinatus.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Supraspinatus tendon",
+    "aliases": [
+      "supraspinatus"
+    ],
+    "definition": "Rotator cuff tendon inserting on the superior facet of the greater tuberosity; most commonly torn, typically anteriorly about 1-1.5 cm behind the biceps tendon. Seen best in the modified Crass position.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Syndesmotic sprain",
+    "aliases": [
+      "syndesmotic"
+    ],
+    "definition": "Tear of the anterior inferior tibiofibular ligament from external rotation, with tibiofibular gap widening on stress.",
+    "category": "Injury"
+  },
+  {
+    "term": "Synovitis",
+    "aliases": [
+      "synovial hypertrophy"
+    ],
+    "definition": "Abnormal hypoechoic intra-articular tissue that is nondisplaceable and poorly compressible and may show Doppler signal.",
+    "category": "Disease"
+  },
+  {
+    "term": "Tail sign",
+    "aliases": [],
+    "definition": "A nerve tapering into and out of a fusiform mass, indicating a peripheral nerve sheath tumor.",
+    "category": "Sign"
+  },
+  {
+    "term": "Target sign",
+    "aliases": [
+      "target appearance",
+      "bull's-eye"
+    ],
+    "definition": "In nerve sheath tumors, a hyperechoic fibrous center with hypoechoic periphery (more often neurofibroma). In rectus femoris strain, edema surrounding the central aponeurosis.",
+    "category": "Sign"
+  },
+  {
+    "term": "Tarsal tunnel",
+    "aliases": [],
+    "definition": "Medial ankle tunnel under the flexor retinaculum; order: Tom, Dick, And Very Nervous Harry (tibialis posterior, FDL, artery, vein, nerve, FHL).",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Tarsal tunnel syndrome",
+    "aliases": [],
+    "definition": "Tibial nerve compression in the tarsal tunnel, e.g. by a ganglion, causing plantar burning and paresthesias.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Tendinosis",
+    "aliases": [
+      "tendinopathy"
+    ],
+    "definition": "Degenerative tendon disease: thickening, hypoechogenicity, loss of fibrillar pattern and possible neovascularity with preserved fiber continuity.",
+    "category": "Disease"
+  },
+  {
+    "term": "Tendon xanthoma",
+    "aliases": [
+      "xanthomas"
+    ],
+    "definition": "Lipid deposits in tendons in familial hypercholesterolemia, causing painless fusiform Achilles thickening.",
+    "category": "Disease"
+  },
+  {
+    "term": "Tennis leg",
+    "aliases": [],
+    "definition": "Tear of the distal medial gastrocnemius at its aponeurosis with fluid between gastrocnemius and soleus.",
+    "category": "Injury"
+  },
+  {
+    "term": "Tenosynovial giant cell tumor",
+    "aliases": [
+      "giant cell tumor",
+      "pigmented villonodular synovitis"
+    ],
+    "definition": "Solid hypoechoic vascular mass beside a tendon that does not glide with it; most common solid hand mass.",
+    "category": "Disease"
+  },
+  {
+    "term": "Teres minor",
+    "aliases": [],
+    "definition": "Posterior cuff muscle inserting on the inferior facet of the greater tuberosity, supplied by the axillary nerve; isolated atrophy suggests quadrilateral space syndrome.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Thompson test",
+    "aliases": [],
+    "definition": "Squeezing the calf normally causes passive plantar flexion; absent plantar flexion (a positive test) indicates complete Achilles tendon rupture.",
+    "category": "Technique"
+  },
+  {
+    "term": "Tibial tuberosity",
+    "aliases": [
+      "tibial tubercle"
+    ],
+    "definition": "Anterior proximal tibia insertion of the patellar tendon; apophysis involved in Osgood-Schlatter disease.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Tophus",
+    "aliases": [
+      "tophi",
+      "tophaceous"
+    ],
+    "definition": "Gout deposit: heterogeneous hyperechoic aggregate with a hypoechoic rim, like wet sugar clumps.",
+    "category": "Disease"
+  },
+  {
+    "term": "Transient synovitis",
+    "aliases": [],
+    "definition": "Self-limited childhood hip effusion often after a viral illness; a diagnosis of exclusion after septic arthritis is ruled out.",
+    "category": "Disease"
+  },
+  {
+    "term": "Trendelenburg gait",
+    "aliases": [],
+    "definition": "Pelvic drop on the opposite side during stance from hip abductor weakness, e.g. a gluteus medius tear.",
+    "category": "Sign"
+  },
+  {
+    "term": "Trigger finger",
+    "aliases": [],
+    "definition": "Stenosing tenosynovitis at a thickened, hypoechoic A1 pulley causing catching on flexion.",
+    "category": "Disease"
+  },
+  {
+    "term": "Triggering",
+    "aliases": [
+      "locking",
+      "catching"
+    ],
+    "definition": "A finger that catches or locks in flexion and then releases; the hallmark of trigger finger from A1 pulley thickening.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Trochanteric bursa",
+    "aliases": [
+      "subgluteus maximus bursa"
+    ],
+    "definition": "Largest peritrochanteric bursa over the posterior facet, deep to the gluteus maximus and iliotibial band.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Ulnar collateral ligament",
+    "aliases": [
+      "UCL"
+    ],
+    "definition": "Medial elbow ligament (anterior band to the sublime tubercle) injured in throwers; at the thumb MCP joint, its tear causes gamekeeper thumb.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Ulnar nerve",
+    "aliases": [],
+    "definition": "Nerve passing through the cubital tunnel and Guyon canal; supplies fourth and fifth finger sensation.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Valgus stress",
+    "aliases": [
+      "valgus stress",
+      "dynamic valgus stress"
+    ],
+    "definition": "Outward stress at the knee or elbow to test the medial collateral or ulnar collateral ligament; abnormal medial joint gapping versus the other side indicates a tear.",
+    "category": "Technique"
+  },
+  {
+    "term": "Valsalva maneuver",
+    "aliases": [
+      "Valsalva"
+    ],
+    "definition": "Bearing down to raise abdominal pressure during dynamic groin and abdominal wall scanning to make a hernia sac protrude.",
+    "category": "Technique"
+  },
+  {
+    "term": "Venous malformation",
+    "aliases": [],
+    "definition": "Compressible channels with slow venous flow that enlarge with dependency and may contain shadowing phleboliths.",
+    "category": "Disease"
+  },
+  {
+    "term": "Wartenberg syndrome",
+    "aliases": [
+      "cheiralgia paresthetica"
+    ],
+    "definition": "Superficial radial nerve compression (e.g. tight watch strap) causing dorsoradial hand numbness.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Wet sugar clumps",
+    "aliases": [
+      "wet sugar"
+    ],
+    "definition": "Description of gouty tophi: heterogeneous hyperechoic aggregates often with a hypoechoic or anechoic rim.",
+    "category": "Sign"
+  },
+  {
+    "term": "Wrist drop",
+    "aliases": [],
+    "definition": "Inability to extend the wrist, typically from radial nerve injury in the spiral groove of the humerus, such as after a midshaft humeral fracture.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Wrist-to-forearm ratio",
+    "aliases": [
+      "wrist-to-forearm"
+    ],
+    "definition": "Median nerve CSA at the carpal tunnel inlet divided by CSA at the pronator quadratus; about 1.4 or greater supports carpal tunnel syndrome, useful when nerves are diffusely enlarged.",
+    "category": "Measurement"
+  }
+]

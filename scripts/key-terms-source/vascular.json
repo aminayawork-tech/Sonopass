@@ -1,0 +1,1892 @@
+[
+  {
+    "term": "Abdominal aortic aneurysm (AAA)",
+    "aliases": [
+      "AAA"
+    ],
+    "definition": "Dilation of the abdominal aorta, commonly defined as an infrarenal diameter of 3.0 cm or more. Measured outer wall to outer wall.",
+    "category": "Disease"
+  },
+  {
+    "term": "Aberrant right subclavian artery",
+    "aliases": [
+      "arteria lusoria"
+    ],
+    "definition": "Variant arising as the last arch branch and passing behind the esophagus; can cause dysphagia.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Acceleration time",
+    "aliases": [],
+    "definition": "Time from the start of systole to the early systolic peak. A prolonged acceleration time in intrarenal arteries indicates a tardus-parvus waveform from upstream stenosis.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Accessory renal artery",
+    "aliases": [
+      "accessory renal arteries"
+    ],
+    "definition": "An additional renal artery, present in roughly a quarter to a third of people, often not seen on duplex.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Acoustic shadowing",
+    "aliases": [
+      "shadowing",
+      "acoustic shadow"
+    ],
+    "definition": "Dark area behind a strong reflector or attenuator such as calcified plaque.",
+    "category": "Physics"
+  },
+  {
+    "term": "Acute limb ischemia",
+    "aliases": [],
+    "definition": "Sudden loss of limb perfusion, usually from embolism or in situ thrombosis. Sensory loss beyond the toes and muscle weakness mean an immediately threatened limb.",
+    "category": "Disease"
+  },
+  {
+    "term": "Acute thrombus",
+    "aliases": [
+      "acute DVT"
+    ],
+    "definition": "Fresh clot: hypoechoic or anechoic, loosely attached, distends the vein and makes it noncompressible.",
+    "category": "Sign"
+  },
+  {
+    "term": "Acute tubular necrosis",
+    "aliases": [],
+    "definition": "Kidney injury that, in transplants, can raise the intrarenal resistive index, as can rejection and obstruction.",
+    "category": "Disease"
+  },
+  {
+    "term": "Adductor canal",
+    "aliases": [],
+    "definition": "Muscular canal in the distal thigh carrying the femoral artery and vein; a common SFA disease site and where the femoral vein is hard to compress.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "ALARA",
+    "aliases": [],
+    "definition": "'As low as reasonably achievable': use the minimum output and scan time needed for a diagnostic exam.",
+    "category": "Physics"
+  },
+  {
+    "term": "Aliasing",
+    "aliases": [
+      "aliased"
+    ],
+    "definition": "Wraparound of high-velocity Doppler signals when the shift exceeds the Nyquist limit. Fixes include raising the scale, lowering the frequency or shifting the baseline.",
+    "category": "Physics"
+  },
+  {
+    "term": "Allen test",
+    "aliases": [
+      "modified Allen test"
+    ],
+    "definition": "Assesses palmar arch patency by compressing the radial artery and checking digit perfusion via the ulnar artery (with PPG or Doppler in the modified test).",
+    "category": "Technique"
+  },
+  {
+    "term": "Amaurosis fugax",
+    "aliases": [
+      "transient monocular blindness"
+    ],
+    "definition": "Temporary painless loss of vision in one eye, often described as a shade coming down. Usually caused by emboli to the ophthalmic artery from the ipsilateral ICA.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Aneurysm",
+    "aliases": [
+      "aneurysmal"
+    ],
+    "definition": "A permanent localized dilation of an artery involving all wall layers; may be fusiform or saccular and often lined with mural thrombus.",
+    "category": "Disease"
+  },
+  {
+    "term": "Angina",
+    "aliases": [],
+    "definition": "Chest pain from myocardial ischemia. Coronary-subclavian steal can cause angina when arm exercise reverses flow in an internal mammary artery bypass graft.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Ankle-brachial index (ABI)",
+    "aliases": [
+      "ABI",
+      "ankle-brachial index"
+    ],
+    "definition": "Ankle systolic pressure divided by the higher brachial pressure. Normal about 1.0 or higher; falsely high (over about 1.3 to 1.4) with calcified arteries.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Anterior cerebral artery (ACA)",
+    "aliases": [
+      "ACA",
+      "A1 segment"
+    ],
+    "definition": "ICA terminal branch heading medially; A1 normally flows away from a temporal transducer.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Anterior tibial artery",
+    "aliases": [],
+    "definition": "Passes through the upper interosseous membrane into the anterior compartment and continues as the dorsalis pedis.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Aortic dissection",
+    "aliases": [
+      "Stanford type A",
+      "Stanford type B"
+    ],
+    "definition": "Dissection of the aortic wall. Stanford type A involves the ascending aorta (usually surgical); type B spares it, starting beyond the left subclavian artery.",
+    "category": "Disease"
+  },
+  {
+    "term": "Aortic regurgitation",
+    "aliases": [],
+    "definition": "Diastolic backflow into the left ventricle; severe cases cause holodiastolic flow reversal in both carotids.",
+    "category": "Disease"
+  },
+  {
+    "term": "Aortic stenosis",
+    "aliases": [
+      "aortic valve stenosis"
+    ],
+    "definition": "Narrowing of the aortic valve producing bilateral tardus-parvus carotid waveforms.",
+    "category": "Disease"
+  },
+  {
+    "term": "Aphasia",
+    "aliases": [
+      "difficulty finding words"
+    ],
+    "definition": "Loss or impairment of language (speaking or understanding). A hemispheric (anterior circulation) symptom, usually from the dominant, typically left, hemisphere supplied by the left ICA.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Arc of Riolan",
+    "aliases": [
+      "Riolan"
+    ],
+    "definition": "Collateral connecting the SMA and IMA via the middle and left colic arteries.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Arm claudication",
+    "aliases": [],
+    "definition": "Exercise-induced arm pain or fatigue from inadequate arterial inflow, classically from proximal subclavian disease; may be accompanied by dizziness in subclavian steal.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Arteriovenous fistula (AVF)",
+    "aliases": [
+      "arteriovenous fistula",
+      "AVF",
+      "fistula"
+    ],
+    "definition": "A direct connection between an artery and a vein: iatrogenic after puncture (pulsatile, arterialized venous flow and tissue vibration) or surgically created for dialysis access.",
+    "category": "Disease"
+  },
+  {
+    "term": "Arteriovenous malformation (AVM)",
+    "aliases": [
+      "AVM",
+      "malformation"
+    ],
+    "definition": "An abnormal tangle of vessels connecting arteries to veins without capillaries, producing high-velocity, low-resistance flow in feeding arteries.",
+    "category": "Disease"
+  },
+  {
+    "term": "Ascites",
+    "aliases": [],
+    "definition": "Fluid in the peritoneal cavity. Seen with portal hypertension and hepatic venous outflow obstruction (e.g., Budd-Chiari, hepatic vein stenosis after transplant).",
+    "category": "Sign"
+  },
+  {
+    "term": "Ataxia",
+    "aliases": [
+      "unsteady gait"
+    ],
+    "definition": "Loss of coordination, such as an unsteady gait. Reflects brainstem or cerebellar ischemia and suggests vertebrobasilar (posterior circulation) insufficiency.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Atheroembolism",
+    "aliases": [],
+    "definition": "Showering of cholesterol crystals or plaque debris from a proximal source into small distal arteries, causing blue toe syndrome with palpable pulses.",
+    "category": "Disease"
+  },
+  {
+    "term": "Atrial fibrillation",
+    "aliases": [],
+    "definition": "An irregular heart rhythm that predisposes to left atrial thrombus and arterial embolism; also makes ABI pressures vary beat to beat.",
+    "category": "Disease"
+  },
+  {
+    "term": "Atrophie blanche",
+    "aliases": [],
+    "definition": "Smooth, white, scarred areas of skin in chronic venous disease, classified with lipodermatosclerosis as CEAP C4b and signalling a higher ulcer risk.",
+    "category": "Sign"
+  },
+  {
+    "term": "Augmentation",
+    "aliases": [
+      "distal augmentation"
+    ],
+    "definition": "Increase in venous flow when a distal limb segment is squeezed; blunted response suggests obstruction between the compression and sampling sites.",
+    "category": "Technique"
+  },
+  {
+    "term": "Axial resolution",
+    "aliases": [],
+    "definition": "Ability to separate structures along the beam; equals half the spatial pulse length, improved by higher frequency and shorter pulses.",
+    "category": "Physics"
+  },
+  {
+    "term": "Baker cyst",
+    "aliases": [],
+    "definition": "A fluid collection in the popliteal fossa between the medial gastrocnemius and semimembranosus tendons; can compress vessels or rupture and mimic DVT.",
+    "category": "Disease"
+  },
+  {
+    "term": "Basilar artery",
+    "aliases": [],
+    "definition": "Formed by the vertebral arteries; insonated through the suboccipital window at about 80 to 110 mm with flow away from the transducer.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Bernoulli equation",
+    "aliases": [
+      "Bernoulli"
+    ],
+    "definition": "Energy conservation: as velocity rises in a stenosis, pressure falls. Simplified form: pressure gradient (mmHg) = 4 x velocity squared (m/s).",
+    "category": "Physics"
+  },
+  {
+    "term": "Bisferiens pulse",
+    "aliases": [
+      "bisferiens"
+    ],
+    "definition": "Two systolic peaks with a midsystolic dip, seen with aortic regurgitation (especially with stenosis) and hypertrophic obstructive cardiomyopathy.",
+    "category": "Sign"
+  },
+  {
+    "term": "Blue toe syndrome",
+    "aliases": [],
+    "definition": "Sudden painful blue discoloration of toes with palpable pulses, caused by atheroembolism (cholesterol or plaque microemboli) from a proximal source such as ulcerated plaque or aneurysm.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Bovine arch",
+    "aliases": [],
+    "definition": "Common origin of the brachiocephalic and left common carotid arteries, the most frequent aortic arch variant.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Brachiocephalic artery",
+    "aliases": [
+      "innominate artery",
+      "innominate"
+    ],
+    "definition": "First branch of the aortic arch, dividing into the right subclavian and right common carotid arteries.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Brain death",
+    "aliases": [
+      "cerebral circulatory arrest"
+    ],
+    "definition": "Irreversible loss of brain function. TCD supports it by showing oscillating (to-and-fro) flow or small systolic spikes with no net forward flow.",
+    "category": "Disease"
+  },
+  {
+    "term": "Bruit",
+    "aliases": [
+      "cervical bruit"
+    ],
+    "definition": "An audible whooshing sound over an artery caused by turbulent flow. A neck bruit can signal carotid bifurcation stenosis and is an accepted indication for carotid duplex.",
+    "category": "Sign"
+  },
+  {
+    "term": "Budd-Chiari syndrome",
+    "aliases": [
+      "Budd-Chiari"
+    ],
+    "definition": "Obstruction of hepatic venous outflow; the caudate lobe, which drains directly into the IVC, often enlarges.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Bypass graft",
+    "aliases": [
+      "vein graft",
+      "bypass"
+    ],
+    "definition": "A conduit routing blood around an obstruction. PSV over about 300 cm/s with a ratio over 3.5 or graft velocity under 45 cm/s marks a high-risk graft.",
+    "category": "Treatment"
+  },
+  {
+    "term": "Calf muscle pump",
+    "aliases": [],
+    "definition": "Contraction of calf muscles propels venous blood toward the heart; competent valves prevent backflow on relaxation.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Caput medusae",
+    "aliases": [],
+    "definition": "Dilated veins radiating from the umbilicus via a recanalized paraumbilical vein, a sign of portal hypertension.",
+    "category": "Sign"
+  },
+  {
+    "term": "Carotid artery stenting",
+    "aliases": [
+      "stenting"
+    ],
+    "definition": "Placement of a stent across a carotid stenosis, pressing plaque against the wall; usually with embolic protection.",
+    "category": "Treatment"
+  },
+  {
+    "term": "Carotid body tumor",
+    "aliases": [
+      "paraganglioma"
+    ],
+    "definition": "A highly vascular paraganglioma at the carotid bifurcation that splays the ICA and ECA apart, with internal low-resistance flow usually fed by ECA branches.",
+    "category": "Disease"
+  },
+  {
+    "term": "Carotid bulb",
+    "aliases": [
+      "bulb"
+    ],
+    "definition": "Widened segment at the carotid bifurcation, normally showing flow separation with transient reversal along the outer wall.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Carotid endarterectomy",
+    "aliases": [
+      "endarterectomy"
+    ],
+    "definition": "Surgical removal of carotid plaque with the intima and inner media through an arteriotomy, often closed with a patch.",
+    "category": "Treatment"
+  },
+  {
+    "term": "Cavernosal artery",
+    "aliases": [
+      "cavernosal arteries"
+    ],
+    "definition": "Penile artery evaluated after vasoactive injection; PSV below about 25 cm/s suggests arterial insufficiency, above about 35 cm/s is normal.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Cavernous transformation",
+    "aliases": [],
+    "definition": "A network of periportal collateral veins after chronic portal vein occlusion that carries hepatopetal flow around the blocked segment.",
+    "category": "Disease"
+  },
+  {
+    "term": "CEAP classification",
+    "aliases": [
+      "CEAP"
+    ],
+    "definition": "Clinical-Etiologic-Anatomic-Pathophysiologic classification of chronic venous disease; clinical classes run C0 to C6 (e.g., C3 edema, C4a pigmentation, C4b lipodermatosclerosis, C5 healed ulcer, C6 active ulcer).",
+    "category": "Measurement"
+  },
+  {
+    "term": "Celiac artery",
+    "aliases": [
+      "celiac trunk",
+      "celiac"
+    ],
+    "definition": "First major anterior branch of the abdominal aorta, dividing into the left gastric, common hepatic and splenic arteries (seagull sign); normally low-resistance.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Central venous catheter",
+    "aliases": [
+      "PICC",
+      "central venous catheters"
+    ],
+    "definition": "Catheter in a large central vein (including PICC lines); the main cause of secondary upper extremity DVT and central venous stenosis.",
+    "category": "Treatment"
+  },
+  {
+    "term": "Central venous stenosis",
+    "aliases": [],
+    "definition": "Narrowing of the subclavian or brachiocephalic vein, often from prior catheters, causing arm swelling and chest wall collaterals with loss of phasicity.",
+    "category": "Disease"
+  },
+  {
+    "term": "Cerebral hyperperfusion syndrome",
+    "aliases": [
+      "hyperperfusion"
+    ],
+    "definition": "Headache, seizures or hemorrhage after correction of a severe carotid stenosis because chronically dilated arterioles cannot constrict; TCD shows MCA velocity markedly above baseline.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Cerebral vasospasm",
+    "aliases": [
+      "vasospasm"
+    ],
+    "definition": "Narrowing of intracranial arteries, typically 3 to 14 days after subarachnoid hemorrhage (peaking around days 7 to 10). TCD shows high velocities with a Lindegaard ratio above 3.",
+    "category": "Disease"
+  },
+  {
+    "term": "Chronic post-thrombotic change",
+    "aliases": [
+      "chronic thrombus",
+      "synechiae",
+      "webs"
+    ],
+    "definition": "Residual findings months after DVT: thick echogenic walls, webs or synechiae, a contracted or partly recanalized lumen and collaterals.",
+    "category": "Sign"
+  },
+  {
+    "term": "Chronic venous insufficiency",
+    "aliases": [
+      "venous insufficiency"
+    ],
+    "definition": "Ambulatory venous hypertension from valve reflux and/or obstruction, leading to edema, skin changes and ulceration.",
+    "category": "Disease"
+  },
+  {
+    "term": "Circle of Willis",
+    "aliases": [],
+    "definition": "Arterial ring at the brain base linking the carotid and vertebrobasilar systems via the communicating arteries; provides collateral flow.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Claudication",
+    "aliases": [
+      "intermittent claudication"
+    ],
+    "definition": "Reproducible muscle pain or cramping with exercise that is relieved by rest, caused by arterial insufficiency. The muscle group affected points to the level of disease (e.g., calf pain often means SFA disease).",
+    "category": "Symptom"
+  },
+  {
+    "term": "Cold immersion test",
+    "aliases": [
+      "cold immersion"
+    ],
+    "definition": "Measures digit temperature recovery after immersing hands in ice water; delayed recovery suggests vasospasm (Raynaud).",
+    "category": "Technique"
+  },
+  {
+    "term": "Common carotid artery (CCA)",
+    "aliases": [
+      "CCA"
+    ],
+    "definition": "Artery supplying the head; normally low-resistance with forward diastolic flow because 70 to 80% of its flow enters the ICA.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Common femoral vein (CFV)",
+    "aliases": [
+      "CFV",
+      "common femoral vein"
+    ],
+    "definition": "Formed by the femoral and deep femoral veins; continues as the external iliac vein above the inguinal ligament.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Compression maneuver",
+    "aliases": [
+      "compressibility",
+      "compression exam"
+    ],
+    "definition": "Transducer pressure in transverse view every 1 to 2 cm along deep veins; full wall coaptation means no thrombus.",
+    "category": "Technique"
+  },
+  {
+    "term": "Compression therapy",
+    "aliases": [
+      "compression bandaging",
+      "compression stockings"
+    ],
+    "definition": "External compression for venous disease; ABI should be checked first because compression can worsen arterial ischemia.",
+    "category": "Treatment"
+  },
+  {
+    "term": "Continuity principle",
+    "aliases": [
+      "continuity"
+    ],
+    "definition": "Volume flow equals area x velocity and stays constant, so reducing area raises velocity proportionally.",
+    "category": "Physics"
+  },
+  {
+    "term": "Continuous-wave Doppler (CW)",
+    "aliases": [
+      "continuous-wave",
+      "CW"
+    ],
+    "definition": "Doppler transmitting and receiving continuously with separate elements; no aliasing but no depth resolution.",
+    "category": "Physics"
+  },
+  {
+    "term": "Contrast-enhanced ultrasound",
+    "aliases": [
+      "microbubbles",
+      "contrast agent"
+    ],
+    "definition": "Imaging with intravascular microbubble agents, using low MI to detect slow flow such as endoleaks.",
+    "category": "Technique"
+  },
+  {
+    "term": "Corona phlebectatica",
+    "aliases": [],
+    "definition": "A fan-shaped pattern of small dilated intradermal veins around the ankle or foot, an early sign of chronic venous disease.",
+    "category": "Sign"
+  },
+  {
+    "term": "Coronary-subclavian steal",
+    "aliases": [],
+    "definition": "Reversal of flow in an internal mammary artery coronary bypass graft due to proximal subclavian stenosis, diverting blood from the heart to the arm and causing angina.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Cyanosis",
+    "aliases": [
+      "cyanotic",
+      "blue discoloration"
+    ],
+    "definition": "Bluish skin discoloration from deoxygenated blood. Seen in blue toe syndrome, phlegmasia cerulea dolens and vasospastic attacks.",
+    "category": "Sign"
+  },
+  {
+    "term": "D-dimer",
+    "aliases": [],
+    "definition": "A fibrin breakdown product. A negative high-sensitivity D-dimer with low pretest probability essentially excludes DVT; a positive result is nonspecific.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Deep femoral artery",
+    "aliases": [
+      "profunda femoris"
+    ],
+    "definition": "Supplies the thigh and is the main collateral source around SFA occlusion via geniculate branches.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Deep vein thrombosis (DVT)",
+    "aliases": [
+      "DVT"
+    ],
+    "definition": "Thrombus in a deep vein. Primary duplex criterion is noncompressibility. Proximal (iliac, femoral, popliteal) DVT carries the greatest pulmonary embolism risk.",
+    "category": "Disease"
+  },
+  {
+    "term": "Dicrotic notch",
+    "aliases": [],
+    "definition": "The small notch on the downslope of an arterial pulse or PPG waveform. Its loss suggests proximal obstruction; a notch high near the peak (peaked pulse) suggests increased vasomotor tone.",
+    "category": "Sign"
+  },
+  {
+    "term": "Diplopia",
+    "aliases": [
+      "double vision"
+    ],
+    "definition": "Double vision. Together with vertigo, ataxia and dysarthria it suggests vertebrobasilar (posterior circulation) ischemia rather than a carotid territory event.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Dissection",
+    "aliases": [
+      "arterial dissection",
+      "intimal flap"
+    ],
+    "definition": "A tear in the intima that lets blood enter the wall, creating a mobile intimal flap and true and false lumens, or an intramural hematoma narrowing the lumen.",
+    "category": "Disease"
+  },
+  {
+    "term": "Dizziness",
+    "aliases": [],
+    "definition": "A nonspecific feeling of lightheadedness or imbalance. With arm exercise or head turning it can suggest subclavian steal or positional vertebral artery compression.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Doppler angle",
+    "aliases": [
+      "angle correction",
+      "insonation angle"
+    ],
+    "definition": "Angle between the beam and flow; should be 60 degrees or less for velocity measurement, with the cursor aligned to local flow direction.",
+    "category": "Physics"
+  },
+  {
+    "term": "Dysarthria",
+    "aliases": [
+      "slurred speech"
+    ],
+    "definition": "Slurred or poorly articulated speech from impaired muscle control. A posterior circulation (vertebrobasilar) symptom when combined with vertigo, diplopia and ataxia.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Dysphagia",
+    "aliases": [],
+    "definition": "Difficulty swallowing. An aberrant right subclavian artery passing behind the esophagus can occasionally cause it.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Edema",
+    "aliases": [
+      "swelling"
+    ],
+    "definition": "Swelling from excess interstitial fluid. Nonspecific; causes include venous obstruction or insufficiency, lymphedema, heart failure and hypoproteinemia.",
+    "category": "Sign"
+  },
+  {
+    "term": "Embolism",
+    "aliases": [
+      "embolus",
+      "emboli"
+    ],
+    "definition": "Blockage by material carried in the bloodstream. Arterial emboli often come from the heart in atrial fibrillation and lodge at branch points such as the common femoral bifurcation.",
+    "category": "Disease"
+  },
+  {
+    "term": "End-diastolic velocity (EDV)",
+    "aliases": [
+      "EDV",
+      "end-diastolic velocity"
+    ],
+    "definition": "Velocity at the end of diastole; an ICA EDV above about 100 cm/s supports a 70% or greater stenosis.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Endoleak",
+    "aliases": [
+      "endoleaks"
+    ],
+    "definition": "Persistent flow in the aneurysm sac outside an endograft after EVAR. Type I: attachment site; II: branch vessel backfilling; III: device defect; IV: graft porosity.",
+    "category": "Disease"
+  },
+  {
+    "term": "Endotension",
+    "aliases": [],
+    "definition": "Growth of the aneurysm sac after EVAR without a visible endoleak; requires further evaluation.",
+    "category": "Disease"
+  },
+  {
+    "term": "Endovascular aneurysm repair (EVAR)",
+    "aliases": [
+      "EVAR"
+    ],
+    "definition": "Repair of an aneurysm with a stent graft placed through the arteries. Success means a stable or shrinking sac with no flow outside the graft.",
+    "category": "Treatment"
+  },
+  {
+    "term": "Endovenous heat-induced thrombosis (EHIT)",
+    "aliases": [
+      "EHIT"
+    ],
+    "definition": "Thrombus extending from a thermally ablated superficial vein across the junction into the deep vein, checked on early post-ablation duplex.",
+    "category": "Disease"
+  },
+  {
+    "term": "Endovenous thermal ablation",
+    "aliases": [
+      "thermal ablation",
+      "endothermal"
+    ],
+    "definition": "Closure of a refluxing superficial vein with a heat-generating catheter, guided by ultrasound.",
+    "category": "Treatment"
+  },
+  {
+    "term": "Ensemble length",
+    "aliases": [
+      "ensemble",
+      "packet"
+    ],
+    "definition": "Number of pulses per color line; longer ensembles improve slow-flow detection but lower frame rate.",
+    "category": "Physics"
+  },
+  {
+    "term": "External carotid artery (ECA)",
+    "aliases": [
+      "ECA"
+    ],
+    "definition": "Supplies the face and scalp; high-resistance waveform with cervical branches, confirmed with a temporal tap.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "External iliac artery endofibrosis",
+    "aliases": [
+      "endofibrosis"
+    ],
+    "definition": "Intimal fibrosis of the external iliac artery in endurance cyclists, causing symptoms and pressure drops only at maximal exertion.",
+    "category": "Disease"
+  },
+  {
+    "term": "Fibromuscular dysplasia (FMD)",
+    "aliases": [
+      "FMD",
+      "string-of-beads"
+    ],
+    "definition": "A nonatherosclerotic arteriopathy, usually in young to middle-aged women, giving a beaded (string-of-beads) appearance of the mid-to-distal renal or internal carotid artery.",
+    "category": "Disease"
+  },
+  {
+    "term": "Flow separation",
+    "aliases": [
+      "boundary layer"
+    ],
+    "definition": "A zone of transient reversed flow along the outer wall of the carotid bulb, a normal finding.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Free-floating thrombus",
+    "aliases": [
+      "free-floating"
+    ],
+    "definition": "A mobile thrombus tail not attached to the vein wall, with higher embolic risk; a critical finding to report.",
+    "category": "Sign"
+  },
+  {
+    "term": "Gangrene",
+    "aliases": [
+      "venous gangrene"
+    ],
+    "definition": "Tissue death from loss of blood supply. Venous gangrene can follow phlegmasia cerulea dolens when venous outflow obstruction compromises arterial perfusion.",
+    "category": "Sign"
+  },
+  {
+    "term": "Giacomini vein",
+    "aliases": [
+      "intersaphenous vein"
+    ],
+    "definition": "A thigh extension of the small saphenous vein that connects to the great saphenous vein and can carry reflux between them.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Giant cell arteritis",
+    "aliases": [],
+    "definition": "Large-vessel vasculitis in patients over about 50 with headache, jaw claudication and high sedimentation rate. Duplex shows a noncompressible hypoechoic halo around the temporal artery lumen.",
+    "category": "Disease"
+  },
+  {
+    "term": "Great saphenous vein (GSV)",
+    "aliases": [
+      "GSV",
+      "great saphenous vein"
+    ],
+    "definition": "The longest superficial vein, starting anterior to the medial malleolus and joining the common femoral vein at the saphenofemoral junction.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Halo sign",
+    "aliases": [
+      "halo"
+    ],
+    "definition": "A hypoechoic ring of wall edema around the temporal artery lumen that does not disappear with compression; characteristic of giant cell arteritis.",
+    "category": "Sign"
+  },
+  {
+    "term": "Headache",
+    "aliases": [],
+    "definition": "Head pain. A new temporal headache in an older patient suggests giant cell arteritis; a severe ipsilateral headache after endarterectomy suggests cerebral hyperperfusion syndrome.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Hematoma",
+    "aliases": [],
+    "definition": "An extravascular collection of blood with no internal flow and no connection to the vessel.",
+    "category": "Disease"
+  },
+  {
+    "term": "Hematuria",
+    "aliases": [],
+    "definition": "Blood in the urine. With left flank pain it can suggest nutcracker syndrome (left renal vein compression).",
+    "category": "Symptom"
+  },
+  {
+    "term": "Hepatofugal",
+    "aliases": [],
+    "definition": "Flow away from the liver in the portal system, a sign of portal hypertension.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Hepatopetal",
+    "aliases": [],
+    "definition": "Flow toward the liver, the normal direction in the portal vein.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Hyperemia",
+    "aliases": [
+      "hyperemic"
+    ],
+    "definition": "Increased blood flow. On TCD, high MCA velocities with a Lindegaard ratio below 3 suggest hyperemia rather than vasospasm.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Hyperpigmentation",
+    "aliases": [
+      "pigmentation"
+    ],
+    "definition": "Brownish skin discoloration of the lower leg from hemosiderin deposition in chronic venous hypertension (CEAP C4a).",
+    "category": "Sign"
+  },
+  {
+    "term": "Hypothenar hammer syndrome",
+    "aliases": [],
+    "definition": "Ulnar artery aneurysm or thrombosis over the hook of the hamate from repeated blunt trauma to the heel of the hand, with emboli to the ring and little fingers.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "ICA/CCA ratio",
+    "aliases": [
+      "ICA/CCA"
+    ],
+    "definition": "ICA PSV divided by distal CCA PSV. Helps when velocities are globally changed; about 2 to 4 suggests 50 to 69% and above 4 suggests 70% or greater stenosis (SRU).",
+    "category": "Measurement"
+  },
+  {
+    "term": "In-stent restenosis",
+    "aliases": [],
+    "definition": "Renarrowing within a stent, often graded with higher velocity thresholds than for a native ICA.",
+    "category": "Disease"
+  },
+  {
+    "term": "Infected (mycotic) aneurysm",
+    "aliases": [
+      "mycotic",
+      "infected aneurysms"
+    ],
+    "definition": "An infected aneurysm or pseudoaneurysm, typically saccular and irregular with fever, positive blood cultures and inflamed surrounding tissue.",
+    "category": "Disease"
+  },
+  {
+    "term": "Inferior mesenteric artery (IMA)",
+    "aliases": [
+      "IMA"
+    ],
+    "definition": "Aortic branch supplying the distal colon; a common source of type II endoleak after EVAR.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Inferior vena cava (IVC)",
+    "aliases": [
+      "IVC"
+    ],
+    "definition": "Large vein returning blood from the lower body to the right atrium; its obstruction causes bilateral continuous, nonphasic femoral venous flow.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Internal carotid artery (ICA)",
+    "aliases": [
+      "ICA"
+    ],
+    "definition": "Supplies the brain and eye; low-resistance waveform with continuous diastolic flow and no cervical branches.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Internal jugular vein (IJ)",
+    "aliases": [
+      "internal jugular vein"
+    ],
+    "definition": "Major neck vein lateral to the carotid artery draining the brain and face; site of Lemierre syndrome and catheter thrombus.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Intima-media thickness (IMT)",
+    "aliases": [
+      "IMT"
+    ],
+    "definition": "The thickness from the lumen-intima to the media-adventitia interface, measured on the far wall of the distal CCA (about 1 cm below the bulb), excluding plaque; a cardiovascular risk marker.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Ischemic rest pain",
+    "aliases": [
+      "rest pain"
+    ],
+    "definition": "Burning forefoot pain at rest, worse when supine and relieved by dangling the foot. Indicates severe arterial insufficiency (chronic limb-threatening ischemia).",
+    "category": "Symptom"
+  },
+  {
+    "term": "Jaw claudication",
+    "aliases": [],
+    "definition": "Jaw pain with chewing. A classic symptom of giant cell (temporal) arteritis in patients over about 50.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Klippel-Trenaunay syndrome",
+    "aliases": [],
+    "definition": "Congenital capillary malformation, limb overgrowth and venous malformations, often with a persistent lateral marginal vein; no significant AV fistulas.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Laminar flow",
+    "aliases": [
+      "laminar"
+    ],
+    "definition": "Orderly flow in layers, fastest at the center. Parabolic flow has a mean velocity half the centerline velocity.",
+    "category": "Physics"
+  },
+  {
+    "term": "Lateral resolution",
+    "aliases": [],
+    "definition": "Ability to separate side-by-side structures; best at the focal zone where the beam is narrowest.",
+    "category": "Physics"
+  },
+  {
+    "term": "Left ventricular assist device (LVAD)",
+    "aliases": [
+      "LVAD"
+    ],
+    "definition": "A pump supporting the heart; continuous-flow devices produce low-pulsatility, nearly continuous arterial waveforms.",
+    "category": "Treatment"
+  },
+  {
+    "term": "Lemierre syndrome",
+    "aliases": [],
+    "definition": "Septic thrombophlebitis of the internal jugular vein after an oropharyngeal infection, often Fusobacterium, with risk of septic pulmonary emboli.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Leriche syndrome",
+    "aliases": [
+      "aortoiliac occlusive disease"
+    ],
+    "definition": "Distal aortic or bilateral iliac occlusion causing buttock and thigh claudication, erectile dysfunction and absent or diminished femoral pulses.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Lindegaard ratio",
+    "aliases": [],
+    "definition": "MCA mean velocity divided by ipsilateral extracranial ICA mean velocity. Above 3 indicates vasospasm (above 6 severe); below 3 with high MCA velocity suggests hyperemia.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Lipodermatosclerosis",
+    "aliases": [],
+    "definition": "Chronic fibrosis of the skin and subcutaneous fat from venous hypertension, giving a hard, pigmented lower leg with an inverted champagne-bottle shape (CEAP C4b).",
+    "category": "Sign"
+  },
+  {
+    "term": "Lymphedema",
+    "aliases": [],
+    "definition": "Swelling from impaired lymphatic drainage, e.g., after axillary surgery; not caused by venous obstruction.",
+    "category": "Disease"
+  },
+  {
+    "term": "May-Thurner syndrome",
+    "aliases": [
+      "iliac vein compression"
+    ],
+    "definition": "Compression of the left common iliac vein by the overlying right common iliac artery, predisposing to left leg DVT and cross-pelvic collaterals.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Mechanical index (MI)",
+    "aliases": [
+      "MI",
+      "mechanical index"
+    ],
+    "definition": "Indicator of nonthermal (cavitation) bioeffect risk; low MI preserves contrast microbubbles.",
+    "category": "Physics"
+  },
+  {
+    "term": "Median arcuate ligament syndrome",
+    "aliases": [
+      "median arcuate ligament"
+    ],
+    "definition": "Compression of the celiac artery by the median arcuate ligament, with velocities rising in expiration and falling in inspiration.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Mesenteric ischemia",
+    "aliases": [],
+    "definition": "Inadequate intestinal blood flow; chronic disease causes postprandial pain and weight loss, usually with multivessel disease because of collaterals.",
+    "category": "Disease"
+  },
+  {
+    "term": "Microembolic signal",
+    "aliases": [
+      "high-intensity transient signal",
+      "microembolic"
+    ],
+    "definition": "A short, unidirectional, high-intensity signal on TCD with a chirp or click, occurring randomly in the cardiac cycle; represents an embolus.",
+    "category": "Sign"
+  },
+  {
+    "term": "Middle cerebral artery (MCA)",
+    "aliases": [
+      "MCA"
+    ],
+    "definition": "Largest ICA terminal branch, insonated through the temporal window with flow toward the transducer.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Mirror-image artifact",
+    "aliases": [
+      "mirror artifact"
+    ],
+    "definition": "Duplicate of a structure placed deeper behind a strong specular reflector such as the pleura; a spectral mirror appears with a near 90-degree angle or high gain.",
+    "category": "Physics"
+  },
+  {
+    "term": "Monckeberg medial calcification",
+    "aliases": [
+      "Monckeberg",
+      "medial calcification"
+    ],
+    "definition": "Calcification of the arterial media, common in diabetes and renal failure, making tibial arteries noncompressible and ankle pressures (ABI) falsely high.",
+    "category": "Disease"
+  },
+  {
+    "term": "Mondor disease",
+    "aliases": [],
+    "definition": "Superficial thrombophlebitis of a chest wall vein, presenting as a tender cord on the lateral chest or breast; usually self-limited.",
+    "category": "Disease"
+  },
+  {
+    "term": "Monophasic waveform",
+    "aliases": [
+      "monophasic"
+    ],
+    "definition": "Single-direction waveform. A dampened monophasic signal with slow upstroke suggests proximal obstruction.",
+    "category": "Sign"
+  },
+  {
+    "term": "Myointimal hyperplasia",
+    "aliases": [
+      "neointimal hyperplasia"
+    ],
+    "definition": "Smooth muscle and fibrous tissue growth causing restenosis months after surgery or stenting.",
+    "category": "Disease"
+  },
+  {
+    "term": "NASCET method",
+    "aliases": [
+      "NASCET"
+    ],
+    "definition": "Percent stenosis = 1 minus residual lumen divided by the normal distal cervical ICA diameter; the angiographic standard many velocity criteria are based on.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Near occlusion",
+    "aliases": [
+      "string of flow"
+    ],
+    "definition": "A critically narrowed ICA with only a thin string of flow and a small distal ICA; velocities may be high, low or undetectable, so velocity criteria break down.",
+    "category": "Disease"
+  },
+  {
+    "term": "Negative predictive value (NPV)",
+    "aliases": [
+      "NPV",
+      "negative predictive value"
+    ],
+    "definition": "Proportion of negative tests that are true negatives.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Neovascularization",
+    "aliases": [],
+    "definition": "Growth of new small tortuous veins at a previous surgical ligation site, a common cause of varicose vein recurrence.",
+    "category": "Disease"
+  },
+  {
+    "term": "Nutcracker syndrome",
+    "aliases": [],
+    "definition": "Compression of the left renal vein between the SMA and aorta, causing flank pain, hematuria, and sometimes varicocele or pelvic congestion.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Nyquist limit",
+    "aliases": [
+      "Nyquist"
+    ],
+    "definition": "Half the PRF; Doppler shifts above it alias.",
+    "category": "Physics"
+  },
+  {
+    "term": "Ophthalmic artery",
+    "aliases": [],
+    "definition": "First major branch of the ICA, supplying the eye; a key ECA-to-ICA collateral pathway when the ICA is occluded.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Paget-Schroetter syndrome",
+    "aliases": [
+      "effort thrombosis"
+    ],
+    "definition": "Effort thrombosis of the subclavian-axillary vein from repetitive overhead activity, often with venous thoracic outlet compression.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Pallor",
+    "aliases": [
+      "pale"
+    ],
+    "definition": "Paleness of the skin from reduced blood flow. Sudden pallor with pain suggests acute arterial occlusion; finger pallor in the cold suggests Raynaud phenomenon.",
+    "category": "Sign"
+  },
+  {
+    "term": "Palmar arch",
+    "aliases": [
+      "superficial palmar arch"
+    ],
+    "definition": "Arterial arcades in the hand connecting the radial and ulnar arteries.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Parkes Weber syndrome",
+    "aliases": [],
+    "definition": "Congenital limb overgrowth with capillary malformation and significant arteriovenous fistulas producing arterialized venous flow.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Patent foramen ovale (PFO)",
+    "aliases": [
+      "PFO",
+      "foramen ovale"
+    ],
+    "definition": "An opening between the atria that can allow right-to-left shunting. Detected on TCD when agitated saline bubbles appear in the MCA.",
+    "category": "Disease"
+  },
+  {
+    "term": "Peak systolic velocity (PSV)",
+    "aliases": [
+      "PSV",
+      "peak systolic velocity"
+    ],
+    "definition": "Highest velocity in systole; the main parameter for grading stenosis (e.g., ICA PSV 125 to 230 cm/s with plaque suggests 50 to 69% stenosis by SRU criteria).",
+    "category": "Measurement"
+  },
+  {
+    "term": "Pelvic congestion syndrome",
+    "aliases": [
+      "pelvic congestion"
+    ],
+    "definition": "Chronic pelvic pain from incompetent, usually left, ovarian veins with pelvic and vulvar varices.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Perforating veins",
+    "aliases": [
+      "perforator",
+      "perforators"
+    ],
+    "definition": "Veins connecting superficial to deep veins through the fascia; named groups include Dodd (distal thigh), Boyd (below the knee) and Cockett (lower medial leg).",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Peripheral artery disease (PAD)",
+    "aliases": [
+      "PAD"
+    ],
+    "definition": "Atherosclerotic narrowing or occlusion of limb arteries. In the leg it most often affects the distal SFA at the adductor canal; in diabetics it is mainly tibial.",
+    "category": "Disease"
+  },
+  {
+    "term": "Phasicity",
+    "aliases": [
+      "phasic",
+      "respiratory phasicity"
+    ],
+    "definition": "Normal variation of venous flow with respiration; continuous nonphasic flow suggests obstruction central to the probe.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Phlegmasia alba dolens",
+    "aliases": [],
+    "definition": "Extensive iliofemoral DVT with a painful, swollen, pale leg while arterial inflow is preserved.",
+    "category": "Disease"
+  },
+  {
+    "term": "Phlegmasia cerulea dolens",
+    "aliases": [],
+    "definition": "Massive venous outflow obstruction producing a painful, swollen, cyanotic limb that can compromise arterial inflow and progress to venous gangrene; a limb-threatening emergency.",
+    "category": "Disease"
+  },
+  {
+    "term": "Photoplethysmography (PPG)",
+    "aliases": [
+      "PPG"
+    ],
+    "definition": "Infrared light sensor recording changes in skin blood content; used for digital arterial waveforms and venous refill time.",
+    "category": "Technique"
+  },
+  {
+    "term": "Plaque ulceration",
+    "aliases": [
+      "ulceration",
+      "ulcerated plaque"
+    ],
+    "definition": "A crater or excavation in the plaque surface, ideally confirmed by color flow entering the defect. A potential source of emboli.",
+    "category": "Disease"
+  },
+  {
+    "term": "Poiseuille's law",
+    "aliases": [
+      "Poiseuille"
+    ],
+    "definition": "Resistance = 8 x viscosity x length / (pi x radius to the fourth power); radius has the greatest effect.",
+    "category": "Physics"
+  },
+  {
+    "term": "Popliteal artery entrapment syndrome",
+    "aliases": [
+      "popliteal artery entrapment"
+    ],
+    "definition": "Compression of the popliteal artery by an abnormal course medial to the medial head of the gastrocnemius or by an abnormal muscle slip; causes claudication in young active patients.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Portal hypertension",
+    "aliases": [],
+    "definition": "Increased portal venous pressure, usually from cirrhosis, with slow or reversed portal flow and portosystemic collaterals such as the left gastric vein and paraumbilical vein.",
+    "category": "Disease"
+  },
+  {
+    "term": "Portal vein",
+    "aliases": [
+      "main portal vein"
+    ],
+    "definition": "Formed by the splenic and superior mesenteric veins behind the pancreatic neck. Normal flow is hepatopetal, mildly phasic, about 15 to 40 cm/s.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Positive predictive value (PPV)",
+    "aliases": [
+      "PPV",
+      "positive predictive value"
+    ],
+    "definition": "Proportion of positive tests that are true positives; depends on disease prevalence.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Post-thrombotic syndrome",
+    "aliases": [],
+    "definition": "Chronic leg pain, swelling, skin changes and ulceration after DVT, caused by valve damage with reflux plus residual obstruction.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Posterior cerebral artery (PCA)",
+    "aliases": [
+      "P1 segment",
+      "posterior cerebral artery"
+    ],
+    "definition": "Terminal branch of the basilar artery; P1 normally flows toward a temporal transducer.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Posterior communicating artery",
+    "aliases": [
+      "PComm"
+    ],
+    "definition": "Connects the ICA with the posterior cerebral artery; can carry collateral flow from the posterior to the anterior circulation.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Power Doppler",
+    "aliases": [],
+    "definition": "Displays Doppler signal strength; sensitive to slow flow, angle-independent and does not alias, but shows no direction or velocity.",
+    "category": "Physics"
+  },
+  {
+    "term": "Priapism",
+    "aliases": [],
+    "definition": "Prolonged erection. High-flow (nonischemic) priapism follows trauma with an arterial jet; low-flow (ischemic) priapism is painful with little flow and is an emergency.",
+    "category": "Disease"
+  },
+  {
+    "term": "Pseudoaneurysm",
+    "aliases": [
+      "false aneurysm"
+    ],
+    "definition": "A contained rupture with a perivascular sac connected to the artery by a neck. Shows swirling (yin-yang) flow in the sac and to-and-fro flow in the neck.",
+    "category": "Disease"
+  },
+  {
+    "term": "Pseudoclaudication",
+    "aliases": [],
+    "definition": "Leg pain with walking that is not vascular, often from lumbar spinal stenosis. Suspected when exercise reproduces symptoms but ankle pressures do not fall.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Pulmonary embolism (PE)",
+    "aliases": [
+      "pulmonary embolism",
+      "PE"
+    ],
+    "definition": "Thrombus that travels to the pulmonary arteries, most often from proximal lower extremity DVT.",
+    "category": "Disease"
+  },
+  {
+    "term": "Pulsatility",
+    "aliases": [
+      "pulsatile"
+    ],
+    "definition": "Variation of flow with the cardiac cycle. Pulsatile leg venous flow suggests tricuspid regurgitation, heart failure or a local AV fistula.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Pulsatility index (PI)",
+    "aliases": [
+      "pulsatility index"
+    ],
+    "definition": "(PSV minus EDV) divided by mean velocity; a measure of downstream resistance used in TCD and peripheral studies.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Pulse repetition frequency (PRF)",
+    "aliases": [
+      "PRF"
+    ],
+    "definition": "Number of pulses sent per second; sets the Nyquist limit and falls with greater sample depth.",
+    "category": "Physics"
+  },
+  {
+    "term": "Pulse volume recording (PVR)",
+    "aliases": [
+      "PVR",
+      "pulse volume recordings"
+    ],
+    "definition": "Air plethysmography with a cuff inflated to about 60 to 65 mmHg recording limb volume change with each pulse; not affected by arterial calcification.",
+    "category": "Technique"
+  },
+  {
+    "term": "Raynaud phenomenon",
+    "aliases": [
+      "Raynaud"
+    ],
+    "definition": "Episodic vasospasm of the digits triggered by cold or stress, causing color changes (pallor, cyanosis, redness). Primary Raynaud is vasospastic only; secondary has an underlying disease.",
+    "category": "Disease"
+  },
+  {
+    "term": "Reactive hyperemia",
+    "aliases": [],
+    "definition": "Increased flow after a few minutes of thigh-cuff occlusion; an exercise alternative that lowers distal resistance to unmask lesions.",
+    "category": "Technique"
+  },
+  {
+    "term": "Reflux",
+    "aliases": [
+      "venous reflux",
+      "retrograde flow"
+    ],
+    "definition": "Abnormal retrograde venous flow through incompetent valves. Common cutoffs: over 0.5 s in superficial veins and over 1 s in femoral and popliteal veins.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Renal artery stenosis",
+    "aliases": [],
+    "definition": "Narrowing of the renal artery, usually atherosclerotic at the ostium or FMD in the mid-distal segment, a cause of renovascular hypertension.",
+    "category": "Disease"
+  },
+  {
+    "term": "Renal-aortic ratio (RAR)",
+    "aliases": [
+      "RAR",
+      "renal-aortic ratio"
+    ],
+    "definition": "Renal artery PSV divided by aortic PSV at the renal level. A ratio above 3.5 with high renal PSV and post-stenotic turbulence indicates a stenosis of 60% or more.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Renovascular hypertension",
+    "aliases": [],
+    "definition": "High blood pressure caused by renal artery stenosis. Normal main renal artery velocities do not fully exclude it because accessory arteries are often missed.",
+    "category": "Disease"
+  },
+  {
+    "term": "Resistive index (RI)",
+    "aliases": [
+      "RI",
+      "resistive index"
+    ],
+    "definition": "(PSV minus EDV) divided by PSV. An elevated intrarenal RI reflects increased downstream resistance and is nonspecific.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Reverberation artifact",
+    "aliases": [
+      "reverberation"
+    ],
+    "definition": "Evenly spaced false echoes from sound bouncing between strong reflectors, often in the near-field lumen.",
+    "category": "Physics"
+  },
+  {
+    "term": "Reynolds number",
+    "aliases": [
+      "Reynolds"
+    ],
+    "definition": "Density x velocity x diameter / viscosity; predicts when laminar flow becomes turbulent.",
+    "category": "Physics"
+  },
+  {
+    "term": "Rule of 6s",
+    "aliases": [],
+    "definition": "Dialysis fistula maturity criteria at about 6 weeks: flow at least 600 mL/min, vein diameter at least 6 mm and depth less than 6 mm from the skin.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Saphenofemoral junction",
+    "aliases": [],
+    "definition": "Where the great saphenous vein joins the common femoral vein in the groin.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Saphenopopliteal junction",
+    "aliases": [],
+    "definition": "Where the small saphenous vein joins the popliteal vein, usually a few centimeters above the knee crease.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Sclerotherapy",
+    "aliases": [
+      "sclerosant",
+      "sclerosants"
+    ],
+    "definition": "Injection of a sclerosant (e.g., polidocanol, sodium tetradecyl sulfate) that damages the endothelium so the vein closes and fibroses.",
+    "category": "Treatment"
+  },
+  {
+    "term": "Segmental pressures",
+    "aliases": [
+      "segmental limb pressures"
+    ],
+    "definition": "Systolic pressures at several cuff levels along the leg; a drop of more than about 20 to 30 mmHg between adjacent levels or sides localizes disease.",
+    "category": "Technique"
+  },
+  {
+    "term": "Seizure",
+    "aliases": [],
+    "definition": "Abnormal electrical brain activity. After carotid revascularization it can be a sign of cerebral hyperperfusion syndrome.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Sensitivity",
+    "aliases": [],
+    "definition": "Proportion of patients with disease who test positive (true positives / all with disease).",
+    "category": "Measurement"
+  },
+  {
+    "term": "Sickle cell anemia",
+    "aliases": [
+      "HbSS"
+    ],
+    "definition": "Inherited hemoglobin disorder. Children are screened with TCD using STOP criteria because high intracranial velocities predict stroke risk.",
+    "category": "Disease"
+  },
+  {
+    "term": "Small saphenous vein",
+    "aliases": [],
+    "definition": "Superficial vein starting behind the lateral malleolus, ascending the posterior calf and usually joining the popliteal vein at the saphenopopliteal junction.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Soleal sinus veins",
+    "aliases": [
+      "soleal"
+    ],
+    "definition": "Large valveless muscle veins in the soleus draining into the posterior tibial and peroneal veins; a common site for DVT to start.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Spaulding classification",
+    "aliases": [],
+    "definition": "Infection-control categories: noncritical devices (intact skin) need low-level disinfection, semicritical (mucous membranes) high-level disinfection.",
+    "category": "Technique"
+  },
+  {
+    "term": "Specificity",
+    "aliases": [],
+    "definition": "Proportion of patients without disease who test negative (true negatives / all without disease).",
+    "category": "Measurement"
+  },
+  {
+    "term": "Spectral broadening",
+    "aliases": [
+      "filled-in spectrum"
+    ],
+    "definition": "Widening of the range of velocities with filling of the spectral window, from disturbed or turbulent flow, or from a large sample volume or excess gain.",
+    "category": "Sign"
+  },
+  {
+    "term": "Spectral window",
+    "aliases": [],
+    "definition": "Clear area under the systolic peak of a spectral display, present with laminar or plug flow.",
+    "category": "Physics"
+  },
+  {
+    "term": "SRU consensus criteria",
+    "aliases": [
+      "SRU"
+    ],
+    "definition": "Society of Radiologists in Ultrasound carotid criteria grading ICA stenosis mainly by PSV with visible plaque, supported by EDV and the ICA/CCA ratio.",
+    "category": "Measurement"
+  },
+  {
+    "term": "STOP criteria",
+    "aliases": [
+      "STOP"
+    ],
+    "definition": "TCD screening for children with sickle cell anemia: TAMMV under 170 cm/s normal, 170 to 199 conditional, 200 or more abnormal (high stroke risk).",
+    "category": "Measurement"
+  },
+  {
+    "term": "Stroke",
+    "aliases": [],
+    "definition": "Permanent brain injury from interrupted blood supply (ischemia) or hemorrhage. Carotid plaque emboli are a major preventable cause.",
+    "category": "Disease"
+  },
+  {
+    "term": "Subclavian artery",
+    "aliases": [],
+    "definition": "Arm inflow artery; becomes the axillary artery at the lateral border of the first rib. Proximal left subclavian is the most common upper extremity atherosclerotic site.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Subclavian steal",
+    "aliases": [
+      "subclavian steal syndrome"
+    ],
+    "definition": "Reversal of vertebral artery flow to supply the arm beyond a proximal subclavian (or innominate) stenosis or occlusion. Partial steal shows mid-systolic deceleration or alternating flow; complete steal shows fully reversed flow.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Submandibular window",
+    "aliases": [
+      "submandibular"
+    ],
+    "definition": "TCD window below the jaw to insonate the distal extracranial ICA, used for the Lindegaard ratio.",
+    "category": "Technique"
+  },
+  {
+    "term": "Suboccipital window",
+    "aliases": [
+      "suboccipital",
+      "transforaminal"
+    ],
+    "definition": "TCD window at the back of the neck through the foramen magnum to insonate the vertebral and basilar arteries.",
+    "category": "Technique"
+  },
+  {
+    "term": "Superficial femoral artery (SFA)",
+    "aliases": [
+      "SFA",
+      "superficial femoral artery"
+    ],
+    "definition": "Continues from the common femoral artery to the adductor hiatus; its distal segment at the adductor canal is the most common site of leg atherosclerosis.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Superficial thrombophlebitis",
+    "aliases": [
+      "superficial vein thrombosis",
+      "thrombophlebitis"
+    ],
+    "definition": "Thrombus with inflammation in a superficial vein, presenting as a tender red cord. Coexisting DVT is common, and thrombus near a junction may need treatment like DVT.",
+    "category": "Disease"
+  },
+  {
+    "term": "Superior mesenteric artery (SMA)",
+    "aliases": [
+      "SMA"
+    ],
+    "definition": "Aortic branch supplying the small bowel; high-resistance when fasting and low-resistance after a meal. A fasting PSV about 275 cm/s or more suggests 70% or greater stenosis.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Takayasu arteritis",
+    "aliases": [],
+    "definition": "Large-vessel vasculitis of younger patients (often women) affecting the aorta and its major branches, with long, smooth, concentric wall thickening.",
+    "category": "Disease"
+  },
+  {
+    "term": "Tardus-parvus waveform",
+    "aliases": [
+      "tardus-parvus",
+      "tardus",
+      "parvus"
+    ],
+    "definition": "Delayed systolic upstroke (tardus) with low, rounded peak (parvus), indicating significant stenosis upstream of the sampling site.",
+    "category": "Sign"
+  },
+  {
+    "term": "Telangiectasia",
+    "aliases": [
+      "telangiectasias"
+    ],
+    "definition": "Small dilated intradermal veins (spider veins), CEAP class C1 together with reticular veins.",
+    "category": "Sign"
+  },
+  {
+    "term": "Temporal tap",
+    "aliases": [],
+    "definition": "Tapping the superficial temporal artery to produce oscillations in the ECA waveform, confirming vessel identity.",
+    "category": "Technique"
+  },
+  {
+    "term": "Tennis leg",
+    "aliases": [],
+    "definition": "A tear of the medial gastrocnemius (often with hematoma between it and the soleus) after a sudden pop during push-off; a common DVT mimic.",
+    "category": "Disease"
+  },
+  {
+    "term": "Thermal index (TI)",
+    "aliases": [
+      "thermal index",
+      "TIS",
+      "TIB",
+      "TIC"
+    ],
+    "definition": "Estimate of tissue heating; TIS for soft tissue, TIB for bone at the focus, TIC for cranial bone near the surface (TCD).",
+    "category": "Physics"
+  },
+  {
+    "term": "Thoracic outlet syndrome",
+    "aliases": [
+      "thoracic outlet"
+    ],
+    "definition": "Compression of the subclavian artery, vein or brachial plexus at the thoracic outlet, often provoked by arm abduction and elevation. Tested with Doppler or PPG in neutral and provocative positions.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Thrombin injection",
+    "aliases": [
+      "thrombin"
+    ],
+    "definition": "Ultrasound-guided injection of thrombin into a pseudoaneurysm sac, away from the neck, to induce thrombosis.",
+    "category": "Treatment"
+  },
+  {
+    "term": "Thromboangiitis obliterans (Buerger disease)",
+    "aliases": [
+      "Buerger disease",
+      "thromboangiitis obliterans"
+    ],
+    "definition": "Inflammatory occlusive disease of small and medium distal arteries and veins in young heavy smokers, with migratory thrombophlebitis and corkscrew collaterals.",
+    "category": "Disease"
+  },
+  {
+    "term": "Time-averaged mean of the maximum velocity (TAMMV)",
+    "aliases": [
+      "TAMMV"
+    ],
+    "definition": "The maximum (peak envelope) velocity averaged over the cardiac cycle, used in TCD STOP criteria.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Tissue harmonic imaging",
+    "aliases": [
+      "harmonic"
+    ],
+    "definition": "Imaging with harmonic frequencies generated in tissue, reducing reverberation and side-lobe clutter.",
+    "category": "Physics"
+  },
+  {
+    "term": "To-and-fro flow",
+    "aliases": [
+      "to-and-fro"
+    ],
+    "definition": "Flow going forward in systole and backward in diastole, seen in a pseudoaneurysm neck; oscillating to-and-fro flow intracranially indicates cerebral circulatory arrest.",
+    "category": "Sign"
+  },
+  {
+    "term": "Toe-brachial index (TBI)",
+    "aliases": [
+      "TBI"
+    ],
+    "definition": "Toe pressure divided by brachial pressure; about 0.7 or greater is generally normal. Useful when tibial arteries are calcified.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Transcranial Doppler (TCD)",
+    "aliases": [
+      "transcranial Doppler",
+      "TCD"
+    ],
+    "definition": "Low-frequency Doppler through cranial windows (temporal, orbital, suboccipital, submandibular) to measure intracranial velocities.",
+    "category": "Technique"
+  },
+  {
+    "term": "Transient ischemic attack (TIA)",
+    "aliases": [
+      "TIA"
+    ],
+    "definition": "A brief episode of neurologic deficit from focal ischemia that resolves completely. Hemispheric carotid TIAs cause symptoms on the side opposite the diseased artery.",
+    "category": "Disease"
+  },
+  {
+    "term": "Transjugular intrahepatic portosystemic shunt (TIPS)",
+    "aliases": [
+      "TIPS"
+    ],
+    "definition": "A stent between a hepatic vein and portal vein to relieve portal hypertension. Intrahepatic portal branches normally flow toward the stent; reversion to hepatopetal flow suggests dysfunction.",
+    "category": "Treatment"
+  },
+  {
+    "term": "Transorbital window",
+    "aliases": [
+      "transorbital"
+    ],
+    "definition": "TCD window through the closed eyelid with reduced power to insonate the ophthalmic artery and carotid siphon.",
+    "category": "Technique"
+  },
+  {
+    "term": "Transtemporal window",
+    "aliases": [
+      "temporal window",
+      "transtemporal"
+    ],
+    "definition": "Acoustic window through the thin temporal bone to insonate the MCA, ACA, PCA and terminal ICA.",
+    "category": "Technique"
+  },
+  {
+    "term": "Treadmill exercise test",
+    "aliases": [
+      "treadmill"
+    ],
+    "definition": "Constant-load walking (commonly 2 mph at 12% grade for up to 5 minutes) with ankle pressures measured afterward; a pressure drop confirms vascular claudication.",
+    "category": "Technique"
+  },
+  {
+    "term": "Trendelenburg position",
+    "aliases": [
+      "Trendelenburg"
+    ],
+    "definition": "Head-down tilt; empties leg veins. Reverse Trendelenburg (head up) distends them for mapping or reflux testing.",
+    "category": "Technique"
+  },
+  {
+    "term": "Tricuspid regurgitation",
+    "aliases": [],
+    "definition": "Backflow through the tricuspid valve raising right atrial pressure, making hepatic, portal and femoral venous signals markedly pulsatile.",
+    "category": "Disease"
+  },
+  {
+    "term": "Triphasic waveform",
+    "aliases": [
+      "triphasic"
+    ],
+    "definition": "Normal high-resistance peripheral arterial waveform: forward systole, brief early diastolic reversal, then small forward flow.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Tumescent anesthesia",
+    "aliases": [
+      "tumescent"
+    ],
+    "definition": "Dilute anesthetic fluid injected around the vein in its fascial compartment during ablation; it compresses the vein onto the catheter, numbs and absorbs heat.",
+    "category": "Technique"
+  },
+  {
+    "term": "Turbulence",
+    "aliases": [
+      "turbulent",
+      "post-stenotic turbulence"
+    ],
+    "definition": "Chaotic multidirectional flow, typically beyond a stenosis; generally appears when Reynolds number exceeds about 2000.",
+    "category": "Physics"
+  },
+  {
+    "term": "Valsalva maneuver",
+    "aliases": [
+      "Valsalva"
+    ],
+    "definition": "Bearing down to raise intra-abdominal pressure; normally stops leg venous flow, with a surge on release. Prolonged reversal indicates reflux.",
+    "category": "Technique"
+  },
+  {
+    "term": "Varicocele",
+    "aliases": [
+      "varicoceles"
+    ],
+    "definition": "Dilated veins of the pampiniform plexus, more common on the left because the left gonadal vein drains into the left renal vein.",
+    "category": "Disease"
+  },
+  {
+    "term": "Varicose veins",
+    "aliases": [
+      "varicosities",
+      "varicose"
+    ],
+    "definition": "Dilated, tortuous superficial veins, usually from valve incompetence and reflux. Classified as C2 in CEAP.",
+    "category": "Disease"
+  },
+  {
+    "term": "Vasomotor reactivity",
+    "aliases": [
+      "hypercapnia"
+    ],
+    "definition": "Ability of cerebral arterioles to dilate in response to stimuli such as CO2; little MCA velocity rise with hypercapnia indicates impaired reserve.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Venae comitantes",
+    "aliases": [],
+    "definition": "Paired veins accompanying an artery, as in the tibial and peroneal veins of the calf.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Venous refill time",
+    "aliases": [
+      "refill time"
+    ],
+    "definition": "Time for calf veins to refill after exercise on PPG; normal is more than about 20 seconds, and a short time indicates reflux.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Venous ulcer",
+    "aliases": [
+      "venous leg ulcer"
+    ],
+    "definition": "A shallow, irregular ulcer, typically above the medial malleolus (gaiter area), caused by venous hypertension. Active ulcer is CEAP C6, healed ulcer C5.",
+    "category": "Disease"
+  },
+  {
+    "term": "Venous valves",
+    "aliases": [
+      "valves"
+    ],
+    "definition": "Bicuspid valves that prevent retrograde flow; more numerous distally, usually absent in the IVC and common iliac veins.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Vertebral artery",
+    "aliases": [],
+    "definition": "First branch of the subclavian artery, usually entering the C6 transverse foramen; joins the other vertebral to form the basilar artery.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Vertebrobasilar insufficiency",
+    "aliases": [
+      "posterior circulation"
+    ],
+    "definition": "Reduced flow in the vertebral-basilar (posterior) circulation, causing brainstem and cerebellar symptoms such as vertigo, diplopia, ataxia and dysarthria.",
+    "category": "Disease"
+  },
+  {
+    "term": "Vertigo",
+    "aliases": [],
+    "definition": "A spinning sensation. In vascular testing it suggests vertebrobasilar insufficiency, especially with diplopia, ataxia or dysarthria; it can also accompany vertebral dissection or subclavian steal.",
+    "category": "Symptom"
+  },
+  {
+    "term": "Virchow's triad",
+    "aliases": [
+      "Virchow"
+    ],
+    "definition": "Three factors promoting thrombosis: stasis, vessel wall injury and hypercoagulability.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Wall filter",
+    "aliases": [],
+    "definition": "Removes low-frequency Doppler signals from wall motion; set too high it can eliminate slow flow.",
+    "category": "Physics"
+  },
+  {
+    "term": "Yin-yang sign",
+    "aliases": [
+      "yin-yang"
+    ],
+    "definition": "Swirling red-and-blue color flow within a pseudoaneurysm sac.",
+    "category": "Sign"
+  }
+]

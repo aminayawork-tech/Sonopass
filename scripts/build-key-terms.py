@@ -12,7 +12,7 @@ Usage: python3 scripts/build-key-terms.py vascular=/path/vascular.json spi=/path
 import json, re, sys, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CAT = {'anatomy': 'Anatomy', 'doppler': 'Doppler', 'pathology': 'Disease', 'technique': 'Technique'}
+CAT = {'anatomy': 'Anatomy', 'doppler': 'Doppler', 'pathology': 'Pathology', 'technique': 'Technique'}
 
 def norm(s):
     return re.sub(r'[^a-z0-9]+', ' ', s.lower()).strip()

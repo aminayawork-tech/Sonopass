@@ -1,0 +1,2064 @@
+[
+  {
+    "term": "22q11.2 deletion syndrome (DiGeorge)",
+    "aliases": [
+      "22q11",
+      "DiGeorge"
+    ],
+    "definition": "Microdeletion linked to conotruncal and arch anomalies (truncus, IAA type B, TOF, right arch) and thymic hypoplasia; detected by microarray or FISH.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Absent or reversed end-diastolic flow (AEDF/REDF)",
+    "aliases": [
+      "absent or reversed end-diastolic flow",
+      "reversed end-diastolic flow",
+      "end-diastolic flow"
+    ],
+    "definition": "Loss or reversal of umbilical artery diastolic flow reflecting markedly increased placental resistance (placental insufficiency); abnormal at any viable gestation.",
+    "category": "Sign"
+  },
+  {
+    "term": "Absent pulmonary valve syndrome",
+    "aliases": [
+      "absent pulmonary valve",
+      "tetralogy with absent pulmonary valve"
+    ],
+    "definition": "Tetralogy variant with a rudimentary pulmonary valve ring causing to-and-fro flow and aneurysmal pulmonary arteries that can compress the airways; the ductus is usually absent and 22q11.2 deletion is common.",
+    "category": "Defect"
+  },
+  {
+    "term": "Accessory pathway",
+    "aliases": [],
+    "definition": "Extra electrical connection between atria and ventricles that forms the reentry circuit in most fetal SVT.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Acoustic shadowing",
+    "aliases": [
+      "shadowing"
+    ],
+    "definition": "Loss of echoes behind bone; a spine-anterior position shadows the heart, so wait for fetal movement or change maternal position.",
+    "category": "Technique"
+  },
+  {
+    "term": "Agenesis of the ductus venosus",
+    "aliases": [],
+    "definition": "Absent ductus venosus; with extrahepatic umbilical drainage directly to the heart it causes volume overload, cardiomegaly and possible hydrops.",
+    "category": "Defect"
+  },
+  {
+    "term": "AIUM",
+    "aliases": [],
+    "definition": "American Institute of Ultrasound in Medicine; publishes the fetal echocardiography practice parameter.",
+    "category": "Abbreviation"
+  },
+  {
+    "term": "Alagille syndrome",
+    "aliases": [
+      "Alagille"
+    ],
+    "definition": "Autosomal dominant (JAG1) syndrome with branch pulmonary artery stenosis, bile duct paucity and butterfly vertebrae.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "ALARA",
+    "aliases": [],
+    "definition": "As Low As Reasonably Achievable: use minimal output and dwell time, especially with pulsed Doppler.",
+    "category": "Abbreviation"
+  },
+  {
+    "term": "Aliasing",
+    "aliases": [
+      "aliases"
+    ],
+    "definition": "Wraparound of Doppler signals when the shift exceeds half the PRF; reduce by raising PRF/scale, shifting the baseline or using CW Doppler.",
+    "category": "Technique"
+  },
+  {
+    "term": "Angle of insonation",
+    "aliases": [
+      "insonation",
+      "angle correction"
+    ],
+    "definition": "Angle between beam and flow; keep near 0 degrees (under about 20) for cardiac and MCA velocities. At 90 degrees no Doppler shift is detected.",
+    "category": "Technique"
+  },
+  {
+    "term": "Anti-Ro/SSA antibodies",
+    "aliases": [
+      "anti-Ro",
+      "SSA"
+    ],
+    "definition": "Maternal autoantibodies that cross the placenta and injure the conduction system, causing immune heart block, mostly between about 16 and 26 weeks; monitored with the mechanical PR interval.",
+    "category": "Risk factor"
+  },
+  {
+    "term": "Aortic arch view (candy cane)",
+    "aliases": [
+      "candy-cane",
+      "aortic arch"
+    ],
+    "definition": "Sagittal view of the tightly curved aortic arch arising centrally and giving rise to the head and neck vessels.",
+    "category": "View"
+  },
+  {
+    "term": "Aortic isthmus",
+    "aliases": [
+      "isthmus"
+    ],
+    "definition": "Segment of arch between the left subclavian artery and ductal insertion; usual site of coarctation. Diastolic reversal in FGR indicates advanced compromise.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Aortic stenosis (valvar)",
+    "aliases": [
+      "aortic stenosis",
+      "valvar aortic stenosis"
+    ],
+    "definition": "Thickened, doming aortic valve with increased velocity and turbulent flow; with poor LV function the gradient may underestimate severity.",
+    "category": "Defect"
+  },
+  {
+    "term": "Aortopulmonary window",
+    "aliases": [
+      "aortopulmonary"
+    ],
+    "definition": "Direct communication between the ascending aorta and main pulmonary artery with two separate semilunar valves and usually an intact ventricular septum.",
+    "category": "Defect"
+  },
+  {
+    "term": "Apical four-chamber view",
+    "aliases": [
+      "apical four-chamber",
+      "apical view"
+    ],
+    "definition": "Four-chamber view with the beam parallel to the septum; prone to false VSD from echo dropout.",
+    "category": "View"
+  },
+  {
+    "term": "Arterial switch operation (Jatene)",
+    "aliases": [
+      "arterial switch",
+      "Jatene"
+    ],
+    "definition": "Definitive repair of D-TGA reconnecting the great arteries to the correct ventricles with coronary transfer.",
+    "category": "Technique"
+  },
+  {
+    "term": "Atrial appendage morphology",
+    "aliases": [
+      "atrial appendage"
+    ],
+    "definition": "Right atrial appendage is broad-based and triangular; left is narrow and finger-like. The most reliable way to define atrial situs and isomerism.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Atrial flutter",
+    "aliases": [
+      "flutter"
+    ],
+    "definition": "Very rapid regular atrial rate (about 300-500 bpm) with AV block, commonly 2:1; usually presents in the third trimester.",
+    "category": "Arrhythmia"
+  },
+  {
+    "term": "Atrial septal defect (ASD)",
+    "aliases": [
+      "ASD",
+      "atrial septal defect"
+    ],
+    "definition": "Opening in the atrial septum; types include secundum, primum, sinus venosus and coronary sinus defects.",
+    "category": "Defect"
+  },
+  {
+    "term": "Atrioventricular reentrant tachycardia (AVRT)",
+    "aliases": [
+      "AVRT",
+      "AV reentrant",
+      "AV reentry",
+      "atrioventricular reentry"
+    ],
+    "definition": "Most common mechanism of fetal SVT: a reentry circuit through an accessory pathway giving a short VA interval with abrupt onset and offset.",
+    "category": "Arrhythmia"
+  },
+  {
+    "term": "Atrioventricular septal defect (AVSD)",
+    "aliases": [
+      "AVSD",
+      "AV septal defect",
+      "canal defect",
+      "endocardial cushion"
+    ],
+    "definition": "Endocardial cushion defect at the crux with a primum ASD, inlet VSD and/or common AV valve and loss of normal AV valve offset. Classic cardiac lesion of trisomy 21.",
+    "category": "Defect"
+  },
+  {
+    "term": "Atrioventricular valve offset",
+    "aliases": [
+      "offset"
+    ],
+    "definition": "Normal slightly more apical insertion of the tricuspid valve than the mitral; lost in AVSD and exaggerated in Ebstein anomaly.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Balloon atrial septostomy",
+    "aliases": [
+      "septostomy"
+    ],
+    "definition": "Catheter enlargement of the atrial communication to improve mixing, urgently needed in D-TGA with a restrictive foramen ovale.",
+    "category": "Technique"
+  },
+  {
+    "term": "Bicaval view",
+    "aliases": [
+      "bicaval"
+    ],
+    "definition": "Right parasagittal view showing the SVC and IVC entering the right atrium; used for sinus venosus defects.",
+    "category": "View"
+  },
+  {
+    "term": "Bicuspid aortic valve",
+    "aliases": [
+      "bicuspid"
+    ],
+    "definition": "Aortic valve with two cusps; the most common congenital valve abnormality, rarely diagnosed prenatally, and associated with coarctation and Turner syndrome.",
+    "category": "Defect"
+  },
+  {
+    "term": "Blocked atrial bigeminy",
+    "aliases": [
+      "bigeminy",
+      "bigeminal"
+    ],
+    "definition": "Every other atrial beat is premature and not conducted, halving the ventricular rate and mimicking bradycardia; atrial intervals alternate short-long. Usually benign.",
+    "category": "Arrhythmia"
+  },
+  {
+    "term": "Brain-sparing",
+    "aliases": [
+      "redistribution"
+    ],
+    "definition": "Cerebral vasodilation in hypoxemia: increased MCA diastolic flow with lower PI and a cerebroplacental ratio below 1.",
+    "category": "Sign"
+  },
+  {
+    "term": "Branch pulmonary artery stenosis",
+    "aliases": [
+      "peripheral pulmonary",
+      "branch pulmonary stenosis"
+    ],
+    "definition": "Narrowing of the peripheral pulmonary arteries; associated with Williams syndrome, Alagille syndrome and congenital rubella.",
+    "category": "Defect"
+  },
+  {
+    "term": "Bridging leaflets",
+    "aliases": [
+      "bridging leaflet"
+    ],
+    "definition": "Superior and inferior leaflets of the common AV valve in complete AVSD that cross the septum.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Cardiac axis",
+    "aliases": [
+      "axis"
+    ],
+    "definition": "Angle of the interventricular septum to the AP midline; normally about 45 degrees to the left. Marked deviation suggests conotruncal anomalies.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Cardiac rhabdomyoma",
+    "aliases": [
+      "rhabdomyoma",
+      "rhabdomyomas"
+    ],
+    "definition": "Most common fetal cardiac tumor: homogeneous echogenic intramyocardial masses, often multiple. Multiple tumors strongly suggest tuberous sclerosis; they may grow in pregnancy and regress after birth.",
+    "category": "Defect"
+  },
+  {
+    "term": "Cardiomegaly",
+    "aliases": [],
+    "definition": "Enlarged heart, e.g., cardiothoracic area ratio well above about one-third; causes include tricuspid regurgitation, anemia, AV shunts and cardiomyopathy.",
+    "category": "Sign"
+  },
+  {
+    "term": "Cardiothoracic area ratio",
+    "aliases": [
+      "cardiothoracic ratio"
+    ],
+    "definition": "Heart area divided by thoracic area on the four-chamber view; normally about 0.25-0.35 (heart about one-third of the chest).",
+    "category": "Measurement"
+  },
+  {
+    "term": "Cardiovascular profile score (CVPS)",
+    "aliases": [
+      "cardiovascular profile"
+    ],
+    "definition": "10-point heart failure score with 2 points each for hydrops, venous Doppler, heart size, cardiac function and arterial (umbilical) Doppler; lower is worse.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Carotid-subclavian artery index",
+    "aliases": [
+      "carotid-subclavian"
+    ],
+    "definition": "Transverse arch diameter at the left carotid divided by the distance between left carotid and left subclavian; a low value suggests coarctation.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Cerebroplacental ratio (CPR)",
+    "aliases": [
+      "cerebroplacental"
+    ],
+    "definition": "MCA PI divided by umbilical artery PI; a ratio below 1 indicates brain-sparing redistribution.",
+    "category": "Measurement"
+  },
+  {
+    "term": "CHARGE syndrome",
+    "aliases": [
+      "CHARGE"
+    ],
+    "definition": "Coloboma, Heart defects, choanal Atresia, Retarded growth, Genital and Ear anomalies; usually CHD7; conotruncal and arch defects common.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Chromosomal microarray",
+    "aliases": [
+      "microarray"
+    ],
+    "definition": "Genetic test detecting microdeletions such as 22q11.2 that a standard karyotype misses.",
+    "category": "Technique"
+  },
+  {
+    "term": "Circular shunt",
+    "aliases": [],
+    "definition": "In severe Ebstein anomaly or similar lesions, blood loops aorta to ductus to pulmonary artery, back through regurgitant pulmonary and tricuspid valves, across the foramen ovale; very poor prognosis.",
+    "category": "Sign"
+  },
+  {
+    "term": "Cleft mitral valve",
+    "aliases": [
+      "cleft",
+      "cleft left AV valve"
+    ],
+    "definition": "Split in the anterior leaflet of the left AV valve, typically accompanying a primum ASD in partial AVSD.",
+    "category": "Defect"
+  },
+  {
+    "term": "Coarctation of the aorta",
+    "aliases": [
+      "coarctation"
+    ],
+    "definition": "Narrowing of the aortic isthmus near the ductal insertion. Prenatal clues are ventricular and great artery disproportion favoring the right and a hypoplastic arch or isthmus; hard to confirm while the ductus is open.",
+    "category": "Defect"
+  },
+  {
+    "term": "Collett and Edwards classification",
+    "aliases": [
+      "Collett-Edwards",
+      "Collett and Edwards"
+    ],
+    "definition": "Classification of truncus arteriosus by pulmonary artery origin: type I short main pulmonary segment from the trunk; type II separate posterior origins; type III lateral origins. Old type IV is now pulmonary atresia with collaterals.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Color Doppler",
+    "aliases": [],
+    "definition": "Color-coded flow display; use a small box, appropriate scale and gain set just below the noise threshold.",
+    "category": "Technique"
+  },
+  {
+    "term": "Common atrium",
+    "aliases": [
+      "single large atrium"
+    ],
+    "definition": "Near-total absence of the atrial septum giving one atrial chamber; classically seen in Ellis-van Creveld syndrome and heterotaxy.",
+    "category": "Defect"
+  },
+  {
+    "term": "Complete AVSD",
+    "aliases": [
+      "complete atrioventricular septal defect"
+    ],
+    "definition": "AVSD with a single common AV valve (usually five leaflets) bridging both ventricles plus primum ASD and large inlet VSD, forming a central cross defect.",
+    "category": "Defect"
+  },
+  {
+    "term": "Complete heart block",
+    "aliases": [
+      "third-degree",
+      "complete (third-degree)"
+    ],
+    "definition": "Atrial and ventricular contractions completely dissociated with a slow ventricular rate. Causes: maternal anti-Ro/SSA antibodies (normal heart) or left atrial isomerism and ccTGA (structural).",
+    "category": "Arrhythmia"
+  },
+  {
+    "term": "Congenital diaphragmatic hernia (CDH)",
+    "aliases": [
+      "diaphragmatic hernia"
+    ],
+    "definition": "Abdominal organs herniate into the chest; a left CDH pushes the heart into the right chest (dextroposition).",
+    "category": "Defect"
+  },
+  {
+    "term": "Congenital heart disease (CHD)",
+    "aliases": [
+      "CHD"
+    ],
+    "definition": "Structural heart defects present at birth.",
+    "category": "Abbreviation"
+  },
+  {
+    "term": "Congenital rubella syndrome",
+    "aliases": [
+      "rubella"
+    ],
+    "definition": "Maternal rubella in early pregnancy causing PDA and branch pulmonary stenosis with cataracts and deafness.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Congenitally corrected transposition (ccTGA)",
+    "aliases": [
+      "L-TGA",
+      "ccTGA",
+      "corrected transposition"
+    ],
+    "definition": "Both AV and ventriculoarterial discordance, so flow is physiologically corrected but the morphologic RV is systemic. Associated with complete heart block, VSD, pulmonary stenosis and Ebstein-like tricuspid valve.",
+    "category": "Defect"
+  },
+  {
+    "term": "Conotruncal anomalies",
+    "aliases": [
+      "conotruncal"
+    ],
+    "definition": "Defects of the outflow tracts and great arteries, including tetralogy of Fallot, truncus arteriosus, DORV, transposition and interrupted arch; linked to neural crest abnormalities and 22q11.2 deletion.",
+    "category": "Defect"
+  },
+  {
+    "term": "Continuous-wave Doppler (CW)",
+    "aliases": [
+      "continuous-wave"
+    ],
+    "definition": "Doppler with no Nyquist limit for measuring high-velocity jets, but without range resolution.",
+    "category": "Technique"
+  },
+  {
+    "term": "Coronary sinus",
+    "aliases": [],
+    "definition": "Vein in the posterior left AV groove draining to the right atrium; dilated with a persistent left SVC and can mimic a primum ASD.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Crista dividens",
+    "aliases": [],
+    "definition": "Edge of the atrial septum that directs the high-velocity ductus venosus stream across the foramen ovale to the left heart.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Critical aortic stenosis",
+    "aliases": [
+      "severe aortic stenosis"
+    ],
+    "definition": "Severe aortic valve obstruction; with LV dysfunction, endocardial fibroelastosis, retrograde arch flow and left-to-right atrial flow it predicts evolving HLHS.",
+    "category": "Defect"
+  },
+  {
+    "term": "Crux of the heart",
+    "aliases": [
+      "crux"
+    ],
+    "definition": "Central meeting point of the atrial and ventricular septa and AV valves; site of AV septal defects.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Cystic hygroma",
+    "aliases": [
+      "hygroma"
+    ],
+    "definition": "Septated fluid collection at the posterior neck; large septated hygromas suggest Turner syndrome.",
+    "category": "Sign"
+  },
+  {
+    "term": "Dextro-transposition of the great arteries (D-TGA)",
+    "aliases": [
+      "D-TGA",
+      "d-TGA",
+      "transposition of the great arteries",
+      "TGA"
+    ],
+    "definition": "Ventriculoarterial discordance with concordant AV connections: aorta from the RV (anterior and rightward), pulmonary artery from the LV, creating parallel circulations. Four-chamber view usually normal; great arteries run parallel.",
+    "category": "Defect"
+  },
+  {
+    "term": "Dextrocardia",
+    "aliases": [],
+    "definition": "Heart in the right chest with the base-to-apex axis pointing right.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Dextroposition",
+    "aliases": [],
+    "definition": "Heart shifted into the right chest by an extrinsic cause (e.g., left CDH) while the apex still points left.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Digoxin",
+    "aliases": [],
+    "definition": "Traditional first-line transplacental drug for nonhydropic fetal SVT; placental transfer is poor with hydrops.",
+    "category": "Technique"
+  },
+  {
+    "term": "Double outlet right ventricle (DORV)",
+    "aliases": [
+      "DORV",
+      "double outlet"
+    ],
+    "definition": "Both great arteries arise mostly (more than 50 percent rule) from the right ventricle, usually with a subaortic conus and loss of mitral-aortic continuity; the VSD is the only LV outlet.",
+    "category": "Defect"
+  },
+  {
+    "term": "Double vessel sign",
+    "aliases": [
+      "double vessel"
+    ],
+    "definition": "Two vessels side by side behind the heart (aorta plus dilated azygos vein) indicating interrupted IVC with azygos continuation.",
+    "category": "Sign"
+  },
+  {
+    "term": "Doubly committed subarterial VSD",
+    "aliases": [
+      "doubly committed",
+      "subarterial",
+      "supracristal"
+    ],
+    "definition": "Outlet VSD directly beneath both semilunar valves due to absent conal septum; more common in Asian populations and can lead to aortic cusp prolapse.",
+    "category": "Defect"
+  },
+  {
+    "term": "Ductal arch view (hockey stick)",
+    "aliases": [
+      "hockey-stick",
+      "ductal arch"
+    ],
+    "definition": "Sagittal view of the broader, flatter ductal arch from the pulmonary trunk to the descending aorta, with no head and neck branches.",
+    "category": "View"
+  },
+  {
+    "term": "Ductal-dependent pulmonary circulation",
+    "aliases": [
+      "ductal-dependent pulmonary"
+    ],
+    "definition": "Lungs supplied retrograde through the ductus (reversed aorta-to-PA flow), as in pulmonary atresia or severe RVOT obstruction; prostaglandin needed at birth.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Ductal-dependent systemic circulation",
+    "aliases": [
+      "ductal-dependent systemic"
+    ],
+    "definition": "Body supplied from the RV through the ductus, as in HLHS and critical left obstruction; ductal closure causes shock.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Ductus arteriosus",
+    "aliases": [
+      "ductus",
+      "ductal"
+    ],
+    "definition": "Fetal shunt from the main pulmonary artery to the descending aorta beyond the left subclavian, carrying most RV output away from the lungs. Kept open by prostaglandin E2 and low oxygen; becomes the ligamentum arteriosum.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Ductus venosus",
+    "aliases": [
+      "DV"
+    ],
+    "definition": "Narrow trumpet-shaped fetal vein carrying oxygenated umbilical venous blood to the IVC, bypassing the liver; normally forward flow throughout the cycle. Becomes the ligamentum venosum.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Dynamic range",
+    "aliases": [],
+    "definition": "Range of displayed echo amplitudes; a narrower range increases contrast to sharpen septa and valves.",
+    "category": "Technique"
+  },
+  {
+    "term": "E/A ratio",
+    "aliases": [
+      "E/A",
+      "E wave",
+      "A wave"
+    ],
+    "definition": "Ratio of early passive to atrial-contraction AV inflow velocities; normally below 1 in the fetus and rising toward term.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Ebstein anomaly",
+    "aliases": [
+      "Ebstein"
+    ],
+    "definition": "Apical displacement of the septal and posterior tricuspid leaflets creating an atrialized RV, severe tricuspid regurgitation and massive right atrial enlargement. Classically linked to lithium.",
+    "category": "Defect"
+  },
+  {
+    "term": "Echo dropout",
+    "aliases": [
+      "dropout"
+    ],
+    "definition": "Loss of echoes from thin structures parallel to the beam, such as the membranous septum, producing a false VSD.",
+    "category": "Sign"
+  },
+  {
+    "term": "Echogenic intracardiac focus (EIF)",
+    "aliases": [
+      "echogenic intracardiac focus",
+      "echogenic intracardiac foci"
+    ],
+    "definition": "Bright, bone-like focus usually in the LV papillary muscle from mineralization. Isolated in a low-risk pregnancy it is a normal variant.",
+    "category": "Sign"
+  },
+  {
+    "term": "Ectopia cordis",
+    "aliases": [],
+    "definition": "Heart lying partly or completely outside the chest through a sternal defect; often part of pentalogy of Cantrell.",
+    "category": "Defect"
+  },
+  {
+    "term": "Ellis-van Creveld syndrome",
+    "aliases": [
+      "Ellis-van Creveld",
+      "chondroectodermal"
+    ],
+    "definition": "Autosomal recessive skeletal dysplasia with short ribs, short limbs, postaxial polydactyly and common atrium.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Endocardial cushions",
+    "aliases": [],
+    "definition": "Embryologic tissue forming the AV septum and AV valves; abnormal development causes AVSD and cleft mitral valve.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Endocardial fibroelastosis (EFE)",
+    "aliases": [
+      "fibroelastosis"
+    ],
+    "definition": "Diffuse bright, echogenic thickening of the endocardium from pressure overload and ischemia, typical of critical aortic stenosis and evolving HLHS; impairs ventricular function.",
+    "category": "Sign"
+  },
+  {
+    "term": "Eustachian valve",
+    "aliases": [
+      "Eustachian"
+    ],
+    "definition": "Normal flap at the IVC orifice, prominent in the fetus, helping direct oxygenated IVC blood toward the foramen ovale.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Fetal anemia",
+    "aliases": [
+      "anemia"
+    ],
+    "definition": "Low fetal hemoglobin that lowers blood viscosity and raises cardiac output; screened by MCA PSV above 1.5 MoM. Causes include alloimmunization and parvovirus B19.",
+    "category": "Sign"
+  },
+  {
+    "term": "Fetal aortic valvuloplasty",
+    "aliases": [
+      "valvuloplasty"
+    ],
+    "definition": "In-utero balloon dilation of a critically stenotic aortic valve to promote LV growth and avoid HLHS.",
+    "category": "Technique"
+  },
+  {
+    "term": "Fetal circulation",
+    "aliases": [],
+    "definition": "Placenta-oxygenated blood bypasses the liver (ductus venosus), lungs (foramen ovale, ductus arteriosus) via shunts, so the ventricles work in parallel.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Fetal echocardiography",
+    "aliases": [
+      "fetal echo",
+      "fetal echocardiogram"
+    ],
+    "definition": "Detailed fetal cardiac exam, ideally at 18-22 weeks, for high-risk pregnancies or suspected anomalies; an early transvaginal study at about 12-16 weeks can supplement it.",
+    "category": "Technique"
+  },
+  {
+    "term": "Fetal growth restriction (FGR)",
+    "aliases": [
+      "growth-restricted",
+      "growth restriction"
+    ],
+    "definition": "Fetus failing to reach growth potential, often from placental insufficiency, evaluated with UA and MCA Doppler.",
+    "category": "Risk factor"
+  },
+  {
+    "term": "Fetal heart rate (FHR)",
+    "aliases": [
+      "fetal heart rate",
+      "heart rate"
+    ],
+    "definition": "Normal baseline is about 110-160 bpm in the second and third trimesters.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Fetal hydrops",
+    "aliases": [
+      "hydrops",
+      "hydropic"
+    ],
+    "definition": "Abnormal fluid in two or more fetal compartments: ascites, pleural effusion, pericardial effusion or skin edema. Most cases today are nonimmune, with cardiac causes common.",
+    "category": "Sign"
+  },
+  {
+    "term": "First-degree AV block",
+    "aliases": [
+      "first-degree"
+    ],
+    "definition": "Prolonged AV conduction with every atrial beat conducted; detected by a prolonged mechanical PR interval, especially in anti-Ro exposed pregnancies.",
+    "category": "Arrhythmia"
+  },
+  {
+    "term": "Five-chamber view (LVOT view)",
+    "aliases": [
+      "five-chamber"
+    ],
+    "definition": "Shows the aorta arising from the LV with septal-aortic and mitral-aortic continuity; detects malalignment VSD and override.",
+    "category": "View"
+  },
+  {
+    "term": "Flecainide",
+    "aliases": [],
+    "definition": "Transplacental antiarrhythmic used for fetal SVT, often preferred with hydrops.",
+    "category": "Technique"
+  },
+  {
+    "term": "Focal zone",
+    "aliases": [
+      "focus"
+    ],
+    "definition": "Narrowest part of the beam with the best lateral resolution; place a single focal zone at the level of the fetal heart.",
+    "category": "Technique"
+  },
+  {
+    "term": "Foramen ovale",
+    "aliases": [],
+    "definition": "Opening in the atrial septum allowing normal right-to-left fetal flow; its septum primum flap moves into the left atrium. Closes functionally after birth when LA pressure exceeds RA pressure.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Four-chamber view",
+    "aliases": [
+      "four-chamber"
+    ],
+    "definition": "Transverse view of the chest showing both atria, ventricles, AV valves and septa; used for axis, size, situs and offset, but misses many outflow lesions such as TOF and D-TGA.",
+    "category": "View"
+  },
+  {
+    "term": "Frame rate",
+    "aliases": [
+      "temporal resolution"
+    ],
+    "definition": "Images per second; improved by narrowing the sector, reducing depth, one focal zone and a small color box.",
+    "category": "Technique"
+  },
+  {
+    "term": "Gestational diabetes",
+    "aliases": [],
+    "definition": "Diabetes diagnosed in pregnancy after organogenesis; little added structural CHD risk.",
+    "category": "Risk factor"
+  },
+  {
+    "term": "Gooseneck deformity",
+    "aliases": [
+      "gooseneck"
+    ],
+    "definition": "Elongated, narrowed left ventricular outflow tract seen in AVSD because the aortic valve is displaced anteriorly and the inlet septum is scooped.",
+    "category": "Sign"
+  },
+  {
+    "term": "Heterotaxy",
+    "aliases": [
+      "isomerism"
+    ],
+    "definition": "Abnormal, discordant left-right arrangement of organs (isomerism), with complex CHD; includes left and right atrial isomerism.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "High-output heart failure",
+    "aliases": [
+      "high-output"
+    ],
+    "definition": "Heart failure from greatly increased venous return and cardiac output, e.g., vascular tumors (sacrococcygeal teratoma, chorioangioma, vein of Galen malformation) or anemia.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Holt-Oram syndrome",
+    "aliases": [
+      "Holt-Oram"
+    ],
+    "definition": "Autosomal dominant (TBX5) radial ray and thumb anomalies with septal defects.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Hypertrophic cardiomyopathy",
+    "aliases": [
+      "cardiomyopathy"
+    ],
+    "definition": "Thickened myocardium. In maternal diabetes it is septal-predominant from fetal hyperinsulinemia and usually regresses after birth; also seen in Noonan syndrome.",
+    "category": "Defect"
+  },
+  {
+    "term": "Hypoplastic left heart syndrome (HLHS)",
+    "aliases": [
+      "HLHS",
+      "hypoplastic left heart"
+    ],
+    "definition": "Underdeveloped left heart, typically mitral and aortic atresia or stenosis, with retrograde arch flow from the ductus and left-to-right flow across the foramen ovale. Systemic circulation is ductal dependent after birth.",
+    "category": "Defect"
+  },
+  {
+    "term": "I sign",
+    "aliases": [],
+    "definition": "Single straight vessel in the 3VT view in D-TGA because the parallel great arteries are not seen side by side.",
+    "category": "Sign"
+  },
+  {
+    "term": "In vitro fertilization (IVF)",
+    "aliases": [
+      "in vitro fertilization",
+      "assisted reproductive"
+    ],
+    "definition": "Assisted reproduction carries a modestly increased CHD rate and is a fetal echo indication.",
+    "category": "Risk factor"
+  },
+  {
+    "term": "Indomethacin (NSAIDs)",
+    "aliases": [
+      "indomethacin",
+      "NSAID"
+    ],
+    "definition": "Prostaglandin inhibitors that can constrict the fetal ductus arteriosus, especially later in the third trimester.",
+    "category": "Risk factor"
+  },
+  {
+    "term": "Inferior vena cava (IVC)",
+    "aliases": [
+      "IVC",
+      "inferior vena cava"
+    ],
+    "definition": "Vein returning lower-body and ductus venosus blood to the right atrium; normally right and anterior to the aorta with a small reversed a wave on Doppler.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Inlet VSD",
+    "aliases": [
+      "inlet"
+    ],
+    "definition": "Defect in the posterior septum beneath the AV valves, seen in the four-chamber view; it is the ventricular component of an AV septal defect but can occur alone.",
+    "category": "Defect"
+  },
+  {
+    "term": "Intermediate (transitional) AVSD",
+    "aliases": [
+      "transitional",
+      "intermediate"
+    ],
+    "definition": "AVSD with a primum ASD, two separate AV valve orifices and a small restrictive inlet VSD.",
+    "category": "Defect"
+  },
+  {
+    "term": "Interrupted aortic arch (IAA)",
+    "aliases": [
+      "interrupted aortic arch",
+      "interruption"
+    ],
+    "definition": "Loss of continuity of the aortic arch with the descending aorta supplied by the ductus. Type A distal to left subclavian, type B (most common) between left carotid and left subclavian, type C between brachiocephalic and left carotid.",
+    "category": "Defect"
+  },
+  {
+    "term": "Interrupted IVC with azygos continuation",
+    "aliases": [
+      "azygos continuation",
+      "interrupted IVC",
+      "interrupted inferior vena cava"
+    ],
+    "definition": "Absent infrahepatic IVC with venous return via a dilated azygos vein beside or behind the aorta (double vessel sign); classic for left atrial isomerism.",
+    "category": "Defect"
+  },
+  {
+    "term": "Intrapericardial teratoma",
+    "aliases": [
+      "teratoma"
+    ],
+    "definition": "Heterogeneous, partly cystic germ cell tumor attached to the great vessels, typically causing a large pericardial effusion that may lead to tamponade and hydrops.",
+    "category": "Defect"
+  },
+  {
+    "term": "Inversion mode",
+    "aliases": [],
+    "definition": "3D rendering that shows fluid-filled structures as solid casts.",
+    "category": "Technique"
+  },
+  {
+    "term": "Isotretinoin (retinoic acid)",
+    "aliases": [
+      "isotretinoin",
+      "retinoic acid"
+    ],
+    "definition": "Teratogen disrupting neural crest migration, causing conotruncal and arch anomalies.",
+    "category": "Risk factor"
+  },
+  {
+    "term": "Juxtaposition of the aorta and IVC",
+    "aliases": [
+      "juxtaposition",
+      "juxtaposed"
+    ],
+    "definition": "Abdominal aorta and IVC on the same side of the spine with the IVC anterior; typical of right atrial isomerism.",
+    "category": "Sign"
+  },
+  {
+    "term": "Left atrial isomerism (polysplenia)",
+    "aliases": [
+      "left atrial isomerism",
+      "left isomerism",
+      "polysplenia"
+    ],
+    "definition": "Bilateral left-sidedness: interrupted IVC with azygos continuation, AVSD and complete heart block are classic.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Left-to-right shunt",
+    "aliases": [
+      "left-to-right"
+    ],
+    "definition": "Flow from left to right; at the fetal atrial level it suggests left heart obstruction such as HLHS.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Levocardia",
+    "aliases": [],
+    "definition": "Normal heart position in the left chest with the apex to the left.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Ligamentum arteriosum",
+    "aliases": [],
+    "definition": "Fibrous remnant of the ductus arteriosus.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Ligamentum venosum",
+    "aliases": [],
+    "definition": "Fibrous remnant of the ductus venosus in a fissure of the liver.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Lithium",
+    "aliases": [],
+    "definition": "First-trimester exposure classically linked to Ebstein anomaly, though the absolute risk is lower than first reported.",
+    "category": "Risk factor"
+  },
+  {
+    "term": "Long QT syndrome",
+    "aliases": [
+      "long QT"
+    ],
+    "definition": "Inherited repolarization disorder that may present in utero as sustained mild sinus bradycardia, functional 2:1 block or ventricular tachycardia.",
+    "category": "Arrhythmia"
+  },
+  {
+    "term": "Loss of AV valve offset",
+    "aliases": [
+      "linear insertion",
+      "loss of normal offset",
+      "loss of offset"
+    ],
+    "definition": "Both AV valves insert at the same level on the septum, the most specific four-chamber sign of an AV septal defect.",
+    "category": "Sign"
+  },
+  {
+    "term": "M-mode",
+    "aliases": [],
+    "definition": "Motion display along one cursor line; placed through an atrial and ventricular wall to analyze rhythm, or perpendicular to the septum for dimensions.",
+    "category": "Technique"
+  },
+  {
+    "term": "Major aortopulmonary collateral arteries (MAPCAs)",
+    "aliases": [
+      "MAPCAs",
+      "aortopulmonary collateral"
+    ],
+    "definition": "Vessels from the descending aorta supplying the lungs when the pulmonary arteries are small or absent, as in pulmonary atresia with VSD.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Malalignment VSD",
+    "aliases": [
+      "malalignment",
+      "malaligned"
+    ],
+    "definition": "VSD created when the outlet septum is displaced: anterior malalignment gives tetralogy of Fallot; posterior malalignment narrows the subaortic region and is linked to interrupted arch and coarctation.",
+    "category": "Defect"
+  },
+  {
+    "term": "Maternal hyperoxygenation testing",
+    "aliases": [
+      "hyperoxygenation"
+    ],
+    "definition": "Giving the mother oxygen and measuring branch pulmonary artery PI; no fall in PI in HLHS predicts a restrictive atrial septum.",
+    "category": "Technique"
+  },
+  {
+    "term": "Maternal phenylketonuria (PKU)",
+    "aliases": [
+      "phenylketonuria",
+      "PKU"
+    ],
+    "definition": "High maternal phenylalanine is teratogenic, causing CHD (tetralogy, VSD, coarctation) and microcephaly.",
+    "category": "Risk factor"
+  },
+  {
+    "term": "MCA peak systolic velocity (MCA PSV)",
+    "aliases": [
+      "MCA PSV",
+      "peak systolic velocity"
+    ],
+    "definition": "Velocity in the proximal MCA at near 0 degrees; above 1.5 MoM suggests moderate to severe fetal anemia.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Mechanical index (MI)",
+    "aliases": [
+      "mechanical index",
+      "MI"
+    ],
+    "definition": "Estimate of nonthermal (cavitation) risk based on peak rarefactional pressure and frequency.",
+    "category": "Technique"
+  },
+  {
+    "term": "Mechanical PR interval",
+    "aliases": [
+      "mechanical PR"
+    ],
+    "definition": "Time from mitral A wave onset to aortic ejection on simultaneous Doppler, approximating the PR interval; used to detect first-degree block in anti-Ro pregnancies (normal about 120 ms).",
+    "category": "Measurement"
+  },
+  {
+    "term": "Membranous septum",
+    "aliases": [
+      "membranous"
+    ],
+    "definition": "Thin fibrous part of the ventricular septum beneath the aortic valve; prone to dropout artifact.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Mesocardia",
+    "aliases": [],
+    "definition": "Heart in the midline with the apex pointing anteriorly.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Mitral-aortic fibrous continuity",
+    "aliases": [
+      "fibrous continuity",
+      "mitral-aortic"
+    ],
+    "definition": "Normal fibrous connection between the anterior mitral leaflet and aortic valve; preserved in tetralogy but lost in DORV.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Mobitz type I (Wenckebach)",
+    "aliases": [
+      "Wenckebach",
+      "Mobitz type I"
+    ],
+    "definition": "Second-degree block with progressive lengthening of the AV interval until an atrial beat is not conducted.",
+    "category": "Arrhythmia"
+  },
+  {
+    "term": "Moderator band",
+    "aliases": [],
+    "definition": "Muscular band from the septum to the RV free wall near the apex; a hallmark of the morphologic right ventricle.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Monochorionic twins",
+    "aliases": [
+      "monochorionic"
+    ],
+    "definition": "Twins sharing one placenta; higher CHD risk and risk of TTTS, an indication for fetal echo.",
+    "category": "Risk factor"
+  },
+  {
+    "term": "Morphologic left ventricle",
+    "aliases": [],
+    "definition": "Smooth-walled ventricle with a bullet-shaped apex and a mitral valve attached to two free-wall papillary muscles.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Morphologic right ventricle",
+    "aliases": [
+      "morphologic RV"
+    ],
+    "definition": "Identified by the moderator band, coarse trabeculations and a more apically inserted AV valve (tricuspid) with septal chordae, regardless of position.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Multiples of the median (MoM)",
+    "aliases": [
+      "MoM",
+      "multiples of the median"
+    ],
+    "definition": "Value expressed relative to the gestational-age median; used for MCA PSV thresholds.",
+    "category": "Abbreviation"
+  },
+  {
+    "term": "Muscular VSD",
+    "aliases": [
+      "apical muscular",
+      "mid-muscular"
+    ],
+    "definition": "Defect surrounded entirely by muscle in the trabecular septum. Small muscular VSDs are common prenatally and frequently close spontaneously.",
+    "category": "Defect"
+  },
+  {
+    "term": "Myocardial performance index (MPI)",
+    "aliases": [
+      "MPI",
+      "Tei index",
+      "Tei"
+    ],
+    "definition": "(Isovolumetric contraction time + isovolumetric relaxation time) / ejection time; combined systolic-diastolic function, higher means worse.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Neural crest cells",
+    "aliases": [
+      "neural crest"
+    ],
+    "definition": "Embryologic cells contributing to outflow tract septation and arch arteries; their disruption (22q11.2 deletion, retinoic acid) causes conotruncal anomalies.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Noonan syndrome",
+    "aliases": [
+      "Noonan",
+      "RASopathy"
+    ],
+    "definition": "RASopathy with dysplastic pulmonary valve stenosis and hypertrophic cardiomyopathy, often increased NT; not seen on karyotype or standard microarray.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Norwood procedure",
+    "aliases": [
+      "Norwood"
+    ],
+    "definition": "First-stage newborn palliation for HLHS (or a hybrid procedure), followed by bidirectional Glenn and Fontan.",
+    "category": "Technique"
+  },
+  {
+    "term": "Nuchal translucency (NT)",
+    "aliases": [
+      "NT",
+      "nuchal translucency"
+    ],
+    "definition": "First-trimester fluid measurement at the posterior neck; 3.5 mm or more is a widely used indication for fetal echocardiography even with normal chromosomes.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Nyquist limit",
+    "aliases": [
+      "Nyquist"
+    ],
+    "definition": "Maximum measurable Doppler shift, half the pulse repetition frequency; also the velocity scale in color Doppler.",
+    "category": "Technique"
+  },
+  {
+    "term": "Omphalocele",
+    "aliases": [],
+    "definition": "Midline membrane-covered abdominal wall defect with cord insertion into the sac; associated with CHD, trisomies 18 and 13 and Beckwith-Wiedemann, so fetal echo is recommended.",
+    "category": "Defect"
+  },
+  {
+    "term": "Outlet (conal) septum",
+    "aliases": [
+      "outlet septum",
+      "conal septum"
+    ],
+    "definition": "Septum separating the two ventricular outflows; its malalignment produces tetralogy (anterior) or interrupted arch/coarctation (posterior).",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Overriding aorta",
+    "aliases": [
+      "override",
+      "overriding"
+    ],
+    "definition": "Aorta positioned over a VSD so it receives blood from both ventricles; seen in tetralogy of Fallot. Pseudo-override can be an angle artifact.",
+    "category": "Sign"
+  },
+  {
+    "term": "Parallel circulation",
+    "aliases": [
+      "parallel"
+    ],
+    "definition": "Fetal arrangement where both ventricles supply the systemic circulation through shunts; in D-TGA parallel circulations require mixing after birth.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Paroxetine",
+    "aliases": [],
+    "definition": "SSRI associated with cardiac malformations; obstetric guidance advises avoiding it when possible.",
+    "category": "Risk factor"
+  },
+  {
+    "term": "Partial anomalous pulmonary venous return (PAPVR)",
+    "aliases": [
+      "partial anomalous pulmonary venous"
+    ],
+    "definition": "Some pulmonary veins drain to the right side, typically the right upper vein to the SVC with a sinus venosus defect.",
+    "category": "Defect"
+  },
+  {
+    "term": "Partial AVSD",
+    "aliases": [
+      "partial atrioventricular septal defect",
+      "incomplete"
+    ],
+    "definition": "AVSD with a primum ASD, two separate AV valve orifices, loss of offset and no ventricular-level shunt; the left AV valve often has a cleft.",
+    "category": "Defect"
+  },
+  {
+    "term": "Parvovirus B19",
+    "aliases": [
+      "parvovirus"
+    ],
+    "definition": "Infection suppressing fetal red cell production and causing myocarditis, leading to anemia, high-output failure and hydrops.",
+    "category": "Risk factor"
+  },
+  {
+    "term": "Pentalogy of Cantrell",
+    "aliases": [
+      "Cantrell"
+    ],
+    "definition": "Supraumbilical abdominal wall defect, lower sternal defect, anterior diaphragmatic and pericardial defects and intracardiac anomalies, often with ectopia cordis.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Pericardial effusion",
+    "aliases": [
+      "pericardial fluid"
+    ],
+    "definition": "Fluid around the heart. A thin rim under about 2 mm near the AV groove is normal; larger or circumferential effusions warrant evaluation for hydrops.",
+    "category": "Sign"
+  },
+  {
+    "term": "Perimembranous VSD",
+    "aliases": [
+      "perimembranous"
+    ],
+    "definition": "Most common VSD postnatally, located in the membranous septum just below the aortic valve next to the tricuspid septal leaflet; best seen in the five-chamber view and may close via aneurysmal tissue.",
+    "category": "Defect"
+  },
+  {
+    "term": "Permanent junctional reciprocating tachycardia (PJRT)",
+    "aliases": [
+      "PJRT",
+      "junctional reciprocating"
+    ],
+    "definition": "Long-VA tachycardia using a slowly conducting accessory pathway; often incessant and resistant to digoxin.",
+    "category": "Arrhythmia"
+  },
+  {
+    "term": "Persistence",
+    "aliases": [],
+    "definition": "Frame averaging; keep low for the fetal heart because it blurs fast-moving valves.",
+    "category": "Technique"
+  },
+  {
+    "term": "Persistent left superior vena cava (PLSVC)",
+    "aliases": [
+      "left SVC",
+      "persistent left superior vena cava",
+      "persistent left SVC"
+    ],
+    "definition": "Left-sided SVC seen as a fourth vessel left of the pulmonary artery in the three-vessel view, usually draining into a dilated coronary sinus that can mimic a primum ASD.",
+    "category": "Defect"
+  },
+  {
+    "term": "Polyvalvular dysplasia",
+    "aliases": [
+      "polyvalvular",
+      "dysplastic valves"
+    ],
+    "definition": "Thickened, dysplastic leaflets involving more than one valve; with a VSD it is characteristic of trisomy 18.",
+    "category": "Sign"
+  },
+  {
+    "term": "Post-stenotic dilation",
+    "aliases": [
+      "post-stenotic"
+    ],
+    "definition": "Enlargement of a vessel just beyond a stenotic valve caused by the high-velocity jet, e.g., main pulmonary artery in valvar pulmonary stenosis.",
+    "category": "Sign"
+  },
+  {
+    "term": "Posterior shelf",
+    "aliases": [
+      "shelf"
+    ],
+    "definition": "Ridge of tissue on the posterior wall of the aortic isthmus near the ductal insertion, a direct sign of coarctation.",
+    "category": "Sign"
+  },
+  {
+    "term": "Preferential streaming",
+    "aliases": [
+      "streaming"
+    ],
+    "definition": "Directing of well-oxygenated ductus venosus blood across the foramen ovale to the left heart, coronaries and brain, while SVC blood goes to the tricuspid valve.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Pregestational diabetes",
+    "aliases": [
+      "maternal diabetes",
+      "type 1 diabetes"
+    ],
+    "definition": "Diabetes present before pregnancy; hyperglycemia during organogenesis raises CHD risk (conotruncal, VSD, TGA) and is a standard fetal echo indication. Can also cause septal hypertrophy.",
+    "category": "Risk factor"
+  },
+  {
+    "term": "Premature atrial contractions (PACs)",
+    "aliases": [
+      "PAC",
+      "premature atrial"
+    ],
+    "definition": "Most common fetal arrhythmia; early atrial beats, usually benign and resolving, with a small proportion progressing to SVT.",
+    "category": "Arrhythmia"
+  },
+  {
+    "term": "Premature constriction of the ductus arteriosus",
+    "aliases": [
+      "ductal constriction",
+      "constriction of the ductus arteriosus"
+    ],
+    "definition": "Narrowing of the ductus, often from maternal NSAIDs such as indomethacin, showing high systolic and diastolic ductal velocities with low PI plus tricuspid regurgitation and RV dilation.",
+    "category": "Sign"
+  },
+  {
+    "term": "Premature ventricular contraction (PVC)",
+    "aliases": [
+      "PVC"
+    ],
+    "definition": "Early ventricular contraction not preceded by an atrial contraction, often followed by a compensatory pause.",
+    "category": "Arrhythmia"
+  },
+  {
+    "term": "Primum ASD",
+    "aliases": [
+      "ostium primum",
+      "primum atrial septal defect",
+      "primum"
+    ],
+    "definition": "Defect in the lowest atrial septum next to the AV valves at the crux; the atrial component of an AV septal defect, often with a cleft left AV valve.",
+    "category": "Defect"
+  },
+  {
+    "term": "Prostaglandin E1",
+    "aliases": [
+      "prostaglandin infusion"
+    ],
+    "definition": "Infusion given to newborns to keep the ductus open in ductal-dependent lesions.",
+    "category": "Technique"
+  },
+  {
+    "term": "Prostaglandin E2",
+    "aliases": [
+      "prostaglandin"
+    ],
+    "definition": "Mainly placental prostaglandin that, with low oxygen tension, keeps the ductus arteriosus open; NSAIDs block it.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Pulmonary atresia with intact ventricular septum (PA-IVS)",
+    "aliases": [
+      "pulmonary atresia with intact",
+      "pulmonary atresia"
+    ],
+    "definition": "No antegrade flow across the pulmonary valve with a small hypertrophied RV; pulmonary arteries fill retrogradely via the ductus. RV-to-coronary sinusoids affect prognosis.",
+    "category": "Defect"
+  },
+  {
+    "term": "Pulmonary stenosis (valvar)",
+    "aliases": [
+      "pulmonary stenosis",
+      "valvar pulmonary stenosis"
+    ],
+    "definition": "Thickened, doming pulmonary valve with a high-velocity jet and post-stenotic dilation of the main pulmonary artery; dysplastic forms are typical of Noonan syndrome.",
+    "category": "Defect"
+  },
+  {
+    "term": "Pulmonary vascular resistance (PVR)",
+    "aliases": [
+      "pulmonary vascular resistance"
+    ],
+    "definition": "High in the fetus so most RV output crosses the ductus; falls after birth over weeks, which is when large VSDs cause heart failure.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Pulmonary venous flow reversal",
+    "aliases": [
+      "pulmonary venous reversal",
+      "reversed flow during atrial contraction"
+    ],
+    "definition": "Prominent reversed pulmonary venous flow with atrial contraction indicating high left atrial pressure, as with a restrictive atrial septum in HLHS.",
+    "category": "Sign"
+  },
+  {
+    "term": "Pulsatility index (PI)",
+    "aliases": [
+      "PI",
+      "pulsatility index"
+    ],
+    "definition": "Doppler index of downstream resistance; e.g., falls in the umbilical artery with gestation and in the MCA with brain-sparing.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Pulse repetition frequency (PRF)",
+    "aliases": [
+      "PRF",
+      "pulse repetition frequency"
+    ],
+    "definition": "Pulses sent per second; higher PRF (scale) raises the Nyquist limit and reduces aliasing.",
+    "category": "Technique"
+  },
+  {
+    "term": "Pulsed-wave Doppler (PW)",
+    "aliases": [
+      "pulsed wave",
+      "pulsed-wave",
+      "pulsed Doppler"
+    ],
+    "definition": "Doppler sampling at a chosen depth; subject to aliasing and gives the highest time-averaged intensity, so use briefly (ALARA).",
+    "category": "Technique"
+  },
+  {
+    "term": "Quintero staging",
+    "aliases": [
+      "Quintero"
+    ],
+    "definition": "TTTS staging: I fluid discordance, II donor bladder not seen, III critically abnormal Doppler, IV hydrops, V demise.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Rastelli classification",
+    "aliases": [
+      "Rastelli types"
+    ],
+    "definition": "Types A, B and C of complete AVSD describing attachments of the superior bridging leaflet.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Recurrence risk",
+    "aliases": [
+      "recurrence"
+    ],
+    "definition": "Chance of CHD recurring in a family; higher when the mother is affected than when the father or a sibling is.",
+    "category": "Risk factor"
+  },
+  {
+    "term": "Red cell alloimmunization",
+    "aliases": [
+      "alloimmunization",
+      "anti-D",
+      "Kell",
+      "Rh"
+    ],
+    "definition": "Maternal antibodies against fetal red cells causing anemia and immune hydrops; screened with MCA PSV.",
+    "category": "Risk factor"
+  },
+  {
+    "term": "Redundant foramen ovale flap",
+    "aliases": [
+      "redundant",
+      "aneurysmal"
+    ],
+    "definition": "Large, billowing septum primum flap moving deep into the left atrium; associated with benign premature atrial contractions.",
+    "category": "Sign"
+  },
+  {
+    "term": "Restrictive foramen ovale",
+    "aliases": [
+      "restrictive atrial septum",
+      "restrictive"
+    ],
+    "definition": "Small or closed atrial communication. In HLHS it causes left atrial hypertension; in D-TGA it predicts severe hypoxemia needing balloon atrial septostomy.",
+    "category": "Sign"
+  },
+  {
+    "term": "Retrograde aortic arch flow",
+    "aliases": [
+      "retrograde flow",
+      "retrograde"
+    ],
+    "definition": "Reversed flow in the transverse arch supplied from the ductus; expected in HLHS with aortic atresia and seen in critical aortic stenosis.",
+    "category": "Sign"
+  },
+  {
+    "term": "Reversed a-wave (ductus venosus)",
+    "aliases": [
+      "reversed a-wave",
+      "reversed a wave",
+      "a-wave",
+      "a wave"
+    ],
+    "definition": "Absent or reversed ductus venosus flow during atrial contraction, indicating elevated right-sided filling pressure; in the first trimester it is a marker for aneuploidy and CHD.",
+    "category": "Sign"
+  },
+  {
+    "term": "Right aortic arch",
+    "aliases": [
+      "right arch"
+    ],
+    "definition": "Aortic arch passing to the right of the trachea; seen in about a quarter of TOF cases and a clue to 22q11.2 deletion. With a left ductus it forms a U-shaped vascular ring.",
+    "category": "Defect"
+  },
+  {
+    "term": "Right atrial isomerism (asplenia)",
+    "aliases": [
+      "right atrial isomerism",
+      "right isomerism",
+      "asplenia"
+    ],
+    "definition": "Bilateral right-sidedness: aorta-IVC juxtaposition, complex AVSD, pulmonary obstruction and TAPVR; asplenia requires antibiotic prophylaxis.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Right ventricular dominance",
+    "aliases": [
+      "right-sided dominance",
+      "right dominance"
+    ],
+    "definition": "Mild enlargement of the right heart relative to the left that is physiologic in the third trimester.",
+    "category": "Physiology"
+  },
+  {
+    "term": "Right ventricular outflow tract (RVOT) view",
+    "aliases": [
+      "RVOT",
+      "right ventricular outflow"
+    ],
+    "definition": "View showing the pulmonary artery arising from the anterior RV and crossing the aorta.",
+    "category": "View"
+  },
+  {
+    "term": "Right ventricular outflow tract obstruction (RVOTO)",
+    "aliases": [
+      "RVOT obstruction",
+      "right ventricular outflow tract obstruction",
+      "right outflow obstruction"
+    ],
+    "definition": "Narrowing anywhere from below the pulmonary valve to the pulmonary arteries; part of tetralogy and can be acquired by the recipient twin in TTTS.",
+    "category": "Defect"
+  },
+  {
+    "term": "Right-to-left shunt",
+    "aliases": [
+      "right-to-left"
+    ],
+    "definition": "Normal direction of fetal atrial and ductal flow; obligatory at the atrial level in tricuspid atresia.",
+    "category": "Physiology"
+  },
+  {
+    "term": "S/D ratio",
+    "aliases": [
+      "S/D"
+    ],
+    "definition": "Systolic-to-diastolic velocity ratio of the umbilical artery; decreases as placental resistance falls with gestation.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Second-degree AV block",
+    "aliases": [
+      "second-degree",
+      "2:1 block"
+    ],
+    "definition": "Some atrial beats fail to conduct to the ventricles, e.g., a fixed 2:1 ratio with regular atrial rhythm.",
+    "category": "Arrhythmia"
+  },
+  {
+    "term": "Secundum ASD",
+    "aliases": [
+      "secundum atrial septal defect",
+      "secundum"
+    ],
+    "definition": "Defect in the central atrial septum at the fossa ovalis. Rarely diagnosed prenatally because the normal open foramen ovale occupies the same area.",
+    "category": "Defect"
+  },
+  {
+    "term": "Septum primum",
+    "aliases": [],
+    "definition": "Thin, mobile flap of the foramen ovale that swings into the left atrium in the fetus and closes against the septum secundum after birth.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Shone complex",
+    "aliases": [
+      "Shone"
+    ],
+    "definition": "Series of left heart inflow and outflow obstructions: supramitral ring or parachute mitral valve, subaortic stenosis and coarctation.",
+    "category": "Defect"
+  },
+  {
+    "term": "Short-axis view (circle and sausage)",
+    "aliases": [
+      "short-axis",
+      "circle and sausage"
+    ],
+    "definition": "Basal short-axis view with the aortic root as a central circle and the RVOT and pulmonary artery wrapping anteriorly, confirming normal crossing of the great arteries.",
+    "category": "View"
+  },
+  {
+    "term": "Shortening fraction",
+    "aliases": [
+      "fractional shortening"
+    ],
+    "definition": "(End-diastolic minus end-systolic dimension) / end-diastolic dimension from M-mode; commonly cited fetal normal about 28-40 percent.",
+    "category": "Measurement"
+  },
+  {
+    "term": "Single ventricle",
+    "aliases": [
+      "single-ventricle"
+    ],
+    "definition": "Heart with one functional ventricle (e.g., HLHS, tricuspid atresia, unbalanced AVSD), managed with staged single-ventricle palliation ending in the Fontan.",
+    "category": "Defect"
+  },
+  {
+    "term": "Sinus bradycardia",
+    "aliases": [],
+    "definition": "Slow sinus rhythm with 1:1 conduction; sustained mild sinus bradycardia can be a sign of congenital long QT syndrome.",
+    "category": "Arrhythmia"
+  },
+  {
+    "term": "Sinus tachycardia",
+    "aliases": [],
+    "definition": "Rate usually under about 200 bpm with 1:1 conduction, preserved variability and gradual changes; causes include maternal fever and fetal hyperthyroidism.",
+    "category": "Arrhythmia"
+  },
+  {
+    "term": "Sinus venosus defect",
+    "aliases": [
+      "sinus venosus"
+    ],
+    "definition": "Atrial communication outside the fossa ovalis at the SVC-right atrial junction (superior type), typically with anomalous drainage of the right upper pulmonary vein; seen in the bicaval view.",
+    "category": "Defect"
+  },
+  {
+    "term": "Situs inversus totalis",
+    "aliases": [
+      "situs inversus"
+    ],
+    "definition": "Complete mirror image of normal organs, including dextrocardia; CHD risk is low compared with heterotaxy.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Situs solitus",
+    "aliases": [
+      "normal situs"
+    ],
+    "definition": "Normal arrangement: stomach, aorta and cardiac apex on the left; IVC on the right and anterior to the aorta.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Spatiotemporal image correlation (STIC)",
+    "aliases": [
+      "STIC",
+      "spatiotemporal"
+    ],
+    "definition": "4D technique: one slow automated sweep reconstructed into a single cardiac cycle volume; degraded by fetal or maternal motion.",
+    "category": "Technique"
+  },
+  {
+    "term": "Straddling atrioventricular valve",
+    "aliases": [
+      "straddling"
+    ],
+    "definition": "AV valve whose chordae pass through a VSD and attach in the opposite ventricle; can preclude biventricular repair. Differs from an overriding valve, whose annulus sits over the septum.",
+    "category": "Defect"
+  },
+  {
+    "term": "Subaortic conus",
+    "aliases": [
+      "conus"
+    ],
+    "definition": "Muscular tissue separating the aortic and mitral valves, characteristic of DORV and transposition.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Superior vena cava (SVC)",
+    "aliases": [
+      "SVC",
+      "superior vena cava"
+    ],
+    "definition": "Vein returning upper-body blood to the right atrium; the rightmost, smallest vessel in the three-vessel view, streamed toward the tricuspid valve.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Supravalvular aortic stenosis",
+    "aliases": [
+      "supravalvar aortic stenosis",
+      "supravalvular"
+    ],
+    "definition": "Narrowing of the aorta just above the valve; the hallmark lesion of Williams syndrome (elastin gene deletion).",
+    "category": "Defect"
+  },
+  {
+    "term": "Supraventricular tachycardia (SVT)",
+    "aliases": [
+      "SVT"
+    ],
+    "definition": "Regular tachycardia around 220-300 bpm with 1:1 AV conduction; most commonly AV reentry via an accessory pathway. Can cause hydrops.",
+    "category": "Arrhythmia"
+  },
+  {
+    "term": "Swiss cheese septum",
+    "aliases": [
+      "Swiss cheese"
+    ],
+    "definition": "Description of multiple muscular VSDs scattered through the trabecular septum, which are surgically challenging.",
+    "category": "Defect"
+  },
+  {
+    "term": "Taussig-Bing anomaly",
+    "aliases": [
+      "Taussig-Bing"
+    ],
+    "definition": "Form of DORV with a subpulmonary VSD, so LV blood goes to the pulmonary artery and RV blood to the aorta, giving transposition physiology.",
+    "category": "Defect"
+  },
+  {
+    "term": "Terbutaline",
+    "aliases": [
+      "beta-sympathomimetic"
+    ],
+    "definition": "Maternal beta-agonist used to raise the fetal ventricular rate in complete heart block.",
+    "category": "Technique"
+  },
+  {
+    "term": "Tetralogy of Fallot (TOF)",
+    "aliases": [
+      "TOF",
+      "tetralogy"
+    ],
+    "definition": "Conotruncal defect from anterosuperior deviation of the outlet septum: malalignment VSD, overriding aorta, RV outflow obstruction and (postnatally) RV hypertrophy. The four-chamber view often looks normal.",
+    "category": "Defect"
+  },
+  {
+    "term": "Tetralogy of Fallot with pulmonary atresia",
+    "aliases": [
+      "pulmonary atresia with VSD",
+      "TOF with pulmonary atresia"
+    ],
+    "definition": "Severe form of tetralogy with no antegrade pulmonary flow; the lungs are supplied by the ductus arteriosus or by MAPCAs from the descending aorta.",
+    "category": "Defect"
+  },
+  {
+    "term": "Thermal index (TI)",
+    "aliases": [
+      "thermal index",
+      "TIb",
+      "TIS",
+      "TIC"
+    ],
+    "definition": "Estimate of tissue heating. TIb (bone) is monitored after about 10 weeks, TIs (soft tissue) earlier and TIc for transcranial adult imaging.",
+    "category": "Technique"
+  },
+  {
+    "term": "Three-vessel trachea view (3VT)",
+    "aliases": [
+      "three-vessel-trachea"
+    ],
+    "definition": "Upper mediastinal view where the transverse aortic and ductal arches converge left of the trachea in a V shape; detects right arch, vascular ring, small thymus and D-TGA.",
+    "category": "View"
+  },
+  {
+    "term": "Three-vessel view (3VV)",
+    "aliases": [
+      "three-vessel view"
+    ],
+    "definition": "Upper mediastinal view showing the pulmonary artery, aorta and SVC from fetal left to right in decreasing size; abnormal number, order or size suggests conotruncal or arch anomalies.",
+    "category": "View"
+  },
+  {
+    "term": "Thymus",
+    "aliases": [],
+    "definition": "Homogeneous, mildly hypoechoic anterior mediastinal structure on the 3VT view; small or absent thymus suggests 22q11.2 deletion.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Tissue Doppler imaging (TDI)",
+    "aliases": [
+      "tissue Doppler"
+    ],
+    "definition": "Doppler tuned for high-amplitude, low-velocity myocardial motion to measure annular e-prime and a-prime velocities.",
+    "category": "Technique"
+  },
+  {
+    "term": "Tissue harmonic imaging",
+    "aliases": [
+      "harmonic"
+    ],
+    "definition": "Imaging with frequencies generated in tissue to reduce near-field clutter and reverberation, helpful in high BMI.",
+    "category": "Technique"
+  },
+  {
+    "term": "Tomographic ultrasound imaging (TUI)",
+    "aliases": [
+      "tomographic ultrasound"
+    ],
+    "definition": "3D/4D display of multiple parallel slices at once, like CT or MRI.",
+    "category": "Technique"
+  },
+  {
+    "term": "Total anomalous pulmonary venous return (TAPVR)",
+    "aliases": [
+      "TAPVR",
+      "total anomalous pulmonary venous"
+    ],
+    "definition": "No pulmonary veins connect to the left atrium; they join a confluence behind it draining elsewhere, increasing the post-LA space. Frequent with right atrial isomerism.",
+    "category": "Defect"
+  },
+  {
+    "term": "Tricuspid atresia",
+    "aliases": [],
+    "definition": "No right AV connection (echogenic plate, no inflow); all systemic venous return crosses the foramen ovale to a dominant LV, and the small RV fills through a VSD.",
+    "category": "Defect"
+  },
+  {
+    "term": "Tricuspid regurgitation",
+    "aliases": [],
+    "definition": "Backward flow across the tricuspid valve in systole; seen in Ebstein anomaly, valve dysplasia, ductal constriction and TTTS, and in HLHS it worsens prognosis.",
+    "category": "Sign"
+  },
+  {
+    "term": "Tricuspid valve dysplasia",
+    "aliases": [
+      "dysplasia"
+    ],
+    "definition": "Thickened, abnormal tricuspid leaflets that hinge at the normal annulus, causing tricuspid regurgitation; distinguished from Ebstein anomaly by normal leaflet attachment.",
+    "category": "Defect"
+  },
+  {
+    "term": "Trisomy 13",
+    "aliases": [],
+    "definition": "Holoprosencephaly, midline facial clefts and polydactyly; associated with CHD including DORV.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Trisomy 18",
+    "aliases": [],
+    "definition": "Clenched hands, strawberry skull, choroid plexus cysts; VSD with polyvalvular dysplasia, and DORV common.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Trisomy 21 (Down syndrome)",
+    "aliases": [
+      "trisomy 21",
+      "Down syndrome"
+    ],
+    "definition": "Most common trisomy; AVSD is its hallmark lesion, along with VSD and tetralogy.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Truncal valve",
+    "aliases": [
+      "truncal"
+    ],
+    "definition": "The single semilunar valve of truncus arteriosus; often thickened with two to six cusps, and stenosis or regurgitation worsens prognosis.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Truncus arteriosus",
+    "aliases": [
+      "truncus",
+      "common trunk",
+      "arterial trunk"
+    ],
+    "definition": "Single arterial trunk with one truncal valve overriding a VSD, giving rise to the aorta, coronary and pulmonary arteries. Strongly associated with 22q11.2 deletion.",
+    "category": "Defect"
+  },
+  {
+    "term": "Tuberous sclerosis complex (TSC)",
+    "aliases": [
+      "tuberous sclerosis",
+      "TSC1",
+      "TSC2"
+    ],
+    "definition": "Autosomal dominant hamartoma syndrome strongly linked to multiple cardiac rhabdomyomas; prognosis depends on brain involvement, so fetal MRI is advised.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Turner syndrome (45,X)",
+    "aliases": [
+      "Turner",
+      "45,X",
+      "monosomy X"
+    ],
+    "definition": "Left-sided obstructive lesions (coarctation, bicuspid aortic valve, HLHS), often with septated cystic hygroma and hydrops.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Twin-twin transfusion syndrome (TTTS)",
+    "aliases": [
+      "TTTS",
+      "twin-twin transfusion"
+    ],
+    "definition": "Unbalanced placental vascular connections in monochorionic twins; the recipient can develop hypertrophy, AV valve regurgitation and acquired pulmonary stenosis or atresia.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "U sign",
+    "aliases": [
+      "U shape",
+      "U-shaped"
+    ],
+    "definition": "Right aortic arch and left ductus enclosing the trachea in the 3VT view, indicating a vascular ring.",
+    "category": "Sign"
+  },
+  {
+    "term": "Umbilical vein",
+    "aliases": [],
+    "definition": "Carries oxygenated blood from the placenta; highest oxygen saturation in the fetus. Normally continuous non-pulsatile flow; becomes the ligamentum teres.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Umbilical venous pulsations",
+    "aliases": [
+      "pulsations"
+    ],
+    "definition": "Heart-rate-synchronous pulsations in the umbilical vein after the first trimester; reflect elevated central venous pressure and are a late, ominous sign of heart failure.",
+    "category": "Sign"
+  },
+  {
+    "term": "Unbalanced AVSD",
+    "aliases": [
+      "unbalanced"
+    ],
+    "definition": "AVSD in which the common valve opens mainly into one ventricle, leaving the other hypoplastic; may require single-ventricle palliation instead of biventricular repair.",
+    "category": "Defect"
+  },
+  {
+    "term": "Unroofed coronary sinus",
+    "aliases": [
+      "coronary sinus septal defect",
+      "unroofed"
+    ],
+    "definition": "Deficiency of the wall between the coronary sinus and left atrium allowing interatrial communication through the sinus; often associated with a persistent left SVC.",
+    "category": "Defect"
+  },
+  {
+    "term": "V sign",
+    "aliases": [
+      "V shape",
+      "V configuration"
+    ],
+    "definition": "Normal 3VT appearance of the aortic and ductal arches meeting to the left of the trachea.",
+    "category": "Sign"
+  },
+  {
+    "term": "VA interval",
+    "aliases": [
+      "ventriculoatrial"
+    ],
+    "definition": "Time from ventricular to next atrial contraction; short-VA tachycardia suggests AV reentry, long-VA suggests PJRT or ectopic atrial tachycardia.",
+    "category": "Measurement"
+  },
+  {
+    "term": "VACTERL association",
+    "aliases": [
+      "VACTERL"
+    ],
+    "definition": "Vertebral, anorectal, cardiac (often VSD), tracheoesophageal, renal and limb anomalies.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Vascular ring",
+    "aliases": [],
+    "definition": "Arch anomaly that encircles the trachea and esophagus, such as a right arch with left ductus (U sign) or double aortic arch.",
+    "category": "Defect"
+  },
+  {
+    "term": "Ventricular disproportion",
+    "aliases": [
+      "disproportion"
+    ],
+    "definition": "Size difference between the ventricles or great arteries; right larger than left suggests coarctation, though mild right dominance is normal late in pregnancy.",
+    "category": "Sign"
+  },
+  {
+    "term": "Ventricular septal defect (VSD)",
+    "aliases": [
+      "VSD"
+    ],
+    "definition": "Opening in the interventricular septum. In the fetus flow across it is low velocity and often bidirectional because ventricular pressures are nearly equal; confirm in two planes with color Doppler.",
+    "category": "Defect"
+  },
+  {
+    "term": "Ventricular tachycardia",
+    "aliases": [],
+    "definition": "Rare fetal tachycardia with ventricular rate faster than atrial rate and AV dissociation; associated with long QT, myocarditis or tumors.",
+    "category": "Arrhythmia"
+  },
+  {
+    "term": "Ventriculoarterial discordance",
+    "aliases": [
+      "discordance"
+    ],
+    "definition": "Each great artery arises from the wrong ventricle, as in transposition.",
+    "category": "Anatomy"
+  },
+  {
+    "term": "Ventriculocoronary connections",
+    "aliases": [
+      "sinusoids",
+      "ventriculocoronary",
+      "RV-dependent coronary"
+    ],
+    "definition": "RV-to-coronary artery sinusoids or fistulas in PA-IVS. If coronary flow depends on the RV, decompression is dangerous; key for surgical planning.",
+    "category": "Sign"
+  },
+  {
+    "term": "Wall filter",
+    "aliases": [],
+    "definition": "Removes low-velocity signals; set low for venous Doppler, as a high filter can falsely create an absent a-wave.",
+    "category": "Technique"
+  },
+  {
+    "term": "Williams syndrome",
+    "aliases": [
+      "Williams"
+    ],
+    "definition": "7q11.23 deletion including the elastin gene; supravalvar aortic stenosis and branch pulmonary stenosis.",
+    "category": "Syndrome"
+  },
+  {
+    "term": "Wolff-Parkinson-White syndrome (WPW)",
+    "aliases": [
+      "WPW",
+      "Wolff-Parkinson-White"
+    ],
+    "definition": "Pre-excitation through an accessory pathway; associated with SVT rather than bradycardia.",
+    "category": "Arrhythmia"
+  },
+  {
+    "term": "Z-score",
+    "aliases": [],
+    "definition": "Number of standard deviations a measurement differs from the gestational-age mean; used to track pulmonary or arch growth.",
+    "category": "Measurement"
+  }
+]

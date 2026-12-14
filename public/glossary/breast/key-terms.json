@@ -1,0 +1,4407 @@
+[
+ {
+  "term": "Accessory breast tissue",
+  "aliases": [
+   "Polymastia",
+   "accessory breast"
+  ],
+  "definition": "Extra breast tissue along the embryonic milk line, most often in the axilla. It has the same echotexture as fibroglandular tissue and can enlarge in pregnancy and lactation.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-085",
+   "br-m1-132",
+   "br-m2-103",
+   "br-m2-114",
+   "br-m2-135"
+  ]
+ },
+ {
+  "term": "Accessory nipple",
+  "aliases": [
+   "Polythelia",
+   "supernumerary nipple"
+  ],
+  "definition": "An extra nipple along the milk line from axilla to groin, caused by incomplete regression of the mammary ridge.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-085",
+   "br-m2-114",
+   "br-m2-135"
+  ]
+ },
+ {
+  "term": "Acinus",
+  "aliases": [
+   "Acini"
+  ],
+  "definition": "The milk-producing end sac of the lobule. Acini plus the terminal ducts form the terminal duct lobular unit.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-022",
+   "br-x-014",
+   "br-x-003",
+   "br-m2-003",
+   "br-m2-020"
+  ]
+ },
+ {
+  "term": "Aliasing",
+  "aliases": [],
+  "definition": "A color or spectral Doppler artifact in true flow when velocity exceeds the Nyquist limit, displayed as wrap-around color. Unlike twinkling, it occurs inside real vessels.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-142",
+   "br-m2-120",
+   "br-m2-126"
+  ]
+ },
+ {
+  "term": "Amastia",
+  "aliases": [],
+  "definition": "Congenital absence of the breast. Unlike Poland syndrome, it does not by definition involve absence of the pectoralis major muscle.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-092",
+   "br-m2-006"
+  ]
+ },
+ {
+  "term": "American College of Radiology (ACR)",
+  "aliases": [
+   "ACR"
+  ],
+  "definition": "Professional body that publishes BI-RADS and practice parameters; the ACR calls for a breast transducer center frequency of at least 10 MHz.",
+  "category": "Abbreviation",
+  "questionIds": [
+   "br-m1-037",
+   "br-m1-124"
+  ]
+ },
+ {
+  "term": "American Joint Committee on Cancer (AJCC)",
+  "aliases": [
+   "AJCC"
+  ],
+  "definition": "Organization whose TNM system stages breast cancer by tumor size and extent (T), nodal spread (N) and distant metastasis (M).",
+  "category": "Abbreviation",
+  "questionIds": [
+   "br-x-035",
+   "br-m2-086",
+   "br-m2-089"
+  ]
+ },
+ {
+  "term": "Anechoic",
+  "aliases": [],
+  "definition": "Echo-free (black) on ultrasound. A simple cyst is anechoic; BI-RADS echo patterns include anechoic, hypoechoic, isoechoic, hyperechoic, complex cystic and solid, and heterogeneous.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-003",
+   "br-m1-006",
+   "br-m1-011",
+   "br-m1-015",
+   "br-m1-031",
+   "br-m1-051",
+   "br-m1-054",
+   "br-m1-059",
+   "br-m1-065",
+   "br-m1-067",
+   "br-m1-101",
+   "br-m1-108",
+   "br-m1-113",
+   "br-m1-129",
+   "br-m1-141",
+   "br-m2-030",
+   "br-m2-045",
+   "br-m2-064",
+   "br-m2-066",
+   "br-m2-090",
+   "br-m2-097",
+   "br-m2-120",
+   "br-m2-142",
+   "br-m2-145",
+   "br-m2-146",
+   "br-x-032",
+   "br-x-017"
+  ]
+ },
+ {
+  "term": "Angiosarcoma",
+  "aliases": [
+   "Radiation-associated angiosarcoma"
+  ],
+  "definition": "Malignant vascular tumor that can arise years after breast radiation, presenting with violaceous skin discoloration, skin thickening and hypervascular dermal and subcutaneous tissue.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m2-133",
+   "br-m2-149"
+  ]
+ },
+ {
+  "term": "Angular margin",
+  "aliases": [
+   "Angular"
+  ],
+  "definition": "BI-RADS not-circumscribed margin with sharp corners or acute angles at part or all of the border; a suspicious feature.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-011",
+   "br-m1-054",
+   "br-m1-101",
+   "br-m2-007",
+   "br-m2-019",
+   "br-m2-085",
+   "br-m2-116"
+  ]
+ },
+ {
+  "term": "Anticoagulant",
+  "aliases": [
+   "Anticoagulation"
+  ],
+  "definition": "Blood-thinning medication that raises bleeding risk at biopsy. The sonographer informs the radiologist; patients should not stop the drug without physician direction.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m2-024",
+   "br-m2-100"
+  ]
+ },
+ {
+  "term": "Antiradial scan plane",
+  "aliases": [
+   "Antiradial"
+  ],
+  "definition": "Scan plane perpendicular to the radial plane, tangent to circles around the nipple; it shows ducts in cross-section.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-023",
+   "br-m1-030",
+   "br-m1-130",
+   "br-m2-058"
+  ]
+ },
+ {
+  "term": "Architectural distortion",
+  "aliases": [],
+  "definition": "Disruption of normal tissue architecture with retraction or spiculation but no discrete mass. A BI-RADS associated feature, seen with invasive lobular carcinoma and radial scar.",
+  "category": "Sign",
+  "questionIds": [
+   "br-m1-039",
+   "br-x-020",
+   "br-m2-077",
+   "br-m2-098",
+   "br-m2-118",
+   "br-m2-125",
+   "br-x-025"
+  ]
+ },
+ {
+  "term": "Areola",
+  "aliases": [
+   "Areolar"
+  ],
+  "definition": "Pigmented skin surrounding the nipple; it contains Montgomery glands. Skin is slightly thicker near the areola.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-102",
+   "br-m1-106",
+   "br-m1-113",
+   "br-m1-148",
+   "br-m2-004",
+   "br-m2-099",
+   "br-m2-121"
+  ]
+ },
+ {
+  "term": "Associated features",
+  "aliases": [],
+  "definition": "BI-RADS ultrasound features around a mass: architectural distortion, duct changes, skin changes, edema, vascularity and elasticity assessment.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m2-118"
+  ]
+ },
+ {
+  "term": "Atypical ductal hyperplasia (ADH)",
+  "aliases": [
+   "ADH",
+   "Atypical ductal hyperplasia"
+  ],
+  "definition": "High-risk proliferative lesion. When found on core biopsy, surgical excision is generally recommended because of upgrade to DCIS or invasive carcinoma.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m2-009"
+  ]
+ },
+ {
+  "term": "Automated breast ultrasound (ABUS)",
+  "aliases": [
+   "ABUS",
+   "Automated breast ultrasound"
+  ],
+  "definition": "Standardized volumetric whole-breast ultrasound with coronal reconstructions, used for supplemental screening. It lacks Doppler and elastography and covers the axilla incompletely.",
+  "category": "Technique",
+  "questionIds": [
+   "br-x-008",
+   "br-m2-053"
+  ]
+ },
+ {
+  "term": "Axial resolution",
+  "aliases": [],
+  "definition": "Ability to separate reflectors lying along the beam path; equals half the spatial pulse length, so higher frequency improves it.",
+  "category": "Technique",
+  "questionIds": [
+   "br-x-012",
+   "br-x-011"
+  ]
+ },
+ {
+  "term": "Axillary levels",
+  "aliases": [
+   "Level I",
+   "Level II",
+   "Level III"
+  ],
+  "definition": "Axillary nodes grouped by the pectoralis minor: level I lateral (below), level II deep (behind), level III medial (infraclavicular). Drainage is usually stepwise from I to III.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-034",
+   "br-m1-041",
+   "br-m1-048",
+   "br-m1-139",
+   "br-x-035",
+   "br-m2-025",
+   "br-m2-032",
+   "br-m2-114",
+   "br-m2-119",
+   "br-m2-147"
+  ]
+ },
+ {
+  "term": "Axillary lymph node",
+  "aliases": [
+   "Axillary node",
+   "Axillary nodes",
+   "Axillary lymph nodes"
+  ],
+  "definition": "Nodes in the armpit that receive most (about three quarters) of breast lymph. Normal nodes are oval with a thin hypoechoic cortex and echogenic fatty hilum.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-006",
+   "br-m1-020",
+   "br-m1-028",
+   "br-m1-034",
+   "br-m1-036",
+   "br-m1-118",
+   "br-m1-132",
+   "br-m1-139",
+   "br-x-031",
+   "br-x-020",
+   "br-x-033",
+   "br-x-035",
+   "br-m2-019",
+   "br-m2-028",
+   "br-m2-039",
+   "br-m2-047",
+   "br-m2-062",
+   "br-m2-065",
+   "br-m2-082",
+   "br-m2-083",
+   "br-m2-106",
+   "br-m2-117",
+   "br-m2-137",
+   "br-x-017",
+   "br-x-006"
+  ]
+ },
+ {
+  "term": "Axillary lymph node dissection",
+  "aliases": [
+   "Axillary dissection"
+  ],
+  "definition": "Surgical removal of axillary nodes. Injury to the long thoracic nerve during it can cause winging of the scapula.",
+  "category": "Procedure",
+  "questionIds": [
+   "br-m2-028",
+   "br-x-006"
+  ]
+ },
+ {
+  "term": "Axillary tail (tail of Spence)",
+  "aliases": [
+   "Tail of Spence",
+   "Axillary tail"
+  ],
+  "definition": "Extension of upper outer quadrant glandular tissue toward the axilla. It is continuous with the breast, unlike accessory breast tissue.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-043",
+   "br-m1-096",
+   "br-m1-103",
+   "br-x-001",
+   "br-x-005",
+   "br-m2-112",
+   "br-m2-114"
+  ]
+ },
+ {
+  "term": "Axillary vessels",
+  "aliases": [
+   "Axillary vein",
+   "Axillary artery"
+  ],
+  "definition": "Axillary vein and artery can mimic round hypoechoic nodes in cross-section; color Doppler shows flow and the vein compresses.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-146",
+   "br-x-001",
+   "br-m2-106"
+  ]
+ },
+ {
+  "term": "Baker scale",
+  "aliases": [
+   "Baker"
+  ],
+  "definition": "Clinical grading system for capsular contracture around breast implants.",
+  "category": "Measurement",
+  "questionIds": [
+   "br-m1-111"
+  ]
+ },
+ {
+  "term": "Batson plexus",
+  "aliases": [
+   "Vertebral venous plexus"
+  ],
+  "definition": "Valveless vertebral venous plexus that communicates with breast intercostal veins, allowing breast cancer to reach the spine without passing through the lungs.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-148",
+   "br-x-002"
+  ]
+ },
+ {
+  "term": "Benign",
+  "aliases": [],
+  "definition": "Not cancerous. BI-RADS 2 means a definitely benign finding, such as a simple cyst or normal intramammary node.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-003",
+   "br-m1-005",
+   "br-m1-011",
+   "br-m1-012",
+   "br-m1-024",
+   "br-m1-025",
+   "br-m1-026",
+   "br-m1-031",
+   "br-m1-032",
+   "br-m1-038",
+   "br-m1-045",
+   "br-m1-067",
+   "br-m1-077",
+   "br-m1-079",
+   "br-m1-084",
+   "br-m1-086",
+   "br-m1-089",
+   "br-m1-094",
+   "br-m1-105",
+   "br-m1-108",
+   "br-m1-122",
+   "br-m1-129",
+   "br-m1-131",
+   "br-m1-136",
+   "br-m1-138",
+   "br-m1-145",
+   "br-m1-150",
+   "br-x-013",
+   "br-x-014",
+   "br-x-026",
+   "br-x-016",
+   "br-m2-002",
+   "br-m2-014",
+   "br-m2-018",
+   "br-m2-019",
+   "br-m2-021",
+   "br-m2-030",
+   "br-m2-035",
+   "br-m2-042",
+   "br-m2-046",
+   "br-m2-048",
+   "br-m2-056",
+   "br-m2-064",
+   "br-m2-077",
+   "br-m2-079",
+   "br-m2-081",
+   "br-m2-090",
+   "br-m2-097",
+   "br-m2-101",
+   "br-m2-104",
+   "br-m2-112",
+   "br-m2-117",
+   "br-m2-123",
+   "br-m2-130",
+   "br-m2-134",
+   "br-m2-138",
+   "br-m2-139",
+   "br-m2-141",
+   "br-m2-144",
+   "br-m2-146",
+   "br-m2-148",
+   "br-m2-149",
+   "br-x-025",
+   "br-x-029",
+   "br-x-030"
+  ]
+ },
+ {
+  "term": "BI-RADS 0",
+  "aliases": [
+   "Category 0"
+  ],
+  "definition": "Incomplete assessment: additional imaging or comparison with prior exams is needed. Mainly used at screening, such as for a new mass needing recall.",
+  "category": "Measurement",
+  "questionIds": [
+   "br-m1-005",
+   "br-m1-033",
+   "br-m1-129",
+   "br-m1-150",
+   "br-x-026",
+   "br-m2-014",
+   "br-m2-022",
+   "br-m2-042",
+   "br-m2-056",
+   "br-m2-112",
+   "br-x-025",
+   "br-x-029",
+   "br-x-030"
+  ]
+ },
+ {
+  "term": "BI-RADS 1",
+  "aliases": [
+   "Category 1"
+  ],
+  "definition": "Negative: nothing to describe. Used when the area of concern shows only normal tissue.",
+  "category": "Measurement",
+  "questionIds": [
+   "br-m1-033",
+   "br-m1-082",
+   "br-m1-138",
+   "br-m1-145",
+   "br-m2-014",
+   "br-m2-017",
+   "br-m2-030",
+   "br-x-025"
+  ]
+ },
+ {
+  "term": "BI-RADS 2",
+  "aliases": [
+   "Category 2"
+  ],
+  "definition": "Benign finding, e.g. simple cyst, normal intramammary node or skin cyst. Routine screening.",
+  "category": "Measurement",
+  "questionIds": [
+   "br-m1-003",
+   "br-m1-005",
+   "br-m1-082",
+   "br-m1-129",
+   "br-m1-136",
+   "br-m1-150",
+   "br-x-026",
+   "br-m2-030",
+   "br-m2-042",
+   "br-m2-056",
+   "br-m2-073",
+   "br-m2-081",
+   "br-m2-090",
+   "br-m2-112",
+   "br-x-025",
+   "br-x-029"
+  ]
+ },
+ {
+  "term": "BI-RADS 3",
+  "aliases": [
+   "Category 3",
+   "Probably benign"
+  ],
+  "definition": "Probably benign, likelihood of malignancy 2 percent or less. Short-interval follow-up at about 6 months, then to complete 2 to 3 years of stability.",
+  "category": "Measurement",
+  "questionIds": [
+   "br-m1-005",
+   "br-m1-012",
+   "br-m1-033",
+   "br-m1-082",
+   "br-m1-129",
+   "br-m1-145",
+   "br-m1-150",
+   "br-x-026",
+   "br-m2-002",
+   "br-m2-014",
+   "br-m2-030",
+   "br-m2-042",
+   "br-m2-056",
+   "br-m2-081",
+   "br-m2-090",
+   "br-m2-112",
+   "br-m2-141",
+   "br-m2-144",
+   "br-x-025",
+   "br-x-029",
+   "br-x-030"
+  ]
+ },
+ {
+  "term": "BI-RADS 4",
+  "aliases": [
+   "Category 4",
+   "4A",
+   "4B",
+   "4C"
+  ],
+  "definition": "Suspicious; tissue diagnosis recommended. Subdivided into 4A (>2-10 percent), 4B (>10-50 percent) and 4C (>50 to <95 percent).",
+  "category": "Measurement",
+  "questionIds": [
+   "br-m1-005",
+   "br-m1-012",
+   "br-m1-017",
+   "br-m1-019",
+   "br-m1-033",
+   "br-m1-040",
+   "br-m1-129",
+   "br-m1-145",
+   "br-m1-150",
+   "br-x-026",
+   "br-m2-002",
+   "br-m2-014",
+   "br-m2-022",
+   "br-m2-030",
+   "br-m2-042",
+   "br-m2-056",
+   "br-m2-090",
+   "br-m2-112",
+   "br-m2-127",
+   "br-x-029"
+  ]
+ },
+ {
+  "term": "BI-RADS 5",
+  "aliases": [
+   "Category 5"
+  ],
+  "definition": "Highly suggestive of malignancy (95 percent or greater). Biopsy is recommended; a benign result is discordant.",
+  "category": "Measurement",
+  "questionIds": [
+   "br-m1-019",
+   "br-m1-026",
+   "br-m1-082",
+   "br-m1-129",
+   "br-m1-138",
+   "br-m2-002",
+   "br-m2-022",
+   "br-m2-081",
+   "br-m2-127"
+  ]
+ },
+ {
+  "term": "BI-RADS 6",
+  "aliases": [
+   "Category 6"
+  ],
+  "definition": "Known biopsy-proven malignancy, used for imaging before definitive treatment, such as staging or monitoring neoadjuvant therapy.",
+  "category": "Measurement",
+  "questionIds": [
+   "br-m1-019",
+   "br-m1-026",
+   "br-m1-082",
+   "br-m1-145",
+   "br-m2-002",
+   "br-m2-022",
+   "br-m2-090",
+   "br-x-030"
+  ]
+ },
+ {
+  "term": "Bilateral",
+  "aliases": [],
+  "definition": "Involving both breasts. Multiple bilateral similar findings, such as complicated cysts, are generally less concerning.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-039",
+   "br-m1-045",
+   "br-m1-059",
+   "br-m1-082",
+   "br-m1-095",
+   "br-m1-102",
+   "br-m1-109",
+   "br-m2-044",
+   "br-m2-050",
+   "br-m2-054",
+   "br-m2-056",
+   "br-m2-062",
+   "br-m2-063",
+   "br-m2-064",
+   "br-m2-066",
+   "br-m2-078",
+   "br-m2-083",
+   "br-m2-092",
+   "br-m2-098",
+   "br-m2-107",
+   "br-m2-143",
+   "br-x-017"
+  ]
+ },
+ {
+  "term": "Biopsy marker clip",
+  "aliases": [
+   "Marker clip",
+   "Clip",
+   "Biopsy marker"
+  ],
+  "definition": "Small marker placed after percutaneous biopsy to mark the site for correlation, follow-up and later localization. Clips do not stop bleeding.",
+  "category": "Procedure",
+  "questionIds": [
+   "br-m1-049",
+   "br-m1-056",
+   "br-m1-140",
+   "br-m1-142",
+   "br-x-038",
+   "br-m2-028",
+   "br-m2-059",
+   "br-m2-075",
+   "br-m2-126"
+  ]
+ },
+ {
+  "term": "Bloody nipple discharge",
+  "aliases": [
+   "Bloody discharge"
+  ],
+  "definition": "Spontaneous single-duct bloody discharge is pathologic; intraductal papilloma is the most common cause, though malignancy must be excluded.",
+  "category": "Symptom",
+  "questionIds": [
+   "br-m1-045",
+   "br-m1-052",
+   "br-m1-053",
+   "br-m2-063",
+   "br-m2-076",
+   "br-m2-092"
+  ]
+ },
+ {
+  "term": "BRCA1 and BRCA2 mutations",
+  "aliases": [
+   "BRCA",
+   "BRCA1",
+   "BRCA2"
+  ],
+  "definition": "Inherited DNA-repair gene mutations conferring markedly increased breast cancer risk. BRCA1 cancers are often triple negative; BRCA2 is most linked to male breast cancer.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-074",
+   "br-m1-137",
+   "br-m2-085",
+   "br-m2-141"
+  ]
+ },
+ {
+  "term": "Breast abscess",
+  "aliases": [
+   "Abscess",
+   "Lactational breast abscess",
+   "Subareolar abscess"
+  ],
+  "definition": "Pus collection, often a complication of mastitis, seen as a hypoechoic collection with debris, thick hyperemic wall and no internal flow. Treated with antibiotics plus aspiration or drainage.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m1-066",
+   "br-m1-069",
+   "br-m1-073",
+   "br-m1-080",
+   "br-m2-036",
+   "br-m2-043",
+   "br-m2-052",
+   "br-m2-069",
+   "br-m2-072",
+   "br-m2-079",
+   "br-m2-088",
+   "br-m2-092",
+   "br-m2-121",
+   "br-m2-131",
+   "br-m2-146",
+   "br-x-018"
+  ]
+ },
+ {
+  "term": "Breast bud",
+  "aliases": [],
+  "definition": "Normal subareolar disc or stellate hypoechoic tissue at thelarche. It should not be biopsied, because injury can cause breast hypoplasia.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m2-088"
+  ]
+ },
+ {
+  "term": "Breast edema",
+  "aliases": [
+   "Edema"
+  ],
+  "definition": "Fluid in breast tissue causing skin thickening, echogenic subcutaneous fat and reticular fluid channels. Bilateral edema suggests a systemic cause such as heart failure.",
+  "category": "Sign",
+  "questionIds": [
+   "br-m1-032",
+   "br-m1-053",
+   "br-m1-067",
+   "br-m1-073",
+   "br-m1-113",
+   "br-m1-120",
+   "br-x-013",
+   "br-m2-036",
+   "br-m2-039",
+   "br-m2-078",
+   "br-m2-083",
+   "br-m2-089",
+   "br-m2-110",
+   "br-m2-118",
+   "br-x-017",
+   "br-x-018"
+  ]
+ },
+ {
+  "term": "Breast Imaging Reporting and Data System (BI-RADS)",
+  "aliases": [
+   "BI-RADS"
+  ],
+  "definition": "ACR lexicon and reporting system that standardizes breast imaging descriptors and final assessment categories 0 to 6 with management recommendations.",
+  "category": "Abbreviation",
+  "questionIds": [
+   "br-m1-003",
+   "br-m1-005",
+   "br-m1-012",
+   "br-m1-017",
+   "br-m1-019",
+   "br-m1-026",
+   "br-m1-033",
+   "br-m1-040",
+   "br-m1-047",
+   "br-m1-051",
+   "br-m1-054",
+   "br-m1-057",
+   "br-m1-061",
+   "br-m1-068",
+   "br-m1-075",
+   "br-m1-082",
+   "br-m1-089",
+   "br-m1-113",
+   "br-m1-129",
+   "br-m1-136",
+   "br-m1-138",
+   "br-m1-145",
+   "br-m1-150",
+   "br-x-026",
+   "br-x-028",
+   "br-m2-002",
+   "br-m2-007",
+   "br-m2-013",
+   "br-m2-014",
+   "br-m2-017",
+   "br-m2-019",
+   "br-m2-022",
+   "br-m2-026",
+   "br-m2-030",
+   "br-m2-035",
+   "br-m2-042",
+   "br-m2-045",
+   "br-m2-052",
+   "br-m2-056",
+   "br-m2-073",
+   "br-m2-081",
+   "br-m2-090",
+   "br-m2-112",
+   "br-m2-118",
+   "br-m2-127",
+   "br-m2-132",
+   "br-m2-141",
+   "br-m2-144",
+   "br-x-025",
+   "br-x-027",
+   "br-x-029",
+   "br-x-030"
+  ]
+ },
+ {
+  "term": "Breast implant",
+  "aliases": [
+   "Implant",
+   "Implants"
+  ],
+  "definition": "Silicone or saline prosthesis placed subglandular or subpectoral. A fibrous capsule forms around it.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-042",
+   "br-m1-055",
+   "br-m1-062",
+   "br-m1-076",
+   "br-m1-083",
+   "br-m1-090",
+   "br-m1-097",
+   "br-m1-104",
+   "br-m1-111",
+   "br-m1-118",
+   "br-m2-008",
+   "br-m2-015",
+   "br-m2-019",
+   "br-m2-027",
+   "br-m2-031",
+   "br-m2-038",
+   "br-m2-043",
+   "br-m2-046",
+   "br-m2-051",
+   "br-m2-062",
+   "br-m2-067",
+   "br-m2-093",
+   "br-m2-096",
+   "br-m2-108",
+   "br-x-032",
+   "br-x-037",
+   "br-x-015",
+   "br-x-034"
+  ]
+ },
+ {
+  "term": "Breast implant-associated anaplastic large cell lymphoma (BIA-ALCL)",
+  "aliases": [
+   "BIA-ALCL"
+  ],
+  "definition": "Lymphoma linked to textured implants, usually presenting as a delayed periprosthetic seroma years after placement; the fluid is aspirated for cytology and CD30 testing.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-104",
+   "br-m2-046"
+  ]
+ },
+ {
+  "term": "Breast pain",
+  "aliases": [
+   "Tenderness",
+   "Cyclic breast pain"
+  ],
+  "definition": "Common symptom; cyclic, bilateral premenstrual pain and nodularity typify fibrocystic change. Focal pain with fever suggests mastitis or abscess.",
+  "category": "Symptom",
+  "questionIds": [
+   "br-m1-045",
+   "br-m1-120",
+   "br-m2-050",
+   "br-m2-064",
+   "br-m2-078"
+  ]
+ },
+ {
+  "term": "Breast-conserving surgery",
+  "aliases": [
+   "Lumpectomy",
+   "Excision"
+  ],
+  "definition": "Surgical removal of a tumor with a margin while preserving the breast. Multicentric disease can affect eligibility.",
+  "category": "Procedure",
+  "questionIds": [
+   "br-m1-012",
+   "br-m1-026",
+   "br-m1-028",
+   "br-m1-095",
+   "br-m1-138",
+   "br-x-038",
+   "br-m2-009",
+   "br-m2-018",
+   "br-m2-022",
+   "br-m2-052",
+   "br-m2-054",
+   "br-m2-073",
+   "br-m2-077",
+   "br-m2-081",
+   "br-m2-088",
+   "br-m2-130",
+   "br-m2-133",
+   "br-m2-136",
+   "br-x-018"
+  ]
+ },
+ {
+  "term": "Bull's-eye artifact",
+  "aliases": [
+   "Bull's-eye"
+  ],
+  "definition": "Strain elastography artifact with a layered pattern caused by fluid in a cyst; a benign sign useful for complicated cysts.",
+  "category": "Sign",
+  "questionIds": [
+   "br-m1-086",
+   "br-m2-111"
+  ]
+ },
+ {
+  "term": "Capsular contracture",
+  "aliases": [],
+  "definition": "Most common implant complication: tightening of the fibrous capsule causing firmness, pain and a spherical implant shape. Graded with the Baker scale.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-104",
+   "br-m1-111",
+   "br-m2-027",
+   "br-m2-067"
+  ]
+ },
+ {
+  "term": "CD30",
+  "aliases": [],
+  "definition": "Immunohistochemical marker tested in periprosthetic fluid to diagnose BIA-ALCL.",
+  "category": "Abbreviation",
+  "questionIds": [
+   "br-m1-104",
+   "br-m2-046"
+  ]
+ },
+ {
+  "term": "Chaperone",
+  "aliases": [],
+  "definition": "A third person present during an intimate exam to protect patient dignity and both parties; offered consistently per policy.",
+  "category": "Technique",
+  "questionIds": [
+   "br-x-040"
+  ]
+ },
+ {
+  "term": "Chest wall",
+  "aliases": [],
+  "definition": "Ribs, intercostal muscles and serratus anterior deep to the breast. Invasion of these (not the pectoralis alone) defines T4a.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-002",
+   "br-m1-007",
+   "br-m1-008",
+   "br-m1-015",
+   "br-m1-044",
+   "br-m1-088",
+   "br-m1-090",
+   "br-m1-092",
+   "br-m1-121",
+   "br-m1-128",
+   "br-m1-134",
+   "br-m1-141",
+   "br-x-001",
+   "br-x-036",
+   "br-m2-001",
+   "br-m2-005",
+   "br-m2-006",
+   "br-m2-033",
+   "br-m2-040",
+   "br-m2-055",
+   "br-m2-070",
+   "br-m2-086",
+   "br-m2-089",
+   "br-m2-110",
+   "br-m2-128",
+   "br-x-015",
+   "br-x-004",
+   "br-x-006"
+  ]
+ },
+ {
+  "term": "Chronic lymphocytic leukemia (CLL)",
+  "aliases": [
+   "CLL"
+  ],
+  "definition": "Systemic lymphoproliferative disease that can cause bilateral axillary and other lymphadenopathy.",
+  "category": "Abbreviation",
+  "questionIds": [
+   "br-m2-062"
+  ]
+ },
+ {
+  "term": "Circumscribed margin",
+  "aliases": [
+   "Circumscribed"
+  ],
+  "definition": "Well-defined, sharp margin with an abrupt transition; a benign-favoring feature. All other margins are not circumscribed.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-003",
+   "br-m1-010",
+   "br-m1-011",
+   "br-m1-018",
+   "br-m1-031",
+   "br-m1-039",
+   "br-m1-053",
+   "br-m1-054",
+   "br-m1-067",
+   "br-m1-074",
+   "br-m1-101",
+   "br-m1-122",
+   "br-m1-136",
+   "br-m1-143",
+   "br-m1-145",
+   "br-x-013",
+   "br-x-019",
+   "br-x-014",
+   "br-x-026",
+   "br-m2-007",
+   "br-m2-013",
+   "br-m2-030",
+   "br-m2-041",
+   "br-m2-042",
+   "br-m2-056",
+   "br-m2-088",
+   "br-m2-095",
+   "br-m2-097",
+   "br-m2-102",
+   "br-m2-105",
+   "br-m2-111",
+   "br-m2-112",
+   "br-m2-115",
+   "br-m2-125",
+   "br-m2-130",
+   "br-m2-131",
+   "br-m2-134",
+   "br-m2-138",
+   "br-m2-141",
+   "br-m2-143",
+   "br-m2-146",
+   "br-m2-149",
+   "br-x-021",
+   "br-x-023",
+   "br-x-029"
+  ]
+ },
+ {
+  "term": "Clock-face position",
+  "aliases": [
+   "Clock position",
+   "o'clock"
+  ],
+  "definition": "Lesion location assigned as if facing the patient. 9 o'clock is lateral in the right breast and medial in the left.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-009",
+   "br-m1-016",
+   "br-m1-023",
+   "br-x-010",
+   "br-m2-018",
+   "br-m2-023",
+   "br-m2-047",
+   "br-m2-049",
+   "br-m2-054",
+   "br-m2-057",
+   "br-m2-122",
+   "br-m2-150",
+   "br-x-025"
+  ]
+ },
+ {
+  "term": "Clustered microcysts",
+  "aliases": [
+   "Microcysts"
+  ],
+  "definition": "Group of tiny anechoic foci with thin septations and no solid component, usually from apocrine metaplasia/fibrocystic change; generally BI-RADS 2 (or 3).",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m1-017",
+   "br-m1-108",
+   "br-m1-129",
+   "br-m2-019",
+   "br-m2-064"
+  ]
+ },
+ {
+  "term": "Color Doppler",
+  "aliases": [
+   "Doppler"
+  ],
+  "definition": "Displays flow direction and mean velocity in color. For breast lesions use low scale, low wall filter and light pressure.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-017",
+   "br-m1-072",
+   "br-m1-076",
+   "br-m1-097",
+   "br-m1-142",
+   "br-m1-144",
+   "br-m1-146",
+   "br-m1-149",
+   "br-x-001",
+   "br-x-008",
+   "br-x-022",
+   "br-m2-005",
+   "br-m2-011",
+   "br-m2-034",
+   "br-m2-052",
+   "br-m2-066",
+   "br-m2-076",
+   "br-m2-091",
+   "br-m2-099",
+   "br-m2-124",
+   "br-m2-126",
+   "br-m2-133",
+   "br-m2-137",
+   "br-m2-142"
+  ]
+ },
+ {
+  "term": "Complex cystic and solid mass",
+  "aliases": [
+   "Complex cystic and solid"
+  ],
+  "definition": "Mass with both fluid and solid components, a thick wall or thick septation. Suspicious (at least BI-RADS 4) and biopsied, targeting the solid part.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-010",
+   "br-m1-017",
+   "br-m2-045",
+   "br-m2-090",
+   "br-m2-095",
+   "br-m2-105",
+   "br-x-023"
+  ]
+ },
+ {
+  "term": "Complicated cyst",
+  "aliases": [],
+  "definition": "Cyst with low-level internal echoes or a fluid-debris level but no solid component, thick wall or thick septation. Solitary: often BI-RADS 3; multiple bilateral: BI-RADS 2.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m1-003",
+   "br-m1-010",
+   "br-m1-017",
+   "br-m1-082",
+   "br-m1-100",
+   "br-m2-056",
+   "br-m2-074",
+   "br-m2-090",
+   "br-m2-097",
+   "br-m2-100",
+   "br-m2-105",
+   "br-m2-111",
+   "br-m2-141"
+  ]
+ },
+ {
+  "term": "Concordance",
+  "aliases": [
+   "Radiologic-pathologic correlation",
+   "Concordant",
+   "Discordant",
+   "Discordance"
+  ],
+  "definition": "Checking that the pathology result explains the imaging findings. A benign result for a highly suspicious lesion is discordant and needs repeat or excisional biopsy.",
+  "category": "Procedure",
+  "questionIds": [
+   "br-m1-035",
+   "br-m1-138",
+   "br-x-016",
+   "br-m2-009",
+   "br-m2-012",
+   "br-m2-081",
+   "br-m2-091"
+  ]
+ },
+ {
+  "term": "Cooper ligaments",
+  "aliases": [
+   "Cooper ligament"
+  ],
+  "definition": "Fibrous suspensory septa seen as thin echogenic lines from the mammary zone to the skin. Shortening by tumor causes skin dimpling; their edges can cause refractive shadowing.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-001",
+   "br-m1-015",
+   "br-m1-068",
+   "br-m1-071",
+   "br-m1-107",
+   "br-m1-116",
+   "br-x-003",
+   "br-m2-053",
+   "br-m2-060",
+   "br-m2-061",
+   "br-m2-071",
+   "br-m2-087"
+  ]
+ },
+ {
+  "term": "Core needle biopsy",
+  "aliases": [
+   "Core biopsy",
+   "Spring-loaded core biopsy"
+  ],
+  "definition": "Percutaneous biopsy obtaining tissue cores for histology, often with a spring-loaded 14-gauge needle under ultrasound guidance.",
+  "category": "Procedure",
+  "questionIds": [
+   "br-m1-012",
+   "br-m1-014",
+   "br-m1-021",
+   "br-m1-028",
+   "br-m1-035",
+   "br-m1-042",
+   "br-m1-133",
+   "br-m1-138",
+   "br-m1-140",
+   "br-x-016",
+   "br-m2-001",
+   "br-m2-009",
+   "br-m2-010",
+   "br-m2-022",
+   "br-m2-024",
+   "br-m2-033",
+   "br-m2-039",
+   "br-m2-042",
+   "br-m2-048",
+   "br-m2-059",
+   "br-m2-069",
+   "br-m2-074",
+   "br-m2-077",
+   "br-m2-081",
+   "br-m2-082",
+   "br-m2-088",
+   "br-m2-091",
+   "br-m2-094",
+   "br-m2-106",
+   "br-m2-113",
+   "br-m2-116",
+   "br-m2-134",
+   "br-m2-144",
+   "br-m2-149",
+   "br-x-037",
+   "br-x-015"
+  ]
+ },
+ {
+  "term": "Costal cartilage",
+  "aliases": [],
+  "definition": "Anterior rib cartilage seen as an oval hypoechoic structure deep to the pectoralis, continuous with the rib in long axis; a common cause of a palpable parasternal lump.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m2-128"
+  ]
+ },
+ {
+  "term": "Craniocaudal view (CC)",
+  "aliases": [
+   "Craniocaudal",
+   "CC"
+  ],
+  "definition": "Mammographic view taken from above; one of the two standard screening views. Shows medial-lateral position of a lesion.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-096",
+   "br-m2-049",
+   "br-m2-098",
+   "br-x-004"
+  ]
+ },
+ {
+  "term": "Cyst aspiration",
+  "aliases": [
+   "Aspiration"
+  ],
+  "definition": "Needle drainage of a cyst. Nonbloody fluid with complete resolution is discarded; bloody fluid or a residual mass needs cytology or biopsy.",
+  "category": "Procedure",
+  "questionIds": [
+   "br-m1-028",
+   "br-m1-077",
+   "br-m1-082",
+   "br-m1-084",
+   "br-m1-104",
+   "br-m1-133",
+   "br-m1-140",
+   "br-m2-010",
+   "br-m2-016",
+   "br-m2-023",
+   "br-m2-036",
+   "br-m2-056",
+   "br-m2-069",
+   "br-m2-073",
+   "br-m2-074",
+   "br-m2-082",
+   "br-m2-095"
+  ]
+ },
+ {
+  "term": "Cytology",
+  "aliases": [],
+  "definition": "Examination of individual cells, as from FNA or cyst fluid; it cannot show tissue architecture or invasion.",
+  "category": "Procedure",
+  "questionIds": [
+   "br-m1-021",
+   "br-m1-028",
+   "br-m1-077",
+   "br-m1-084",
+   "br-m2-010",
+   "br-m2-016",
+   "br-m2-046",
+   "br-m2-074",
+   "br-m2-082"
+  ]
+ },
+ {
+  "term": "Dense breast tissue",
+  "aliases": [
+   "Density",
+   "Heterogeneously dense",
+   "Extremely dense"
+  ],
+  "definition": "Mammographic density categories a-d; c heterogeneously dense, d extremely dense, can hide masses.",
+  "category": "Measurement",
+  "questionIds": [
+   "br-m1-065",
+   "br-m1-068",
+   "br-m1-075",
+   "br-m1-080",
+   "br-m1-137",
+   "br-m2-023",
+   "br-m2-050",
+   "br-m2-078",
+   "br-m2-097",
+   "br-x-004"
+  ]
+ },
+ {
+  "term": "Desmoid-type fibromatosis",
+  "aliases": [
+   "Desmoid",
+   "Fibromatosis"
+  ],
+  "definition": "Locally aggressive, nonmetastasizing spindle-cell proliferation, often near the pectoralis fascia and associated with prior surgery or implants; mimics carcinoma.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-x-015",
+   "br-x-004"
+  ]
+ },
+ {
+  "term": "Desmoplasia",
+  "aliases": [
+   "Desmoplastic reaction",
+   "Desmoplastic"
+  ],
+  "definition": "Dense fibrous stromal reaction to invasive tumor, responsible for spiculation and posterior acoustic shadowing.",
+  "category": "Sign",
+  "questionIds": [
+   "br-m1-011",
+   "br-m1-018",
+   "br-m1-123",
+   "br-x-020",
+   "br-m2-053",
+   "br-m2-071",
+   "br-m2-101",
+   "br-m2-123",
+   "br-m2-125",
+   "br-m2-139",
+   "br-x-021"
+  ]
+ },
+ {
+  "term": "Diabetic mastopathy",
+  "aliases": [],
+  "definition": "Benign dense fibrosis with lymphocytes in long-standing insulin-dependent diabetes, producing a hard mass with marked shadowing that mimics carcinoma.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m2-048",
+   "br-m2-098",
+   "br-x-017"
+  ]
+ },
+ {
+  "term": "Double-lumen implant",
+  "aliases": [],
+  "definition": "Implant with an inner silicone lumen and an outer saline lumen, each with its own shell, seen as two smooth continuous envelopes.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-x-032"
+  ]
+ },
+ {
+  "term": "Duct ectasia",
+  "aliases": [],
+  "definition": "Dilated subareolar ducts with inspissated secretions in peri/postmenopausal women; causes bilateral multiduct nonbloody discharge, with no internal flow in duct contents.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-052",
+   "br-x-014",
+   "br-m2-063",
+   "br-m2-066",
+   "br-m2-076",
+   "br-m2-084"
+  ]
+ },
+ {
+  "term": "Duct extension",
+  "aliases": [
+   "Ductal extension",
+   "Intraductal extension"
+  ],
+  "definition": "Spread of tumor along a duct toward the nipple, best seen in the radial plane; may widen the surgical excision.",
+  "category": "Sign",
+  "questionIds": [
+   "br-m1-030",
+   "br-m1-130",
+   "br-m2-018",
+   "br-m2-058"
+  ]
+ },
+ {
+  "term": "Ductal carcinoma in situ (DCIS)",
+  "aliases": [
+   "DCIS",
+   "Ductal carcinoma in situ"
+  ],
+  "definition": "Noninvasive carcinoma confined within ducts, usually detected as fine pleomorphic or fine linear branching calcifications on mammography; ultrasound may show a ductal non-mass area with echogenic foci.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-038",
+   "br-m1-046",
+   "br-m1-074",
+   "br-m1-102",
+   "br-m1-116",
+   "br-x-020",
+   "br-m2-009",
+   "br-m2-063",
+   "br-m2-084",
+   "br-m2-092",
+   "br-m2-098"
+  ]
+ },
+ {
+  "term": "E-cadherin",
+  "aliases": [],
+  "definition": "Cell adhesion protein lost in invasive lobular carcinoma, explaining its single-file growth pattern.",
+  "category": "Abbreviation",
+  "questionIds": [
+   "br-m1-039",
+   "br-m2-098"
+  ]
+ },
+ {
+  "term": "Echogenic foci",
+  "aliases": [],
+  "definition": "Tiny bright dots within a mass, usually representing microcalcifications; concerning for DCIS or invasive cancer.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-046",
+   "br-m1-116",
+   "br-m2-084"
+  ]
+ },
+ {
+  "term": "Echogenic halo",
+  "aliases": [],
+  "definition": "Thick, ill-defined echogenic rim around a mass from tumor infiltration and edema; a suspicious feature, unlike a thin crisp pseudocapsule.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-032",
+   "br-m2-115"
+  ]
+ },
+ {
+  "term": "Elastography",
+  "aliases": [
+   "Elasticity"
+  ],
+  "definition": "Imaging of tissue stiffness. BI-RADS describes elasticity as soft, intermediate or hard; malignancies tend to be stiff.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-079",
+   "br-m1-086",
+   "br-m1-093",
+   "br-x-008",
+   "br-x-028",
+   "br-m2-005",
+   "br-m2-101",
+   "br-m2-111",
+   "br-m2-118",
+   "br-m2-123"
+  ]
+ },
+ {
+  "term": "Epidermal inclusion cyst",
+  "aliases": [
+   "Sebaceous cyst",
+   "Epidermal inclusion"
+  ],
+  "definition": "Skin cyst in the dermis, sometimes with a tract to the skin surface or claw sign; a BI-RADS 2 mass in or on the skin.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m1-136",
+   "br-m2-004",
+   "br-m2-013",
+   "br-m2-102"
+  ]
+ },
+ {
+  "term": "Erythema",
+  "aliases": [
+   "Redness"
+  ],
+  "definition": "Skin redness, seen with mastitis, abscess and inflammatory carcinoma (one third or more of the breast).",
+  "category": "Symptom",
+  "questionIds": [
+   "br-m1-039",
+   "br-m1-045",
+   "br-m1-053",
+   "br-m1-067",
+   "br-m1-102",
+   "br-m1-147",
+   "br-m2-066",
+   "br-m2-072",
+   "br-m2-083",
+   "br-m2-110"
+  ]
+ },
+ {
+  "term": "Estrogen",
+  "aliases": [],
+  "definition": "Ovarian hormone that drives ductal elongation and branching at puberty.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-071",
+   "br-m1-099",
+   "br-m1-115",
+   "br-m1-120",
+   "br-m1-127",
+   "br-m2-020",
+   "br-m2-050",
+   "br-m2-060",
+   "br-m2-078",
+   "br-m2-140"
+  ]
+ },
+ {
+  "term": "Extended field-of-view imaging",
+  "aliases": [
+   "Extended field-of-view",
+   "Panoramic"
+  ],
+  "definition": "Technique stitching frames as the transducer slides, displaying and measuring a mass longer than the footprint.",
+  "category": "Technique",
+  "questionIds": [
+   "br-x-007"
+  ]
+ },
+ {
+  "term": "Extracapsular rupture",
+  "aliases": [],
+  "definition": "Implant rupture with silicone escaping the fibrous capsule into tissue or nodes, seen as the snowstorm sign.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-062",
+   "br-m1-069",
+   "br-m1-076",
+   "br-m2-027",
+   "br-m2-031",
+   "br-m2-043",
+   "br-m2-067",
+   "br-m2-093",
+   "br-m2-096",
+   "br-x-032"
+  ]
+ },
+ {
+  "term": "Fat lobule",
+  "aliases": [
+   "Fat lobules"
+  ],
+  "definition": "Normal fat compartments; can mimic an oval mass in one plane but merge with fat when rotated 90 degrees.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-068",
+   "br-m1-086",
+   "br-m1-100",
+   "br-m1-107",
+   "br-m1-116",
+   "br-m2-041",
+   "br-m2-060",
+   "br-m2-061",
+   "br-m2-087",
+   "br-m2-107"
+  ]
+ },
+ {
+  "term": "Fat necrosis",
+  "aliases": [],
+  "definition": "Benign saponification of fat after trauma, surgery, radiation or biopsy; may form oil cysts and can mimic carcinoma.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m1-087",
+   "br-m1-094",
+   "br-m2-019",
+   "br-m2-041",
+   "br-m2-048",
+   "br-m2-055",
+   "br-m2-064",
+   "br-m2-073",
+   "br-m2-077",
+   "br-m2-095",
+   "br-m2-097",
+   "br-m2-115",
+   "br-m2-133",
+   "br-x-015",
+   "br-x-004"
+  ]
+ },
+ {
+  "term": "Fat-fluid level",
+  "aliases": [
+   "Fluid-fat level"
+  ],
+  "definition": "Layering of echogenic fat over fluid, typical of a galactocele.",
+  "category": "Sign",
+  "questionIds": [
+   "br-m1-060",
+   "br-m1-080",
+   "br-m1-102",
+   "br-m2-131",
+   "br-m2-146"
+  ]
+ },
+ {
+  "term": "Fatty hilum",
+  "aliases": [
+   "Hilum",
+   "Hilar"
+  ],
+  "definition": "Echogenic node center with hilar vessels; loss or effacement suggests metastasis.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-006",
+   "br-m1-011",
+   "br-m1-013",
+   "br-m1-027",
+   "br-m1-031",
+   "br-m1-132",
+   "br-m1-146",
+   "br-m1-150",
+   "br-x-033",
+   "br-m2-015",
+   "br-m2-043",
+   "br-m2-044",
+   "br-m2-065",
+   "br-m2-103",
+   "br-m2-106",
+   "br-m2-112",
+   "br-m2-117",
+   "br-m2-137",
+   "br-m2-138"
+  ]
+ },
+ {
+  "term": "Fever",
+  "aliases": [],
+  "definition": "Systemic sign suggesting infection such as mastitis or abscess; uncommon with inflammatory carcinoma.",
+  "category": "Symptom",
+  "questionIds": [
+   "br-m1-053",
+   "br-m1-147",
+   "br-m2-036",
+   "br-m2-052",
+   "br-m2-066",
+   "br-m2-083"
+  ]
+ },
+ {
+  "term": "Fibroadenoma",
+  "aliases": [],
+  "definition": "Benign fibroepithelial tumor, the most common solid mass in young women: oval, circumscribed, parallel, hypoechoic with a thin echogenic pseudocapsule.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m1-011",
+   "br-m1-024",
+   "br-m1-031",
+   "br-m1-032",
+   "br-m1-038",
+   "br-m1-052",
+   "br-m1-074",
+   "br-m1-080",
+   "br-m1-100",
+   "br-m1-127",
+   "br-m1-143",
+   "br-m1-145",
+   "br-x-013",
+   "br-x-016",
+   "br-m2-013",
+   "br-m2-084",
+   "br-m2-088",
+   "br-m2-101",
+   "br-m2-102",
+   "br-m2-111",
+   "br-m2-112",
+   "br-m2-115",
+   "br-m2-130",
+   "br-m2-138",
+   "br-m2-141",
+   "br-m2-143",
+   "br-m2-149"
+  ]
+ },
+ {
+  "term": "Fibrocystic change",
+  "aliases": [],
+  "definition": "Most common benign condition in premenopausal women: cyclic bilateral pain, nodularity, cysts and clustered microcysts.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-045",
+   "br-m1-129",
+   "br-m2-064",
+   "br-m2-081",
+   "br-m2-084"
+  ]
+ },
+ {
+  "term": "Fibroglandular tissue",
+  "aliases": [],
+  "definition": "Glandular and fibrous tissue of the mammary zone, generally echogenic on ultrasound.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-001",
+   "br-m1-057",
+   "br-m1-122",
+   "br-x-010",
+   "br-m2-038",
+   "br-m2-041",
+   "br-m2-050",
+   "br-m2-055",
+   "br-m2-060",
+   "br-m2-066",
+   "br-m2-102",
+   "br-m2-103",
+   "br-m2-143",
+   "br-x-025"
+  ]
+ },
+ {
+  "term": "Fine linear branching calcifications",
+  "aliases": [
+   "Fine linear",
+   "Fine pleomorphic"
+  ],
+  "definition": "Highly suspicious mammographic calcifications following ducts, typical of high-grade DCIS.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-038",
+   "br-m1-046",
+   "br-m2-002",
+   "br-m2-084"
+  ]
+ },
+ {
+  "term": "Fine-needle aspiration (FNA)",
+  "aliases": [
+   "FNA",
+   "Fine-needle aspiration"
+  ],
+  "definition": "Sampling with a fine (about 20-25 gauge) needle for cytology; useful for axillary nodes and cysts but cannot distinguish in situ from invasive carcinoma.",
+  "category": "Procedure",
+  "questionIds": [
+   "br-m1-014",
+   "br-m1-021",
+   "br-m1-028",
+   "br-m1-133",
+   "br-m1-140",
+   "br-m2-010",
+   "br-m2-065",
+   "br-m2-082"
+  ]
+ },
+ {
+  "term": "Fluid-debris level",
+  "aliases": [],
+  "definition": "Layering of debris in a cyst; defines a complicated cyst when no solid component exists.",
+  "category": "Sign",
+  "questionIds": [
+   "br-m1-010",
+   "br-m2-105"
+  ]
+ },
+ {
+  "term": "Focal zone",
+  "aliases": [
+   "Focus"
+  ],
+  "definition": "Narrowest part of the beam with best lateral resolution; place at or just deep to the mass. Multiple focal zones lower the frame rate.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-044",
+   "br-m1-065",
+   "br-m1-121",
+   "br-m2-006",
+   "br-m2-027",
+   "br-m2-029",
+   "br-m2-043",
+   "br-m2-058",
+   "br-m2-068",
+   "br-m2-083",
+   "br-m2-112",
+   "br-m2-120",
+   "br-m2-126",
+   "br-m2-149",
+   "br-x-027",
+   "br-x-011"
+  ]
+ },
+ {
+  "term": "Gain",
+  "aliases": [],
+  "definition": "Receiver amplification. Set so subcutaneous fat is mid-gray; too low makes solids mimic cysts, too high fills cysts with echoes.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-023",
+   "br-m1-051",
+   "br-m1-057",
+   "br-m1-072",
+   "br-x-010",
+   "br-m2-029",
+   "br-m2-040",
+   "br-m2-099",
+   "br-m2-124",
+   "br-x-009"
+  ]
+ },
+ {
+  "term": "Galactocele",
+  "aliases": [],
+  "definition": "Milk-retention cyst in lactation or after weaning, typically with a fat-fluid level and no internal flow.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m1-080",
+   "br-m1-084",
+   "br-m1-122",
+   "br-x-013",
+   "br-m2-036",
+   "br-m2-051",
+   "br-m2-052",
+   "br-m2-095",
+   "br-m2-113",
+   "br-m2-131",
+   "br-m2-138",
+   "br-m2-146"
+  ]
+ },
+ {
+  "term": "Gauge",
+  "aliases": [],
+  "definition": "Needle size, inversely related to diameter: about 14 gauge for core biopsy, 7-11 for vacuum-assisted, 20-25 for FNA.",
+  "category": "Measurement",
+  "questionIds": [
+   "br-m1-014",
+   "br-m1-021",
+   "br-m1-028",
+   "br-m2-010"
+  ]
+ },
+ {
+  "term": "Gel bleed",
+  "aliases": [],
+  "definition": "Microscopic silicone diffusion through an intact implant shell; may deposit silicone in nodes.",
+  "category": "Sign",
+  "questionIds": [
+   "br-m1-111",
+   "br-m2-031",
+   "br-m2-043"
+  ]
+ },
+ {
+  "term": "Gynecomastia",
+  "aliases": [],
+  "definition": "Benign male ductal and stromal proliferation seen as fan- or triangle-shaped hypoechoic tissue centered behind the nipple; often drug-related (e.g. spironolactone).",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-108",
+   "br-m1-109",
+   "br-m1-115",
+   "br-m1-127",
+   "br-m2-079",
+   "br-m2-107"
+  ]
+ },
+ {
+  "term": "Hamartoma",
+  "aliases": [
+   "Fibroadenolipoma"
+  ],
+  "definition": "Benign encapsulated mass of disorganized fat and fibroglandular tissue, the 'breast within a breast'.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m1-122",
+   "br-x-014",
+   "br-m2-041",
+   "br-m2-051",
+   "br-m2-097",
+   "br-m2-102",
+   "br-m2-130"
+  ]
+ },
+ {
+  "term": "Hematoma",
+  "aliases": [],
+  "definition": "Blood collection, the most common biopsy complication, controlled with manual compression; appears as an evolving avascular complex collection.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m1-042",
+   "br-m1-080",
+   "br-m1-147",
+   "br-m2-094",
+   "br-m2-100",
+   "br-m2-128",
+   "br-m2-131"
+  ]
+ },
+ {
+  "term": "Heterogeneous",
+  "aliases": [],
+  "definition": "Mixed echogenicities. As background echotexture it can lower sensitivity; as a mass echo pattern it means mixed solid echogenicities.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-068",
+   "br-m1-113",
+   "br-m1-122",
+   "br-m2-041",
+   "br-m2-045",
+   "br-m2-100",
+   "br-m2-130",
+   "br-m2-132",
+   "br-m2-133"
+  ]
+ },
+ {
+  "term": "Homogeneous background echotexture",
+  "aliases": [
+   "Homogeneous"
+  ],
+  "definition": "BI-RADS tissue composition of uniform fat or uniform fibroglandular tissue; the third option is heterogeneous.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-010",
+   "br-m1-068",
+   "br-m2-056",
+   "br-m2-060",
+   "br-m2-105",
+   "br-m2-130",
+   "br-m2-132"
+  ]
+ },
+ {
+  "term": "Hookwire localization",
+  "aliases": [
+   "Wire localization",
+   "Hookwire",
+   "Hook wire"
+  ],
+  "definition": "Preoperative placement of a wire at or through a nonpalpable lesion, usually on the day of surgery because it protrudes from the skin.",
+  "category": "Procedure",
+  "questionIds": [
+   "br-m1-063",
+   "br-m1-070",
+   "br-m1-140",
+   "br-m2-080",
+   "br-m2-136"
+  ]
+ },
+ {
+  "term": "Human epidermal growth factor receptor 2 (HER2)",
+  "aliases": [
+   "HER2"
+  ],
+  "definition": "Receptor overexpressed in some breast cancers (HER2-positive), relevant to molecular subtype and therapy.",
+  "category": "Abbreviation",
+  "questionIds": [
+   "br-x-022",
+   "br-x-021",
+   "br-x-024"
+  ]
+ },
+ {
+  "term": "Hydrodissection",
+  "aliases": [],
+  "definition": "Injecting saline or anesthetic deep to a lesion to lift it off the chest wall before biopsy.",
+  "category": "Procedure",
+  "questionIds": [
+   "br-x-036"
+  ]
+ },
+ {
+  "term": "Hyperechoic",
+  "aliases": [],
+  "definition": "Brighter than subcutaneous fat, the BI-RADS echogenicity reference.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-057",
+   "br-m1-101",
+   "br-m2-045",
+   "br-m2-102",
+   "br-m2-132"
+  ]
+ },
+ {
+  "term": "Hypoechoic",
+  "aliases": [],
+  "definition": "Darker than subcutaneous fat. Most solid masses, benign and malignant, are hypoechoic.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-003",
+   "br-m1-006",
+   "br-m1-015",
+   "br-m1-031",
+   "br-m1-032",
+   "br-m1-046",
+   "br-m1-051",
+   "br-m1-057",
+   "br-m1-059",
+   "br-m1-071",
+   "br-m1-073",
+   "br-m1-074",
+   "br-m1-078",
+   "br-m1-100",
+   "br-m1-101",
+   "br-m1-108",
+   "br-m1-113",
+   "br-m1-116",
+   "br-m1-130",
+   "br-m1-136",
+   "br-m1-141",
+   "br-m1-143",
+   "br-m1-146",
+   "br-x-013",
+   "br-x-020",
+   "br-m2-008",
+   "br-m2-013",
+   "br-m2-014",
+   "br-m2-018",
+   "br-m2-036",
+   "br-m2-037",
+   "br-m2-042",
+   "br-m2-044",
+   "br-m2-045",
+   "br-m2-048",
+   "br-m2-051",
+   "br-m2-053",
+   "br-m2-060",
+   "br-m2-062",
+   "br-m2-066",
+   "br-m2-072",
+   "br-m2-073",
+   "br-m2-077",
+   "br-m2-079",
+   "br-m2-084",
+   "br-m2-085",
+   "br-m2-088",
+   "br-m2-094",
+   "br-m2-098",
+   "br-m2-101",
+   "br-m2-103",
+   "br-m2-107",
+   "br-m2-110",
+   "br-m2-112",
+   "br-m2-115",
+   "br-m2-125",
+   "br-m2-128",
+   "br-m2-132",
+   "br-m2-138",
+   "br-m2-141",
+   "br-m2-142",
+   "br-m2-147",
+   "br-m2-149",
+   "br-x-015",
+   "br-x-004"
+  ]
+ },
+ {
+  "term": "Idiopathic granulomatous mastitis",
+  "aliases": [
+   "Granulomatous mastitis"
+  ],
+  "definition": "Inflammatory condition in parous women within a few years of pregnancy, with tubular hypoechoic tracts and lobulocentric noncaseating granulomas; mimics carcinoma or abscess.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m2-048",
+   "br-m2-063",
+   "br-m2-072"
+  ]
+ },
+ {
+  "term": "Indistinct margin",
+  "aliases": [
+   "Indistinct"
+  ],
+  "definition": "Not-circumscribed margin without a clear demarcation between mass and tissue; suspicious.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-018",
+   "br-m1-032",
+   "br-m1-054",
+   "br-x-020",
+   "br-x-033",
+   "br-m2-007",
+   "br-m2-048",
+   "br-m2-077"
+  ]
+ },
+ {
+  "term": "Inflammatory breast carcinoma",
+  "aliases": [
+   "Inflammatory carcinoma"
+  ],
+  "definition": "Rapid erythema, edema and peau d'orange over one third or more of the breast from tumor emboli in dermal lymphatics; staged T4d and unresponsive to antibiotics.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-053",
+   "br-m1-060",
+   "br-m2-036",
+   "br-m2-039",
+   "br-m2-066",
+   "br-m2-083",
+   "br-m2-086",
+   "br-m2-089",
+   "br-m2-110",
+   "br-m2-121",
+   "br-x-017",
+   "br-x-018"
+  ]
+ },
+ {
+  "term": "Informed consent",
+  "aliases": [],
+  "definition": "Agreement by a competent patient after the physician explains risks, benefits and alternatives, obtained before sedation.",
+  "category": "Procedure",
+  "questionIds": [
+   "br-m1-098",
+   "br-m2-012"
+  ]
+ },
+ {
+  "term": "Inframammary fold",
+  "aliases": [],
+  "definition": "Lower border of the breast where it meets the chest wall; skin is slightly thicker here.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-030",
+   "br-m1-113",
+   "br-m2-013"
+  ]
+ },
+ {
+  "term": "Inframammary ridge",
+  "aliases": [],
+  "definition": "Normal fibrous and fatty thickening along the lower breast border that may be palpable.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m2-055"
+  ]
+ },
+ {
+  "term": "Internal mammary artery",
+  "aliases": [
+   "Internal thoracic artery"
+  ],
+  "definition": "Main blood supply of the breast (about 60 percent), mainly medial and central, via parasternal perforators.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-050",
+   "br-x-001",
+   "br-m2-011"
+  ]
+ },
+ {
+  "term": "Internal mammary lymph nodes",
+  "aliases": [
+   "Internal mammary nodes",
+   "Internal mammary chain"
+  ],
+  "definition": "Parasternal nodes along the internal mammary vessels; receive drainage especially from medial and deep breast.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-036",
+   "br-m1-139",
+   "br-m2-025",
+   "br-m2-047",
+   "br-m2-147"
+  ]
+ },
+ {
+  "term": "Intracapsular rupture",
+  "aliases": [],
+  "definition": "Implant shell rupture with silicone contained within the fibrous capsule; stepladder sign on ultrasound, linguine sign on MRI.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-062",
+   "br-m1-069",
+   "br-m1-083",
+   "br-m1-097",
+   "br-m1-104",
+   "br-m1-111",
+   "br-m2-015",
+   "br-m2-027",
+   "br-m2-031",
+   "br-m2-093",
+   "br-m2-096",
+   "br-m2-108",
+   "br-x-032",
+   "br-x-034"
+  ]
+ },
+ {
+  "term": "Intraductal papilloma",
+  "aliases": [
+   "Papilloma"
+  ],
+  "definition": "Benign intraluminal mass in a dilated subareolar duct, often with a vascular stalk; the most common cause of spontaneous single-duct bloody discharge.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m1-010",
+   "br-m1-024",
+   "br-m1-052",
+   "br-m1-059",
+   "br-m1-084",
+   "br-m1-094",
+   "br-m1-136",
+   "br-m2-018",
+   "br-m2-076",
+   "br-m2-105"
+  ]
+ },
+ {
+  "term": "Intramammary lymph node",
+  "aliases": [
+   "Intramammary node"
+  ],
+  "definition": "Lymph node within breast tissue, commonly upper outer quadrant; with normal features it is BI-RADS 2.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-100",
+   "br-m1-136",
+   "br-m1-150",
+   "br-x-035",
+   "br-m2-013",
+   "br-m2-111",
+   "br-m2-112",
+   "br-m2-138",
+   "br-x-004"
+  ]
+ },
+ {
+  "term": "Invasive ductal carcinoma (IDC)",
+  "aliases": [
+   "Invasive ductal carcinoma",
+   "IDC",
+   "No special type"
+  ],
+  "definition": "Most common breast cancer (about 70-80 percent of invasive cases), classically irregular, nonparallel, spiculated with shadowing.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-004",
+   "br-m1-094",
+   "br-m1-123",
+   "br-m1-136",
+   "br-x-013",
+   "br-m2-020",
+   "br-m2-065",
+   "br-m2-086",
+   "br-m2-097",
+   "br-m2-098",
+   "br-m2-115",
+   "br-m2-125",
+   "br-m2-138"
+  ]
+ },
+ {
+  "term": "Invasive lobular carcinoma (ILC)",
+  "aliases": [
+   "Invasive lobular carcinoma",
+   "ILC"
+  ],
+  "definition": "Second most common invasive cancer; E-cadherin negative with single-file growth, often subtle distortion or shadowing without a mass, more often multicentric and bilateral.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-004",
+   "br-m1-039",
+   "br-m1-074",
+   "br-m1-123",
+   "br-x-020",
+   "br-m2-020",
+   "br-m2-048",
+   "br-m2-050",
+   "br-m2-051",
+   "br-m2-072",
+   "br-m2-098",
+   "br-m2-134",
+   "br-x-015",
+   "br-x-023"
+  ]
+ },
+ {
+  "term": "Isoechoic",
+  "aliases": [],
+  "definition": "Same echogenicity as subcutaneous fat; such masses can be hard to see.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-031",
+   "br-m1-057",
+   "br-m1-059",
+   "br-m1-067",
+   "br-m1-101",
+   "br-m2-005",
+   "br-m2-045",
+   "br-m2-102",
+   "br-m2-134",
+   "br-m2-146"
+  ]
+ },
+ {
+  "term": "Juvenile fibroadenoma",
+  "aliases": [
+   "Giant fibroadenoma"
+  ],
+  "definition": "Rapidly growing, often large fibroadenoma in adolescents; circumscribed, parallel and hypoechoic.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-x-013",
+   "br-m2-088",
+   "br-m2-143"
+  ]
+ },
+ {
+  "term": "Juvenile hypertrophy",
+  "aliases": [],
+  "definition": "Rapid massive diffuse breast enlargement at puberty from exaggerated hormonal response, without a discrete mass.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m2-006",
+   "br-m2-143"
+  ]
+ },
+ {
+  "term": "Lactating adenoma",
+  "aliases": [],
+  "definition": "Benign solid, vascular, circumscribed mass arising in pregnancy or lactation.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m2-100",
+   "br-m2-130",
+   "br-m2-131",
+   "br-m2-146"
+  ]
+ },
+ {
+  "term": "Lactation",
+  "aliases": [
+   "Lactational",
+   "Breastfeeding",
+   "Lactating"
+  ],
+  "definition": "Milk production; the gland enlarges and becomes hypoechoic with dilated ducts and increased flow bilaterally.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-045",
+   "br-m1-064",
+   "br-m1-066",
+   "br-m1-080",
+   "br-m1-084",
+   "br-m1-099",
+   "br-m1-124",
+   "br-m2-020",
+   "br-m2-036",
+   "br-m2-039",
+   "br-m2-066",
+   "br-m2-069",
+   "br-m2-100",
+   "br-m2-103",
+   "br-m2-113",
+   "br-m2-121",
+   "br-m2-130",
+   "br-m2-131",
+   "br-m2-140",
+   "br-m2-146",
+   "br-x-017"
+  ]
+ },
+ {
+  "term": "Lactiferous duct",
+  "aliases": [
+   "Lactiferous ducts"
+  ],
+  "definition": "Major duct draining each of the 15 to 20 lobes to the nipple.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-029",
+   "br-m2-003",
+   "br-m2-071",
+   "br-m2-142"
+  ]
+ },
+ {
+  "term": "Lactiferous sinus",
+  "aliases": [],
+  "definition": "Normal widened segment of the lactiferous duct just beneath the nipple.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-022",
+   "br-m2-003",
+   "br-m2-148"
+  ]
+ },
+ {
+  "term": "Lateral thoracic artery",
+  "aliases": [],
+  "definition": "Branch of the axillary artery and second major breast supply, mainly upper outer and lateral breast.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-050",
+   "br-x-001",
+   "br-m2-011"
+  ]
+ },
+ {
+  "term": "Lidocaine",
+  "aliases": [],
+  "definition": "Local anesthetic for biopsy; often combined with epinephrine to constrict vessels and reduce bleeding.",
+  "category": "Procedure",
+  "questionIds": [
+   "br-m1-119",
+   "br-x-036",
+   "br-m2-094"
+  ]
+ },
+ {
+  "term": "Linguine sign",
+  "aliases": [],
+  "definition": "MRI sign of intracapsular implant rupture (collapsed shell in silicone), equivalent to the ultrasound stepladder sign.",
+  "category": "Sign",
+  "questionIds": [
+   "br-m1-062",
+   "br-m2-015"
+  ]
+ },
+ {
+  "term": "Lipoma",
+  "aliases": [],
+  "definition": "Soft, compressible, encapsulated fatty mass usually in the subcutaneous layer, isoechoic to slightly hyperechoic to fat with thin septa.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m1-024",
+   "br-m1-038",
+   "br-m1-052",
+   "br-m1-101",
+   "br-m1-102",
+   "br-x-013",
+   "br-m2-013",
+   "br-m2-041",
+   "br-m2-055",
+   "br-m2-095",
+   "br-m2-102",
+   "br-m2-103",
+   "br-m2-123",
+   "br-m2-134"
+  ]
+ },
+ {
+  "term": "Lobe",
+  "aliases": [
+   "Lobes"
+  ],
+  "definition": "One of 15 to 20 radially arranged glandular units, each drained by a lactiferous duct.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-029",
+   "br-m1-032",
+   "br-m1-061",
+   "br-m2-003",
+   "br-m2-054",
+   "br-m2-145"
+  ]
+ },
+ {
+  "term": "Lobular carcinoma in situ (LCIS)",
+  "aliases": [
+   "LCIS"
+  ],
+  "definition": "Noninvasive lobular proliferation that mainly marks increased cancer risk in both breasts; does not inevitably progress.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-x-016"
+  ]
+ },
+ {
+  "term": "Long thoracic nerve",
+  "aliases": [],
+  "definition": "Nerve on the serratus anterior; injury during axillary surgery causes scapular winging.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-x-006"
+  ]
+ },
+ {
+  "term": "Long-to-short axis ratio",
+  "aliases": [],
+  "definition": "Node shape measure; normally above about 2, lower ratio means rounding and suggests pathology.",
+  "category": "Measurement",
+  "questionIds": [
+   "br-m1-013",
+   "br-m1-125"
+  ]
+ },
+ {
+  "term": "Luminal A",
+  "aliases": [],
+  "definition": "Hormone receptor-positive, HER2-negative, low-proliferation subtype; often spiculated with shadowing and best prognosis.",
+  "category": "Disease",
+  "questionIds": [
+   "br-x-021"
+  ]
+ },
+ {
+  "term": "Luteal phase",
+  "aliases": [],
+  "definition": "Premenstrual phase when the breast is most engorged and tender due to progesterone and estrogen.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-120",
+   "br-m2-078"
+  ]
+ },
+ {
+  "term": "Lymph node cortex",
+  "aliases": [
+   "Cortical thickening",
+   "Cortex",
+   "Cortical thickness"
+  ],
+  "definition": "Hypoechoic outer rim of a node. Focal eccentric cortical thickening (a common threshold is greater than about 3 mm) suggests metastasis.",
+  "category": "Measurement",
+  "questionIds": [
+   "br-m1-006",
+   "br-m1-013",
+   "br-m1-020",
+   "br-m1-086",
+   "br-m1-132",
+   "br-x-033",
+   "br-m2-039",
+   "br-m2-044",
+   "br-m2-065",
+   "br-m2-103",
+   "br-m2-106",
+   "br-m2-112",
+   "br-m2-117",
+   "br-m2-137"
+  ]
+ },
+ {
+  "term": "Lymphoma",
+  "aliases": [
+   "Breast lymphoma"
+  ],
+  "definition": "May appear as a large markedly hypoechoic hypervascular mass with posterior enhancement, or as bilateral markedly hypoechoic nodes.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-104",
+   "br-x-020",
+   "br-m2-027",
+   "br-m2-046",
+   "br-m2-062",
+   "br-m2-117",
+   "br-m2-125",
+   "br-m2-143",
+   "br-x-018"
+  ]
+ },
+ {
+  "term": "Magnetic resonance imaging (MRI)",
+  "aliases": [
+   "MRI"
+  ],
+  "definition": "Most sensitive test for silicone implant rupture and occult primary cancer; a washout kinetic curve is most suspicious.",
+  "category": "Abbreviation",
+  "questionIds": [
+   "br-m1-056",
+   "br-m1-062",
+   "br-m1-076",
+   "br-m1-117",
+   "br-m1-124",
+   "br-m1-131",
+   "br-x-031",
+   "br-x-038",
+   "br-m2-015",
+   "br-m2-017",
+   "br-m2-056",
+   "br-m2-067",
+   "br-m2-098",
+   "br-m2-112",
+   "br-m2-117",
+   "br-x-034",
+   "br-x-029"
+  ]
+ },
+ {
+  "term": "Male breast cancer",
+  "aliases": [
+   "Male breast carcinoma"
+  ],
+  "definition": "Typically an eccentric irregular mass away from the nipple; strongly associated with BRCA2.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-108",
+   "br-m1-109",
+   "br-m2-020",
+   "br-m2-079",
+   "br-m2-085",
+   "br-m2-107"
+  ]
+ },
+ {
+  "term": "Mammary ridge",
+  "aliases": [
+   "Milk line"
+  ],
+  "definition": "Embryonic line from axilla to groin along which accessory breast tissue and nipples occur.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-085",
+   "br-m2-103",
+   "br-m2-135"
+  ]
+ },
+ {
+  "term": "Mammary zone",
+  "aliases": [
+   "Glandular zone"
+  ],
+  "definition": "Middle breast layer between the superficial fascia leaves containing ducts, lobules (TDLUs) and stroma.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-001",
+   "br-m1-008",
+   "br-m1-015",
+   "br-m1-071",
+   "br-m1-078",
+   "br-m1-128",
+   "br-m2-013",
+   "br-m2-038",
+   "br-m2-060",
+   "br-m2-061"
+  ]
+ },
+ {
+  "term": "Mammography",
+  "aliases": [
+   "Mammogram"
+  ],
+  "definition": "X-ray imaging of the breast; best for calcifications. Standard screening uses CC and MLO views.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-038",
+   "br-m1-039",
+   "br-m1-046",
+   "br-m1-056",
+   "br-m1-076",
+   "br-m1-091",
+   "br-m1-094",
+   "br-m1-096",
+   "br-m1-116",
+   "br-m1-122",
+   "br-m1-124",
+   "br-m1-133",
+   "br-x-031",
+   "br-x-020",
+   "br-x-026",
+   "br-m2-002",
+   "br-m2-021",
+   "br-m2-023",
+   "br-m2-026",
+   "br-m2-050",
+   "br-m2-057",
+   "br-m2-059",
+   "br-m2-075",
+   "br-m2-077",
+   "br-m2-084",
+   "br-m2-097",
+   "br-m2-098",
+   "br-m2-116",
+   "br-x-004",
+   "br-x-034"
+  ]
+ },
+ {
+  "term": "Mastectomy",
+  "aliases": [],
+  "definition": "Surgical removal of the breast; not performed without tissue diagnosis.",
+  "category": "Procedure",
+  "questionIds": [
+   "br-m1-117",
+   "br-x-016",
+   "br-m2-017",
+   "br-m2-069"
+  ]
+ },
+ {
+  "term": "Mastitis",
+  "aliases": [
+   "Puerperal mastitis",
+   "Lactational mastitis"
+  ],
+  "definition": "Breast inflammation/infection, usually Staphylococcus aureus in lactation, with skin thickening, edema and hyperemia but no drainable collection.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-053",
+   "br-m1-060",
+   "br-m1-066",
+   "br-m1-073",
+   "br-m2-036",
+   "br-m2-039",
+   "br-m2-048",
+   "br-m2-063",
+   "br-m2-066",
+   "br-m2-072",
+   "br-m2-076",
+   "br-m2-083",
+   "br-m2-092",
+   "br-m2-121",
+   "br-m2-132",
+   "br-x-017"
+  ]
+ },
+ {
+  "term": "Mediolateral oblique view (MLO)",
+  "aliases": [
+   "Mediolateral oblique",
+   "MLO"
+  ],
+  "definition": "Angled screening mammographic view that includes the most tissue including the axillary tail.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-096",
+   "br-m1-103",
+   "br-m2-049",
+   "br-x-004"
+  ]
+ },
+ {
+  "term": "Medullary features (carcinoma with)",
+  "aliases": [
+   "Medullary carcinoma",
+   "Medullary features"
+  ],
+  "definition": "High-grade, often triple-negative, BRCA1-associated cancer that may appear circumscribed with posterior enhancement, mimicking a fibroadenoma.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-004",
+   "br-m1-074",
+   "br-x-023"
+  ]
+ },
+ {
+  "term": "Metaplastic carcinoma",
+  "aliases": [],
+  "definition": "Triple-negative cancer with squamous or spindle elements, often a large circumscribed complex cystic and solid mass.",
+  "category": "Disease",
+  "questionIds": [
+   "br-x-023"
+  ]
+ },
+ {
+  "term": "Metastasis",
+  "aliases": [
+   "Metastatic",
+   "Metastases"
+  ],
+  "definition": "Spread of cancer to nodes or distant sites; bone is the most common distant site. Breast metastases from melanoma tend to be round and circumscribed.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-013",
+   "br-m1-048",
+   "br-m1-125",
+   "br-m1-132",
+   "br-m1-140",
+   "br-x-031",
+   "br-x-033",
+   "br-x-035",
+   "br-m2-028",
+   "br-m2-043",
+   "br-m2-044",
+   "br-m2-065",
+   "br-m2-106",
+   "br-m2-125",
+   "br-m2-128",
+   "br-m2-137",
+   "br-x-024"
+  ]
+ },
+ {
+  "term": "Microcalcifications",
+  "aliases": [
+   "Calcifications"
+  ],
+  "definition": "Tiny calcium deposits; on ultrasound bright echogenic foci, best seen in a hypoechoic mass. Suspicious forms suggest DCIS.",
+  "category": "Sign",
+  "questionIds": [
+   "br-m1-021",
+   "br-m1-037",
+   "br-m1-038",
+   "br-m1-039",
+   "br-m1-046",
+   "br-m1-116",
+   "br-m1-133",
+   "br-m1-142",
+   "br-x-014",
+   "br-x-020",
+   "br-m2-002",
+   "br-m2-043",
+   "br-m2-084",
+   "br-m2-126"
+  ]
+ },
+ {
+  "term": "Microlobulated margin",
+  "aliases": [
+   "Microlobulated"
+  ],
+  "definition": "Not-circumscribed margin with many tiny 1-2 mm undulations; suspicious.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-018",
+   "br-m1-054",
+   "br-m1-067",
+   "br-m2-007",
+   "br-m2-115",
+   "br-m2-134"
+  ]
+ },
+ {
+  "term": "Milk fistula",
+  "aliases": [],
+  "definition": "Tract from ducts to skin leaking milk, a complication of biopsy in a lactating breast.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m2-001",
+   "br-m2-113"
+  ]
+ },
+ {
+  "term": "Mondor disease",
+  "aliases": [],
+  "definition": "Superficial thrombophlebitis of a breast vein presenting as a tender cord; a noncompressible vein without flow.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-092",
+   "br-m2-055",
+   "br-m2-113",
+   "br-m2-121",
+   "br-m2-133",
+   "br-m2-142"
+  ]
+ },
+ {
+  "term": "Montgomery glands",
+  "aliases": [
+   "Montgomery tubercles"
+  ],
+  "definition": "Sebaceous glands of the areola that enlarge in pregnancy as small bumps.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-106",
+   "br-m2-004"
+  ]
+ },
+ {
+  "term": "Mucinous carcinoma",
+  "aliases": [
+   "Mucinous"
+  ],
+  "definition": "Cancer of older women with tumor cells in mucin; may look circumscribed, isoechoic with enhancement, mimicking a benign mass; favorable prognosis.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-004",
+   "br-m1-067",
+   "br-x-019",
+   "br-m2-076",
+   "br-m2-115",
+   "br-m2-134",
+   "br-m2-146",
+   "br-x-023"
+  ]
+ },
+ {
+  "term": "Multicentric",
+  "aliases": [],
+  "definition": "Separate cancers in different quadrants of the same breast.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-039",
+   "br-m1-095",
+   "br-m2-054",
+   "br-m2-125"
+  ]
+ },
+ {
+  "term": "Multifocal",
+  "aliases": [],
+  "definition": "Multiple cancer foci within the same quadrant.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-095",
+   "br-m2-054",
+   "br-m2-098"
+  ]
+ },
+ {
+  "term": "Myoepithelial cells",
+  "aliases": [],
+  "definition": "Contractile outer cell layer of ducts and acini; contract under oxytocin. Preserved around tumor = in situ; absent = invasive.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-x-003",
+   "br-m2-078",
+   "br-m2-140"
+  ]
+ },
+ {
+  "term": "Neoadjuvant chemotherapy",
+  "aliases": [
+   "Neoadjuvant therapy",
+   "Neoadjuvant"
+  ],
+  "definition": "Systemic treatment before surgery; ultrasound monitors response by three-dimensional measurement compared with baseline.",
+  "category": "Procedure",
+  "questionIds": [
+   "br-m1-026",
+   "br-m1-049",
+   "br-m1-140",
+   "br-x-022",
+   "br-m2-028",
+   "br-m2-059"
+  ]
+ },
+ {
+  "term": "Nipple",
+  "aliases": [],
+  "definition": "Central projection where 15-20 lactiferous ducts open; may cause posterior shadowing, overcome by angled scanning.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-015",
+   "br-m1-022",
+   "br-m1-023",
+   "br-m1-029",
+   "br-m1-030",
+   "br-m1-045",
+   "br-m1-052",
+   "br-m1-053",
+   "br-m1-066",
+   "br-m1-085",
+   "br-m1-102",
+   "br-m1-103",
+   "br-m1-106",
+   "br-m1-108",
+   "br-m1-109",
+   "br-m1-110",
+   "br-m1-114",
+   "br-m1-119",
+   "br-m1-127",
+   "br-m1-130",
+   "br-m1-148",
+   "br-x-003",
+   "br-m2-003",
+   "br-m2-018",
+   "br-m2-023",
+   "br-m2-033",
+   "br-m2-058",
+   "br-m2-071",
+   "br-m2-079",
+   "br-m2-085",
+   "br-m2-088",
+   "br-m2-092",
+   "br-m2-099",
+   "br-m2-114",
+   "br-m2-122",
+   "br-m2-135",
+   "br-m2-140",
+   "br-m2-148",
+   "br-m2-150"
+  ]
+ },
+ {
+  "term": "Nipple discharge",
+  "aliases": [
+   "Discharge"
+  ],
+  "definition": "Fluid from the nipple. Spontaneous single-duct bloody or serous discharge is pathologic; bilateral multiduct expressed discharge suggests duct ectasia.",
+  "category": "Symptom",
+  "questionIds": [
+   "br-m1-045",
+   "br-m1-052",
+   "br-m1-053",
+   "br-m1-091",
+   "br-m2-003",
+   "br-m2-058",
+   "br-m2-063",
+   "br-m2-076",
+   "br-m2-081",
+   "br-m2-092"
+  ]
+ },
+ {
+  "term": "Nipple retraction",
+  "aliases": [],
+  "definition": "Inward pulling of the nipple from duct shortening, as by an underlying cancer.",
+  "category": "Symptom",
+  "questionIds": [
+   "br-m2-071",
+   "br-m2-085"
+  ]
+ },
+ {
+  "term": "Nodularity",
+  "aliases": [
+   "Lumpiness"
+  ],
+  "definition": "Lumpy texture, often cyclic, typical of fibrocystic change.",
+  "category": "Symptom",
+  "questionIds": [
+   "br-m1-045",
+   "br-m2-064"
+  ]
+ },
+ {
+  "term": "Nonparallel orientation",
+  "aliases": [
+   "Not parallel",
+   "Nonparallel",
+   "Non-parallel",
+   "Taller-than-wide"
+  ],
+  "definition": "Long axis not parallel to the skin (taller than wide), indicating growth across tissue planes; suspicious for malignancy.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-011",
+   "br-m1-025",
+   "br-m1-031",
+   "br-m2-002",
+   "br-m2-019",
+   "br-m2-035",
+   "br-m2-115",
+   "br-m2-116"
+  ]
+ },
+ {
+  "term": "Oil cyst",
+  "aliases": [],
+  "definition": "Fat-containing cyst from fat necrosis; radiolucent with eggshell rim calcification on mammography.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m1-094",
+   "br-x-014",
+   "br-m2-021",
+   "br-m2-097",
+   "br-m2-115"
+  ]
+ },
+ {
+  "term": "Oval shape",
+  "aliases": [
+   "Oval"
+  ],
+  "definition": "BI-RADS shape: elliptical, may have two or three gentle undulations; replaced 'lobular'. A benign-favoring feature.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-003",
+   "br-m1-006",
+   "br-m1-010",
+   "br-m1-011",
+   "br-m1-013",
+   "br-m1-027",
+   "br-m1-031",
+   "br-m1-047",
+   "br-m1-054",
+   "br-m1-059",
+   "br-m1-089",
+   "br-m1-100",
+   "br-m1-101",
+   "br-m1-125",
+   "br-m1-136",
+   "br-m1-141",
+   "br-m1-143",
+   "br-m1-145",
+   "br-x-013",
+   "br-x-020",
+   "br-x-026",
+   "br-x-033",
+   "br-x-016",
+   "br-m2-005",
+   "br-m2-013",
+   "br-m2-023",
+   "br-m2-026",
+   "br-m2-041",
+   "br-m2-042",
+   "br-m2-044",
+   "br-m2-056",
+   "br-m2-062",
+   "br-m2-076",
+   "br-m2-088",
+   "br-m2-102",
+   "br-m2-105",
+   "br-m2-111",
+   "br-m2-112",
+   "br-m2-128",
+   "br-m2-134",
+   "br-m2-138",
+   "br-m2-139",
+   "br-m2-146",
+   "br-m2-149",
+   "br-x-021",
+   "br-x-023",
+   "br-x-029"
+  ]
+ },
+ {
+  "term": "Oxytocin",
+  "aliases": [],
+  "definition": "Posterior pituitary hormone causing myoepithelial contraction and milk let-down.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-064",
+   "br-m1-099",
+   "br-x-003",
+   "br-m2-078",
+   "br-m2-140"
+  ]
+ },
+ {
+  "term": "Paget disease of the nipple",
+  "aliases": [
+   "Paget disease"
+  ],
+  "definition": "Eczematous, scaly nipple changes from malignant cells in the epidermis, almost always with underlying DCIS or invasive carcinoma.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-102",
+   "br-m2-092"
+  ]
+ },
+ {
+  "term": "Palpable lump",
+  "aliases": [
+   "Palpable mass",
+   "Palpable",
+   "Lump"
+  ],
+  "definition": "A mass felt by the patient or clinician. Scan directly over it with finger correlation; ultrasound first under age 30, pregnancy or lactation.",
+  "category": "Symptom",
+  "questionIds": [
+   "br-m1-046",
+   "br-m1-080",
+   "br-m1-082",
+   "br-m1-110",
+   "br-m1-124",
+   "br-m1-129",
+   "br-x-010",
+   "br-m2-035",
+   "br-m2-041",
+   "br-m2-043",
+   "br-m2-051",
+   "br-m2-055",
+   "br-m2-061",
+   "br-m2-066",
+   "br-m2-095",
+   "br-m2-096",
+   "br-m2-097",
+   "br-m2-100",
+   "br-m2-114",
+   "br-m2-116",
+   "br-m2-125",
+   "br-m2-128",
+   "br-m2-130",
+   "br-m2-141",
+   "br-m2-146",
+   "br-x-007",
+   "br-x-025"
+  ]
+ },
+ {
+  "term": "Parallel orientation",
+  "aliases": [
+   "Parallel"
+  ],
+  "definition": "Long axis parallel to the skin (wider than tall), growing along tissue planes; benign-favoring.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-007",
+   "br-m1-011",
+   "br-m1-015",
+   "br-m1-025",
+   "br-m1-030",
+   "br-m1-031",
+   "br-m1-054",
+   "br-m1-059",
+   "br-m1-062",
+   "br-m1-083",
+   "br-m1-097",
+   "br-m1-101",
+   "br-m1-143",
+   "br-m1-145",
+   "br-x-013",
+   "br-x-033",
+   "br-m2-033",
+   "br-m2-035",
+   "br-m2-042",
+   "br-m2-093",
+   "br-m2-102",
+   "br-m2-108",
+   "br-m2-138",
+   "br-x-037",
+   "br-x-004"
+  ]
+ },
+ {
+  "term": "Peau d'orange",
+  "aliases": [],
+  "definition": "Orange-peel skin from dermal lymphatic obstruction and edema, classic for inflammatory carcinoma.",
+  "category": "Sign",
+  "questionIds": [
+   "br-m1-046",
+   "br-m1-053",
+   "br-m2-083"
+  ]
+ },
+ {
+  "term": "Pectoralis major",
+  "aliases": [
+   "Pectoralis muscle"
+  ],
+  "definition": "Chest muscle deep to retromammary fat; subpectoral implants lie behind it. Invasion of it alone is not chest wall invasion.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-001",
+   "br-m1-008",
+   "br-m1-015",
+   "br-m1-034",
+   "br-m1-041",
+   "br-m1-044",
+   "br-m1-055",
+   "br-m1-057",
+   "br-m1-092",
+   "br-m1-128",
+   "br-m1-134",
+   "br-m1-141",
+   "br-m2-006",
+   "br-m2-008",
+   "br-m2-033",
+   "br-m2-038",
+   "br-m2-071",
+   "br-m2-089",
+   "br-m2-128",
+   "br-m2-147",
+   "br-x-004"
+  ]
+ },
+ {
+  "term": "Pectoralis minor",
+  "aliases": [],
+  "definition": "Muscle that defines the axillary nodal levels I, II and III.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-034",
+   "br-m1-041",
+   "br-m1-048",
+   "br-m1-134",
+   "br-m1-139",
+   "br-m1-146",
+   "br-m2-025",
+   "br-m2-032",
+   "br-m2-114",
+   "br-m2-147"
+  ]
+ },
+ {
+  "term": "Periductal mastitis (Zuska disease)",
+  "aliases": [
+   "Periductal mastitis",
+   "Zuska disease"
+  ],
+  "definition": "Smoking-related nonlactational subareolar inflammation with recurrent periareolar abscesses and duct fistulas.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m2-072",
+   "br-m2-076",
+   "br-m2-092",
+   "br-m2-121"
+  ]
+ },
+ {
+  "term": "Phyllodes tumor",
+  "aliases": [
+   "Phyllodes"
+  ],
+  "definition": "Fibroepithelial tumor, typically women in their 40s; larger and fast-growing with internal cystic clefts; benign to malignant, wide excision.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m1-024",
+   "br-m1-094",
+   "br-m1-122",
+   "br-m1-143",
+   "br-m2-041",
+   "br-m2-100",
+   "br-m2-130",
+   "br-m2-134",
+   "br-m2-143",
+   "br-m2-149",
+   "br-x-015"
+  ]
+ },
+ {
+  "term": "Pneumothorax",
+  "aliases": [],
+  "definition": "Air in the pleural space, a rare biopsy complication causing chest pain and dyspnea; avoided with a needle nearly parallel to the chest wall.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-007",
+   "br-m1-042",
+   "br-x-036",
+   "br-m2-001",
+   "br-m2-033",
+   "br-m2-082",
+   "br-m2-113"
+  ]
+ },
+ {
+  "term": "Poland syndrome",
+  "aliases": [],
+  "definition": "Congenital unilateral absence or hypoplasia of the pectoralis major with breast hypoplasia.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-092",
+   "br-m2-006"
+  ]
+ },
+ {
+  "term": "Positive predictive value (PPV)",
+  "aliases": [
+   "Positive predictive value"
+  ],
+  "definition": "Probability that a positive finding is truly malignant; spiculated margins have the highest.",
+  "category": "Measurement",
+  "questionIds": [
+   "br-m1-018",
+   "br-m2-139"
+  ]
+ },
+ {
+  "term": "Posterior acoustic enhancement",
+  "aliases": [
+   "Enhancement",
+   "Posterior enhancement"
+  ],
+  "definition": "Brighter echoes deep to a lesion that attenuates less than tissue, as with cysts; also some solid tumors (mucinous, triple negative).",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-003",
+   "br-m1-006",
+   "br-m1-011",
+   "br-m1-031",
+   "br-m1-039",
+   "br-m1-046",
+   "br-m1-058",
+   "br-m1-059",
+   "br-m1-060",
+   "br-m1-061",
+   "br-m1-067",
+   "br-m1-074",
+   "br-m1-123",
+   "br-m1-131",
+   "br-m1-141",
+   "br-x-019",
+   "br-x-020",
+   "br-m2-013",
+   "br-m2-030",
+   "br-m2-037",
+   "br-m2-105",
+   "br-m2-115",
+   "br-m2-118",
+   "br-m2-134",
+   "br-m2-139",
+   "br-m2-141",
+   "br-x-009",
+   "br-x-021",
+   "br-x-011",
+   "br-x-023"
+  ]
+ },
+ {
+  "term": "Posterior acoustic shadowing",
+  "aliases": [
+   "Shadowing",
+   "Posterior shadowing"
+  ],
+  "definition": "Dark region deep to a strongly attenuating lesion; in carcinoma caused by desmoplasia and persists with angle change.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-003",
+   "br-m1-011",
+   "br-m1-031",
+   "br-m1-039",
+   "br-m1-058",
+   "br-m1-061",
+   "br-m1-067",
+   "br-m1-069",
+   "br-m1-090",
+   "br-m1-101",
+   "br-m1-107",
+   "br-m1-108",
+   "br-m1-114",
+   "br-m1-123",
+   "br-m1-141",
+   "br-x-019",
+   "br-x-020",
+   "br-m2-002",
+   "br-m2-019",
+   "br-m2-037",
+   "br-m2-043",
+   "br-m2-048",
+   "br-m2-051",
+   "br-m2-058",
+   "br-m2-077",
+   "br-m2-081",
+   "br-m2-087",
+   "br-m2-096",
+   "br-m2-098",
+   "br-m2-115",
+   "br-m2-118",
+   "br-m2-132",
+   "br-m2-141",
+   "br-x-021"
+  ]
+ },
+ {
+  "term": "Posterior features",
+  "aliases": [],
+  "definition": "BI-RADS category describing sound behind a mass: none, enhancement, shadowing or combined pattern.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-003",
+   "br-m1-058",
+   "br-m1-061",
+   "br-m2-023",
+   "br-m2-037",
+   "br-m2-102",
+   "br-m2-118"
+  ]
+ },
+ {
+  "term": "Postoperative seroma",
+  "aliases": [
+   "Seroma"
+  ],
+  "definition": "Fluid collection at a surgical bed, expected early after surgery; a BI-RADS special case. Delayed periprosthetic seroma raises concern for BIA-ALCL.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m1-104",
+   "br-m2-046",
+   "br-m2-052",
+   "br-m2-053",
+   "br-m2-073",
+   "br-x-032"
+  ]
+ },
+ {
+  "term": "Power Doppler",
+  "aliases": [],
+  "definition": "Doppler mode displaying amplitude; more sensitive to slow low-volume flow but no direction and prone to flash.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-149",
+   "br-m2-005"
+  ]
+ },
+ {
+  "term": "Premammary zone",
+  "aliases": [],
+  "definition": "Superficial layer of subcutaneous fat with Cooper ligaments between skin and gland; lipomas commonly arise here.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-001",
+   "br-m2-038",
+   "br-m2-060",
+   "br-m2-061"
+  ]
+ },
+ {
+  "term": "Progesterone",
+  "aliases": [],
+  "definition": "Ovarian hormone promoting lobuloalveolar development.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-064",
+   "br-m1-071",
+   "br-m1-099",
+   "br-m1-120",
+   "br-m1-127",
+   "br-m2-020",
+   "br-m2-078",
+   "br-m2-140"
+  ]
+ },
+ {
+  "term": "Prolactin",
+  "aliases": [],
+  "definition": "Anterior pituitary hormone stimulating milk production.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-064",
+   "br-m1-071",
+   "br-m1-099",
+   "br-m2-078",
+   "br-m2-140"
+  ]
+ },
+ {
+  "term": "Pseudoangiomatous stromal hyperplasia (PASH)",
+  "aliases": [
+   "PASH"
+  ],
+  "definition": "Benign hormonally influenced stromal lesion with slit-like spaces lined by myofibroblasts; may mimic a fibroadenoma.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m2-149"
+  ]
+ },
+ {
+  "term": "Pseudocapsule",
+  "aliases": [
+   "Echogenic capsule",
+   "Thin echogenic capsule"
+  ],
+  "definition": "Thin, sharply defined echogenic rim around a benign mass such as a fibroadenoma.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-031",
+   "br-m1-032",
+   "br-m2-041",
+   "br-m2-138",
+   "br-m2-139"
+  ]
+ },
+ {
+  "term": "Pseudogynecomastia",
+  "aliases": [],
+  "definition": "Male breast enlargement from fat only, without glandular tissue on ultrasound.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m2-079",
+   "br-m2-107"
+  ]
+ },
+ {
+  "term": "Pulse repetition frequency (PRF)",
+  "aliases": [
+   "PRF",
+   "Velocity scale",
+   "Scale"
+  ],
+  "definition": "Doppler sampling rate (scale); lower it to detect slow breast lesion flow.",
+  "category": "Abbreviation",
+  "questionIds": [
+   "br-m1-072",
+   "br-m1-111",
+   "br-m2-034",
+   "br-m2-124",
+   "br-m2-137"
+  ]
+ },
+ {
+  "term": "Quadrant",
+  "aliases": [
+   "Upper outer quadrant",
+   "Upper inner quadrant",
+   "Lower outer quadrant",
+   "Lower inner quadrant"
+  ],
+  "definition": "Breast divisions; the upper outer has the most glandular tissue and most cancers.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-016",
+   "br-m1-023",
+   "br-m1-043",
+   "br-m1-081",
+   "br-m1-095",
+   "br-m2-023",
+   "br-m2-054",
+   "br-m2-057",
+   "br-m2-070",
+   "br-m2-112",
+   "br-m2-114",
+   "br-m2-115",
+   "br-m2-147"
+  ]
+ },
+ {
+  "term": "Radial fold",
+  "aliases": [],
+  "definition": "Normal infolding of an intact implant shell; echogenic line attached to the periphery, unlike floating rupture lines.",
+  "category": "Sign",
+  "questionIds": [
+   "br-m1-062",
+   "br-m1-069",
+   "br-m1-083",
+   "br-m1-111",
+   "br-m2-015",
+   "br-m2-096",
+   "br-m2-108"
+  ]
+ },
+ {
+  "term": "Radial scan plane",
+  "aliases": [
+   "Radial"
+  ],
+  "definition": "Scan plane along lines radiating from the nipple, parallel to the ducts; best for intraductal lesions and duct extension.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-023",
+   "br-m1-030",
+   "br-m1-059",
+   "br-m1-062",
+   "br-m1-069",
+   "br-m1-083",
+   "br-m1-111",
+   "br-m1-130",
+   "br-m2-015",
+   "br-m2-018",
+   "br-m2-058",
+   "br-m2-077",
+   "br-m2-093",
+   "br-m2-096",
+   "br-m2-108",
+   "br-m2-150"
+  ]
+ },
+ {
+  "term": "Radial scar",
+  "aliases": [
+   "Complex sclerosing lesion"
+  ],
+  "definition": "Benign lesion with fibroelastotic core and radiating ducts that mimics spiculated carcinoma; often excised.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m2-077",
+   "br-m2-149"
+  ]
+ },
+ {
+  "term": "Reactive lymphadenopathy",
+  "aliases": [
+   "Reactive adenopathy",
+   "Reactive"
+  ],
+  "definition": "Benign nodal enlargement with uniform cortical thickening and preserved hilum, e.g. after an arm vaccination.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-032",
+   "br-m1-125",
+   "br-m1-132",
+   "br-m2-062",
+   "br-m2-103",
+   "br-m2-117",
+   "br-m2-137"
+  ]
+ },
+ {
+  "term": "Refraction (edge) artifact",
+  "aliases": [
+   "Refraction",
+   "Edge shadow",
+   "Refractive"
+  ],
+  "definition": "Shadows from curved interfaces like fat lobules or Cooper ligaments that disappear with angulation or compression.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-058",
+   "br-m1-061",
+   "br-m1-107",
+   "br-m2-087",
+   "br-x-009"
+  ]
+ },
+ {
+  "term": "Retromammary zone",
+  "aliases": [
+   "Retromammary fat"
+  ],
+  "definition": "Fat layer between the gland and pectoralis major.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-001",
+   "br-m1-008",
+   "br-m1-134",
+   "br-m2-038",
+   "br-m2-061",
+   "br-m2-148"
+  ]
+ },
+ {
+  "term": "Reverberation artifact",
+  "aliases": [
+   "Reverberation"
+  ],
+  "definition": "Repeating bright lines from strong reflectors, e.g. beneath the anterior implant shell; not a sign of rupture.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-061",
+   "br-m1-065",
+   "br-m1-097",
+   "br-m1-107",
+   "br-m2-031",
+   "br-m2-087",
+   "br-m2-093",
+   "br-m2-145",
+   "br-x-009"
+  ]
+ },
+ {
+  "term": "Rotter nodes",
+  "aliases": [
+   "Interpectoral"
+  ],
+  "definition": "Interpectoral nodes between pectoralis major and minor, grouped with level II.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-041",
+   "br-m2-047",
+   "br-m2-147"
+  ]
+ },
+ {
+  "term": "Round shape",
+  "aliases": [
+   "Round"
+  ],
+  "definition": "BI-RADS shape: spherical. In nodes, long-to-short axis ratio under 2 is suspicious.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-003",
+   "br-m1-006",
+   "br-m1-047",
+   "br-m1-094",
+   "br-m1-101",
+   "br-m1-125",
+   "br-m1-141",
+   "br-m1-146",
+   "br-m2-026",
+   "br-m2-030",
+   "br-m2-062",
+   "br-m2-125",
+   "br-m2-137",
+   "br-m2-141",
+   "br-m2-145",
+   "br-x-021"
+  ]
+ },
+ {
+  "term": "Saline implant",
+  "aliases": [],
+  "definition": "Implant filled with saline; rupture causes rapid deflation, usually a clinical diagnosis.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-062",
+   "br-m1-118",
+   "br-m2-067"
+  ]
+ },
+ {
+  "term": "Sappey plexus",
+  "aliases": [
+   "Subareolar plexus"
+  ],
+  "definition": "Subareolar lymphatic plexus; basis for periareolar tracer injection in sentinel node mapping.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-148"
+  ]
+ },
+ {
+  "term": "Sclerosing adenosis",
+  "aliases": [],
+  "definition": "Benign lobular proliferation with fibrosis that often calcifies and can mimic carcinoma.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-x-014"
+  ]
+ },
+ {
+  "term": "Seed localization",
+  "aliases": [
+   "Seed",
+   "Iodine-125",
+   "Magnetic seed",
+   "Radar reflector"
+  ],
+  "definition": "Wireless localization (radioactive, magnetic or radar) placed days or weeks before surgery; iodine-125 needs radiation handling.",
+  "category": "Procedure",
+  "questionIds": [
+   "br-m1-070",
+   "br-x-038",
+   "br-m2-080",
+   "br-m2-136"
+  ]
+ },
+ {
+  "term": "Sentinel lymph node",
+  "aliases": [
+   "Sentinel node"
+  ],
+  "definition": "First node draining a tumor, usually level I ipsilateral axilla, identified with tracer injection.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-036",
+   "br-m1-048",
+   "br-m1-148",
+   "br-m2-119"
+  ]
+ },
+ {
+  "term": "Shear wave elastography",
+  "aliases": [
+   "Shear wave"
+  ],
+  "definition": "Elastography measuring shear wave speed after an acoustic push, giving quantitative stiffness in m/s or kPa; stiff rim suggests malignancy.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-093",
+   "br-m2-123"
+  ]
+ },
+ {
+  "term": "Silicone granuloma",
+  "aliases": [
+   "Siliconoma"
+  ],
+  "definition": "Granulomatous mass from free silicone with snowstorm appearance, even after implant removal.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m1-104",
+   "br-m2-051"
+  ]
+ },
+ {
+  "term": "Silicone implant",
+  "aliases": [],
+  "definition": "Implant filled with silicone gel; rupture is often silent, best evaluated with MRI or ultrasound.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-076",
+   "br-m1-090",
+   "br-m2-015"
+  ]
+ },
+ {
+  "term": "Simple cyst",
+  "aliases": [],
+  "definition": "Anechoic, circumscribed, oval or round fluid collection with imperceptible wall and posterior enhancement; BI-RADS 2.",
+  "category": "Lesion",
+  "questionIds": [
+   "br-m1-003",
+   "br-m1-010",
+   "br-m1-017",
+   "br-m1-032",
+   "br-m1-038",
+   "br-m1-060",
+   "br-m2-030",
+   "br-m2-095",
+   "br-m2-101",
+   "br-m2-105",
+   "br-m2-145",
+   "br-x-025"
+  ]
+ },
+ {
+  "term": "Skin dimpling",
+  "aliases": [
+   "Dimpling"
+  ],
+  "definition": "Skin indentation over a cancer from shortened Cooper ligaments.",
+  "category": "Symptom",
+  "questionIds": [
+   "br-m2-071"
+  ]
+ },
+ {
+  "term": "Skin retraction",
+  "aliases": [
+   "Retraction"
+  ],
+  "definition": "Skin pulled inward by an underlying lesion; a BI-RADS associated skin change.",
+  "category": "Symptom",
+  "questionIds": [
+   "br-x-020",
+   "br-m2-053",
+   "br-m2-071",
+   "br-m2-085",
+   "br-m2-118"
+  ]
+ },
+ {
+  "term": "Skin thickening",
+  "aliases": [],
+  "definition": "Skin thicker than normal (normal is about 2 mm or less), seen with edema, inflammation, mastitis, radiation change and inflammatory carcinoma; a BI-RADS associated feature.",
+  "category": "Sign",
+  "questionIds": [
+   "br-m1-045",
+   "br-m1-046",
+   "br-m1-059",
+   "br-m1-060",
+   "br-m1-073",
+   "br-m1-113",
+   "br-m2-039",
+   "br-m2-083",
+   "br-m2-118",
+   "br-m2-133",
+   "br-x-017",
+   "br-x-018"
+  ]
+ },
+ {
+  "term": "Slice-thickness artifact",
+  "aliases": [
+   "Slice-thickness",
+   "Partial volume"
+  ],
+  "definition": "Elevational beam averaging that fills small cysts with false echoes.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-061",
+   "br-m2-120"
+  ]
+ },
+ {
+  "term": "Snowstorm sign",
+  "aliases": [
+   "Snowstorm"
+  ],
+  "definition": "Echogenic noise with dirty posterior shadowing from free silicone in tissue or nodes; extracapsular rupture.",
+  "category": "Sign",
+  "questionIds": [
+   "br-m1-069",
+   "br-m1-083",
+   "br-m1-097",
+   "br-m1-118",
+   "br-m2-015",
+   "br-m2-027",
+   "br-m2-043",
+   "br-m2-051",
+   "br-m2-093",
+   "br-m2-096"
+  ]
+ },
+ {
+  "term": "Spatial compound imaging",
+  "aliases": [
+   "Spatial compounding",
+   "Compounding"
+  ],
+  "definition": "Averages frames from multiple angles, reducing speckle but weakening posterior shadowing or enhancement.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-058",
+   "br-m2-005",
+   "br-m2-037",
+   "br-x-007"
+  ]
+ },
+ {
+  "term": "Specimen radiography",
+  "aliases": [
+   "Specimen radiograph"
+  ],
+  "definition": "Imaging of excised tissue to confirm removal of lesion, seed and clip.",
+  "category": "Procedure",
+  "questionIds": [
+   "br-m1-063",
+   "br-m1-091",
+   "br-m1-133",
+   "br-x-038"
+  ]
+ },
+ {
+  "term": "Spiculated margin",
+  "aliases": [
+   "Spiculated",
+   "Spiculation"
+  ],
+  "definition": "Margin with sharp radiating lines; highest positive predictive value for malignancy.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-011",
+   "br-m1-018",
+   "br-m1-031",
+   "br-m1-047",
+   "br-m1-054",
+   "br-m1-067",
+   "br-m1-074",
+   "br-m1-089",
+   "br-x-019",
+   "br-x-020",
+   "br-x-033",
+   "br-m2-002",
+   "br-m2-007",
+   "br-m2-053",
+   "br-m2-077",
+   "br-m2-081",
+   "br-m2-115",
+   "br-m2-118",
+   "br-m2-125",
+   "br-m2-139",
+   "br-m2-141",
+   "br-x-015",
+   "br-x-021"
+  ]
+ },
+ {
+  "term": "Spironolactone",
+  "aliases": [],
+  "definition": "Anti-androgenic drug that is a classic cause of gynecomastia.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-115",
+   "br-m2-079"
+  ]
+ },
+ {
+  "term": "Standoff pad",
+  "aliases": [
+   "Standoff"
+  ],
+  "definition": "Gel pad or thick gel layer that moves superficial structures out of near-field clutter.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-114",
+   "br-m1-121",
+   "br-m2-129"
+  ]
+ },
+ {
+  "term": "Staphylococcus aureus",
+  "aliases": [],
+  "definition": "Skin bacteria; most common cause of lactational mastitis and abscess.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-066"
+  ]
+ },
+ {
+  "term": "Stepladder sign",
+  "aliases": [
+   "Stepladder"
+  ],
+  "definition": "Parallel horizontal echogenic lines in an implant from a collapsed shell floating in silicone; intracapsular rupture.",
+  "category": "Sign",
+  "questionIds": [
+   "br-m1-062",
+   "br-m1-083",
+   "br-m1-118",
+   "br-m2-015",
+   "br-m2-027",
+   "br-m2-031",
+   "br-m2-093",
+   "br-m2-096"
+  ]
+ },
+ {
+  "term": "Stereotactic biopsy",
+  "aliases": [
+   "Stereotactic"
+  ],
+  "definition": "Mammographically guided biopsy, often vacuum-assisted, for calcifications without an ultrasound correlate.",
+  "category": "Procedure",
+  "questionIds": [
+   "br-m1-133"
+  ]
+ },
+ {
+  "term": "Sternalis muscle",
+  "aliases": [],
+  "definition": "Normal variant muscle parallel to the sternum, superficial to the pectoralis major; may appear only on the CC view.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-x-004"
+  ]
+ },
+ {
+  "term": "Strain elastography",
+  "aliases": [
+   "Strain ratio"
+  ],
+  "definition": "Elastography comparing tissue deformation under compression. A lesion larger on the elastogram than on B-mode suggests malignancy.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-079",
+   "br-m1-086",
+   "br-m1-093",
+   "br-x-028",
+   "br-m2-005",
+   "br-m2-101",
+   "br-m2-111"
+  ]
+ },
+ {
+  "term": "Subareolar",
+  "aliases": [
+   "Retroareolar"
+  ],
+  "definition": "Located beneath the areola and nipple, where the lactiferous sinuses and ducts converge.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-043",
+   "br-m1-052",
+   "br-m1-059",
+   "br-m1-060",
+   "br-m1-102",
+   "br-m1-108",
+   "br-m1-109",
+   "br-m1-114",
+   "br-m1-127",
+   "br-m1-139",
+   "br-m1-148",
+   "br-m2-004",
+   "br-m2-058",
+   "br-m2-060",
+   "br-m2-063",
+   "br-m2-076",
+   "br-m2-079",
+   "br-m2-088",
+   "br-m2-092",
+   "br-m2-099",
+   "br-m2-107",
+   "br-m2-121",
+   "br-m2-122",
+   "br-m2-148"
+  ]
+ },
+ {
+  "term": "Subcutaneous fat",
+  "aliases": [],
+  "definition": "Fat beneath the skin; the BI-RADS reference for echogenicity, set to mid-gray.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-001",
+   "br-m1-008",
+   "br-m1-015",
+   "br-m1-051",
+   "br-m1-055",
+   "br-m1-057",
+   "br-m1-059",
+   "br-m1-073",
+   "br-m1-128",
+   "br-m1-141",
+   "br-m2-041",
+   "br-m2-102",
+   "br-m2-107",
+   "br-x-017",
+   "br-x-018"
+  ]
+ },
+ {
+  "term": "Subglandular implant",
+  "aliases": [
+   "Subglandular",
+   "Retroglandular"
+  ],
+  "definition": "Implant between the gland and the pectoralis major.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-055",
+   "br-m2-008",
+   "br-m2-027",
+   "br-x-037"
+  ]
+ },
+ {
+  "term": "Subpectoral implant",
+  "aliases": [
+   "Subpectoral",
+   "Submuscular",
+   "Retropectoral"
+  ],
+  "definition": "Implant deep to the pectoralis major, seen as a striated muscle layer anterior to the implant.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-055",
+   "br-m2-008",
+   "br-m2-038"
+  ]
+ },
+ {
+  "term": "Supraclavicular nodes",
+  "aliases": [
+   "Supraclavicular"
+  ],
+  "definition": "Nodes above the clavicle; ipsilateral involvement is N3 disease.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-036",
+   "br-m1-048",
+   "br-x-035",
+   "br-m2-032",
+   "br-m2-047",
+   "br-m2-119",
+   "br-m2-147"
+  ]
+ },
+ {
+  "term": "Terminal duct lobular unit (TDLU)",
+  "aliases": [
+   "TDLU",
+   "Terminal ductolobular unit",
+   "Terminal duct lobular unit"
+  ],
+  "definition": "Functional unit of the breast and site of origin of most cancers, fibroadenomas and cysts.",
+  "category": "Anatomy",
+  "questionIds": [
+   "br-m1-022",
+   "br-m2-020",
+   "br-m2-148"
+  ]
+ },
+ {
+  "term": "Time-out",
+  "aliases": [
+   "Universal protocol"
+  ],
+  "definition": "Team pause before a procedure to confirm patient, procedure, side and site.",
+  "category": "Procedure",
+  "questionIds": [
+   "br-m1-091",
+   "br-m2-012"
+  ]
+ },
+ {
+  "term": "Tissue harmonic imaging",
+  "aliases": [
+   "Harmonic imaging",
+   "Harmonics"
+  ],
+  "definition": "Image from harmonics generated in tissue; reduces reverberation and clutter so cysts appear anechoic, at the cost of penetration.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-065",
+   "br-m2-005",
+   "br-m2-120",
+   "br-m2-129",
+   "br-m2-145",
+   "br-x-007"
+  ]
+ },
+ {
+  "term": "TNM staging",
+  "aliases": [
+   "TNM",
+   "T category",
+   "T1",
+   "T2",
+   "T3",
+   "T4"
+  ],
+  "definition": "T1 is 2 cm or less, T2 >2-5 cm, T3 >5 cm, T4 chest wall/skin involvement or inflammatory (T4d).",
+  "category": "Measurement",
+  "questionIds": [
+   "br-m1-088",
+   "br-m2-086",
+   "br-m2-089",
+   "br-m2-110"
+  ]
+ },
+ {
+  "term": "Triple-negative breast cancer",
+  "aliases": [
+   "Triple negative",
+   "Triple-negative"
+  ],
+  "definition": "ER-, PR- and HER2-negative cancer, often round, circumscribed with enhancement; worse prognosis.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-074",
+   "br-x-019",
+   "br-m2-141",
+   "br-x-021",
+   "br-x-023",
+   "br-x-024"
+  ]
+ },
+ {
+  "term": "Tubular carcinoma",
+  "aliases": [],
+  "definition": "Low-grade, hormone receptor-positive small spiculated shadowing cancer with excellent prognosis.",
+  "category": "Disease",
+  "questionIds": [
+   "br-m1-074",
+   "br-x-019",
+   "br-x-020",
+   "br-m2-077",
+   "br-x-023"
+  ]
+ },
+ {
+  "term": "Twinkling artifact",
+  "aliases": [
+   "Twinkling"
+  ],
+  "definition": "Rapidly changing color behind rough strong reflectors like clips and calcifications; helps locate markers.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m1-061",
+   "br-m1-141",
+   "br-m1-142",
+   "br-m2-126"
+  ]
+ },
+ {
+  "term": "Vacuum-assisted biopsy",
+  "aliases": [
+   "Vacuum-assisted"
+  ],
+  "definition": "Biopsy with 7 to 11 gauge probes taking multiple contiguous large samples through a single insertion.",
+  "category": "Procedure",
+  "questionIds": [
+   "br-m1-014",
+   "br-m1-021",
+   "br-m1-133",
+   "br-x-036",
+   "br-m2-010",
+   "br-m2-077"
+  ]
+ },
+ {
+  "term": "Vasovagal reaction",
+  "aliases": [
+   "Vasovagal"
+  ],
+  "definition": "Pallor, sweating, lightheadedness and slow pulse; stop, lay patient flat and elevate legs.",
+  "category": "Symptom",
+  "questionIds": [
+   "br-m1-126",
+   "br-m2-001",
+   "br-m2-109"
+  ]
+ },
+ {
+  "term": "Vocal fremitus",
+  "aliases": [],
+  "definition": "Humming-induced vibration shown on color Doppler; an isoechoic mass stays color-free.",
+  "category": "Technique",
+  "questionIds": [
+   "br-m2-005"
+  ]
+ },
+ {
+  "term": "Washout curve",
+  "aliases": [
+   "Washout"
+  ],
+  "definition": "MRI kinetic curve (type III) of rapid uptake and decline; most suspicious for malignancy.",
+  "category": "Descriptor",
+  "questionIds": [
+   "br-m1-131"
+  ]
+ }
+]

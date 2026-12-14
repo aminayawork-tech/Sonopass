@@ -1,0 +1,4515 @@
+[
+ {
+  "term": "1.5D array",
+  "aliases": [
+   "1.5-D",
+   "1.5D"
+  ],
+  "definition": "Array with several rows of elements in the elevational direction, allowing electronic focusing in the slice-thickness plane and improving elevational resolution.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-mock23-014",
+   "spi-art-011"
+  ]
+ },
+ {
+  "term": "13 microsecond rule",
+  "aliases": [
+   "13 microseconds"
+  ],
+  "definition": "In soft tissue, each 1 cm of reflector depth adds 13 microseconds of round-trip echo time. Example: an echo returning at 26 microseconds comes from 2 cm deep.",
+  "category": "Formula",
+  "questionIds": [
+   "spi-mock23-046",
+   "spi-review-007",
+   "spi-x-017",
+   "spi-2024-031",
+   "spi-x-001",
+   "spi-x-034",
+   "spi-006"
+  ]
+ },
+ {
+  "term": "3D imaging",
+  "aliases": [
+   "3D",
+   "3D volume"
+  ],
+  "definition": "Acquisition of a volume data set of stacked 2D slices stored as voxels; image quality depends mainly on the number of slices acquired, and rendering turns the volume into a viewable image.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-105",
+   "spi-review-024",
+   "spi-review-042",
+   "spi-review-068",
+   "spi-2024-047",
+   "spi-2024-074"
+  ]
+ },
+ {
+  "term": "A-mode",
+  "aliases": [
+   "A mode"
+  ],
+  "definition": "Amplitude mode: displays echo amplitude (spike height) versus depth along a single line, with no time axis.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-review-068"
+  ]
+ },
+ {
+  "term": "Absorption",
+  "aliases": [],
+  "definition": "Conversion of sound energy into heat in tissue; a major component of attenuation. It produces no echoes.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-078",
+   "spi-review-008",
+   "spi-review-082",
+   "spi-review-087",
+   "spi-2024-013",
+   "spi-art-014"
+  ]
+ },
+ {
+  "term": "Accuracy",
+  "aliases": [],
+  "definition": "Proportion of all test results (positive and negative) that are correct compared with the gold standard.",
+  "category": "Quality assurance",
+  "questionIds": [
+   "spi-mock23-028",
+   "spi-mock23-051",
+   "spi-review-002",
+   "spi-review-059",
+   "spi-2024-025",
+   "spi-2024-027",
+   "spi-2024-041"
+  ]
+ },
+ {
+  "term": "Acoustic enhancement",
+  "aliases": [
+   "Posterior acoustic enhancement",
+   "Posterior enhancement",
+   "Enhancement",
+   "through-transmission"
+  ],
+  "definition": "Brighter echoes deep to a weakly attenuating structure (e.g., a fluid-filled cyst), because more energy reaches deeper tissue than TGC expects. Caused by decreased attenuation.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-x-039",
+   "spi-review-056",
+   "spi-review-080",
+   "spi-review-086",
+   "spi-review-087",
+   "spi-x-041",
+   "spi-2024-001",
+   "spi-2024-032",
+   "spi-2024-034",
+   "spi-2024-054",
+   "spi-2024-057",
+   "spi-x-043",
+   "spi-x-008",
+   "spi-art-009",
+   "spi-art-014",
+   "spi-art-015",
+   "spi-art-016",
+   "spi-011",
+   "spi-018"
+  ]
+ },
+ {
+  "term": "Acoustic impedance",
+  "aliases": [
+   "impedance"
+  ],
+  "definition": "Resistance of a medium to sound propagation: Z = density x propagation speed, measured in rayls. Impedance differences at boundaries cause reflection.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-042",
+   "spi-mock23-043",
+   "spi-mock23-083",
+   "spi-review-014",
+   "spi-review-022",
+   "spi-review-033",
+   "spi-review-081",
+   "spi-review-094",
+   "spi-review-098",
+   "spi-2024-016",
+   "spi-x-027",
+   "spi-x-037",
+   "spi-009",
+   "spi-010"
+  ]
+ },
+ {
+  "term": "Acoustic lens",
+  "aliases": [
+   "lens"
+  ],
+  "definition": "Curved component on the transducer face that provides fixed focusing, typically in the elevational (slice-thickness) plane of 1D arrays.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-mock23-014",
+   "spi-mock23-043",
+   "spi-review-033"
+  ]
+ },
+ {
+  "term": "Acoustic noise",
+  "aliases": [],
+  "definition": "Unwanted echo signal such as speckle that degrades the image; reduced by frequency compounding, spatial compounding and persistence.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-review-078"
+  ]
+ },
+ {
+  "term": "Acoustic output",
+  "aliases": [],
+  "definition": "The ultrasound energy delivered to the patient, set by output power; measured with a hydrophone and reported as indices such as MI and TI.",
+  "category": "Safety",
+  "questionIds": [
+   "spi-2024-015",
+   "spi-2024-019"
+  ]
+ },
+ {
+  "term": "Acoustic shadowing",
+  "aliases": [
+   "Shadowing",
+   "shadow"
+  ],
+  "definition": "Dark band deep to a strongly attenuating or reflecting structure (bone, gallstone, calcified plaque, gas) because little sound reaches deeper tissue. Caused by high attenuation.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-mock23-063",
+   "spi-mock23-075",
+   "spi-mock23-083",
+   "spi-mock23-110",
+   "spi-review-056",
+   "spi-x-041",
+   "spi-2024-034",
+   "spi-2024-057",
+   "spi-x-043",
+   "spi-x-007",
+   "spi-x-008",
+   "spi-art-012",
+   "spi-art-014",
+   "spi-art-015",
+   "spi-art-019",
+   "spi-art-020",
+   "spi-004",
+   "spi-011",
+   "spi-018"
+  ]
+ },
+ {
+  "term": "ALARA",
+  "aliases": [
+   "As low as reasonably achievable"
+  ],
+  "definition": "Safety principle: keep patient exposure as low as reasonably achievable. Scan only when indicated, minimize scan time, and lower output power while raising receiver gain.",
+  "category": "Safety",
+  "questionIds": [
+   "spi-mock23-018",
+   "spi-review-028",
+   "spi-2024-039"
+  ]
+ },
+ {
+  "term": "ALARA Principle",
+  "aliases": [],
+  "definition": "As Low As Reasonably Achievable - the practice of minimizing ultrasound exposure while obtaining diagnostic information.",
+  "category": "Safety",
+  "questionIds": [
+   "spi-mock23-018",
+   "spi-review-028",
+   "spi-2024-039"
+  ]
+ },
+ {
+  "term": "Aliasing",
+  "aliases": [],
+  "definition": "Doppler artifact when the Doppler shift exceeds the Nyquist limit (PRF/2): high velocities wrap to the opposite side of the baseline or color bar, misrepresenting direction. Fix by raising scale/PRF, lowering baseline, lower frequency, or CW.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-mock23-013",
+   "spi-mock23-015",
+   "spi-mock23-017",
+   "spi-mock23-027",
+   "spi-mock23-034",
+   "spi-mock23-044",
+   "spi-mock23-047",
+   "spi-mock23-067",
+   "spi-mock23-080",
+   "spi-mock23-093",
+   "spi-mock23-107",
+   "spi-mock23-113",
+   "spi-mock23-115",
+   "spi-review-002",
+   "spi-review-005",
+   "spi-review-021",
+   "spi-review-023",
+   "spi-review-028",
+   "spi-review-048",
+   "spi-review-055",
+   "spi-review-061",
+   "spi-review-062",
+   "spi-review-066",
+   "spi-review-099",
+   "spi-review-101",
+   "spi-2024-008",
+   "spi-2024-027",
+   "spi-2024-032",
+   "spi-2024-036",
+   "spi-2024-048",
+   "spi-2024-053",
+   "spi-2024-061",
+   "spi-2024-069",
+   "spi-2024-072",
+   "spi-2024-075",
+   "spi-x-022",
+   "spi-art-002",
+   "spi-art-003",
+   "spi-art-004",
+   "spi-art-005",
+   "spi-art-008",
+   "spi-art-012",
+   "spi-art-024",
+   "spi-017"
+  ]
+ },
+ {
+  "term": "Amplitude",
+  "aliases": [],
+  "definition": "The strength of a wave: maximum variation of pressure (or other acoustic variable) from its baseline value. Controlled by output power; determines echo brightness.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-016",
+   "spi-mock23-028",
+   "spi-mock23-029",
+   "spi-mock23-062",
+   "spi-mock23-078",
+   "spi-mock23-104",
+   "spi-mock23-112",
+   "spi-review-013",
+   "spi-review-016",
+   "spi-review-019",
+   "spi-review-068",
+   "spi-review-080",
+   "spi-review-090",
+   "spi-review-091",
+   "spi-review-094",
+   "spi-2024-001",
+   "spi-2024-017",
+   "spi-2024-067",
+   "spi-2024-073",
+   "spi-art-001",
+   "spi-art-002"
+  ]
+ },
+ {
+  "term": "Analog-to-digital converter",
+  "aliases": [
+   "A-D converter"
+  ],
+  "definition": "Receiver component that changes analog echo voltages into digital numbers; it does not store the image (the scan converter does).",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-review-064"
+  ]
+ },
+ {
+  "term": "Angle correction",
+  "aliases": [],
+  "definition": "Doppler control that tells the system the beam-to-flow angle so velocity can be calculated with cos theta. Errors are largest at steep angles (above 60 degrees).",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-016",
+   "spi-x-018",
+   "spi-x-022",
+   "spi-017"
+  ]
+ },
+ {
+  "term": "Angle of insonation",
+  "aliases": [
+   "insonation angle",
+   "Doppler angle",
+   "angle of insonation"
+  ],
+  "definition": "Angle between the sound beam and the direction of blood flow. The Doppler shift varies with cos theta: maximal at 0 degrees, zero at 90 degrees.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-057",
+   "spi-mock23-059",
+   "spi-mock23-092",
+   "spi-review-017",
+   "spi-review-020",
+   "spi-review-023",
+   "spi-review-040",
+   "spi-review-043",
+   "spi-x-016",
+   "spi-art-006",
+   "spi-016"
+  ]
+ },
+ {
+  "term": "Anisotropy",
+  "aliases": [],
+  "definition": "Artifact in which tendons or other fibrillar specular structures appear falsely hypoechoic when the beam is not perpendicular to the fibers; corrected by angling the beam.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-x-043"
+  ]
+ },
+ {
+  "term": "Annular array",
+  "aliases": [
+   "Annular"
+  ],
+  "definition": "Transducer with concentric ring elements that focuses electronically in all planes but is steered mechanically.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-mock23-035"
+  ]
+ },
+ {
+  "term": "Aperture",
+  "aliases": [],
+  "definition": "Size of the active transducer face (element or group of elements). A larger aperture gives a longer near zone, deeper focus, and less far-field divergence.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-mock23-068",
+   "spi-mock23-103",
+   "spi-review-004",
+   "spi-review-022",
+   "spi-review-037",
+   "spi-review-057",
+   "spi-review-093",
+   "spi-2024-029",
+   "spi-2024-051",
+   "spi-x-029"
+  ]
+ },
+ {
+  "term": "Apodization",
+  "aliases": [],
+  "definition": "Varying the excitation voltage across array elements (stronger in the center) to reduce side lobes and grating lobes.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-art-013"
+  ]
+ },
+ {
+  "term": "Attenuation",
+  "aliases": [],
+  "definition": "Weakening of sound as it travels, from absorption, scattering and reflection. Measured in dB; increases with frequency and path length.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-019",
+   "spi-mock23-038",
+   "spi-mock23-062",
+   "spi-mock23-066",
+   "spi-mock23-070",
+   "spi-mock23-073",
+   "spi-mock23-075",
+   "spi-mock23-078",
+   "spi-mock23-081",
+   "spi-mock23-083",
+   "spi-mock23-084",
+   "spi-mock23-086",
+   "spi-mock23-103",
+   "spi-mock23-107",
+   "spi-mock23-111",
+   "spi-review-025",
+   "spi-review-038",
+   "spi-review-052",
+   "spi-review-084",
+   "spi-x-040",
+   "spi-x-035",
+   "spi-2024-010",
+   "spi-2024-013",
+   "spi-2024-024",
+   "spi-2024-044",
+   "spi-2024-054",
+   "spi-2024-070",
+   "spi-art-014",
+   "spi-art-015",
+   "spi-002",
+   "spi-003",
+   "spi-007",
+   "spi-009",
+   "spi-013"
+  ]
+ },
+ {
+  "term": "Attenuation coefficient",
+  "aliases": [],
+  "definition": "Attenuation per centimeter of travel (dB/cm). In soft tissue about 0.5 dB/cm per MHz; total attenuation = coefficient x path length.",
+  "category": "Formula",
+  "questionIds": [
+   "spi-mock23-075",
+   "spi-mock23-084",
+   "spi-review-025",
+   "spi-x-035",
+   "spi-2024-010",
+   "spi-2024-044"
+  ]
+ },
+ {
+  "term": "Autoclave",
+  "aliases": [
+   "Autoclaving"
+  ],
+  "definition": "Heat-and-steam sterilization. Never used on transducers because heating above the Curie point permanently depolarizes the PZT crystal.",
+  "category": "Safety",
+  "questionIds": [
+   "spi-mock23-102",
+   "spi-review-071",
+   "spi-2024-071",
+   "spi-x-028"
+  ]
+ },
+ {
+  "term": "Autocorrelation",
+  "aliases": [],
+  "definition": "Signal processing method used in color Doppler to rapidly estimate mean velocity (and direction) for each pixel.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-003",
+   "spi-mock23-006",
+   "spi-mock23-055",
+   "spi-mock23-065",
+   "spi-mock23-095",
+   "spi-2024-015"
+  ]
+ },
+ {
+  "term": "Axial resolution",
+  "aliases": [
+   "longitudinal",
+   "range resolution"
+  ],
+  "definition": "Ability to separate two reflectors lying one behind the other along the beam. Axial resolution = SPL / 2; improved by higher frequency and fewer cycles per pulse.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-036",
+   "spi-mock23-050",
+   "spi-mock23-073",
+   "spi-mock23-079",
+   "spi-mock23-099",
+   "spi-review-004",
+   "spi-review-034",
+   "spi-review-065",
+   "spi-review-089",
+   "spi-review-093",
+   "spi-2024-002",
+   "spi-2024-003",
+   "spi-2024-021",
+   "spi-2024-029",
+   "spi-2024-030",
+   "spi-2024-053",
+   "spi-2024-055",
+   "spi-2024-056",
+   "spi-2024-062",
+   "spi-2024-064",
+   "spi-2024-068",
+   "spi-x-038",
+   "spi-x-011",
+   "spi-x-013",
+   "spi-x-014",
+   "spi-008",
+   "spi-020"
+  ]
+ },
+ {
+  "term": "B-mode",
+  "aliases": [
+   "Brightness mode"
+  ],
+  "definition": "Brightness mode: each echo is displayed as a dot whose brightness represents echo amplitude; the basis of 2D gray-scale imaging.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-review-036",
+   "spi-review-094"
+  ]
+ },
+ {
+  "term": "Backing material",
+  "aliases": [
+   "Damping material",
+   "Damping",
+   "backing"
+  ],
+  "definition": "Material behind the PZT that damps ringing, reducing cycles per pulse: shorter pulse duration and SPL, better axial resolution, wider bandwidth and lower Q factor.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-mock23-043",
+   "spi-review-014",
+   "spi-review-022",
+   "spi-review-060",
+   "spi-review-096",
+   "spi-2024-003",
+   "spi-2024-052",
+   "spi-x-032"
+  ]
+ },
+ {
+  "term": "Bandwidth",
+  "aliases": [],
+  "definition": "Range of frequencies contained in a pulse. Short (damped) pulses have wide bandwidth; Q factor = operating frequency / bandwidth.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-mock23-006",
+   "spi-mock23-012",
+   "spi-mock23-023",
+   "spi-mock23-036",
+   "spi-mock23-099",
+   "spi-review-019",
+   "spi-review-057",
+   "spi-review-060",
+   "spi-review-078",
+   "spi-review-083",
+   "spi-x-028",
+   "spi-x-030"
+  ]
+ },
+ {
+  "term": "Baseline",
+  "aliases": [],
+  "definition": "Zero-shift line on the spectral display or color bar. Shifting it gives more display room for flow in one direction and can remove mild aliasing.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-016",
+   "spi-mock23-109",
+   "spi-review-003",
+   "spi-review-005",
+   "spi-review-012",
+   "spi-review-020",
+   "spi-review-021",
+   "spi-review-051",
+   "spi-review-075",
+   "spi-review-101",
+   "spi-2024-032",
+   "spi-2024-036",
+   "spi-art-001",
+   "spi-art-004",
+   "spi-art-005",
+   "spi-art-006",
+   "spi-017"
+  ]
+ },
+ {
+  "term": "Beam steering",
+  "aliases": [
+   "steering"
+  ],
+  "definition": "Directing the ultrasound beam at an angle, done electronically in arrays by applying timing delays across elements.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-mock23-035",
+   "spi-mock23-063",
+   "spi-mock23-064",
+   "spi-mock23-068",
+   "spi-mock23-096",
+   "spi-review-023",
+   "spi-review-043",
+   "spi-review-053",
+   "spi-review-054",
+   "spi-review-058",
+   "spi-review-063",
+   "spi-review-095",
+   "spi-2024-050",
+   "spi-2024-058",
+   "spi-x-031",
+   "spi-x-008"
+  ]
+ },
+ {
+  "term": "Beam thickness",
+  "aliases": [
+   "slice thickness",
+   "section thickness"
+  ],
+  "definition": "Beam dimension perpendicular to the scan plane; it determines elevational resolution and causes slice-thickness (partial volume) artifact.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-mock23-014",
+   "spi-mock23-038",
+   "spi-review-057",
+   "spi-review-088",
+   "spi-2024-025",
+   "spi-2024-043",
+   "spi-2024-056",
+   "spi-x-043",
+   "spi-art-009",
+   "spi-art-011",
+   "spi-art-016",
+   "spi-art-020"
+  ]
+ },
+ {
+  "term": "Beam width",
+  "aliases": [],
+  "definition": "Width of the beam in the scan plane; lateral resolution equals beam width, best at the focus where the beam is narrowest.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-005",
+   "spi-mock23-010",
+   "spi-mock23-020",
+   "spi-mock23-026",
+   "spi-mock23-032",
+   "spi-mock23-036",
+   "spi-mock23-099",
+   "spi-review-004",
+   "spi-review-035",
+   "spi-review-037",
+   "spi-review-052",
+   "spi-review-088",
+   "spi-2024-030",
+   "spi-2024-049",
+   "spi-2024-062",
+   "spi-2024-064",
+   "spi-x-013",
+   "spi-003",
+   "spi-008",
+   "spi-020"
+  ]
+ },
+ {
+  "term": "Bernoulli equation",
+  "aliases": [
+   "Bernoulli"
+  ],
+  "definition": "Relates velocity increase to pressure drop across a narrowing. Simplified form: pressure gradient (mmHg) = 4 x v squared (v in m/s).",
+  "category": "Hemodynamics",
+  "questionIds": [
+   "spi-mock23-045",
+   "spi-x-020"
+  ]
+ },
+ {
+  "term": "Bioeffects",
+  "aliases": [
+   "bioeffect"
+  ],
+  "definition": "Biological effects of ultrasound on tissue, divided into thermal (heating) and mechanical/non-thermal (cavitation) effects.",
+  "category": "Safety",
+  "questionIds": [
+   "spi-mock23-004",
+   "spi-mock23-045",
+   "spi-mock23-087",
+   "spi-2024-037",
+   "spi-019"
+  ]
+ },
+ {
+  "term": "Bits",
+  "aliases": [
+   "bit"
+  ],
+  "definition": "Binary digits of memory per pixel; number of gray shades = 2 to the power of the number of bits (6 bits = 64 shades).",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-x-003"
+  ]
+ },
+ {
+  "term": "Blooming",
+  "aliases": [
+   "Color blooming",
+   "bleeding",
+   "Bleeding/blooming"
+  ],
+  "definition": "Color Doppler artifact in which color spills beyond the vessel walls, caused by excessive color gain; corrected by reducing color gain.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-mock23-017",
+   "spi-2024-036",
+   "spi-art-003",
+   "spi-art-008",
+   "spi-art-010",
+   "spi-art-012"
+  ]
+ },
+ {
+  "term": "Cavitation",
+  "aliases": [],
+  "definition": "Mechanical bioeffect involving gas bubbles in tissue driven by acoustic pressure. Two types: stable (oscillating) and transient/inertial (bursting). Estimated by MI.",
+  "category": "Safety",
+  "questionIds": [
+   "spi-mock23-002",
+   "spi-mock23-019",
+   "spi-mock23-025",
+   "spi-mock23-087",
+   "spi-x-044",
+   "spi-2024-019",
+   "spi-2024-037",
+   "spi-019"
+  ]
+ },
+ {
+  "term": "Clutter",
+  "aliases": [
+   "wall thump"
+  ],
+  "definition": "Low-velocity, high-amplitude Doppler signals from moving vessel walls and tissue, shown near the baseline; removed by raising the wall filter.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-mock23-016",
+   "spi-mock23-034",
+   "spi-mock23-056",
+   "spi-mock23-071",
+   "spi-review-032",
+   "spi-review-075",
+   "spi-review-091",
+   "spi-2024-017",
+   "spi-x-006",
+   "spi-art-001",
+   "spi-art-002",
+   "spi-art-023",
+   "spi-015"
+  ]
+ },
+ {
+  "term": "Coded excitation",
+  "aliases": [],
+  "definition": "Transmission of long encoded pulses that are compressed on reception, improving signal-to-noise ratio and penetration without losing axial resolution.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-069",
+   "spi-mock23-110",
+   "spi-review-034",
+   "spi-2024-009"
+  ]
+ },
+ {
+  "term": "Color box",
+  "aliases": [
+   "color field of view",
+   "color box size"
+  ],
+  "definition": "Region where color Doppler is processed. A smaller, shallower or narrower box raises the color frame rate; steering it improves the angle to flow.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-052",
+   "spi-mock23-092",
+   "spi-review-020",
+   "spi-review-043",
+   "spi-review-050",
+   "spi-review-058",
+   "spi-2024-012",
+   "spi-2024-069"
+  ]
+ },
+ {
+  "term": "Color Doppler",
+  "aliases": [
+   "color flow",
+   "Color flow imaging"
+  ],
+  "definition": "Displays mean velocity and direction of flow as colors overlaid on the 2D image, using autocorrelation. Subject to aliasing and angle dependence.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-003",
+   "spi-mock23-042",
+   "spi-mock23-055",
+   "spi-mock23-059",
+   "spi-mock23-065",
+   "spi-mock23-071",
+   "spi-mock23-092",
+   "spi-mock23-098",
+   "spi-review-013",
+   "spi-review-091",
+   "spi-2024-012",
+   "spi-2024-015",
+   "spi-2024-020",
+   "spi-2024-022",
+   "spi-2024-023",
+   "spi-2024-027",
+   "spi-2024-035",
+   "spi-2024-042",
+   "spi-2024-066",
+   "spi-2024-072",
+   "spi-2024-073",
+   "spi-x-023",
+   "spi-art-002",
+   "spi-art-003",
+   "spi-art-008",
+   "spi-art-012",
+   "spi-015"
+  ]
+ },
+ {
+  "term": "Color gain",
+  "aliases": [],
+  "definition": "Amplification of color Doppler signals. Too high causes blooming and random color noise; too low misses flow.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-017",
+   "spi-mock23-098",
+   "spi-review-043",
+   "spi-review-058",
+   "spi-review-073",
+   "spi-review-091",
+   "spi-2024-036",
+   "spi-art-004",
+   "spi-art-010"
+  ]
+ },
+ {
+  "term": "Color map",
+  "aliases": [
+   "Map"
+  ],
+  "definition": "Assignment of colors to Doppler shifts. Velocity maps use red/blue for direction; variance maps add green/yellow for turbulence.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-005",
+   "spi-review-073",
+   "spi-review-102",
+   "spi-2024-020",
+   "spi-x-004",
+   "spi-x-023"
+  ]
+ },
+ {
+  "term": "Color priority",
+  "aliases": [
+   "priority"
+  ],
+  "definition": "Control that sets the echo brightness level above which gray scale, rather than color, is displayed at a pixel.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-052",
+   "spi-mock23-089",
+   "spi-mock23-098",
+   "spi-2024-069"
+  ]
+ },
+ {
+  "term": "Color scale",
+  "aliases": [
+   "velocity scale",
+   "Scale"
+  ],
+  "definition": "Sets the PRF and therefore the Nyquist limit (range of displayed velocities). Raise it to fix aliasing; lower it to detect slow flow.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-005",
+   "spi-mock23-015",
+   "spi-mock23-017",
+   "spi-mock23-052",
+   "spi-mock23-084",
+   "spi-mock23-093",
+   "spi-mock23-113",
+   "spi-review-012",
+   "spi-review-016",
+   "spi-review-018",
+   "spi-review-020",
+   "spi-review-021",
+   "spi-review-043",
+   "spi-review-048",
+   "spi-review-051",
+   "spi-review-102",
+   "spi-2024-026",
+   "spi-2024-035",
+   "spi-2024-036",
+   "spi-2024-063",
+   "spi-2024-066",
+   "spi-2024-068",
+   "spi-2024-069",
+   "spi-2024-072",
+   "spi-x-004",
+   "spi-art-001",
+   "spi-art-004",
+   "spi-art-005",
+   "spi-art-010"
+  ]
+ },
+ {
+  "term": "Comet tail artifact",
+  "aliases": [
+   "Comet tail"
+  ],
+  "definition": "Reverberation artifact in which very closely spaced reflections from a small strong reflector merge into a single tapering bright line.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-x-040",
+   "spi-2024-001",
+   "spi-2024-054",
+   "spi-art-019",
+   "spi-art-020",
+   "spi-011"
+  ]
+ },
+ {
+  "term": "Compression",
+  "aliases": [
+   "log compression",
+   "logarithmic compression",
+   "Signal compression",
+   "Image compression"
+  ],
+  "definition": "Receiver function that reduces the range of echo amplitudes to fit the display while keeping their relative order; sets dynamic range and contrast.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-010",
+   "spi-mock23-025",
+   "spi-mock23-046",
+   "spi-mock23-069",
+   "spi-mock23-074",
+   "spi-mock23-082",
+   "spi-mock23-089",
+   "spi-mock23-095",
+   "spi-mock23-105",
+   "spi-mock23-111",
+   "spi-review-001",
+   "spi-review-008",
+   "spi-review-039",
+   "spi-review-041",
+   "spi-review-080",
+   "spi-2024-009",
+   "spi-2024-026",
+   "spi-2024-047",
+   "spi-2024-060",
+   "spi-2024-063",
+   "spi-2024-068",
+   "spi-x-005"
+  ]
+ },
+ {
+  "term": "Continuity equation",
+  "aliases": [
+   "continuity principle"
+  ],
+  "definition": "Volume flow is constant: area x velocity upstream = area x velocity in a narrowing, so velocity rises as area falls.",
+  "category": "Hemodynamics",
+  "questionIds": [
+   "spi-x-021"
+  ]
+ },
+ {
+  "term": "Continuous wave Doppler",
+  "aliases": [
+   "CW Doppler",
+   "CW",
+   "Continuous wave"
+  ],
+  "definition": "Doppler using two crystals transmitting and receiving continuously. Duty factor 100%, no Nyquist limit or aliasing, but range ambiguity (no depth information).",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-055",
+   "spi-review-013",
+   "spi-review-055",
+   "spi-review-062",
+   "spi-review-070",
+   "spi-review-077",
+   "spi-review-099",
+   "spi-x-046",
+   "spi-2024-035",
+   "spi-2024-053",
+   "spi-x-009",
+   "spi-art-005"
+  ]
+ },
+ {
+  "term": "Contrast agent",
+  "aliases": [
+   "contrast agents",
+   "microbubbles",
+   "microbubble"
+  ],
+  "definition": "Gas-filled microbubbles that strongly reflect sound due to impedance mismatch with blood. Gas is exhaled through the lungs; they raise cavitation potential and are imaged at low MI.",
+  "category": "Safety",
+  "questionIds": [
+   "spi-mock23-025",
+   "spi-mock23-087",
+   "spi-review-009",
+   "spi-review-081",
+   "spi-2024-016",
+   "spi-x-014"
+  ]
+ },
+ {
+  "term": "Contrast resolution",
+  "aliases": [],
+  "definition": "Ability to distinguish echoes of slightly different amplitudes as different gray shades; set by dynamic range/compression and improved by harmonics.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-012",
+   "spi-mock23-056",
+   "spi-mock23-079",
+   "spi-2024-063",
+   "spi-2024-068",
+   "spi-x-011",
+   "spi-015"
+  ]
+ },
+ {
+  "term": "Cosine",
+  "aliases": [
+   "cos"
+  ],
+  "definition": "Trig term in the Doppler equation: cos 0 = 1 (maximum shift), cos 60 = 0.5, cos 90 = 0 (no shift).",
+  "category": "Formula",
+  "questionIds": [
+   "spi-mock23-057",
+   "spi-mock23-059",
+   "spi-mock23-113",
+   "spi-x-015",
+   "spi-review-017",
+   "spi-review-040",
+   "spi-review-050",
+   "spi-x-016",
+   "spi-2024-023",
+   "spi-2024-046",
+   "spi-2024-076",
+   "spi-2024-080",
+   "spi-x-018",
+   "spi-016"
+  ]
+ },
+ {
+  "term": "Coupling medium",
+  "aliases": [
+   "Gel"
+  ],
+  "definition": "Gel that eliminates air between transducer and skin; air's impedance mismatch would otherwise reflect nearly all the sound.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-review-022"
+  ]
+ },
+ {
+  "term": "Crosstalk",
+  "aliases": [
+   "Spectral mirror",
+   "spectral mirroring",
+   "Mirroring"
+  ],
+  "definition": "Spectral Doppler artifact showing a weaker copy of the waveform on the opposite side of the baseline; caused by excessive Doppler gain or an angle near 90 degrees.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-mock23-109",
+   "spi-review-003",
+   "spi-review-101",
+   "spi-art-005",
+   "spi-art-006",
+   "spi-art-024"
+  ]
+ },
+ {
+  "term": "Curie point",
+  "aliases": [
+   "Curie temperature"
+  ],
+  "definition": "Temperature above which PZT permanently loses its piezoelectric properties; the reason transducers must not be heat-sterilized.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-mock23-102",
+   "spi-2024-071",
+   "spi-x-028"
+  ]
+ },
+ {
+  "term": "Curvilinear array",
+  "aliases": [
+   "Curvilinear",
+   "Curved array",
+   "convex"
+  ],
+  "definition": "Array with a curved face producing a sector (fan) image with a wide far-field field of view; standard for abdominal and aortic imaging.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-mock23-014",
+   "spi-mock23-035",
+   "spi-review-030",
+   "spi-review-044",
+   "spi-review-054",
+   "spi-012"
+  ]
+ },
+ {
+  "term": "Dead zone",
+  "aliases": [],
+  "definition": "Region nearest the transducer face that cannot be imaged because the transducer is still ringing; tested with the top row of pins in a phantom.",
+  "category": "Quality assurance",
+  "questionIds": [
+   "spi-mock23-051",
+   "spi-review-067"
+  ]
+ },
+ {
+  "term": "Decibel",
+  "aliases": [
+   "dB"
+  ],
+  "definition": "Logarithmic unit for relative intensity or amplitude. Each 3 dB decrease halves intensity; each 10 dB is a tenfold change.",
+  "category": "Unit",
+  "questionIds": [
+   "spi-mock23-019",
+   "spi-mock23-058",
+   "spi-mock23-078",
+   "spi-mock23-106",
+   "spi-review-025",
+   "spi-x-035",
+   "spi-2024-010",
+   "spi-2024-044",
+   "spi-x-036"
+  ]
+ },
+ {
+  "term": "Demodulation",
+  "aliases": [],
+  "definition": "Receiver process (rectification and smoothing) that converts the echo signal into a form suitable for display; it does not change dynamic range.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-review-080"
+  ]
+ },
+ {
+  "term": "Density",
+  "aliases": [],
+  "definition": "Mass per unit volume of a medium; one factor in acoustic impedance (Z = density x propagation speed).",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-007",
+   "spi-mock23-022",
+   "spi-mock23-090",
+   "spi-mock23-092",
+   "spi-mock23-105",
+   "spi-review-098",
+   "spi-review-100",
+   "spi-2024-005",
+   "spi-2024-012",
+   "spi-2024-020",
+   "spi-2024-022",
+   "spi-2024-041",
+   "spi-2024-068",
+   "spi-x-005",
+   "spi-x-011",
+   "spi-x-025",
+   "spi-009",
+   "spi-010"
+  ]
+ },
+ {
+  "term": "Depth",
+  "aliases": [
+   "display depth",
+   "imaging depth",
+   "scan depth"
+  ],
+  "definition": "How deep the image extends. Deeper imaging requires longer listening time, which lowers PRF and frame rate and increases PRP.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-007",
+   "spi-mock23-008",
+   "spi-mock23-026",
+   "spi-mock23-031",
+   "spi-mock23-035",
+   "spi-mock23-046",
+   "spi-mock23-050",
+   "spi-mock23-054",
+   "spi-mock23-062",
+   "spi-mock23-064",
+   "spi-mock23-070",
+   "spi-mock23-074",
+   "spi-mock23-076",
+   "spi-mock23-079",
+   "spi-mock23-085",
+   "spi-mock23-086",
+   "spi-mock23-092",
+   "spi-mock23-101",
+   "spi-mock23-107",
+   "spi-mock23-111",
+   "spi-mock23-112",
+   "spi-mock23-115",
+   "spi-review-004",
+   "spi-review-007",
+   "spi-review-010",
+   "spi-review-023",
+   "spi-review-025",
+   "spi-review-030",
+   "spi-review-035",
+   "spi-review-038",
+   "spi-review-039",
+   "spi-review-044",
+   "spi-review-045",
+   "spi-review-052",
+   "spi-review-065",
+   "spi-review-068",
+   "spi-review-070",
+   "spi-review-072",
+   "spi-review-074",
+   "spi-review-076",
+   "spi-review-084",
+   "spi-review-088",
+   "spi-review-089",
+   "spi-review-095",
+   "spi-review-100",
+   "spi-x-017",
+   "spi-2024-005",
+   "spi-2024-007",
+   "spi-2024-014",
+   "spi-2024-021",
+   "spi-2024-026",
+   "spi-2024-031",
+   "spi-2024-033",
+   "spi-2024-039",
+   "spi-2024-042",
+   "spi-2024-045",
+   "spi-2024-052",
+   "spi-2024-057",
+   "spi-2024-061",
+   "spi-2024-074",
+   "spi-x-001",
+   "spi-x-034",
+   "spi-x-007",
+   "spi-x-022",
+   "spi-x-011",
+   "spi-x-012",
+   "spi-art-004",
+   "spi-art-015",
+   "spi-art-016",
+   "spi-art-021",
+   "spi-003",
+   "spi-007",
+   "spi-019"
+  ]
+ },
+ {
+  "term": "Diffraction",
+  "aliases": [],
+  "definition": "Spreading (divergence) of a wave as it travels, especially after passing through a small aperture.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-2024-070"
+  ]
+ },
+ {
+  "term": "Divergence",
+  "aliases": [],
+  "definition": "Spreading of the beam in the far zone. Greater with smaller aperture and lower frequency.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-019",
+   "spi-mock23-031",
+   "spi-mock23-103",
+   "spi-review-093",
+   "spi-2024-045",
+   "spi-2024-049",
+   "spi-2024-051"
+  ]
+ },
+ {
+  "term": "Doppler effect",
+  "aliases": [
+   "Doppler shift",
+   "Doppler frequency shift"
+  ],
+  "definition": "Change in received frequency from a moving reflector: higher when moving toward the transducer (positive shift), lower when moving away.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-003",
+   "spi-mock23-006",
+   "spi-mock23-015",
+   "spi-mock23-027",
+   "spi-mock23-047",
+   "spi-mock23-057",
+   "spi-mock23-059",
+   "spi-mock23-093",
+   "spi-mock23-107",
+   "spi-mock23-112",
+   "spi-mock23-113",
+   "spi-x-015",
+   "spi-review-005",
+   "spi-review-011",
+   "spi-review-012",
+   "spi-review-017",
+   "spi-review-040",
+   "spi-review-048",
+   "spi-review-050",
+   "spi-x-016",
+   "spi-2024-008",
+   "spi-2024-023",
+   "spi-2024-028",
+   "spi-2024-032",
+   "spi-2024-046",
+   "spi-2024-048",
+   "spi-2024-061",
+   "spi-2024-067",
+   "spi-2024-076",
+   "spi-2024-080",
+   "spi-art-003",
+   "spi-art-004",
+   "spi-002",
+   "spi-009",
+   "spi-016",
+   "spi-017"
+  ]
+ },
+ {
+  "term": "Doppler equation",
+  "aliases": [],
+  "definition": "Doppler shift = 2 x f0 x v x cos theta / c. Shift rises with transmitted frequency and velocity and falls as the angle approaches 90 degrees.",
+  "category": "Formula",
+  "questionIds": [
+   "spi-mock23-057",
+   "spi-mock23-059",
+   "spi-x-015",
+   "spi-review-017",
+   "spi-x-016",
+   "spi-2024-015"
+  ]
+ },
+ {
+  "term": "Doppler gain",
+  "aliases": [
+   "spectral gain",
+   "Spectral Doppler gain"
+  ],
+  "definition": "Amplification of the Doppler signal. Excessive gain causes spectral broadening and mirroring; too little loses weak low-velocity signals.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-027",
+   "spi-mock23-059",
+   "spi-mock23-093",
+   "spi-mock23-109",
+   "spi-review-003",
+   "spi-review-051",
+   "spi-review-066",
+   "spi-review-101",
+   "spi-2024-017",
+   "spi-2024-026",
+   "spi-art-001",
+   "spi-art-006"
+  ]
+ },
+ {
+  "term": "Doppler Shift",
+  "aliases": [],
+  "definition": "The change in frequency of ultrasound waves reflected from moving blood cells, proportional to the velocity of flow.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-003",
+   "spi-mock23-006",
+   "spi-mock23-015",
+   "spi-mock23-027",
+   "spi-mock23-047",
+   "spi-mock23-057",
+   "spi-mock23-059",
+   "spi-mock23-093",
+   "spi-mock23-107",
+   "spi-mock23-113",
+   "spi-x-015",
+   "spi-review-011",
+   "spi-review-012",
+   "spi-review-017",
+   "spi-review-040",
+   "spi-review-048",
+   "spi-review-050",
+   "spi-x-016",
+   "spi-2024-008",
+   "spi-2024-023",
+   "spi-2024-028",
+   "spi-2024-032",
+   "spi-2024-046",
+   "spi-2024-048",
+   "spi-2024-061",
+   "spi-2024-067",
+   "spi-2024-076",
+   "spi-2024-080",
+   "spi-art-003",
+   "spi-art-004",
+   "spi-002",
+   "spi-016",
+   "spi-017"
+  ]
+ },
+ {
+  "term": "Duty factor",
+  "aliases": [],
+  "definition": "Fraction of time the transducer is transmitting: pulse duration / PRP. CW = 100%; pulsed imaging is well under 1%. Converts pulse-average to temporal-average intensity.",
+  "category": "Formula",
+  "questionIds": [
+   "spi-mock23-045",
+   "spi-mock23-077",
+   "spi-review-077",
+   "spi-review-095",
+   "spi-x-046",
+   "spi-2024-035"
+  ]
+ },
+ {
+  "term": "Dynamic aperture",
+  "aliases": [
+   "Variable aperture",
+   "variable dynamic aperture"
+  ],
+  "definition": "Increasing the number of active receiving elements with depth to keep the beam narrow longer, improving lateral resolution.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-review-004",
+   "spi-review-022",
+   "spi-review-057"
+  ]
+ },
+ {
+  "term": "Dynamic range",
+  "aliases": [],
+  "definition": "Ratio of largest to smallest signal a system can process or display, in dB. Wide dynamic range = more gray shades, lower contrast; narrow = higher contrast.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-009",
+   "spi-mock23-010",
+   "spi-mock23-048",
+   "spi-mock23-050",
+   "spi-mock23-058",
+   "spi-mock23-072",
+   "spi-mock23-078",
+   "spi-mock23-082",
+   "spi-mock23-086",
+   "spi-mock23-089",
+   "spi-mock23-106",
+   "spi-mock23-111",
+   "spi-review-010",
+   "spi-review-027",
+   "spi-review-044",
+   "spi-review-065",
+   "spi-review-080",
+   "spi-review-086",
+   "spi-review-101",
+   "spi-2024-020",
+   "spi-2024-026",
+   "spi-2024-055",
+   "spi-2024-063",
+   "spi-x-005",
+   "spi-x-006",
+   "spi-x-010",
+   "spi-art-013",
+   "spi-007",
+   "spi-020"
+  ]
+ },
+ {
+  "term": "Edge enhancement",
+  "aliases": [],
+  "definition": "Processing function that accentuates boundaries so structure margins appear sharper.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-review-086"
+  ]
+ },
+ {
+  "term": "Edge shadow",
+  "aliases": [
+   "Edge shadowing",
+   "Refraction shadowing"
+  ],
+  "definition": "Shadow at the edges of curved structures caused by refraction and divergence of the beam; reduced by spatial compounding.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-mock23-110",
+   "spi-x-043",
+   "spi-art-014",
+   "spi-art-020"
+  ]
+ },
+ {
+  "term": "Elastography",
+  "aliases": [],
+  "definition": "Technique assessing tissue stiffness by measuring deformation under compression or shear wave speed.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-025",
+   "spi-mock23-096",
+   "spi-review-001",
+   "spi-review-078",
+   "spi-2024-058"
+  ]
+ },
+ {
+  "term": "Electronic focusing",
+  "aliases": [],
+  "definition": "Focusing an array beam by firing elements with a curved pattern of time delays (outer elements first); changing the delays moves the focus.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-mock23-014",
+   "spi-mock23-068",
+   "spi-review-033",
+   "spi-review-095"
+  ]
+ },
+ {
+  "term": "Electronic noise",
+  "aliases": [
+   "electrical interference"
+  ],
+  "definition": "Regular pattern of dots or lines from nearby equipment or poor grounding with no anatomic basis; unlike speckle, it is not from sound wave interference.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-mock23-076",
+   "spi-art-023"
+  ]
+ },
+ {
+  "term": "Elevational resolution",
+  "aliases": [
+   "Elevation"
+  ],
+  "definition": "Resolution in the plane perpendicular to the scan plane, determined by beam (slice) thickness; improved with 1.5D arrays and elevational focusing.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-056",
+   "spi-review-057",
+   "spi-review-088",
+   "spi-review-090",
+   "spi-2024-062",
+   "spi-art-011",
+   "spi-008"
+  ]
+ },
+ {
+  "term": "Ensemble length",
+  "aliases": [
+   "Packet size",
+   "packet length",
+   "Color packet size",
+   "ensemble"
+  ],
+  "definition": "Number of pulses sent down each color scan line. Larger packets improve velocity accuracy and sensitivity but lower frame rate.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-028",
+   "spi-mock23-098",
+   "spi-review-002",
+   "spi-review-006",
+   "spi-review-102",
+   "spi-2024-012",
+   "spi-2024-022",
+   "spi-2024-027",
+   "spi-2024-041"
+  ]
+ },
+ {
+  "term": "Ergonomics",
+  "aliases": [],
+  "definition": "Positioning equipment and posture to prevent musculoskeletal injury: arm adducted (abduction under 30 degrees), neutral wrist and neck, adjustable panel and monitor.",
+  "category": "Safety",
+  "questionIds": [
+   "spi-mock23-022",
+   "spi-mock23-061"
+  ]
+ },
+ {
+  "term": "Extended field of view",
+  "aliases": [
+   "Panoramic imaging",
+   "Panoramic",
+   "panoramic view imaging"
+  ],
+  "definition": "Pre-processing technique that stitches sequential frames as the probe is slid, creating an image larger than one frame.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-001",
+   "spi-mock23-011",
+   "spi-mock23-096",
+   "spi-mock23-100",
+   "spi-review-024",
+   "spi-review-026",
+   "spi-2024-058"
+  ]
+ },
+ {
+  "term": "False positive",
+  "aliases": [],
+  "definition": "Test result that indicates disease when the gold standard shows it is absent.",
+  "category": "Quality assurance",
+  "questionIds": [
+   "spi-review-049"
+  ]
+ },
+ {
+  "term": "Far field",
+  "aliases": [],
+  "definition": "Region beyond the focus where the beam diverges; divergence is less with larger aperture and higher frequency.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-031",
+   "spi-mock23-032",
+   "spi-mock23-066",
+   "spi-mock23-103",
+   "spi-review-030",
+   "spi-review-054",
+   "spi-review-093",
+   "spi-2024-049",
+   "spi-2024-051",
+   "spi-x-031"
+  ]
+ },
+ {
+  "term": "Fast Fourier transform",
+  "aliases": [
+   "FFT"
+  ],
+  "definition": "Mathematical method that separates the complex Doppler signal into individual frequency components to create the spectral display.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-003"
+  ]
+ },
+ {
+  "term": "Flash artifact",
+  "aliases": [
+   "Flash",
+   "Color flash"
+  ],
+  "definition": "Sudden burst of color from tissue or transducer motion (breathing, cardiac pulsation). Power Doppler is especially prone; reduced by raising the wall filter.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-mock23-047",
+   "spi-mock23-067",
+   "spi-mock23-080",
+   "spi-review-016",
+   "spi-2024-073",
+   "spi-art-012",
+   "spi-art-024"
+  ]
+ },
+ {
+  "term": "Focal banding",
+  "aliases": [
+   "Focal enhancement"
+  ],
+  "definition": "Horizontal band of increased brightness at the focal depth, where intensity is highest; evened out with TGC or multiple focal zones.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-review-080",
+   "spi-art-015",
+   "spi-art-016"
+  ]
+ },
+ {
+  "term": "Focal zone",
+  "aliases": [
+   "focus",
+   "focal depth",
+   "Focal position",
+   "transmit focus"
+  ],
+  "definition": "Region where the beam is narrowest and lateral resolution is best. Electronic arrays set it with firing delays.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-mock23-005",
+   "spi-mock23-006",
+   "spi-mock23-007",
+   "spi-mock23-014",
+   "spi-mock23-026",
+   "spi-mock23-032",
+   "spi-mock23-035",
+   "spi-mock23-050",
+   "spi-mock23-076",
+   "spi-review-031",
+   "spi-review-033",
+   "spi-review-037",
+   "spi-review-045",
+   "spi-review-052",
+   "spi-review-057",
+   "spi-review-067",
+   "spi-review-084",
+   "spi-review-095",
+   "spi-x-044",
+   "spi-2024-006",
+   "spi-2024-029",
+   "spi-2024-045",
+   "spi-2024-052",
+   "spi-2024-060",
+   "spi-x-001",
+   "spi-x-002",
+   "spi-x-004",
+   "spi-x-007",
+   "spi-x-012",
+   "spi-x-013",
+   "spi-art-012",
+   "spi-art-016"
+  ]
+ },
+ {
+  "term": "Frame rate",
+  "aliases": [],
+  "definition": "Number of images displayed per second (Hz); determines temporal resolution. Decreased by greater depth, wider sector, higher line density, more focal zones, and color.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-007",
+   "spi-mock23-008",
+   "spi-mock23-018",
+   "spi-mock23-028",
+   "spi-mock23-063",
+   "spi-mock23-068",
+   "spi-mock23-071",
+   "spi-mock23-092",
+   "spi-mock23-101",
+   "spi-review-002",
+   "spi-review-031",
+   "spi-review-032",
+   "spi-review-035",
+   "spi-review-039",
+   "spi-review-045",
+   "spi-review-061",
+   "spi-review-063",
+   "spi-review-066",
+   "spi-review-074",
+   "spi-review-094",
+   "spi-review-095",
+   "spi-review-100",
+   "spi-2024-005",
+   "spi-2024-006",
+   "spi-2024-012",
+   "spi-2024-014",
+   "spi-2024-020",
+   "spi-2024-021",
+   "spi-2024-022",
+   "spi-2024-027",
+   "spi-2024-033",
+   "spi-2024-042",
+   "spi-2024-049",
+   "spi-2024-050",
+   "spi-2024-060",
+   "spi-2024-073",
+   "spi-x-001",
+   "spi-x-002",
+   "spi-x-008",
+   "spi-x-009",
+   "spi-x-011",
+   "spi-x-014",
+   "spi-007",
+   "spi-014",
+   "spi-020"
+  ]
+ },
+ {
+  "term": "Frequency",
+  "aliases": [],
+  "definition": "Number of cycles per second (Hz). Higher frequency gives shorter wavelength and better resolution but more attenuation and less penetration. Diagnostic range is about 2 to 15 MHz.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-001",
+   "spi-mock23-002",
+   "spi-mock23-003",
+   "spi-mock23-006",
+   "spi-mock23-015",
+   "spi-mock23-016",
+   "spi-mock23-018",
+   "spi-mock23-019",
+   "spi-mock23-029",
+   "spi-mock23-031",
+   "spi-mock23-032",
+   "spi-mock23-036",
+   "spi-mock23-039b",
+   "spi-mock23-040",
+   "spi-mock23-044",
+   "spi-mock23-046",
+   "spi-mock23-047",
+   "spi-mock23-050",
+   "spi-mock23-053",
+   "spi-mock23-058",
+   "spi-mock23-066",
+   "spi-mock23-067",
+   "spi-mock23-069",
+   "spi-mock23-070",
+   "spi-mock23-071",
+   "spi-mock23-073",
+   "spi-mock23-079",
+   "spi-mock23-084",
+   "spi-mock23-085",
+   "spi-mock23-086",
+   "spi-mock23-091",
+   "spi-mock23-103",
+   "spi-mock23-104",
+   "spi-mock23-106",
+   "spi-mock23-110",
+   "spi-mock23-112",
+   "spi-review-005",
+   "spi-review-011",
+   "spi-review-015",
+   "spi-review-016",
+   "spi-review-017",
+   "spi-review-021",
+   "spi-review-025",
+   "spi-review-038",
+   "spi-review-047",
+   "spi-review-048",
+   "spi-review-052",
+   "spi-review-057",
+   "spi-review-061",
+   "spi-review-062",
+   "spi-review-072",
+   "spi-review-074",
+   "spi-review-075",
+   "spi-review-078",
+   "spi-review-079",
+   "spi-review-083",
+   "spi-review-090",
+   "spi-review-093",
+   "spi-review-094",
+   "spi-review-095",
+   "spi-x-033",
+   "spi-x-035",
+   "spi-2024-002",
+   "spi-2024-003",
+   "spi-2024-005",
+   "spi-2024-007",
+   "spi-2024-008",
+   "spi-2024-010",
+   "spi-2024-012",
+   "spi-2024-014",
+   "spi-2024-017",
+   "spi-2024-019",
+   "spi-2024-022",
+   "spi-2024-024",
+   "spi-2024-028",
+   "spi-2024-034",
+   "spi-2024-038",
+   "spi-2024-045",
+   "spi-2024-049",
+   "spi-2024-051",
+   "spi-2024-055",
+   "spi-2024-061",
+   "spi-2024-065",
+   "spi-2024-066",
+   "spi-2024-067",
+   "spi-2024-073",
+   "spi-x-026",
+   "spi-x-028",
+   "spi-x-029",
+   "spi-x-030",
+   "spi-x-007",
+   "spi-x-009",
+   "spi-x-023",
+   "spi-x-014",
+   "spi-art-001",
+   "spi-art-002",
+   "spi-art-004",
+   "spi-art-005",
+   "spi-001",
+   "spi-003",
+   "spi-005",
+   "spi-009",
+   "spi-010",
+   "spi-013",
+   "spi-014",
+   "spi-015",
+   "spi-017",
+   "spi-020"
+  ]
+ },
+ {
+  "term": "Frequency compounding",
+  "aliases": [],
+  "definition": "Averaging images made with different frequency bands within the bandwidth to reduce speckle and acoustic noise.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-001",
+   "spi-mock23-069",
+   "spi-review-061",
+   "spi-review-078",
+   "spi-2024-065"
+  ]
+ },
+ {
+  "term": "Fundamental frequency",
+  "aliases": [
+   "fundamental"
+  ],
+  "definition": "The transmitted (operating) frequency; the second harmonic is twice the fundamental.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-040",
+   "spi-review-083",
+   "spi-2024-038",
+   "spi-002"
+  ]
+ },
+ {
+  "term": "Gain",
+  "aliases": [],
+  "definition": "Amplification of returning echo signals to improve image brightness without changing the transmitted power.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-008",
+   "spi-mock23-010",
+   "spi-mock23-016",
+   "spi-mock23-017",
+   "spi-mock23-018",
+   "spi-mock23-020",
+   "spi-mock23-027",
+   "spi-mock23-032",
+   "spi-mock23-048",
+   "spi-mock23-059",
+   "spi-mock23-062",
+   "spi-mock23-070",
+   "spi-mock23-072",
+   "spi-mock23-074",
+   "spi-mock23-076",
+   "spi-mock23-079",
+   "spi-mock23-086",
+   "spi-mock23-093",
+   "spi-mock23-098",
+   "spi-mock23-109",
+   "spi-mock23-111",
+   "spi-review-003",
+   "spi-review-005",
+   "spi-review-010",
+   "spi-review-015",
+   "spi-review-016",
+   "spi-review-018",
+   "spi-review-027",
+   "spi-review-036",
+   "spi-review-039",
+   "spi-review-043",
+   "spi-review-051",
+   "spi-review-052",
+   "spi-review-058",
+   "spi-review-065",
+   "spi-review-066",
+   "spi-review-073",
+   "spi-review-075",
+   "spi-review-076",
+   "spi-review-084",
+   "spi-review-086",
+   "spi-review-091",
+   "spi-review-101",
+   "spi-2024-017",
+   "spi-2024-024",
+   "spi-2024-026",
+   "spi-2024-036",
+   "spi-2024-039",
+   "spi-2024-055",
+   "spi-2024-063",
+   "spi-2024-066",
+   "spi-x-004",
+   "spi-x-006",
+   "spi-x-007",
+   "spi-x-010",
+   "spi-x-012",
+   "spi-art-001",
+   "spi-art-004",
+   "spi-art-006",
+   "spi-art-010",
+   "spi-art-013",
+   "spi-007",
+   "spi-014",
+   "spi-017"
+  ]
+ },
+ {
+  "term": "Ghosting",
+  "aliases": [
+   "Color ghosting"
+  ],
+  "definition": "Color Doppler clutter: pulsating vessel walls and tissue produce strong low-velocity shifts painted as color outside the lumen; removed by raising the wall filter.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-review-056",
+   "spi-2024-041",
+   "spi-art-002"
+  ]
+ },
+ {
+  "term": "Glutaraldehyde",
+  "aliases": [],
+  "definition": "Liquid chemical used for high-level disinfection of transducers such as endocavitary probes.",
+  "category": "Safety",
+  "questionIds": [
+   "spi-mock23-102",
+   "spi-2024-071"
+  ]
+ },
+ {
+  "term": "Gold standard",
+  "aliases": [],
+  "definition": "The reference test considered definitive, against which a test's sensitivity, specificity and predictive values are measured.",
+  "category": "Quality assurance",
+  "questionIds": [
+   "spi-review-049",
+   "spi-review-059"
+  ]
+ },
+ {
+  "term": "Grating lobes",
+  "aliases": [
+   "Grating lobe"
+  ],
+  "definition": "Off-axis beams produced by the regular spacing of array elements; reduced by subdicing elements to spacing less than half a wavelength and by apodization.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-x-032",
+   "spi-art-021"
+  ]
+ },
+ {
+  "term": "Gray scale map",
+  "aliases": [
+   "gray scale"
+  ],
+  "definition": "Post-processing assignment of echo amplitudes to gray shades; can be changed on a frozen image.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-005",
+   "spi-2024-026",
+   "spi-2024-035",
+   "spi-2024-063",
+   "spi-2024-068",
+   "spi-2024-069",
+   "spi-x-004"
+  ]
+ },
+ {
+  "term": "Harmonic imaging",
+  "aliases": [
+   "Harmonics",
+   "Tissue harmonic imaging",
+   "tissue harmonics",
+   "Harmonic"
+  ],
+  "definition": "Imaging from the second harmonic (twice the fundamental) generated by nonlinear propagation in tissue. Reduces side lobe and reverberation clutter, improving contrast and lateral resolution.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-009",
+   "spi-mock23-012",
+   "spi-mock23-018",
+   "spi-mock23-040",
+   "spi-mock23-056",
+   "spi-mock23-079",
+   "spi-mock23-089",
+   "spi-mock23-096",
+   "spi-mock23-111",
+   "spi-x-039",
+   "spi-review-001",
+   "spi-review-015",
+   "spi-review-024",
+   "spi-review-026",
+   "spi-review-036",
+   "spi-review-041",
+   "spi-review-079",
+   "spi-review-082",
+   "spi-review-083",
+   "spi-review-096",
+   "spi-2024-009",
+   "spi-x-006",
+   "spi-x-014",
+   "spi-art-011",
+   "spi-art-013",
+   "spi-015"
+  ]
+ },
+ {
+  "term": "Hertz",
+  "aliases": [
+   "Hz",
+   "MHz",
+   "kHz"
+  ],
+  "definition": "Unit of frequency: cycles per second. 1 MHz = 1,000,000 Hz; 1 kHz = 1,000 Hz.",
+  "category": "Unit",
+  "questionIds": [
+   "spi-mock23-019",
+   "spi-mock23-040",
+   "spi-mock23-057",
+   "spi-mock23-091",
+   "spi-mock23-106",
+   "spi-x-015",
+   "spi-review-025",
+   "spi-review-038",
+   "spi-x-033",
+   "spi-x-016",
+   "spi-x-017",
+   "spi-x-035",
+   "spi-2024-010",
+   "spi-2024-048",
+   "spi-2024-051",
+   "spi-2024-076",
+   "spi-x-001",
+   "spi-x-026",
+   "spi-x-002",
+   "spi-x-029",
+   "spi-x-030",
+   "spi-001"
+  ]
+ },
+ {
+  "term": "High PRF Doppler",
+  "aliases": [
+   "High PRF"
+  ],
+  "definition": "PW mode that sends pulses before echoes from the gate return, allowing higher velocities without aliasing but creating multiple sample gates and range ambiguity.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-032",
+   "spi-mock23-044",
+   "spi-mock23-055",
+   "spi-mock23-098",
+   "spi-mock23-115",
+   "spi-x-017",
+   "spi-2024-043",
+   "spi-2024-061",
+   "spi-x-022"
+  ]
+ },
+ {
+  "term": "High-level disinfection",
+  "aliases": [],
+  "definition": "Required for semi-critical (endocavitary) probes; done by soaking in a liquid chemical disinfectant, never by heat.",
+  "category": "Safety",
+  "questionIds": [
+   "spi-review-071"
+  ]
+ },
+ {
+  "term": "Huygens' principle",
+  "aliases": [
+   "Huygens"
+  ],
+  "definition": "Each point on a wavefront acts as a source of wavelets that combine to form the beam shape.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-045",
+   "spi-mock23-099"
+  ]
+ },
+ {
+  "term": "Hydrophone",
+  "aliases": [],
+  "definition": "Small piezoelectric probe placed in a water tank to measure acoustic pressure, from which intensity and output values are derived.",
+  "category": "Quality assurance",
+  "questionIds": [
+   "spi-2024-015"
+  ]
+ },
+ {
+  "term": "Incidence",
+  "aliases": [
+   "Normal incidence",
+   "oblique incidence"
+  ],
+  "definition": "Angle at which the beam strikes an interface. Normal incidence is perpendicular; oblique incidence with a speed difference causes refraction.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-038",
+   "spi-mock23-081",
+   "spi-review-087",
+   "spi-x-037"
+  ]
+ },
+ {
+  "term": "Intensity",
+  "aliases": [],
+  "definition": "Power concentrated in an area, in W/cm squared. Proportional to amplitude squared; set by output power.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-023",
+   "spi-mock23-045",
+   "spi-review-072",
+   "spi-review-090",
+   "spi-review-098",
+   "spi-x-046",
+   "spi-2024-010",
+   "spi-2024-015",
+   "spi-2024-025",
+   "spi-x-036",
+   "spi-x-037",
+   "spi-art-016"
+  ]
+ },
+ {
+  "term": "Interpolation",
+  "aliases": [
+   "Pixel interpolation"
+  ],
+  "definition": "Scan converter process that fills empty pixels between scan lines using neighboring values.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-069",
+   "spi-mock23-095",
+   "spi-mock23-100",
+   "spi-review-078",
+   "spi-2024-058"
+  ]
+ },
+ {
+  "term": "Invert",
+  "aliases": [],
+  "definition": "Control that flips the spectral or color display so flow toward the transducer appears below the baseline, without changing measured velocities.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-017",
+   "spi-review-012"
+  ]
+ },
+ {
+  "term": "Laminar flow",
+  "aliases": [
+   "Laminar",
+   "parabolic"
+  ],
+  "definition": "Organized flow in layers, fastest in the center (parabolic profile). Shows a clear spectral window.",
+  "category": "Hemodynamics",
+  "questionIds": [
+   "spi-mock23-029",
+   "spi-mock23-097",
+   "spi-x-019",
+   "spi-x-025"
+  ]
+ },
+ {
+  "term": "Lateral resolution",
+  "aliases": [
+   "azimuthal"
+  ],
+  "definition": "Ability to separate side-by-side reflectors perpendicular to the beam. Equals beam width; improved by focusing and best at the focal zone.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-005",
+   "spi-mock23-020",
+   "spi-mock23-026",
+   "spi-mock23-031",
+   "spi-mock23-032",
+   "spi-mock23-036",
+   "spi-mock23-050",
+   "spi-mock23-056",
+   "spi-mock23-099",
+   "spi-review-004",
+   "spi-review-031",
+   "spi-review-035",
+   "spi-review-037",
+   "spi-review-088",
+   "spi-review-089",
+   "spi-review-093",
+   "spi-review-097",
+   "spi-2024-006",
+   "spi-2024-030",
+   "spi-2024-049",
+   "spi-2024-056",
+   "spi-2024-064",
+   "spi-x-011",
+   "spi-x-013",
+   "spi-008"
+  ]
+ },
+ {
+  "term": "Line density",
+  "aliases": [],
+  "definition": "Number of scan lines per unit width of image. Higher density improves lateral resolution but lowers frame rate.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-007",
+   "spi-mock23-090",
+   "spi-mock23-092",
+   "spi-review-100",
+   "spi-2024-005",
+   "spi-2024-012",
+   "spi-2024-020",
+   "spi-2024-022",
+   "spi-2024-041",
+   "spi-2024-068",
+   "spi-x-005",
+   "spi-x-011"
+  ]
+ },
+ {
+  "term": "Linear array",
+  "aliases": [
+   "Linear",
+   "linear sequential array"
+  ],
+  "definition": "Array that fires groups of elements in sequence to form parallel scan lines, producing a rectangular image. Damaged elements cause a vertical dropout band.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-mock23-014",
+   "spi-mock23-031",
+   "spi-mock23-035",
+   "spi-mock23-060",
+   "spi-mock23-064",
+   "spi-mock23-068",
+   "spi-review-030",
+   "spi-review-033",
+   "spi-review-044",
+   "spi-review-053",
+   "spi-review-054",
+   "spi-2024-029",
+   "spi-2024-044",
+   "spi-x-031",
+   "spi-012"
+  ]
+ },
+ {
+  "term": "M-mode",
+  "aliases": [
+   "M mode"
+  ],
+  "definition": "Motion mode: displays reflector depth versus time along a single scan line; excellent temporal resolution because the line is updated at the PRF.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-review-068",
+   "spi-2024-074",
+   "spi-x-009"
+  ]
+ },
+ {
+  "term": "Matching layer",
+  "aliases": [],
+  "definition": "Quarter-wavelength layer on the transducer face with impedance between PZT and skin, improving sound transmission into the patient.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-mock23-039b",
+   "spi-mock23-042",
+   "spi-mock23-043",
+   "spi-review-014",
+   "spi-review-033",
+   "spi-review-094",
+   "spi-x-027",
+   "spi-x-032"
+  ]
+ },
+ {
+  "term": "Mechanical index",
+  "aliases": [
+   "MI"
+  ],
+  "definition": "Estimate of likelihood of cavitation (non-thermal bioeffect): peak rarefactional pressure divided by the square root of frequency. Kept low for contrast imaging.",
+  "category": "Safety",
+  "questionIds": [
+   "spi-mock23-002",
+   "spi-mock23-018",
+   "spi-mock23-087",
+   "spi-x-044",
+   "spi-2024-019",
+   "spi-x-014",
+   "spi-019"
+  ]
+ },
+ {
+  "term": "Mirror image artifact",
+  "aliases": [
+   "Mirror image",
+   "Mirror"
+  ],
+  "definition": "Duplicate of a structure or flow displayed deep to a strong specular reflector (diaphragm, pleura), at the same distance beyond it as the real object lies in front.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-mock23-034",
+   "spi-mock23-047",
+   "spi-mock23-060",
+   "spi-mock23-109",
+   "spi-mock23-115",
+   "spi-x-039",
+   "spi-review-005",
+   "spi-2024-001",
+   "spi-2024-036",
+   "spi-2024-043",
+   "spi-2024-070",
+   "spi-art-002",
+   "spi-art-003",
+   "spi-art-005",
+   "spi-art-007",
+   "spi-art-008",
+   "spi-art-009",
+   "spi-art-017",
+   "spi-art-019",
+   "spi-art-021",
+   "spi-art-022",
+   "spi-art-024",
+   "spi-004",
+   "spi-018"
+  ]
+ },
+ {
+  "term": "MRayls",
+  "aliases": [],
+  "definition": "Unit of acoustic impedance (rayl); MRayl = one million rayls.",
+  "category": "Unit",
+  "questionIds": [
+   "spi-x-037"
+  ]
+ },
+ {
+  "term": "Multiple focal zones",
+  "aliases": [
+   "focal zones",
+   "focal points"
+  ],
+  "definition": "Using several transmit foci keeps the beam narrow over more depth (better lateral resolution) but requires extra pulses per line, lowering frame rate.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-007",
+   "spi-review-031",
+   "spi-review-035",
+   "spi-review-045",
+   "spi-review-074",
+   "spi-review-100",
+   "spi-2024-006",
+   "spi-2024-014",
+   "spi-2024-033",
+   "spi-2024-039",
+   "spi-2024-060",
+   "spi-x-002",
+   "spi-art-016"
+  ]
+ },
+ {
+  "term": "Near zone",
+  "aliases": [
+   "near field",
+   "Fresnel zone"
+  ],
+  "definition": "Region from the transducer to the focus where the beam narrows. Length increases with aperture squared and frequency; unfocused beam narrows to half the element diameter at its end.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-012",
+   "spi-mock23-038b",
+   "spi-mock23-041",
+   "spi-mock23-103",
+   "spi-review-030",
+   "spi-review-036",
+   "spi-review-067",
+   "spi-review-085",
+   "spi-2024-029",
+   "spi-x-029",
+   "spi-x-013",
+   "spi-015"
+  ]
+ },
+ {
+  "term": "Near zone length",
+  "aliases": [],
+  "definition": "Distance from the transducer to the focus. In soft tissue roughly diameter squared (mm) x frequency (MHz) / 6.",
+  "category": "Formula",
+  "questionIds": [
+   "spi-mock23-103",
+   "spi-2024-029",
+   "spi-x-029"
+  ]
+ },
+ {
+  "term": "Negative predictive value",
+  "aliases": [],
+  "definition": "Proportion of negative test results that are truly negative: TN / (TN + FN).",
+  "category": "Quality assurance",
+  "questionIds": [
+   "spi-mock23-094",
+   "spi-review-029"
+  ]
+ },
+ {
+  "term": "Nonlinear propagation",
+  "aliases": [
+   "nonlinear"
+  ],
+  "definition": "Distortion of the wave in tissue because compressions travel slightly faster than rarefactions; creates harmonic frequencies.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-012",
+   "spi-review-082",
+   "spi-x-014"
+  ]
+ },
+ {
+  "term": "Nyquist limit",
+  "aliases": [
+   "Nyquist"
+  ],
+  "definition": "Highest Doppler shift measurable without aliasing in pulsed Doppler: Nyquist limit = PRF / 2. Lower at greater sample depth.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-006",
+   "spi-mock23-013",
+   "spi-mock23-015",
+   "spi-mock23-044",
+   "spi-mock23-047",
+   "spi-mock23-080",
+   "spi-mock23-084",
+   "spi-mock23-087",
+   "spi-mock23-093",
+   "spi-mock23-107",
+   "spi-review-005",
+   "spi-review-017",
+   "spi-review-023",
+   "spi-review-048",
+   "spi-review-055",
+   "spi-review-062",
+   "spi-review-066",
+   "spi-review-070",
+   "spi-review-102",
+   "spi-x-017",
+   "spi-2024-027",
+   "spi-2024-032",
+   "spi-2024-048",
+   "spi-2024-061",
+   "spi-2024-066",
+   "spi-2024-069",
+   "spi-2024-072",
+   "spi-2024-075",
+   "spi-art-003",
+   "spi-art-004",
+   "spi-art-005",
+   "spi-017"
+  ]
+ },
+ {
+  "term": "Output power",
+  "aliases": [
+   "Transmit power",
+   "Power output"
+  ],
+  "definition": "Strength of the transmitted pulse (driving voltage). Raises pressure amplitude, intensity and all echo strengths, and signal-to-noise ratio; also raises patient exposure.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-005",
+   "spi-mock23-008",
+   "spi-mock23-018",
+   "spi-mock23-020",
+   "spi-mock23-023",
+   "spi-mock23-048",
+   "spi-mock23-062",
+   "spi-mock23-072",
+   "spi-mock23-076",
+   "spi-mock23-086",
+   "spi-mock23-105",
+   "spi-review-010",
+   "spi-review-019",
+   "spi-review-062",
+   "spi-review-063",
+   "spi-review-079",
+   "spi-review-084",
+   "spi-review-086",
+   "spi-review-090",
+   "spi-2024-024",
+   "spi-2024-039",
+   "spi-2024-047",
+   "spi-2024-055",
+   "spi-2024-063",
+   "spi-2024-075",
+   "spi-x-004",
+   "spi-x-036",
+   "spi-x-032",
+   "spi-x-012",
+   "spi-art-013",
+   "spi-010"
+  ]
+ },
+ {
+  "term": "Overall gain",
+  "aliases": [
+   "Receiver gain",
+   "gain"
+  ],
+  "definition": "Receiver amplification of all returning echoes equally at every depth; changes brightness but not signal-to-noise ratio or patient exposure.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-008",
+   "spi-mock23-010",
+   "spi-mock23-016",
+   "spi-mock23-017",
+   "spi-mock23-018",
+   "spi-mock23-020",
+   "spi-mock23-027",
+   "spi-mock23-032",
+   "spi-mock23-048",
+   "spi-mock23-059",
+   "spi-mock23-062",
+   "spi-mock23-070",
+   "spi-mock23-072",
+   "spi-mock23-074",
+   "spi-mock23-076",
+   "spi-mock23-079",
+   "spi-mock23-086",
+   "spi-mock23-093",
+   "spi-mock23-098",
+   "spi-mock23-109",
+   "spi-mock23-111",
+   "spi-review-003",
+   "spi-review-005",
+   "spi-review-010",
+   "spi-review-015",
+   "spi-review-016",
+   "spi-review-018",
+   "spi-review-027",
+   "spi-review-036",
+   "spi-review-039",
+   "spi-review-043",
+   "spi-review-051",
+   "spi-review-052",
+   "spi-review-058",
+   "spi-review-065",
+   "spi-review-066",
+   "spi-review-073",
+   "spi-review-075",
+   "spi-review-076",
+   "spi-review-084",
+   "spi-review-086",
+   "spi-review-091",
+   "spi-review-101",
+   "spi-2024-017",
+   "spi-2024-024",
+   "spi-2024-026",
+   "spi-2024-036",
+   "spi-2024-039",
+   "spi-2024-055",
+   "spi-2024-063",
+   "spi-2024-066",
+   "spi-x-004",
+   "spi-x-006",
+   "spi-x-007",
+   "spi-x-010",
+   "spi-x-012",
+   "spi-art-001",
+   "spi-art-004",
+   "spi-art-006",
+   "spi-art-010",
+   "spi-art-013",
+   "spi-007",
+   "spi-014",
+   "spi-017"
+  ]
+ },
+ {
+  "term": "PACS",
+  "aliases": [],
+  "definition": "Picture archiving and communication system: the digital network where ultrasound images are stored and viewed.",
+  "category": "Abbreviation",
+  "questionIds": [
+   "spi-review-064",
+   "spi-x-010"
+  ]
+ },
+ {
+  "term": "Partial volume artifact",
+  "aliases": [
+   "Partial volume",
+   "Slice thickness artifact"
+  ],
+  "definition": "False echoes (e.g., pseudo-debris in a cyst or bladder) from tissue outside the scan plane averaged in because of finite beam thickness.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-mock23-038",
+   "spi-review-057",
+   "spi-x-043"
+  ]
+ },
+ {
+  "term": "Peak velocity",
+  "aliases": [],
+  "definition": "Highest velocity in the Doppler waveform, measured on spectral Doppler; color Doppler shows only mean velocity.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-065",
+   "spi-review-020",
+   "spi-review-021",
+   "spi-x-020"
+  ]
+ },
+ {
+  "term": "Penetration",
+  "aliases": [],
+  "definition": "Depth the beam can reach and still produce usable echoes. Improved by lowering frequency; decreases as frequency increases.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-019",
+   "spi-mock23-031",
+   "spi-mock23-041",
+   "spi-mock23-051",
+   "spi-mock23-066",
+   "spi-mock23-070",
+   "spi-mock23-073",
+   "spi-mock23-079",
+   "spi-review-002",
+   "spi-review-025",
+   "spi-review-030",
+   "spi-review-032",
+   "spi-review-034",
+   "spi-review-085",
+   "spi-2024-008",
+   "spi-2024-024",
+   "spi-2024-027",
+   "spi-2024-050",
+   "spi-2024-052",
+   "spi-001",
+   "spi-003",
+   "spi-013",
+   "spi-015",
+   "spi-019"
+  ]
+ },
+ {
+  "term": "Period",
+  "aliases": [],
+  "definition": "Time for one cycle; the reciprocal of frequency.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-077",
+   "spi-2024-007"
+  ]
+ },
+ {
+  "term": "Persistence",
+  "aliases": [
+   "frame averaging"
+  ],
+  "definition": "Averaging of sequential frames to smooth the image and raise signal-to-noise; degrades temporal resolution, so use low persistence for moving structures.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-001",
+   "spi-mock23-009",
+   "spi-mock23-010",
+   "spi-mock23-017",
+   "spi-mock23-058",
+   "spi-mock23-063",
+   "spi-mock23-066",
+   "spi-mock23-067",
+   "spi-mock23-070",
+   "spi-mock23-072",
+   "spi-mock23-082",
+   "spi-mock23-089",
+   "spi-mock23-100",
+   "spi-mock23-101",
+   "spi-mock23-110",
+   "spi-review-018",
+   "spi-review-026",
+   "spi-review-028",
+   "spi-review-061",
+   "spi-review-073",
+   "spi-review-097",
+   "spi-2024-009",
+   "spi-2024-014",
+   "spi-2024-059",
+   "spi-2024-066",
+   "spi-x-005",
+   "spi-x-006",
+   "spi-x-009"
+  ]
+ },
+ {
+  "term": "Personal protective equipment",
+  "aliases": [
+   "PPE"
+  ],
+  "definition": "Gown, mask, eye protection and gloves; donned in that order (gown, mask, goggles/face shield, gloves).",
+  "category": "Safety",
+  "questionIds": [
+   "spi-review-069"
+  ]
+ },
+ {
+  "term": "Phantom",
+  "aliases": [
+   "tissue mimicking phantom",
+   "Tissue-mimicking phantom"
+  ],
+  "definition": "Test device for QA. Tissue-mimicking phantoms test gray-scale performance (penetration, resolution, distance accuracy, dead zone).",
+  "category": "Quality assurance",
+  "questionIds": [
+   "spi-mock23-051",
+   "spi-review-067",
+   "spi-review-089",
+   "spi-2024-025"
+  ]
+ },
+ {
+  "term": "Phase aberration",
+  "aliases": [],
+  "definition": "Distortion of the beam's wavefront from speed variations in tissue, degrading focusing.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-mock23-082"
+  ]
+ },
+ {
+  "term": "Phased array",
+  "aliases": [
+   "Linear phased",
+   "phased"
+  ],
+  "definition": "Array that steers and focuses electronically with timing delays across all elements; small footprint for intercostal/cardiac imaging. Defective elements cause erratic steering and focusing.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-mock23-014",
+   "spi-mock23-031",
+   "spi-mock23-035",
+   "spi-mock23-041",
+   "spi-review-033",
+   "spi-review-053",
+   "spi-review-063",
+   "spi-review-085",
+   "spi-x-031",
+   "spi-012"
+  ]
+ },
+ {
+  "term": "Phasic flow",
+  "aliases": [
+   "Phasic"
+  ],
+  "definition": "Flow that varies with respiration, typical of normal venous flow.",
+  "category": "Hemodynamics",
+  "questionIds": [
+   "spi-mock23-097",
+   "spi-review-055"
+  ]
+ },
+ {
+  "term": "Piezoelectric effect",
+  "aliases": [
+   "piezoelectric",
+   "Piezoelectricity"
+  ],
+  "definition": "Conversion between mechanical and electrical energy: echoes deform the crystal to create voltage, and voltage makes the crystal vibrate (reverse piezoelectric effect).",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-mock23-053",
+   "spi-mock23-102",
+   "spi-review-071",
+   "spi-2024-015",
+   "spi-2024-038",
+   "spi-2024-045",
+   "spi-2024-071",
+   "spi-x-028",
+   "spi-002"
+  ]
+ },
+ {
+  "term": "Pixel",
+  "aliases": [],
+  "definition": "Picture element; smallest unit of a 2D digital image, each storing a value of echo brightness.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-003",
+   "spi-mock23-022",
+   "spi-mock23-055",
+   "spi-mock23-065",
+   "spi-mock23-095",
+   "spi-mock23-100",
+   "spi-review-024",
+   "spi-review-094",
+   "spi-2024-058",
+   "spi-2024-069",
+   "spi-x-003",
+   "spi-x-023"
+  ]
+ },
+ {
+  "term": "Plug flow",
+  "aliases": [],
+  "definition": "Flow with nearly uniform velocities across the vessel, giving a narrow spectral band with a clear window.",
+  "category": "Hemodynamics",
+  "questionIds": [
+   "spi-x-019"
+  ]
+ },
+ {
+  "term": "Poiseuille's law",
+  "aliases": [
+   "Poiseuille"
+  ],
+  "definition": "Volume flow is proportional to pressure difference and radius to the fourth power, inversely to length and viscosity. Halving radius reduces flow to 1/16.",
+  "category": "Hemodynamics",
+  "questionIds": [
+   "spi-2024-077",
+   "spi-x-024"
+  ]
+ },
+ {
+  "term": "Positive predictive value",
+  "aliases": [
+   "PPV"
+  ],
+  "definition": "Proportion of positive test results that are truly positive: TP / (TP + FP).",
+  "category": "Quality assurance",
+  "questionIds": [
+   "spi-mock23-094",
+   "spi-review-059"
+  ]
+ },
+ {
+  "term": "Post-processing",
+  "aliases": [
+   "post processing",
+   "postprocessing"
+  ],
+  "definition": "Processing applied after data are stored in the scan converter (e.g., gray-scale maps, read zoom, rendering); can alter frozen images.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-105",
+   "spi-review-042",
+   "spi-2024-047",
+   "spi-2024-065",
+   "spi-x-004"
+  ]
+ },
+ {
+  "term": "Power Doppler",
+  "aliases": [],
+  "definition": "Doppler mode displaying amplitude (strength) of the Doppler signal; most sensitive to slow flow, less angle-dependent, no direction or velocity information, no aliasing, prone to flash.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-029",
+   "spi-mock23-067",
+   "spi-review-001",
+   "spi-review-013",
+   "spi-2024-073",
+   "spi-art-024"
+  ]
+ },
+ {
+  "term": "Pre-processing",
+  "aliases": [
+   "preprocessing"
+  ],
+  "definition": "Processing applied before data are stored (e.g., TGC, write zoom, extended field of view); cannot be changed on a frozen image.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-001",
+   "spi-review-041",
+   "spi-2024-065",
+   "spi-x-004"
+  ]
+ },
+ {
+  "term": "Pressure gradient",
+  "aliases": [],
+  "definition": "Pressure difference driving flow; across a stenosis it can be estimated with the simplified Bernoulli equation (4v squared).",
+  "category": "Hemodynamics",
+  "questionIds": [
+   "spi-2024-077",
+   "spi-x-020"
+  ]
+ },
+ {
+  "term": "Propagation speed",
+  "aliases": [
+   "speed of sound"
+  ],
+  "definition": "Speed at which sound travels, determined only by the medium (stiffness and density). Soft tissue average is 1,540 m/s (1.54 mm/microsecond).",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-081",
+   "spi-mock23-084",
+   "spi-mock23-091",
+   "spi-mock23-104",
+   "spi-x-015",
+   "spi-review-019",
+   "spi-review-098",
+   "spi-x-033",
+   "spi-2024-031",
+   "spi-2024-038",
+   "spi-2024-045",
+   "spi-2024-049",
+   "spi-2024-061",
+   "spi-x-001",
+   "spi-x-026",
+   "spi-x-042",
+   "spi-005",
+   "spi-006",
+   "spi-010"
+  ]
+ },
+ {
+  "term": "Propagation speed artifact",
+  "aliases": [
+   "Propagation speed error",
+   "speed error"
+  ],
+  "definition": "Misplacement of reflectors in depth when tissue speed differs from 1,540 m/s: slower media place reflectors too deep (e.g., step-off behind a fatty lesion).",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-2024-061",
+   "spi-x-042"
+  ]
+ },
+ {
+  "term": "Pulsatile flow",
+  "aliases": [
+   "Pulsatile"
+  ],
+  "definition": "Flow that varies with the cardiac cycle.",
+  "category": "Hemodynamics",
+  "questionIds": [
+   "spi-mock23-097",
+   "spi-review-055"
+  ]
+ },
+ {
+  "term": "Pulsatility index",
+  "aliases": [],
+  "definition": "Doppler index describing waveform pulsatility, calculated from peak systolic, end-diastolic and mean velocities.",
+  "category": "Hemodynamics",
+  "questionIds": [
+   "spi-mock23-002"
+  ]
+ },
+ {
+  "term": "Pulse duration",
+  "aliases": [],
+  "definition": "Time the pulse is 'on': number of cycles x period. Shortened by damping; inversely related to bandwidth.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-023",
+   "spi-mock23-026",
+   "spi-mock23-036",
+   "spi-mock23-077",
+   "spi-mock23-099",
+   "spi-review-060",
+   "spi-2024-007",
+   "spi-2024-052"
+  ]
+ },
+ {
+  "term": "Pulse repetition frequency",
+  "aliases": [
+   "PRF"
+  ],
+  "definition": "Number of pulses sent per second. Inversely related to depth; sets the Nyquist limit (PRF/2) in Doppler. Too low causes aliasing; too high causes range ambiguity.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-006",
+   "spi-mock23-008",
+   "spi-mock23-015",
+   "spi-mock23-016",
+   "spi-mock23-027",
+   "spi-mock23-032",
+   "spi-mock23-041",
+   "spi-mock23-044",
+   "spi-mock23-047",
+   "spi-mock23-052",
+   "spi-mock23-054",
+   "spi-mock23-055",
+   "spi-mock23-058",
+   "spi-mock23-068",
+   "spi-mock23-071",
+   "spi-mock23-084",
+   "spi-mock23-093",
+   "spi-mock23-098",
+   "spi-mock23-107",
+   "spi-mock23-109",
+   "spi-mock23-115",
+   "spi-review-003",
+   "spi-review-005",
+   "spi-review-006",
+   "spi-review-020",
+   "spi-review-023",
+   "spi-review-039",
+   "spi-review-045",
+   "spi-review-048",
+   "spi-review-055",
+   "spi-review-062",
+   "spi-review-066",
+   "spi-review-075",
+   "spi-review-085",
+   "spi-review-090",
+   "spi-review-094",
+   "spi-review-101",
+   "spi-x-017",
+   "spi-2024-007",
+   "spi-2024-008",
+   "spi-2024-012",
+   "spi-2024-017",
+   "spi-2024-021",
+   "spi-2024-026",
+   "spi-2024-036",
+   "spi-2024-043",
+   "spi-2024-045",
+   "spi-2024-048",
+   "spi-2024-052",
+   "spi-2024-061",
+   "spi-2024-066",
+   "spi-2024-069",
+   "spi-2024-072",
+   "spi-2024-075",
+   "spi-x-022",
+   "spi-x-009",
+   "spi-art-001",
+   "spi-art-003",
+   "spi-art-004",
+   "spi-art-005",
+   "spi-art-010",
+   "spi-017"
+  ]
+ },
+ {
+  "term": "Pulse Repetition Frequency (PRF)",
+  "aliases": [],
+  "definition": "The number of ultrasound pulses transmitted per second, determines maximum depth and Doppler velocity range.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-006",
+   "spi-mock23-008",
+   "spi-mock23-015",
+   "spi-mock23-016",
+   "spi-mock23-027",
+   "spi-mock23-032",
+   "spi-mock23-041",
+   "spi-mock23-044",
+   "spi-mock23-047",
+   "spi-mock23-052",
+   "spi-mock23-054",
+   "spi-mock23-055",
+   "spi-mock23-058",
+   "spi-mock23-068",
+   "spi-mock23-071",
+   "spi-mock23-084",
+   "spi-mock23-093",
+   "spi-mock23-098",
+   "spi-mock23-107",
+   "spi-mock23-109",
+   "spi-mock23-115",
+   "spi-review-003",
+   "spi-review-005",
+   "spi-review-006",
+   "spi-review-020",
+   "spi-review-023",
+   "spi-review-039",
+   "spi-review-045",
+   "spi-review-048",
+   "spi-review-055",
+   "spi-review-062",
+   "spi-review-066",
+   "spi-review-075",
+   "spi-review-085",
+   "spi-review-090",
+   "spi-review-094",
+   "spi-review-101",
+   "spi-x-017",
+   "spi-2024-007",
+   "spi-2024-008",
+   "spi-2024-012",
+   "spi-2024-017",
+   "spi-2024-021",
+   "spi-2024-026",
+   "spi-2024-036",
+   "spi-2024-043",
+   "spi-2024-045",
+   "spi-2024-048",
+   "spi-2024-052",
+   "spi-2024-061",
+   "spi-2024-066",
+   "spi-2024-069",
+   "spi-2024-072",
+   "spi-2024-075",
+   "spi-x-022",
+   "spi-x-009",
+   "spi-art-001",
+   "spi-art-003",
+   "spi-art-004",
+   "spi-art-005",
+   "spi-art-010",
+   "spi-017"
+  ]
+ },
+ {
+  "term": "Pulse repetition period",
+  "aliases": [
+   "PRP"
+  ],
+  "definition": "Time from the start of one pulse to the start of the next; directly related to imaging depth and the reciprocal of PRF.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-026",
+   "spi-mock23-054",
+   "spi-mock23-073",
+   "spi-mock23-077",
+   "spi-2024-007"
+  ]
+ },
+ {
+  "term": "Pulsed wave Doppler",
+  "aliases": [
+   "PW Doppler",
+   "pulsed Doppler",
+   "PW",
+   "Pulsed wave"
+  ],
+  "definition": "Doppler using a single crystal that sends pulses and listens at a selected gate depth, giving range specificity but subject to aliasing above the Nyquist limit.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-015",
+   "spi-x-015",
+   "spi-review-005",
+   "spi-review-013",
+   "spi-review-023",
+   "spi-review-055",
+   "spi-review-066",
+   "spi-review-070",
+   "spi-x-016",
+   "spi-x-017",
+   "spi-2024-017",
+   "spi-2024-035",
+   "spi-2024-038",
+   "spi-2024-045",
+   "spi-2024-052",
+   "spi-x-022",
+   "spi-art-005",
+   "spi-017"
+  ]
+ },
+ {
+  "term": "Pulser",
+  "aliases": [],
+  "definition": "Machine component that generates the electrical voltage that excites the transducer elements; controls output power and firing delays.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-review-096"
+  ]
+ },
+ {
+  "term": "PZT",
+  "aliases": [],
+  "definition": "Lead zirconate titanate, the piezoelectric ceramic used for transducer elements. Element thickness is half a wavelength in PZT; thinner elements give higher frequency.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-mock23-042",
+   "spi-mock23-043",
+   "spi-mock23-053",
+   "spi-mock23-091",
+   "spi-mock23-102",
+   "spi-review-014",
+   "spi-2024-071",
+   "spi-x-026",
+   "spi-x-027",
+   "spi-x-028"
+  ]
+ },
+ {
+  "term": "Quality factor",
+  "aliases": [
+   "Q factor"
+  ],
+  "definition": "Q = operating frequency / bandwidth (unitless). Imaging transducers are low-Q: wide bandwidth, short pulses.",
+  "category": "Formula",
+  "questionIds": [
+   "spi-mock23-006",
+   "spi-review-060",
+   "spi-review-070",
+   "spi-x-030"
+  ]
+ },
+ {
+  "term": "Range ambiguity",
+  "aliases": [],
+  "definition": "Artifact when echoes return after the next pulse is sent, placing reflectors too shallow. Occurs with high PRF; in CW Doppler the signal depth cannot be determined.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-mock23-027",
+   "spi-mock23-044",
+   "spi-mock23-067",
+   "spi-mock23-115",
+   "spi-review-055",
+   "spi-review-070",
+   "spi-2024-043",
+   "spi-2024-057",
+   "spi-2024-061",
+   "spi-x-042",
+   "spi-x-022",
+   "spi-art-005",
+   "spi-art-017"
+  ]
+ },
+ {
+  "term": "Range equation",
+  "aliases": [],
+  "definition": "Depth = (propagation speed x round-trip time) / 2; the system assumes 1,540 m/s, giving 13 microseconds per cm.",
+  "category": "Formula",
+  "questionIds": [
+   "spi-mock23-046",
+   "spi-review-072",
+   "spi-2024-031",
+   "spi-006"
+  ]
+ },
+ {
+  "term": "Rarefaction",
+  "aliases": [
+   "rarefactional",
+   "rarefactions"
+  ],
+  "definition": "Region of low pressure in a sound wave; peak rarefactional pressure drives cavitation and the MI.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-002",
+   "spi-review-082",
+   "spi-2024-019",
+   "spi-019"
+  ]
+ },
+ {
+  "term": "Rayleigh scattering",
+  "aliases": [
+   "Rayleigh scatter",
+   "Rayleigh"
+  ],
+  "definition": "Scattering from reflectors much smaller than the wavelength, such as red blood cells; proportional to frequency to the fourth power.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-review-079"
+  ]
+ },
+ {
+  "term": "Read zoom",
+  "aliases": [
+   "Read magnification"
+  ],
+  "definition": "Post-processing magnification of stored data; can be applied to frozen images but adds no new detail.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-090",
+   "spi-review-041",
+   "spi-review-042",
+   "spi-2024-065"
+  ]
+ },
+ {
+  "term": "Receiver",
+  "aliases": [],
+  "definition": "Machine component that processes returning echoes: amplification (gain), compensation (TGC), compression, demodulation and rejection.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-010",
+   "spi-mock23-018",
+   "spi-mock23-020",
+   "spi-mock23-048",
+   "spi-mock23-062",
+   "spi-mock23-072",
+   "spi-mock23-076",
+   "spi-mock23-086",
+   "spi-mock23-089",
+   "spi-review-010",
+   "spi-review-039",
+   "spi-review-080",
+   "spi-review-084",
+   "spi-review-101",
+   "spi-2024-039",
+   "spi-x-006",
+   "spi-x-007",
+   "spi-x-010",
+   "spi-x-012",
+   "spi-art-006",
+   "spi-art-010"
+  ]
+ },
+ {
+  "term": "Reflection",
+  "aliases": [
+   "Specular reflection"
+  ],
+  "definition": "Return of sound toward the transducer at an interface with an impedance difference. Smooth surfaces larger than the wavelength give specular reflection.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-038",
+   "spi-mock23-042",
+   "spi-mock23-078",
+   "spi-mock23-081",
+   "spi-mock23-083",
+   "spi-review-014",
+   "spi-review-079",
+   "spi-review-082",
+   "spi-x-040",
+   "spi-2024-013",
+   "spi-2024-070",
+   "spi-x-037",
+   "spi-art-014",
+   "spi-002"
+  ]
+ },
+ {
+  "term": "Reflection coefficient",
+  "aliases": [
+   "intensity reflection coefficient"
+  ],
+  "definition": "Fraction of intensity reflected at normal incidence: ((Z2 - Z1) / (Z2 + Z1)) squared. The remainder is transmitted.",
+  "category": "Formula",
+  "questionIds": [
+   "spi-x-037"
+  ]
+ },
+ {
+  "term": "Refraction",
+  "aliases": [],
+  "definition": "Bending of the transmitted beam at an interface with oblique incidence and different propagation speeds (Snell's law). Can duplicate structures side by side.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-019",
+   "spi-mock23-045",
+   "spi-mock23-081",
+   "spi-mock23-083",
+   "spi-mock23-110",
+   "spi-review-008",
+   "spi-review-047",
+   "spi-review-087",
+   "spi-x-040",
+   "spi-2024-013",
+   "spi-x-043",
+   "spi-art-007",
+   "spi-art-008",
+   "spi-art-009",
+   "spi-art-011",
+   "spi-art-017",
+   "spi-art-018",
+   "spi-art-021",
+   "spi-art-022"
+  ]
+ },
+ {
+  "term": "Reject",
+  "aliases": [
+   "Rejection",
+   "suppression"
+  ],
+  "definition": "Receiver control that eliminates low-level echoes and electronic noise below a threshold.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-074",
+   "spi-mock23-095",
+   "spi-review-036",
+   "spi-review-073",
+   "spi-review-084",
+   "spi-2024-063",
+   "spi-2024-066",
+   "spi-art-001"
+  ]
+ },
+ {
+  "term": "Rendering",
+  "aliases": [],
+  "definition": "Post-processing that converts a 3D volume of voxels into a displayable image (surface or volume view).",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-105",
+   "spi-review-042",
+   "spi-2024-047"
+  ]
+ },
+ {
+  "term": "Resistive index",
+  "aliases": [],
+  "definition": "Doppler index of downstream resistance calculated from peak systolic and end-diastolic velocities.",
+  "category": "Hemodynamics",
+  "questionIds": [
+   "spi-mock23-002"
+  ]
+ },
+ {
+  "term": "Resonant frequency",
+  "aliases": [
+   "operating frequency",
+   "main frequency"
+  ],
+  "definition": "Natural frequency of a pulsed transducer element: speed of sound in the element / (2 x thickness). Thinner crystals give higher frequency.",
+  "category": "Formula",
+  "questionIds": [
+   "spi-mock23-006",
+   "spi-mock23-091",
+   "spi-review-017",
+   "spi-2024-038",
+   "spi-2024-045",
+   "spi-x-026",
+   "spi-x-028",
+   "spi-x-029",
+   "spi-x-030"
+  ]
+ },
+ {
+  "term": "Reverberation",
+  "aliases": [
+   "Reverberations"
+  ],
+  "definition": "Multiple equally spaced, progressively weaker echoes from sound bouncing between two strong parallel reflectors (or a reflector and the transducer). Reduced by repositioning or harmonics.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-mock23-012",
+   "spi-mock23-042",
+   "spi-mock23-056",
+   "spi-mock23-083",
+   "spi-review-015",
+   "spi-review-036",
+   "spi-review-047",
+   "spi-review-056",
+   "spi-x-040",
+   "spi-x-041",
+   "spi-2024-001",
+   "spi-2024-032",
+   "spi-2024-036",
+   "spi-2024-054",
+   "spi-x-042",
+   "spi-x-006",
+   "spi-art-007",
+   "spi-art-011",
+   "spi-art-015",
+   "spi-art-016",
+   "spi-art-017",
+   "spi-art-018",
+   "spi-art-019",
+   "spi-art-021",
+   "spi-art-023",
+   "spi-004",
+   "spi-018"
+  ]
+ },
+ {
+  "term": "Reverberation Artifact",
+  "aliases": [],
+  "definition": "Multiple equally-spaced echoes caused by ultrasound bouncing back and forth between two strong reflectors.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-mock23-042",
+   "spi-review-015",
+   "spi-review-036",
+   "spi-x-042",
+   "spi-004"
+  ]
+ },
+ {
+  "term": "Reynolds number",
+  "aliases": [
+   "Reynolds"
+  ],
+  "definition": "Predicts turbulence; rises with density, velocity and vessel diameter, falls with viscosity. Values above about 2,000 predict turbulent flow.",
+  "category": "Hemodynamics",
+  "questionIds": [
+   "spi-2024-015",
+   "spi-x-025"
+  ]
+ },
+ {
+  "term": "Ring-down artifact",
+  "aliases": [
+   "Ring-down",
+   "Ringdown",
+   "Ring down"
+  ],
+  "definition": "Long continuous bright streak deep to small gas bubbles, from resonance of fluid trapped between them; indicates air.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-x-039",
+   "spi-x-040",
+   "spi-2024-043",
+   "spi-2024-054",
+   "spi-x-032",
+   "spi-art-014",
+   "spi-art-018",
+   "spi-art-019",
+   "spi-art-020",
+   "spi-011"
+  ]
+ },
+ {
+  "term": "Sample volume",
+  "aliases": [
+   "Sample gate",
+   "gate"
+  ],
+  "definition": "Region where pulsed Doppler signals are sampled. Larger gate increases sensitivity but causes spectral broadening; depth limits the maximum PRF.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-013",
+   "spi-mock23-051",
+   "spi-mock23-059",
+   "spi-review-006",
+   "spi-review-017",
+   "spi-review-023",
+   "spi-review-028",
+   "spi-review-058",
+   "spi-x-017",
+   "spi-2024-017",
+   "spi-2024-067",
+   "spi-x-022",
+   "spi-art-006"
+  ]
+ },
+ {
+  "term": "Scan converter",
+  "aliases": [
+   "image memory"
+  ],
+  "definition": "Stores digitized echo data as a matrix of pixels for display (the system's image memory).",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-090",
+   "spi-mock23-095",
+   "spi-review-064",
+   "spi-x-003",
+   "spi-x-004"
+  ]
+ },
+ {
+  "term": "Scan line",
+  "aliases": [
+   "scan lines"
+  ],
+  "definition": "Single line of echo data from one transmit-receive sequence; frame time = lines per frame x time per line.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-007",
+   "spi-mock23-028",
+   "spi-mock23-060",
+   "spi-mock23-064",
+   "spi-mock23-068",
+   "spi-mock23-095",
+   "spi-mock23-101",
+   "spi-review-002",
+   "spi-review-006",
+   "spi-review-019",
+   "spi-review-031",
+   "spi-review-034",
+   "spi-review-041",
+   "spi-review-044",
+   "spi-review-045",
+   "spi-review-053",
+   "spi-review-054",
+   "spi-review-068",
+   "spi-review-074",
+   "spi-review-100",
+   "spi-2024-005",
+   "spi-2024-006",
+   "spi-2024-012",
+   "spi-2024-020",
+   "spi-2024-027",
+   "spi-2024-033",
+   "spi-2024-060",
+   "spi-2024-065",
+   "spi-2024-068",
+   "spi-2024-074",
+   "spi-x-001",
+   "spi-x-002",
+   "spi-x-031",
+   "spi-x-009",
+   "spi-x-011",
+   "spi-012"
+  ]
+ },
+ {
+  "term": "Scattering",
+  "aliases": [
+   "Scatter",
+   "backscatter",
+   "nonspecular"
+  ],
+  "definition": "Redirection of sound in many directions by small or rough (nonspecular) reflectors; produces organ parenchymal texture.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-038",
+   "spi-mock23-078",
+   "spi-mock23-081",
+   "spi-review-008",
+   "spi-review-047",
+   "spi-review-079",
+   "spi-review-087"
+  ]
+ },
+ {
+  "term": "Second harmonic",
+  "aliases": [
+   "2nd harmonic"
+  ],
+  "definition": "Frequency twice the fundamental, generated by nonlinear propagation; used in harmonic imaging.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-040",
+   "spi-review-036",
+   "spi-review-083",
+   "spi-art-013"
+  ]
+ },
+ {
+  "term": "Sector",
+  "aliases": [
+   "sector width",
+   "sector size"
+  ],
+  "definition": "Fan-shaped image or image width. A narrower sector needs fewer scan lines, raising frame rate.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-007",
+   "spi-mock23-008",
+   "spi-mock23-011",
+   "spi-mock23-041",
+   "spi-mock23-070",
+   "spi-mock23-101",
+   "spi-review-030",
+   "spi-review-045",
+   "spi-review-074",
+   "spi-review-100",
+   "spi-2024-005",
+   "spi-2024-024",
+   "spi-2024-033",
+   "spi-2024-039",
+   "spi-2024-042",
+   "spi-2024-060",
+   "spi-x-011",
+   "spi-012"
+  ]
+ },
+ {
+  "term": "Sensitivity",
+  "aliases": [],
+  "definition": "Statistics: ability of a test to detect disease when present, TP / (TP + FN). QA: ability of the system to detect and display weak echoes.",
+  "category": "Quality assurance",
+  "questionIds": [
+   "spi-mock23-013",
+   "spi-mock23-028",
+   "spi-mock23-029",
+   "spi-mock23-051",
+   "spi-mock23-067",
+   "spi-mock23-094",
+   "spi-review-002",
+   "spi-review-043",
+   "spi-review-070",
+   "spi-2024-027",
+   "spi-2024-041",
+   "spi-2024-056",
+   "spi-015"
+  ]
+ },
+ {
+  "term": "Shadowing",
+  "aliases": [],
+  "definition": "An artifact appearing as a dark area behind highly attenuating or reflecting structures like calcifications.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-mock23-063",
+   "spi-mock23-075",
+   "spi-mock23-083",
+   "spi-mock23-110",
+   "spi-review-056",
+   "spi-x-041",
+   "spi-2024-034",
+   "spi-2024-057",
+   "spi-x-043",
+   "spi-x-007",
+   "spi-x-008",
+   "spi-art-012",
+   "spi-art-014",
+   "spi-art-015",
+   "spi-art-019",
+   "spi-004",
+   "spi-011",
+   "spi-018"
+  ]
+ },
+ {
+  "term": "Side lobe artifact",
+  "aliases": [
+   "Side lobe",
+   "Side lobes"
+  ],
+  "definition": "Weak off-axis energy strikes a strong reflector and the echo is displayed on the main axis, placing false echoes inside anechoic structures. Reduced by harmonics and apodization.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-mock23-012",
+   "spi-mock23-056",
+   "spi-mock23-083",
+   "spi-x-039",
+   "spi-x-042",
+   "spi-x-006",
+   "spi-art-007",
+   "spi-art-013",
+   "spi-art-018",
+   "spi-art-022",
+   "spi-004",
+   "spi-015"
+  ]
+ },
+ {
+  "term": "Signal-to-noise ratio",
+  "aliases": [
+   "signal to noise ratio",
+   "Signal to noise"
+  ],
+  "definition": "Strength of true signal relative to noise. Improved by raising output power, persistence, compounding or coded excitation; unchanged by receiver gain.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-042",
+   "spi-mock23-076",
+   "spi-mock23-096",
+   "spi-review-032",
+   "spi-review-034",
+   "spi-review-061"
+  ]
+ },
+ {
+  "term": "Snell's law",
+  "aliases": [],
+  "definition": "Describes refraction: the transmission angle depends on the incident angle and the ratio of propagation speeds of the two media.",
+  "category": "Formula",
+  "questionIds": [
+   "spi-mock23-045",
+   "spi-mock23-081",
+   "spi-2024-013",
+   "spi-art-021"
+  ]
+ },
+ {
+  "term": "Spatial compounding",
+  "aliases": [
+   "compound imaging",
+   "Compounding"
+  ],
+  "definition": "Averaging frames steered at multiple angles to reduce speckle and improve boundaries; lowers frame rate and can fill in useful shadowing and enhancement.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-001",
+   "spi-mock23-012",
+   "spi-mock23-063",
+   "spi-mock23-069",
+   "spi-mock23-079",
+   "spi-mock23-096",
+   "spi-mock23-100",
+   "spi-mock23-110",
+   "spi-review-001",
+   "spi-review-024",
+   "spi-review-026",
+   "spi-review-027",
+   "spi-review-032",
+   "spi-review-061",
+   "spi-review-078",
+   "spi-review-079",
+   "spi-2024-033",
+   "spi-2024-050",
+   "spi-2024-058",
+   "spi-2024-065",
+   "spi-x-007",
+   "spi-x-008"
+  ]
+ },
+ {
+  "term": "Spatial pulse length",
+  "aliases": [
+   "SPL"
+  ],
+  "definition": "Length of a pulse in space: number of cycles x wavelength. Axial resolution = SPL / 2.",
+  "category": "Formula",
+  "questionIds": [
+   "spi-mock23-020",
+   "spi-mock23-050",
+   "spi-mock23-073",
+   "spi-mock23-079",
+   "spi-mock23-099",
+   "spi-review-004",
+   "spi-review-072",
+   "spi-review-093",
+   "spi-2024-002",
+   "spi-2024-003",
+   "spi-2024-007",
+   "spi-2024-021",
+   "spi-2024-029",
+   "spi-2024-052",
+   "spi-2024-055",
+   "spi-2024-062",
+   "spi-x-038",
+   "spi-x-011",
+   "spi-020"
+  ]
+ },
+ {
+  "term": "Spatial resolution",
+  "aliases": [],
+  "definition": "Ability to display fine detail; overall term including axial, lateral and elevational resolution. Improves with higher frequency.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-2024-005",
+   "spi-2024-065",
+   "spi-003"
+  ]
+ },
+ {
+  "term": "Specificity",
+  "aliases": [],
+  "definition": "Ability of a test to identify normal patients as normal: TN / (TN + FP).",
+  "category": "Quality assurance",
+  "questionIds": [
+   "spi-mock23-094",
+   "spi-review-029",
+   "spi-review-099",
+   "spi-2024-053"
+  ]
+ },
+ {
+  "term": "Speckle",
+  "aliases": [],
+  "definition": "Granular texture pattern from interference of scattered sound waves; reduced by spatial and frequency compounding.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-mock23-063",
+   "spi-mock23-069",
+   "spi-mock23-082",
+   "spi-mock23-096",
+   "spi-review-026",
+   "spi-review-032",
+   "spi-review-078",
+   "spi-2024-050",
+   "spi-2024-058",
+   "spi-x-008",
+   "spi-art-011",
+   "spi-art-022",
+   "spi-art-023"
+  ]
+ },
+ {
+  "term": "Spectral broadening",
+  "aliases": [],
+  "definition": "Widening of the spectral waveform with fill-in of the spectral window, from disturbed/turbulent flow, large sample volume or excessive Doppler gain.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-013",
+   "spi-mock23-027",
+   "spi-mock23-044",
+   "spi-mock23-047",
+   "spi-mock23-115",
+   "spi-review-005",
+   "spi-2024-061",
+   "spi-x-019",
+   "spi-art-005"
+  ]
+ },
+ {
+  "term": "Spectral Doppler",
+  "aliases": [
+   "spectral display",
+   "Spectral waveform"
+  ],
+  "definition": "Display of the Doppler signal as frequency (velocity) on the y-axis versus time on the x-axis, with brightness representing amplitude; made by FFT.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-003",
+   "spi-mock23-013",
+   "spi-mock23-027",
+   "spi-mock23-044",
+   "spi-mock23-065",
+   "spi-mock23-107",
+   "spi-mock23-109",
+   "spi-mock23-112",
+   "spi-mock23-115",
+   "spi-review-003",
+   "spi-review-012",
+   "spi-review-048",
+   "spi-review-058",
+   "spi-review-101",
+   "spi-2024-032",
+   "spi-2024-067",
+   "spi-art-001",
+   "spi-art-006",
+   "spi-art-008"
+  ]
+ },
+ {
+  "term": "Spectral window",
+  "aliases": [],
+  "definition": "Clear area under the spectral waveform seen with laminar or plug flow; filled in with turbulence (spectral broadening).",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-027",
+   "spi-x-019",
+   "spi-x-022"
+  ]
+ },
+ {
+  "term": "Specular reflector",
+  "aliases": [
+   "specular reflectors",
+   "specular"
+  ],
+  "definition": "Smooth interface larger than the wavelength (e.g., diaphragm, pleura, tendon fibers) that reflects strongly and angle-dependently.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-034",
+   "spi-2024-050",
+   "spi-2024-058",
+   "spi-2024-070",
+   "spi-x-043",
+   "spi-x-008",
+   "spi-art-007",
+   "spi-art-008",
+   "spi-art-009"
+  ]
+ },
+ {
+  "term": "SPPA",
+  "aliases": [
+   "spatial peak pulse average"
+  ],
+  "definition": "Spatial peak pulse average intensity: intensity at the beam's peak averaged over the pulse duration only.",
+  "category": "Safety",
+  "questionIds": [
+   "spi-x-046"
+  ]
+ },
+ {
+  "term": "SPTA",
+  "aliases": [
+   "spatial peak temporal average"
+  ],
+  "definition": "Spatial peak temporal average intensity = SPPA x duty factor; the intensity most related to tissue heating.",
+  "category": "Safety",
+  "questionIds": [
+   "spi-x-046"
+  ]
+ },
+ {
+  "term": "Stable cavitation",
+  "aliases": [],
+  "definition": "Cavitation in which microbubbles oscillate in size without bursting.",
+  "category": "Safety",
+  "questionIds": [
+   "spi-2024-037"
+  ]
+ },
+ {
+  "term": "Stenosis",
+  "aliases": [],
+  "definition": "Narrowing of a vessel or valve; velocity increases within it (continuity) and flow is disturbed or turbulent just distal.",
+  "category": "Hemodynamics",
+  "questionIds": [
+   "spi-x-019",
+   "spi-x-020",
+   "spi-x-021"
+  ]
+ },
+ {
+  "term": "String phantom",
+  "aliases": [],
+  "definition": "Doppler QA device using a string moving at known speed to test Doppler velocity accuracy.",
+  "category": "Quality assurance",
+  "questionIds": [
+   "spi-2024-025"
+  ]
+ },
+ {
+  "term": "Sweep speed",
+  "aliases": [],
+  "definition": "Speed at which the spectral Doppler trace scrolls across the screen.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-013",
+   "spi-review-012"
+  ]
+ },
+ {
+  "term": "Temporal resolution",
+  "aliases": [],
+  "definition": "Ability to display moving structures accurately in time; depends on frame rate. Improved by shallower depth, narrower sector, fewer focal zones, lower line density.",
+  "category": "Physics",
+  "questionIds": [
+   "spi-mock23-007",
+   "spi-mock23-009",
+   "spi-mock23-056",
+   "spi-mock23-082",
+   "spi-mock23-092",
+   "spi-mock23-101",
+   "spi-review-031",
+   "spi-review-035",
+   "spi-review-039",
+   "spi-review-097",
+   "spi-2024-006",
+   "spi-2024-012",
+   "spi-2024-021",
+   "spi-2024-022",
+   "spi-2024-029",
+   "spi-2024-033",
+   "spi-2024-041",
+   "spi-2024-042",
+   "spi-x-009",
+   "spi-x-011",
+   "spi-art-024",
+   "spi-008"
+  ]
+ },
+ {
+  "term": "Thermal index",
+  "aliases": [],
+  "definition": "Estimate of tissue temperature rise from ultrasound exposure (thermal bioeffect). Variants: TIS (soft tissue), TIB (bone at focus), TIC (cranial bone).",
+  "category": "Safety",
+  "questionIds": [
+   "spi-mock23-002",
+   "spi-review-099",
+   "spi-x-044",
+   "spi-2024-019",
+   "spi-2024-053"
+  ]
+ },
+ {
+  "term": "Thermal index for bone",
+  "aliases": [
+   "TIB"
+  ],
+  "definition": "Thermal index used when bone lies at or near the focus, such as fetal exams after ossification (second and third trimesters).",
+  "category": "Safety",
+  "questionIds": [
+   "spi-x-044"
+  ]
+ },
+ {
+  "term": "Thermal index for cranial bone",
+  "aliases": [
+   "TIC"
+  ],
+  "definition": "Thermal index used when bone is at the skin surface, as in transcranial imaging.",
+  "category": "Safety",
+  "questionIds": [
+   "spi-x-044"
+  ]
+ },
+ {
+  "term": "Thermal index for soft tissue",
+  "aliases": [
+   "TIS"
+  ],
+  "definition": "Thermal index used when only soft tissue is in the beam path.",
+  "category": "Safety",
+  "questionIds": [
+   "spi-x-044"
+  ]
+ },
+ {
+  "term": "Time gain compensation",
+  "aliases": [
+   "TGC"
+  ],
+  "definition": "Receiver control that amplifies echoes by depth to compensate for attenuation, so identical reflectors appear equally bright at all depths.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-005",
+   "spi-mock23-009",
+   "spi-mock23-062",
+   "spi-mock23-064",
+   "spi-mock23-074",
+   "spi-mock23-078",
+   "spi-mock23-086",
+   "spi-mock23-111",
+   "spi-review-027",
+   "spi-review-039",
+   "spi-review-052",
+   "spi-review-080",
+   "spi-review-084",
+   "spi-review-091",
+   "spi-x-004",
+   "spi-x-010",
+   "spi-x-012",
+   "spi-art-011",
+   "spi-art-015",
+   "spi-art-016",
+   "spi-007",
+   "spi-014"
+  ]
+ },
+ {
+  "term": "Time Gain Compensation (TGC)",
+  "aliases": [],
+  "definition": "Depth-dependent amplification that compensates for attenuation, producing uniform brightness throughout the image.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-005",
+   "spi-mock23-009",
+   "spi-mock23-062",
+   "spi-mock23-064",
+   "spi-mock23-074",
+   "spi-mock23-078",
+   "spi-mock23-086",
+   "spi-mock23-111",
+   "spi-review-027",
+   "spi-review-039",
+   "spi-review-052",
+   "spi-review-080",
+   "spi-review-084",
+   "spi-review-091",
+   "spi-x-004",
+   "spi-x-010",
+   "spi-x-012",
+   "spi-art-011",
+   "spi-art-015",
+   "spi-art-016",
+   "spi-007",
+   "spi-014"
+  ]
+ },
+ {
+  "term": "Time out",
+  "aliases": [],
+  "definition": "Universal protocol step immediately before a procedure to verify correct patient, procedure and site.",
+  "category": "Safety",
+  "questionIds": [
+   "spi-mock23-039"
+  ]
+ },
+ {
+  "term": "Transducer casing",
+  "aliases": [
+   "housing"
+  ],
+  "definition": "Outer housing that protects internal components from damage and contamination and insulates the patient from electrical current.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-mock23-039b",
+   "spi-review-014"
+  ]
+ },
+ {
+  "term": "Transient cavitation",
+  "aliases": [
+   "inertial cavitation"
+  ],
+  "definition": "Cavitation in which bubbles violently collapse; more hazardous than stable cavitation. Its likelihood is estimated by the MI.",
+  "category": "Safety",
+  "questionIds": [
+   "spi-mock23-002",
+   "spi-2024-037"
+  ]
+ },
+ {
+  "term": "Turbulent flow",
+  "aliases": [
+   "Turbulence",
+   "Turbulent"
+  ],
+  "definition": "Chaotic flow with many velocities and directions, seen distal to a stenosis; causes spectral broadening and is predicted by Reynolds number above about 2,000.",
+  "category": "Hemodynamics",
+  "questionIds": [
+   "spi-mock23-027",
+   "spi-review-046",
+   "spi-x-019",
+   "spi-x-023",
+   "spi-x-025"
+  ]
+ },
+ {
+  "term": "Twinkle artifact",
+  "aliases": [
+   "Twinkle"
+  ],
+  "definition": "Rapidly changing mosaic of color deep to a rough strong reflector such as a renal stone, from phase jitter; helps identify calculi.",
+  "category": "Artifact",
+  "questionIds": [
+   "spi-2024-032",
+   "spi-art-002",
+   "spi-art-003",
+   "spi-art-012",
+   "spi-art-024"
+  ]
+ },
+ {
+  "term": "Variance map",
+  "aliases": [
+   "velocity-variance"
+  ],
+  "definition": "Color map adding green or yellow to red and blue when velocity estimates vary widely in a pixel, suggesting turbulent flow.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-review-073",
+   "spi-2024-020",
+   "spi-x-023"
+  ]
+ },
+ {
+  "term": "Velocity",
+  "aliases": [],
+  "definition": "Speed plus direction of flow (a vector). Doppler shift is proportional to velocity; color Doppler shows mean velocity, spectral shows peak.",
+  "category": "Hemodynamics",
+  "questionIds": [
+   "spi-mock23-003",
+   "spi-mock23-013",
+   "spi-mock23-017",
+   "spi-mock23-028",
+   "spi-mock23-029",
+   "spi-mock23-051",
+   "spi-mock23-052",
+   "spi-mock23-055",
+   "spi-mock23-059",
+   "spi-mock23-065",
+   "spi-mock23-071",
+   "spi-mock23-080",
+   "spi-mock23-084",
+   "spi-mock23-085",
+   "spi-mock23-091",
+   "spi-mock23-107",
+   "spi-mock23-112",
+   "spi-review-002",
+   "spi-review-006",
+   "spi-review-012",
+   "spi-review-013",
+   "spi-review-016",
+   "spi-review-018",
+   "spi-review-020",
+   "spi-review-021",
+   "spi-review-023",
+   "spi-review-046",
+   "spi-review-048",
+   "spi-review-051",
+   "spi-review-055",
+   "spi-review-058",
+   "spi-review-073",
+   "spi-review-075",
+   "spi-review-091",
+   "spi-review-102",
+   "spi-x-016",
+   "spi-2024-008",
+   "spi-2024-025",
+   "spi-2024-041",
+   "spi-2024-067",
+   "spi-2024-073",
+   "spi-x-018",
+   "spi-x-020",
+   "spi-x-021",
+   "spi-x-022",
+   "spi-x-023",
+   "spi-x-025",
+   "spi-art-001",
+   "spi-art-002",
+   "spi-art-003",
+   "spi-009",
+   "spi-016",
+   "spi-017"
+  ]
+ },
+ {
+  "term": "Virtual convex",
+  "aliases": [
+   "trapezoid",
+   "trapezoidal"
+  ],
+  "definition": "Linear array format that steers the outer scan lines outward, producing a trapezoidal image with a wider far field.",
+  "category": "Transducer",
+  "questionIds": [
+   "spi-review-054"
+  ]
+ },
+ {
+  "term": "Viscosity",
+  "aliases": [],
+  "definition": "Thickness or resistance of a fluid to flow; increased viscosity reduces flow (Poiseuille) and lowers the Reynolds number.",
+  "category": "Hemodynamics",
+  "questionIds": [
+   "spi-mock23-029",
+   "spi-2024-077",
+   "spi-x-024",
+   "spi-x-025"
+  ]
+ },
+ {
+  "term": "Volume flow",
+  "aliases": [],
+  "definition": "Amount of blood passing a point per unit time; equals area x velocity and is constant along a vessel (continuity).",
+  "category": "Hemodynamics",
+  "questionIds": [
+   "spi-review-013",
+   "spi-x-021",
+   "spi-x-024"
+  ]
+ },
+ {
+  "term": "Voxel",
+  "aliases": [],
+  "definition": "Volume element; the 3D counterpart of a pixel used in 3D volume data sets.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-review-024"
+  ]
+ },
+ {
+  "term": "Wall filter",
+  "aliases": [
+   "high-pass filter",
+   "color wall filter"
+  ],
+  "definition": "High-pass filter that removes low-frequency Doppler shifts (clutter from vessel walls and tissue motion). Set too high, it eliminates real low-velocity flow.",
+  "category": "Doppler",
+  "questionIds": [
+   "spi-mock23-015",
+   "spi-mock23-016",
+   "spi-mock23-052",
+   "spi-mock23-071",
+   "spi-mock23-085",
+   "spi-mock23-101",
+   "spi-mock23-109",
+   "spi-mock23-113",
+   "spi-review-005",
+   "spi-review-012",
+   "spi-review-016",
+   "spi-review-018",
+   "spi-review-020",
+   "spi-review-021",
+   "spi-review-036",
+   "spi-review-051",
+   "spi-review-052",
+   "spi-review-066",
+   "spi-review-075",
+   "spi-review-091",
+   "spi-review-101",
+   "spi-review-102",
+   "spi-2024-008",
+   "spi-2024-017",
+   "spi-2024-066",
+   "spi-2024-067",
+   "spi-2024-072",
+   "spi-x-023",
+   "spi-art-001",
+   "spi-art-002",
+   "spi-art-004",
+   "spi-art-006",
+   "spi-art-010",
+   "spi-017"
+  ]
+ },
+ {
+  "term": "Wave equation",
+  "aliases": [],
+  "definition": "Propagation speed = frequency x wavelength; in a given medium, frequency and wavelength are inversely related.",
+  "category": "Formula",
+  "questionIds": [
+   "spi-mock23-104",
+   "spi-005"
+  ]
+ },
+ {
+  "term": "Wavelength",
+  "aliases": [],
+  "definition": "Distance of one cycle. Wavelength = propagation speed / frequency; in soft tissue = 1.54 mm / frequency (MHz).",
+  "category": "Formula",
+  "questionIds": [
+   "spi-mock23-043",
+   "spi-mock23-050",
+   "spi-mock23-073",
+   "spi-mock23-079",
+   "spi-mock23-084",
+   "spi-mock23-091",
+   "spi-mock23-104",
+   "spi-review-008",
+   "spi-review-087",
+   "spi-review-093",
+   "spi-review-095",
+   "spi-x-033",
+   "spi-2024-002",
+   "spi-2024-038",
+   "spi-2024-055",
+   "spi-2024-070",
+   "spi-x-026",
+   "spi-x-027",
+   "spi-x-038",
+   "spi-x-032",
+   "spi-003",
+   "spi-005"
+  ]
+ },
+ {
+  "term": "Write zoom",
+  "aliases": [
+   "Write magnification"
+  ],
+  "definition": "Pre-processing magnification that rescans only the region of interest with more scan lines and pixels, improving resolution; cannot be applied to frozen images.",
+  "category": "Instrumentation",
+  "questionIds": [
+   "spi-mock23-090",
+   "spi-review-041",
+   "spi-2024-065"
+  ]
+ }
+]
