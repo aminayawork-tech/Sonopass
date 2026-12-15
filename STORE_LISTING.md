@@ -39,9 +39,9 @@ SonoBuddy Pro Lifetime: one payment, no subscription. 3,200+ practice questions,
 ### Description (4,000)
 
 ```
-Pass your ultrasound registry exam with confidence.
+Prepare for your ultrasound registry exam with confidence.
 
-SonoBuddy is the study companion for sonography students and working sonographers preparing for their registry exams. Practice with more than 3,200 exam-style questions, take full-length mock exams timed like the real test, and review every topic with flashcards, all in one app.
+SonoBuddy Prep is the study companion for sonography students and working sonographers preparing for their registry exams. Practice with more than 3,200 questions, take full-length mock exams timed like the real test, and review every topic with flashcards, all in one app.
 
 9 REGISTRY EXAMS IN ONE APP
 • Sonography Principles & Instrumentation (SPI)
@@ -53,19 +53,21 @@ SonoBuddy is the study companion for sonography students and working sonographer
 • Pediatric Sonography (PS)
 • Fetal Echocardiography (FE)
 • Musculoskeletal (MSK)
-Switch between exams anytime.
+Switch between exams anytime. Each registry keeps its own progress.
 
 PRACTICE THAT FEELS LIKE THE REAL EXAM
-• 3,200+ practice questions, each with a clear explanation
+• 3,200+ practice questions, each with a detailed explanation
 • Hints when you're stuck, so you learn the reasoning, not just the answer
-• 20 full-length mock exams with the real exam's length and time limit (SPI: 110 questions in 2 hours; RVT and specialties: 170 questions in 3 hours), with a question grid, flags and a review screen
+• 20 full-length mock exams with the real exam's length and time limit (SPI: 110 questions in 2 hours; RVT and specialties: 170 questions in 3 hours), with a question grid, flagging, a review screen and auto-submit when time runs out
 • Quick 10: a five-minute session for busy days
-• Study mode by category to drill your weak areas
+• Study Mode by category to drill your weak areas
 
 STUDY GUIDES & FLASHCARDS
 • Flashcard decks for every registry, covering physics, anatomy, pathology, hemodynamics and protocols
 • Swipe through cards anywhere: on break, between scans, on the commute
-• Built-in glossary of key sonography terms
+• Search any term, like syncope or Nyquist limit, to get a short definition, the flashcards that cover it and the practice questions that use it
+• 2,400+ key terms across all 9 registries
+• A map of how topics connect, so you can jump from one card to the next
 
 SEE YOUR PROGRESS
 • Accuracy, questions answered and day streak for each registry
@@ -73,19 +75,18 @@ SEE YOUR PROGRESS
 • Add your exam date and count down the days on your Home screen
 
 YOUR PROGRESS ON EVERY DEVICE
-Create a free account and your stats, streak and flashcards stay in sync on your phone and at sonopass.com. Or start studying right away as a guest.
+Sign in with your Google or Apple account and your stats, streak and flashcards stay in sync across your devices.
 
 FREE & PRO
-Try SonoBuddy free with one Quick 10 a day. SonoBuddy Pro unlocks every question, every mock exam, study mode and all the flashcards for all 9 registries:
+Try SonoBuddy Prep free with one Quick 10 and 3 hints every day. SonoBuddy Pro unlocks every question, every mock exam, Study Mode, all the flashcards and unlimited hints for all 9 registries.
 • Pro Lifetime: one payment, yours for every registry you take. No subscription, nothing renews.
-Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+
+SonoBuddy Prep is an independent study tool and is not affiliated with, endorsed by, or sponsored by the American Registry for Diagnostic Medical Sonography (ARDMS). ARDMS, RDMS, RDCS, RVT and RMSKS are trademarks of their respective owners. Practice questions are original and are not actual exam questions.
+
+Questions or feedback? hello@sonobuddy.com
 Privacy Policy: https://sonopass.com/privacy
-
-Made for students in DMS programs, new graduates and experienced sonographers adding a new credential.
-
-Questions or feedback? Email us anytime at hello@sonobuddy.com.
-
-SonoBuddy is an independent study tool and is not affiliated with, endorsed by, or sponsored by the American Registry for Diagnostic Medical Sonography (ARDMS). ARDMS, RDMS, RDCS, RVT and RMSKS are trademarks of their respective owners. Practice questions are original and are not actual exam questions.
+Terms: https://sonopass.com/terms
+Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ```
 
 ### What's New (first release)
