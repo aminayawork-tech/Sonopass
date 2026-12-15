@@ -1,7 +1,7 @@
 <html><head><style>
 @font-face{font-family:PJ;src:url(pj.woff2) format('woff2');font-weight:200 800}
 *{box-sizing:border-box;margin:0}
-body{width:430px;height:932px;overflow:hidden;font-family:PJ;background:#0D1626;position:relative;color:#fff}
+html,body{margin:0;width:100vw;height:100vh;overflow:hidden;background:#0D1626}.stage{width:430px;height:var(--h,932px);position:absolute;left:50%;top:0;transform-origin:top center;transform:translateX(-50%) scale(var(--s,1));font-family:PJ;color:#fff;overflow:hidden}
 .glow{position:absolute;left:-140px;top:500px;width:720px;height:720px;border-radius:50%;background:radial-gradient(circle,#15284A 0%,#12223D 55%,rgba(13,22,38,0) 72%)}
 .badge{position:absolute;top:56px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:7px;padding:7px 14px;border-radius:999px;background:rgba(58,188,131,.14);border:1px solid rgba(58,188,131,.35);color:#7EE0B0;font-weight:700;font-size:13px;white-space:nowrap}
 h1{position:absolute;top:96px;width:100%;text-align:center;font-weight:800;font-size:46px;line-height:1.04;letter-spacing:-.035em}
@@ -16,11 +16,20 @@ p.sub{position:absolute;top:212px;width:100%;text-align:center;color:#AEB8C8;fon
 .card b{display:block;font-size:26px;font-weight:800;letter-spacing:-.02em;line-height:1}
 .card small{display:block;font-size:12.5px;font-weight:600;color:#334155;margin-top:3px}
 </style></head><body>
-<div class="glow"></div>
+<div class="stage" id="stage"><div class="glow"></div>
 <div class="badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#7EE0B0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>Built by a sonographer, for sonographers</div>
 <h1>Ace your <span>RVT</span><br>registry</h1>
 <p class="sub">Registry-style questions, mock exams and flashcards in one app.</p>
 <div class="phone"><div class="screen"><div class="island"></div><img src="home-rvt.png"></div></div>
 <div class="card" style="top:505px;left:16px"><div class="ic" style="background:#3ABC83"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg></div><div><b>510</b><small>registry-style questions</small></div></div>
 <div class="card" style="top:728px;right:16px"><div class="ic" style="background:#8B5CF6"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg></div><div><b>3</b><small>full-length mock exams</small></div></div>
+</div>
+<script>
+const q=new URLSearchParams(location.search);const st=document.getElementById("stage");
+const play=q.get("layout")==="play";
+const H=play?764:932;st.style.setProperty("--h",H+"px");st.style.setProperty("--s",(innerWidth/430).toString());
+if(play){const set=(sel,css)=>document.querySelectorAll(sel).forEach(e=>Object.assign(e.style,css));
+set(".badge",{top:"38px"});set("h1",{top:"76px"});set("p.sub",{top:"190px"});set(".phone",{top:"268px"});
+const c=document.querySelectorAll(".card");c[0].style.top="455px";c[1].style.top="640px";set(".glow",{top:"360px"});}
+</script>
 </body></html>
