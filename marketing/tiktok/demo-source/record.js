@@ -60,12 +60,13 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   await scene('/exam/quick-10?heatmap=1&as=pro', 3200);
   mark('quiz'); await sleep(1600);
   const qText = (await f.locator('h2, p').filter({ hasText: '?' }).first().innerText()).trim();
+  const optTexts = await f.evaluate(() => [...document.querySelectorAll('button span.text-\\[15px\\]')].map((e) => e.textContent.trim()));
   const q = all.find((x) => x.question.trim() === qText) || all.find((x) => qText.startsWith(x.question.slice(0, 40)));
-  console.log('question found:', !!q, q && q.correctAnswer);
+  const rightText = q ? q.options.find((o) => o.letter === q.correctAnswer).text.trim() : null;
+  console.log('question found:', !!q, 'answer text:', rightText && rightText.slice(0, 40), '| on screen:', optTexts.includes(rightText));
   const hint = f.getByText('Use hint').first();
   if (await hint.count()) { await tap(hint); await sleep(2200); }
-  const letter = q ? q.correctAnswer : 'A';
-  const opt = f.locator('button', { has: f.locator('span', { hasText: new RegExp(`^${letter}$`) }) }).first();
+  const opt = rightText ? f.locator('button', { has: f.locator('span', { hasText: rightText }) }).first() : f.locator('button', { has: f.locator('span', { hasText: /^A$/ }) }).first();
   await tap(opt); mark('answered'); await sleep(1500);
   await scroll(420, 30); await sleep(2600); mark('quiz_done');
 
