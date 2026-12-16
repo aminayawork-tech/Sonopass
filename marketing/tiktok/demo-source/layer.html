@@ -1,0 +1,25 @@
+<html><head><style>
+@font-face{font-family:PJ;src:url(pj.woff2) format('woff2');font-weight:200 800}
+*{box-sizing:border-box;margin:0}html,body{width:1080px;height:1920px;overflow:hidden;font-family:PJ}
+body.bg{background:#0D1626}
+.glow{position:absolute;left:-240px;top:760px;width:1560px;height:1560px;border-radius:50%;background:radial-gradient(circle,#16305A 0%,#12223D 50%,rgba(13,22,38,0) 72%)}
+.phone{position:absolute;left:177px;top:354px;width:726px;height:1529px;border-radius:92px;background:#05080F;box-shadow:0 60px 120px -40px rgba(0,0,0,.7),0 0 0 3px #2A3346}
+.hole{position:absolute;left:195px;top:372px;width:690px;height:1493px;border-radius:74px;background:#fff}
+.island{position:absolute;left:477px;top:396px;width:126px;height:38px;border-radius:24px;background:#05080F}
+body.t{background:transparent}
+.cap{position:absolute;left:60px;right:60px;top:70px;height:250px;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;font-weight:800;font-size:68px;line-height:1.08;letter-spacing:-.03em}
+.cap b{color:#5FD39C}
+body.end{background:#0D1626;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center}
+.end img{width:760px}.end .tag{margin-top:22px;font-weight:800;font-size:30px;letter-spacing:.32em;color:#9AA6B8}
+.end h2{margin-top:90px;font-size:62px;font-weight:800;letter-spacing:-.03em;line-height:1.1}.end h2 b{color:#5FD39C}
+.end p{margin-top:26px;font-size:36px;color:#AEB8C8;font-weight:600}
+.end .cta{margin-top:80px;padding:26px 54px;border-radius:999px;background:#3ABC83;color:#06231A;font-size:44px;font-weight:800}
+</style></head><body></body>
+<script>
+const q=new URLSearchParams(location.search);const k=q.get('k');const b=document.body;
+if(k==='bg'){b.className='bg';b.innerHTML='<div class="glow"></div><div class="phone"></div>';}
+else if(k==='mask'){b.style.background='#000';b.innerHTML='<div class="hole"></div>';}
+else if(k==='top'){b.className='t';b.innerHTML='<div class="island"></div>';}
+else if(k==='end'){b.className='end';b.innerHTML='<img src="logo-dark.png"><div class="tag">REGISTRY PREP</div><h2>All <b>9 ultrasound</b><br>registries. One app.</h2><p>3,200+ questions · mock exams · flashcards</p><div class="cta">Link in bio</div>';}
+else {b.className='t';b.innerHTML='<div class="cap"><div>'+decodeURIComponent(q.get('text'))+'</div></div>';}
+</script></html>
