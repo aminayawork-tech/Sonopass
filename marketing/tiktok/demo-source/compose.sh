@@ -5,7 +5,7 @@ L=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$APP")
 ffmpeg -v error -y \
  -loop 1 -t $L -i $D/L_bg.png -i "$APP" -loop 1 -t $L -i $D/L_mask.png -loop 1 -t $L -i $D/L_top.png \
  -loop 1 -t $L -i $D/${P}0.png -loop 1 -t $L -i $D/${P}1.png -loop 1 -t $L -i $D/${P}2.png -loop 1 -t $L -i $D/${P}3.png -loop 1 -t $L -i $D/${P}4.png -loop 1 -t $L -i $D/${P}5.png \
- -loop 1 -t 3.5 -i $D/L_end.png \
+ -loop 1 -t ${9:-3.5} -i $D/L_end.png \
  -filter_complex "\
 [2:v]crop=690:1493:195:372,format=gray[m];[1:v]format=rgba[app];[app][m]alphamerge[appm];\
 [0:v]fps=30,format=rgba[bg];[bg][appm]overlay=195:372:shortest=1[v1];[v1][3:v]overlay=0:0[v2];\
