@@ -488,7 +488,9 @@ def _save(rgb, out, draw=None):
         im.convert('RGB').save(out, quality=86, optimize=True, progressive=True)
 
 
-RENDER = {'spectral': spectral, 'color-long': color_long, 'duplex': duplex, 'vein-compression': vein_compression,
+from anatomy import abd_organ, ob  # noqa: E402
+
+RENDER = {'abd-organ': abd_organ, 'ob': ob, 'spectral': spectral, 'color-long': color_long, 'duplex': duplex, 'vein-compression': vein_compression,
           'bmode-artifact': bmode_artifact, 'aorta': aorta}
 
 
