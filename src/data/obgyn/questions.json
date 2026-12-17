@@ -153,7 +153,7 @@
     {
       "id": "obgyn-m1-006",
       "number": 6,
-      "question": "A twin pregnancy at 12 weeks has a single placental mass and a thin intertwin membrane that meets the placenta at a right angle without any intervening tissue. This most likely represents:",
+      "question": "A twin pregnancy at 12 weeks has a single placental mass. Based on the intertwin membrane and its junction with the placenta shown in the image, this most likely represents:",
       "options": [
         {
           "letter": "A",
@@ -178,7 +178,9 @@
       "hint": "A thin membrane with no wedge of placental tissue has only amnion layers.",
       "keywords": [
         "right angle"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m1-006.jpg",
+      "imageCaption": "Simulated teaching image: transabdominal view of a twin pregnancy, 12 weeks"
     },
     {
       "id": "obgyn-m1-007",
@@ -543,7 +545,7 @@
     {
       "id": "obgyn-m1-019",
       "number": 19,
-      "question": "An ovarian mass contains an echogenic nodule with posterior shadowing that obscures the deep portion of the mass, along with linear echogenic lines and dots. What is the most likely diagnosis?",
+      "question": "An adnexal mass is imaged in a young woman (image). What is the most likely diagnosis?",
       "options": [
         {
           "letter": "A",
@@ -568,7 +570,9 @@
       "hint": "Fat, hair, and calcification create these characteristic echogenic shadowing findings.",
       "keywords": [
         "posterior shadowing"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m1-019.jpg",
+      "imageCaption": "Simulated teaching image: transvaginal image of the left ovary"
     },
     {
       "id": "obgyn-m1-020",
@@ -693,7 +697,7 @@
     {
       "id": "obgyn-m1-024",
       "number": 24,
-      "question": "During transvaginal cervical assessment, the internal os is dilated with amniotic fluid extending into the upper cervical canal, forming a Y shape while the external os remains closed. This finding is called:",
+      "question": "During transvaginal cervical assessment in a pregnant patient, the image shown is obtained. The external os remains closed. This finding is called:",
       "options": [
         {
           "letter": "A",
@@ -718,7 +722,9 @@
       "hint": "Think about what the membranes are doing at the internal os as the cervix starts to efface from the top down.",
       "keywords": [
         "internal os"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m1-024.jpg",
+      "imageCaption": "Simulated teaching image: transvaginal sagittal cervix"
     },
     {
       "id": "obgyn-m1-025",
@@ -933,7 +939,7 @@
     {
       "id": "obgyn-m1-032",
       "number": 32,
-      "question": "A patient at 33 weeks presents with painful vaginal bleeding and a tender, firm uterus. Sonography shows a normal-appearing fundal placenta with no retroplacental collection. Which statement is most accurate?",
+      "question": "A patient at 33 weeks presents with painful vaginal bleeding and a tender, firm uterus. The placenta is imaged as shown. Which statement is most accurate?",
       "options": [
         {
           "letter": "A",
@@ -958,7 +964,9 @@
       "hint": "Think about the sensitivity of ultrasound for acute hemorrhage behind the placenta.",
       "keywords": [
         "painful vaginal bleeding"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m1-032.jpg",
+      "imageCaption": "Simulated teaching image: transabdominal sagittal view of the uterus and placenta, 33 weeks"
     },
     {
       "id": "obgyn-m1-033",
@@ -1113,7 +1121,7 @@
     {
       "id": "obgyn-m1-038",
       "number": 38,
-      "question": "A patient has a serum hCG above the institutional discriminatory level and transvaginal scanning shows no intrauterine gestational sac. What does this combination most strongly suggest?",
+      "question": "A patient with a positive pregnancy test has a serum hCG above the institutional discriminatory level. Her transvaginal images are shown. What does this combination most strongly suggest?",
       "options": [
         {
           "letter": "A",
@@ -1138,12 +1146,14 @@
       "hint": "Think about what the discriminatory level means: the hCG value above which an intrauterine sac should be visible.",
       "keywords": [
         "discriminatory level"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m1-038.jpg",
+      "imageCaption": "Simulated teaching image: transvaginal sagittal uterus and right adnexa"
     },
     {
       "id": "obgyn-m1-039",
       "number": 39,
-      "question": "A premenopausal woman with acute pelvic pain has an ovarian cyst with a lacy, fishnet internal pattern and a retracting clot with concave margins, with no internal color Doppler flow. What is the most likely diagnosis?",
+      "question": "A premenopausal woman with acute pelvic pain has the ovarian cyst shown. Color Doppler shows no internal flow. What is the most likely diagnosis?",
       "options": [
         {
           "letter": "A",
@@ -1168,12 +1178,14 @@
       "hint": "Absence of internal flow implies the internal material is avascular blood products.",
       "keywords": [
         "fishnet"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m1-039.jpg",
+      "imageCaption": "Simulated teaching image: transvaginal image of the right ovary"
     },
     {
       "id": "obgyn-m1-040",
       "number": 40,
-      "question": "In a fetus with open spina bifida, the frontal bones show bilateral concave scalloping on an axial view of the head. What is this called?",
+      "question": "In a fetus with open spina bifida, an axial view of the head shows the frontal bone contour seen in the image. What is this called?",
       "options": [
         {
           "letter": "A",
@@ -1198,7 +1210,9 @@
       "hint": "This sign describes the shape of the skull outline, not a posterior fossa structure, and it is seen in open spina bifida before about 24 weeks.",
       "keywords": [
         "frontal bones"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m1-040.jpg",
+      "imageCaption": "Simulated teaching image: axial view of the fetal head"
     },
     {
       "id": "obgyn-m1-041",
@@ -1623,7 +1637,7 @@
     {
       "id": "obgyn-m1-055",
       "number": 55,
-      "question": "A well-defined, hypoechoic, solid uterine mass shows a whorled internal pattern, edge shadowing, and peripheral circumferential vascularity on color Doppler. What is the most likely diagnosis?",
+      "question": "A solid uterine mass is seen on the image. Color Doppler shows peripheral circumferential vascularity. What is the most likely diagnosis?",
       "options": [
         {
           "letter": "A",
@@ -1648,7 +1662,9 @@
       "hint": "A sharply marginated mass with flow around its edge suggests displacement of normal vessels by a discrete lesion.",
       "keywords": [
         "circumferential vascularity"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m1-055.jpg",
+      "imageCaption": "Simulated teaching image: transvaginal sagittal uterus"
     },
     {
       "id": "obgyn-m1-056",
@@ -2043,7 +2059,7 @@
     {
       "id": "obgyn-m1-069",
       "number": 69,
-      "question": "A patient at 9 weeks with vaginal spotting has a live embryo. A crescent-shaped hypoechoic collection lies between the chorion and the uterine wall, adjacent to the gestational sac. What is the most likely diagnosis?",
+      "question": "A patient at 9 weeks with vaginal spotting has a live embryo. Based on the finding adjacent to the gestational sac in the image, what is the most likely diagnosis?",
       "options": [
         {
           "letter": "A",
@@ -2068,7 +2084,9 @@
       "hint": "Locate the collection relative to the chorion: inside the sac or outside it against the uterine wall.",
       "keywords": [
         "crescent-shaped hypoechoic collection"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m1-069.jpg",
+      "imageCaption": "Simulated teaching image: transvaginal sagittal uterus, 9 weeks"
     },
     {
       "id": "obgyn-m1-070",
@@ -4023,7 +4041,7 @@
     {
       "id": "obgyn-m1-135",
       "number": 135,
-      "question": "A woman with chronic pelvic pain and dysmenorrhea has a unilocular ovarian cyst filled with homogeneous low-level ground-glass echoes, small echogenic wall foci, and no internal vascularity. What is the most likely diagnosis?",
+      "question": "A woman with chronic pelvic pain and dysmenorrhea has the unilocular ovarian cyst shown, with no internal vascularity on color Doppler. What is the most likely diagnosis?",
       "options": [
         {
           "letter": "A",
@@ -4048,7 +4066,9 @@
       "hint": "The clinical history of cyclic pain points to ectopic endometrial tissue.",
       "keywords": [
         "ground-glass echoes"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m1-135.jpg",
+      "imageCaption": "Simulated teaching image: transvaginal image of the left ovary"
     },
     {
       "id": "obgyn-m1-136",
@@ -4083,7 +4103,7 @@
     {
       "id": "obgyn-m1-137",
       "number": 137,
-      "question": "A 62-year-old obese woman with postmenopausal bleeding has an endometrial thickness of 18 mm with a heterogeneous appearance, irregular vascularity, and an indistinct endometrial-myometrial interface. What is the most concerning diagnosis?",
+      "question": "A 62-year-old obese woman with postmenopausal bleeding has the endometrium shown. It appears heterogeneous with irregular vascularity and an indistinct endometrial-myometrial interface. What is the most concerning diagnosis?",
       "options": [
         {
           "letter": "A",
@@ -4108,7 +4128,9 @@
       "hint": "Disruption of the interface between the endometrium and myometrium suggests invasion.",
       "keywords": [
         "postmenopausal bleeding"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m1-137.jpg",
+      "imageCaption": "Simulated teaching image: transvaginal sagittal uterus with endometrial measurement"
     },
     {
       "id": "obgyn-m1-138",
@@ -4631,7 +4653,7 @@
     {
       "id": "obgyn-x-020",
       "number": 155,
-      "question": "A 25-year-old daycare worker had a flu-like illness early in pregnancy. At 22 weeks, the fetus has periventricular echogenic foci, mild ventriculomegaly, echogenic bowel, and a small head circumference. Which infection is most likely?",
+      "question": "A 25-year-old daycare worker had a flu-like illness early in pregnancy. At 22 weeks, the fetal head is imaged as shown; the fetus also has periventricular echogenic foci, echogenic bowel, and a small head circumference. Which infection is most likely?",
       "options": [
         {
           "letter": "A",
@@ -4658,7 +4680,9 @@
         "cytomegalovirus",
         "congenital infection",
         "intracranial calcifications"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-x-020.jpg",
+      "imageCaption": "Simulated teaching image: axial view of the fetal head at the level of the lateral ventricles"
     },
     {
       "id": "obgyn-x-024",
@@ -5176,7 +5200,7 @@
     {
       "id": "obgyn-m2-002",
       "number": 2,
-      "question": "A 29-year-old with vaginal spotting has a transvaginal scan showing a mean sac diameter of 26 mm with no embryo. How should this finding be classified under SRU consensus criteria?",
+      "question": "A 29-year-old with vaginal spotting has the transvaginal image shown, with the mean sac diameter measured as labeled. How should this finding be classified under SRU consensus criteria?",
       "options": [
         {
           "letter": "A",
@@ -5202,7 +5226,9 @@
       "keywords": [
         "mean sac diameter",
         "SRU consensus criteria"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m2-002.jpg",
+      "imageCaption": "Simulated teaching image: transvaginal sagittal view of the uterus with sac measurement"
     },
     {
       "id": "obgyn-m2-003",
@@ -5450,7 +5476,7 @@
     {
       "id": "obgyn-m2-011",
       "number": 11,
-      "question": "A 26-year-old at 8 weeks has painless bleeding. A live embryo is present. A crescent-shaped hypoechoic collection lies between the chorion and the uterine wall, extending along one third of the sac circumference. What is the most likely diagnosis?",
+      "question": "A 26-year-old at 8 weeks has painless bleeding. A live embryo was documented. Based on the hypoechoic collection seen in the image, what is the most likely diagnosis?",
       "options": [
         {
           "letter": "A",
@@ -5476,7 +5502,9 @@
       "keywords": [
         "painless bleeding",
         "crescent-shaped"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m2-011.jpg",
+      "imageCaption": "Simulated teaching image: transvaginal view of an early intrauterine gestation"
     },
     {
       "id": "obgyn-m2-012",
@@ -5571,7 +5599,7 @@
     {
       "id": "obgyn-m2-015",
       "number": 15,
-      "question": "A 24-year-old with a positive pregnancy test arrives hypotensive with severe pelvic pain. The uterus is empty and echogenic free fluid extends into the hepatorenal space. What should the sonographer do first?",
+      "question": "A 24-year-old with a positive pregnancy test arrives hypotensive with severe pelvic pain. Transvaginal imaging shows an empty uterus, and the right upper quadrant image shown is obtained. What should the sonographer do first?",
       "options": [
         {
           "letter": "A",
@@ -5597,7 +5625,9 @@
       "keywords": [
         "hypotensive",
         "hepatorenal space"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m2-015.jpg",
+      "imageCaption": "Simulated teaching image: right upper quadrant view of the liver and right kidney"
     },
     {
       "id": "obgyn-m2-016",
@@ -6142,7 +6172,7 @@
     {
       "id": "obgyn-m2-034",
       "number": 34,
-      "question": "In a severely growth-restricted fetus with absent umbilical artery end-diastolic flow, which venous Doppler finding most indicates impending fetal decompensation?",
+      "question": "A severely growth-restricted fetus has the umbilical artery Doppler waveform shown. Which venous Doppler finding most indicates impending fetal decompensation?",
       "options": [
         {
           "letter": "A",
@@ -6167,12 +6197,14 @@
       "hint": "Late changes appear on the venous side as the heart fails.",
       "keywords": [
         "venous Doppler"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m2-034.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of a free loop of umbilical cord"
     },
     {
       "id": "obgyn-m2-035",
       "number": 35,
-      "question": "A 26-year-old has an elevated maternal serum AFP. At 20 weeks the frontal bones are scalloped inward, the cerebellum is curved around the brainstem, the cisterna magna is obliterated, and the lateral ventricles are mildly enlarged. Which additional finding is most likely?",
+      "question": "A 26-year-old has an elevated maternal serum AFP. At 20 weeks the transverse fetal head image shown is obtained; the cerebellum is also curved around the brainstem and the cisterna magna is obliterated. Which additional finding is most likely?",
       "options": [
         {
           "letter": "A",
@@ -6197,7 +6229,9 @@
       "hint": "These cranial signs result from CSF leaking through a defect elsewhere.",
       "keywords": [
         "maternal serum AFP"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m2-035.jpg",
+      "imageCaption": "Simulated teaching image: transverse view of the fetal head at 20 weeks"
     },
     {
       "id": "obgyn-m2-036",
@@ -6232,7 +6266,7 @@
     {
       "id": "obgyn-m2-037",
       "number": 37,
-      "question": "At 22 weeks, the lateral ventricle atrium measures 17 mm. How is this classified?",
+      "question": "At 22 weeks, the lateral ventricle atrium is measured as shown. How is this classified?",
       "options": [
         {
           "letter": "A",
@@ -6257,7 +6291,9 @@
       "hint": "The normal atrium stays under 10 mm throughout pregnancy.",
       "keywords": [
         "lateral ventricle atrium"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m2-037.jpg",
+      "imageCaption": "Simulated teaching image: transverse fetal head at the level of the lateral ventricle atrium"
     },
     {
       "id": "obgyn-m2-038",
@@ -6772,7 +6808,7 @@
     {
       "id": "obgyn-m2-055",
       "number": 55,
-      "question": "A 31-year-old who uses cocaine presents at 33 weeks with painful vaginal bleeding and a firm, tender uterus. Sonography shows a heterogeneous collection between the placenta and myometrium. What is the most likely diagnosis?",
+      "question": "A 31-year-old who uses cocaine presents at 33 weeks with painful vaginal bleeding and a firm, tender uterus. Based on the image, what is the most likely diagnosis?",
       "options": [
         {
           "letter": "A",
@@ -6797,7 +6833,9 @@
       "hint": "Pain distinguishes this from the other common cause of third-trimester bleeding.",
       "keywords": [
         "painful vaginal bleeding"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m2-055.jpg",
+      "imageCaption": "Simulated teaching image: transabdominal view of the placenta and adjacent myometrium"
     },
     {
       "id": "obgyn-m2-056",
@@ -7703,7 +7741,7 @@
     {
       "id": "obgyn-m2-086",
       "number": 86,
-      "question": "At 12 weeks, twins share a single placenta, and a thin intertwin membrane meets the placenta at a right angle with no tissue wedge. What is the most likely chorionicity?",
+      "question": "At 12 weeks, a twin pregnancy shows a single placental mass. Based on the appearance of the intertwin membrane at its placental junction in the image, what is the most likely chorionicity?",
       "options": [
         {
           "letter": "A",
@@ -7728,7 +7766,9 @@
       "hint": "The shape of the membrane junction tells the story.",
       "keywords": [
         "right angle"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m2-086.jpg",
+      "imageCaption": "Simulated teaching image: twin gestation at 12 weeks, membrane at the placental insertion"
     },
     {
       "id": "obgyn-m2-087",
@@ -8603,7 +8643,7 @@
     {
       "id": "obgyn-m2-116",
       "number": 116,
-      "question": "A 38-year-old with polycystic ovary syndrome and irregular bleeding has a homogeneous echogenic endometrium measuring 18 mm on day 10. What is the most likely cause?",
+      "question": "A 38-year-old with polycystic ovary syndrome and irregular bleeding has the sagittal uterine image shown on cycle day 10. What is the most likely cause of the endometrial appearance?",
       "options": [
         {
           "letter": "A",
@@ -8628,7 +8668,9 @@
       "hint": "Anovulation means no progesterone effect.",
       "keywords": [
         "polycystic ovary syndrome"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m2-116.jpg",
+      "imageCaption": "Simulated teaching image: transvaginal sagittal uterus, cycle day 10, endometrial measurement"
     },
     {
       "id": "obgyn-m2-117",
@@ -8663,7 +8705,7 @@
     {
       "id": "obgyn-m2-118",
       "number": 118,
-      "question": "A 25-year-old has acute left pelvic pain on cycle day 24. The left ovary has a 4 cm cyst with a fine lacy reticular internal pattern, a concave-margined avascular component, and no internal flow. What is the most likely diagnosis?",
+      "question": "A 25-year-old has acute left pelvic pain on cycle day 24. The left ovary contains the 4 cm cyst shown, with no internal flow on color Doppler. What is the most likely diagnosis?",
       "options": [
         {
           "letter": "A",
@@ -8688,7 +8730,9 @@
       "hint": "The internal pattern reflects fibrin strands and retracting clot.",
       "keywords": [
         "lacy reticular"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m2-118.jpg",
+      "imageCaption": "Simulated teaching image: transvaginal view of the left ovary"
     },
     {
       "id": "obgyn-m2-119",
@@ -8723,7 +8767,7 @@
     {
       "id": "obgyn-m2-120",
       "number": 120,
-      "question": "A 27-year-old has an incidental 6 cm adnexal mass with an echogenic shadowing mural nodule, hyperechoic lines and dots, and a fluid-fluid level. What is the most likely diagnosis?",
+      "question": "A 27-year-old has the incidental 6 cm adnexal mass shown. What is the most likely diagnosis?",
       "options": [
         {
           "letter": "A",
@@ -8748,7 +8792,9 @@
       "hint": "Fat and hair have distinctive appearances.",
       "keywords": [
         "shadowing mural nodule"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m2-120.jpg",
+      "imageCaption": "Simulated teaching image: transvaginal view of a right adnexal mass"
     },
     {
       "id": "obgyn-m2-121",
@@ -8963,7 +9009,7 @@
     {
       "id": "obgyn-m2-128",
       "number": 128,
-      "question": "A 62-year-old postmenopausal woman has an incidental 2.5 cm unilocular anechoic ovarian cyst with a smooth thin wall. What is the O-RADS US risk category?",
+      "question": "A 62-year-old postmenopausal woman has the incidental ovarian cyst shown, measuring 2.5 cm. What is the O-RADS US risk category?",
       "options": [
         {
           "letter": "A",
@@ -8988,7 +9034,9 @@
       "hint": "Category 1 applies only to physiologic premenopausal findings.",
       "keywords": [
         "O-RADS US"
-      ]
+      ],
+      "imageUrl": "/images/obgyn/sim/obgyn-m2-128.jpg",
+      "imageCaption": "Simulated teaching image: transvaginal view of the right ovary in a postmenopausal woman"
     },
     {
       "id": "obgyn-m2-129",

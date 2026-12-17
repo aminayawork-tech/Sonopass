@@ -218,7 +218,7 @@
     {
       "id": "ab-m1-008",
       "number": 8,
-      "question": "In cirrhosis, which portion of the liver typically hypertrophies while the right lobe and medial segment of the left lobe atrophy?",
+      "question": "In the condition shown in the image, which portion of the liver typically hypertrophies while the right lobe and medial segment of the left lobe atrophy?",
       "options": [
         {
           "letter": "A",
@@ -244,12 +244,14 @@
       "keywords": [
         "cirrhosis",
         "right lobe"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m1-008.jpg",
+      "imageCaption": "Simulated teaching image: liver, right upper quadrant"
     },
     {
       "id": "ab-m1-009",
       "number": 9,
-      "question": "Which is the most common benign liver tumor, typically seen as a well-circumscribed, homogeneous hyperechoic mass in an asymptomatic adult?",
+      "question": "An asymptomatic adult has the liver lesion shown, found incidentally. What is the most likely diagnosis?",
       "options": [
         {
           "letter": "A",
@@ -274,7 +276,9 @@
       "hint": "The most common benign lesion is vascular, made of blood-filled spaces whose many interfaces reflect sound strongly.",
       "keywords": [
         "most common benign liver tumor"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m1-009.jpg",
+      "imageCaption": "Simulated teaching image: right lobe of liver"
     },
     {
       "id": "ab-m1-010",
@@ -612,7 +616,7 @@
     {
       "id": "ab-m1-021",
       "number": 21,
-      "question": "The wall-echo-shadow (WES) sign indicates:",
+      "question": "A gallbladder image from a patient with chronic right upper quadrant pain is shown. The appearance in the gallbladder fossa indicates:",
       "options": [
         {
           "letter": "A",
@@ -637,12 +641,14 @@
       "hint": "Read the sign layer by layer from anterior to posterior and ask what produces each layer.",
       "keywords": [
         "wall-echo-shadow (WES) sign"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m1-021.jpg",
+      "imageCaption": "Simulated teaching image: gallbladder fossa, longitudinal"
     },
     {
       "id": "ab-m1-022",
       "number": 22,
-      "question": "Dependent, low-level echoes in the gallbladder that layer and shift slowly with patient position, without posterior shadowing, describe:",
+      "question": "The echoes in the gallbladder shown shifted slowly when the patient was turned. Based on the image, they most likely represent:",
       "options": [
         {
           "letter": "A",
@@ -667,7 +673,9 @@
       "hint": "Movement and layering indicate free material; the lack of shadowing indicates small particles rather than a calculus.",
       "keywords": [
         "low-level echoes"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m1-022.jpg",
+      "imageCaption": "Simulated teaching image: gallbladder, longitudinal"
     },
     {
       "id": "ab-m1-023",
@@ -793,7 +801,7 @@
     {
       "id": "ab-m1-027",
       "number": 27,
-      "question": "Which feature best distinguishes a small cholesterol polyp from a gallstone?",
+      "question": "A small echogenic focus is seen in the gallbladder in the image. Which feature best distinguishes a lesion like this from a gallstone?",
       "options": [
         {
           "letter": "A",
@@ -818,7 +826,9 @@
       "hint": "Reposition the patient: think about what a structure attached to the mucosa can and cannot do.",
       "keywords": [
         "cholesterol polyp"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m1-027.jpg",
+      "imageCaption": "Simulated teaching image: gallbladder, longitudinal"
     },
     {
       "id": "ab-m1-028",
@@ -1603,7 +1613,7 @@
     {
       "id": "ab-m1-054",
       "number": 54,
-      "question": "Which infection classically causes splenomegaly in a young adult, who is advised to avoid contact sports because of rupture risk?",
+      "question": "A young adult with fever, sore throat and fatigue has the left upper quadrant finding shown. Which infection classically causes this and leads to advice to avoid contact sports because of rupture risk?",
       "options": [
         {
           "letter": "A",
@@ -1628,7 +1638,9 @@
       "hint": "Think of the viral illness of adolescents and young adults that causes fever, pharyngitis and lymphadenopathy.",
       "keywords": [
         "contact sports"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m1-054.jpg",
+      "imageCaption": "Simulated teaching image: spleen, coronal"
     },
     {
       "id": "ab-m1-055",
@@ -2233,7 +2245,7 @@
     {
       "id": "ab-m1-075",
       "number": 75,
-      "question": "Bladder color Doppler shows a normal left ureteral jet but no right ureteral jet in a patient with right hydronephrosis. This supports:",
+      "question": "The right kidney is shown. Bladder color Doppler shows a normal left ureteral jet but no right ureteral jet. These findings support:",
       "options": [
         {
           "letter": "A",
@@ -2258,7 +2270,9 @@
       "hint": "Ureteral jets confirm that urine is passing into the bladder from each side.",
       "keywords": [
         "right hydronephrosis"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m1-075.jpg",
+      "imageCaption": "Simulated teaching image: right kidney, longitudinal"
     },
     {
       "id": "ab-m1-076",
@@ -2293,7 +2307,7 @@
     {
       "id": "ab-m1-077",
       "number": 77,
-      "question": "Color Doppler twinkling artifact posterior to an echogenic renal focus most strongly supports that the focus is a:",
+      "question": "The color Doppler artifact shown posterior to the echogenic renal focus most strongly supports that the focus is a:",
       "options": [
         {
           "letter": "A",
@@ -2318,7 +2332,9 @@
       "hint": "This artifact arises from a rough, highly reflective interface rather than from true flow.",
       "keywords": [
         "twinkling artifact"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m1-077.jpg",
+      "imageCaption": "Simulated teaching image: right kidney with color Doppler"
     },
     {
       "id": "ab-m1-078",
@@ -2353,7 +2369,7 @@
     {
       "id": "ab-m1-079",
       "number": 79,
-      "question": "A well-defined, markedly hyperechoic renal mass similar to sinus fat, in a patient with tuberous sclerosis, most likely represents:",
+      "question": "A patient with tuberous sclerosis has the renal finding shown. It most likely represents:",
       "options": [
         {
           "letter": "A",
@@ -2378,7 +2394,9 @@
       "hint": "Fat content is responsible for the brightness, and the syndrome association is classic.",
       "keywords": [
         "tuberous sclerosis"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m1-079.jpg",
+      "imageCaption": "Simulated teaching image: right kidney, longitudinal"
     },
     {
       "id": "ab-m1-080",
@@ -2623,7 +2641,7 @@
     {
       "id": "ab-m1-088",
       "number": 88,
-      "question": "An abdominal aortic aneurysm is generally defined as an aortic diameter of at least:",
+      "question": "The transverse abdominal aorta shown measures 3.4 cm outer wall to outer wall. It qualifies as an aneurysm because an abdominal aortic aneurysm is generally defined as a diameter of at least:",
       "options": [
         {
           "letter": "A",
@@ -2648,7 +2666,9 @@
       "hint": "Do not confuse the definition of an aneurysm with the larger diameter used as the threshold for elective repair.",
       "keywords": [
         "abdominal aortic aneurysm"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m1-088.jpg",
+      "imageCaption": "Simulated teaching image: abdominal aorta, transverse"
     },
     {
       "id": "ab-m1-089",
@@ -2803,7 +2823,7 @@
     {
       "id": "ab-m1-094",
       "number": 94,
-      "question": "Intrarenal segmental artery waveforms with a prolonged acceleration time and rounded, dampened systolic peaks most suggest:",
+      "question": "The intrarenal segmental artery Doppler waveform shown most suggests:",
       "options": [
         {
           "letter": "A",
@@ -2828,7 +2848,9 @@
       "hint": "Downstream dampening reflects narrowing located before the sampling point.",
       "keywords": [
         "prolonged acceleration time"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m1-094.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler, right kidney segmental artery"
     },
     {
       "id": "ab-m1-095",
@@ -3253,7 +3275,7 @@
     {
       "id": "ab-m1-109",
       "number": 109,
-      "question": "In a supine patient, small amounts of free intraperitoneal fluid in the upper abdomen first collect in the:",
+      "question": "A supine trauma patient is scanned. In the right upper quadrant view shown, where has the free intraperitoneal fluid collected?",
       "options": [
         {
           "letter": "A",
@@ -3278,7 +3300,9 @@
       "hint": "Consider which peritoneal space is lowest in a supine patient in the upper abdomen, and which site is checked first on a FAST exam.",
       "keywords": [
         "free intraperitoneal fluid"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m1-109.jpg",
+      "imageCaption": "Simulated teaching image: right upper quadrant, supine"
     },
     {
       "id": "ab-m1-110",
@@ -5551,7 +5575,7 @@
     {
       "id": "ab-m2-014",
       "number": 14,
-      "question": "A 70-year-old man with a resected colon adenocarcinoma has multiple hypoechoic liver lesions of varying size, each surrounded by a thin hypoechoic rim around an echogenic center. Which diagnosis best fits?",
+      "question": "A 70-year-old man with a resected colon adenocarcinoma has the liver findings shown in the image. Which diagnosis best fits?",
       "options": [
         {
           "letter": "A",
@@ -5576,7 +5600,9 @@
       "hint": "Combine the known primary tumor with multiplicity and the halo appearance.",
       "keywords": [
         "colon adenocarcinoma"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m2-014.jpg",
+      "imageCaption": "Simulated teaching image: transverse grayscale image of the right hepatic lobe"
     },
     {
       "id": "ab-m2-015",
@@ -5764,7 +5790,7 @@
     {
       "id": "ab-m2-021",
       "number": 21,
-      "question": "A critically ill ICU patient on total parenteral nutrition after major trauma develops unexplained fever. The gallbladder is distended with sludge, its wall is thickened, there is pericholecystic fluid, and no stones are seen. What is the most likely diagnosis?",
+      "question": "A critically ill ICU patient on total parenteral nutrition after major trauma develops unexplained fever. The gallbladder is distended and contains sludge, and no stones are identified on a complete survey. Based on the image, what is the most likely diagnosis?",
       "options": [
         {
           "letter": "A",
@@ -5789,7 +5815,9 @@
       "hint": "The clinical setting of prolonged fasting and critical illness is the key clue.",
       "keywords": [
         "total parenteral nutrition"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m2-021.jpg",
+      "imageCaption": "Simulated teaching image: longitudinal image of the gallbladder"
     },
     {
       "id": "ab-m2-022",
@@ -6951,7 +6979,7 @@
     {
       "id": "ab-m2-060",
       "number": 60,
-      "question": "An 8-year-old with chronic anemia, intermittent jaundice, and a parent who had a splenectomy undergoes sonography. The spleen is enlarged with homogeneous echotexture, and the gallbladder contains multiple small shadowing stones. What is the most likely underlying condition?",
+      "question": "An 8-year-old with chronic anemia, intermittent jaundice, and a parent who had a splenectomy undergoes sonography. The spleen is enlarged with homogeneous echotexture, and the gallbladder is shown in the image. What is the most likely underlying condition?",
       "options": [
         {
           "letter": "A",
@@ -6977,7 +7005,9 @@
       "keywords": [
         "parent who had a splenectomy",
         "multiple small shadowing stones"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m2-060.jpg",
+      "imageCaption": "Simulated teaching image: longitudinal image of the gallbladder in an 8-year-old"
     },
     {
       "id": "ab-m2-061",
@@ -7073,7 +7103,7 @@
     {
       "id": "ab-m2-064",
       "number": 64,
-      "question": "A 68-year-old man has fatigue, anemia with teardrop-shaped red cells on smear, and a dry bone marrow tap. The spleen is massively enlarged to 25 cm and extends into the pelvis. Which condition best explains these findings?",
+      "question": "A 68-year-old man has fatigue, anemia with teardrop-shaped red cells on smear, and a dry bone marrow tap. The spleen, shown in the image, extends into the pelvis. Which condition best explains these findings?",
       "options": [
         {
           "letter": "A",
@@ -7098,7 +7128,9 @@
       "hint": "When the marrow fails, blood cell production moves elsewhere.",
       "keywords": [
         "teardrop-shaped red cells"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m2-064.jpg",
+      "imageCaption": "Simulated teaching image: coronal image of the spleen with length measurement"
     },
     {
       "id": "ab-m2-065",
@@ -7255,7 +7287,7 @@
     {
       "id": "ab-m2-070",
       "number": 70,
-      "question": "A 38-year-old woman with tuberous sclerosis has bilateral renal masses. Most are small, very echogenic, and similar in brightness to renal sinus fat; the largest on the left measures 6 cm. What is the main clinical concern regarding the largest lesion?",
+      "question": "A 38-year-old woman with tuberous sclerosis has bilateral renal masses, most of which resemble the lesion shown in the image. The largest, on the left, measures 6 cm. What is the main clinical concern regarding the largest lesion?",
       "options": [
         {
           "letter": "A",
@@ -7280,7 +7312,9 @@
       "hint": "The genetic syndrome predicts the lesion type; its abnormal vessels predict the complication.",
       "keywords": [
         "tuberous sclerosis"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m2-070.jpg",
+      "imageCaption": "Simulated teaching image: longitudinal image of the kidney"
     },
     {
       "id": "ab-m2-071",
@@ -7346,7 +7380,7 @@
     {
       "id": "ab-m2-073",
       "number": 73,
-      "question": "A 35-year-old man has acute left flank pain radiating to the groin with microscopic hematuria. There is mild left hydronephrosis, a 5 mm echogenic focus at the left ureterovesical junction that twinkles on color Doppler, and only a right ureteral jet is seen during 5 minutes of observation. What is the most likely diagnosis?",
+      "question": "A 35-year-old man has acute left flank pain radiating to the groin with microscopic hematuria. The left kidney is shown in the image. A 5 mm echogenic focus at the left ureterovesical junction twinkles on color Doppler, and only a right ureteral jet is seen during 5 minutes of observation. What is the most likely diagnosis?",
       "options": [
         {
           "letter": "A",
@@ -7371,7 +7405,9 @@
       "hint": "Twinkling artifact behaves like a fingerprint for a rough, calcified surface.",
       "keywords": [
         "twinkles on color Doppler"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m2-073.jpg",
+      "imageCaption": "Simulated teaching image: longitudinal image of the left kidney"
     },
     {
       "id": "ab-m2-074",
@@ -7560,7 +7596,7 @@
     {
       "id": "ab-m2-080",
       "number": 80,
-      "question": "On the second day after kidney transplantation, the graft is enlarged. The main renal artery waveform shows sharp systolic peaks with reversed, plateau-like diastolic flow, and no flow is detected in the main renal vein. What is the most likely diagnosis?",
+      "question": "On the second day after kidney transplantation, the graft is enlarged. The image shows the main renal artery spectral waveform, and no flow is detected in the main renal vein. What is the most likely diagnosis?",
       "options": [
         {
           "letter": "A",
@@ -7585,7 +7621,9 @@
       "hint": "Outflow obstruction affects the arterial waveform in a characteristic way.",
       "keywords": [
         "no flow is detected in the main renal vein"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m2-080.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the transplant main renal artery"
     },
     {
       "id": "ab-m2-081",
@@ -7741,7 +7779,7 @@
     {
       "id": "ab-m2-086",
       "number": 86,
-      "question": "A 72-year-old male smoker is found to have an abdominal aortic aneurysm measuring 5.8 cm in maximum outer-wall-to-outer-wall diameter with mural thrombus. He is asymptomatic. Based on widely used guidelines, which statement is correct?",
+      "question": "A 72-year-old male smoker has the abdominal aortic finding shown in the image (outer-wall-to-outer-wall measurement). He is asymptomatic. Based on widely used guidelines, which statement is correct?",
       "options": [
         {
           "letter": "A",
@@ -7766,7 +7804,9 @@
       "hint": "Rupture risk rises steeply with diameter, and guidelines set a cutoff based on that risk.",
       "keywords": [
         "5.8 cm"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m2-086.jpg",
+      "imageCaption": "Simulated teaching image: transverse image of the abdominal aorta with caliper measurement"
     },
     {
       "id": "ab-m2-087",
@@ -7954,7 +7994,7 @@
     {
       "id": "ab-m2-093",
       "number": 93,
-      "question": "In a renal artery stenosis study, the peak systolic velocity in the proximal right renal artery is 300 cm/s and the aortic peak systolic velocity at the level of the renal arteries is 75 cm/s. How should this be interpreted?",
+      "question": "In a renal artery stenosis study, the image shows the spectral waveform from the proximal right renal artery. The aortic peak systolic velocity at the level of the renal arteries is 75 cm/s. How should this be interpreted?",
       "options": [
         {
           "letter": "A",
@@ -7979,7 +8019,9 @@
       "hint": "Divide the renal artery velocity by the aortic velocity and compare with the commonly taught cutoff.",
       "keywords": [
         "300 cm/s"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m2-093.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the proximal right renal artery"
     },
     {
       "id": "ab-m2-094",
@@ -8135,7 +8177,7 @@
     {
       "id": "ab-m2-099",
       "number": 99,
-      "question": "A 70-year-old woman has dyspnea, leg edema, and jugular venous distension. The IVC measures 2.8 cm and collapses less than 50 percent with a sniff, the hepatic veins are distended, and the main portal vein waveform is markedly pulsatile. What is the most likely cause?",
+      "question": "A 70-year-old woman has dyspnea, leg edema, and jugular venous distension. The IVC measures 2.8 cm and collapses less than 50 percent with a sniff, the hepatic veins are distended, and the main portal vein waveform is shown in the image. What is the most likely cause?",
       "options": [
         {
           "letter": "A",
@@ -8160,7 +8202,9 @@
       "hint": "Venous pressure from the right heart is transmitted backward into the liver.",
       "keywords": [
         "collapses less than 50 percent"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m2-099.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the main portal vein"
     },
     {
       "id": "ab-m2-100",
@@ -9294,7 +9338,7 @@
     {
       "id": "ab-m2-137",
       "number": 137,
-      "question": "Thirty minutes after a percutaneous liver biopsy, the patient becomes pale and tachycardic with a falling blood pressure. A focused scan shows new echogenic fluid in Morison pouch and around the liver. What is the most likely complication?",
+      "question": "Thirty minutes after a percutaneous liver biopsy, the patient becomes pale and tachycardic with a falling blood pressure. A focused scan, shown in the image, was normal before the procedure. What is the most likely complication?",
       "options": [
         {
           "letter": "A",
@@ -9319,7 +9363,9 @@
       "hint": "Echogenic fluid combined with a rising heart rate points to a specific type of fluid.",
       "keywords": [
         "Morison pouch"
-      ]
+      ],
+      "imageUrl": "/images/abdomen/sim/ab-m2-137.jpg",
+      "imageCaption": "Simulated teaching image: right upper quadrant view of the hepatorenal space"
     },
     {
       "id": "ab-m2-138",
