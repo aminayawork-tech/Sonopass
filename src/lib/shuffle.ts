@@ -33,7 +33,10 @@ interface RawQuestion {
  */
 export function shuffleQuestions(questions: RawQuestion[]): RawQuestion[] {
   return shuffle(questions).map(q => {
-    const shuffledOpts = shuffle(q.options);
+    // Choices that are just labels on an image ("A", "B", "1", "2"...) keep their order,
+    // otherwise choice B could read "D" and no longer match the picture
+    const labelsOnly = q.options.every(o => o.text.trim().length <= 2);
+    const shuffledOpts = labelsOnly ? q.options : shuffle(q.options);
     // Find which new position the correct answer landed in
     const correctIdx = shuffledOpts.findIndex(o => o.letter === q.correctAnswer);
     const newCorrectLetter = correctIdx >= 0 ? LETTERS[correctIdx] : q.correctAnswer;

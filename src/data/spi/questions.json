@@ -2614,38 +2614,8 @@
       ]
     },
     {
-      "id": "spi-mock23-093",
-      "number": 88,
-      "question": "Which machine setting could cause aliasing to occur?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "Doppler scale too high"
-        },
-        {
-          "letter": "B",
-          "text": "Doppler scale too low"
-        },
-        {
-          "letter": "C",
-          "text": "Doppler gain too high"
-        },
-        {
-          "letter": "D",
-          "text": "Doppler gain too low"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": "A low scale means a low PRF and low Nyquist limit, so higher velocities alias. Gain affects brightness, not the Nyquist limit.",
-      "category": "Doppler",
-      "hint": "Aliasing occurs when the Doppler shift exceeds half the PRF.",
-      "keywords": [
-        "aliasing"
-      ]
-    },
-    {
       "id": "spi-mock23-094",
-      "number": 89,
+      "number": 88,
       "question": "Which term is defined as the ability of an exam to detect disease?",
       "options": [
         {
@@ -2675,7 +2645,7 @@
     },
     {
       "id": "spi-mock23-095",
-      "number": 90,
+      "number": 89,
       "question": "Which technique is used to fill in the data between the scan lines?",
       "options": [
         {
@@ -2705,7 +2675,7 @@
     },
     {
       "id": "spi-mock23-096",
-      "number": 91,
+      "number": 90,
       "question": "Which scanning technique integrates structures from multiple angles to improve the signal to noise ratio?",
       "options": [
         {
@@ -2735,7 +2705,7 @@
     },
     {
       "id": "spi-mock23-097",
-      "number": 92,
+      "number": 91,
       "question": "Which term describes blood flow changes in response to respiration?",
       "options": [
         {
@@ -2764,38 +2734,8 @@
       ]
     },
     {
-      "id": "spi-mock23-098",
-      "number": 93,
-      "question": "Which situation can cause color Doppler noise to override anechoic or hypoechoic areas?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "Color packet size set too low"
-        },
-        {
-          "letter": "B",
-          "text": "Color PRF set too high"
-        },
-        {
-          "letter": "C",
-          "text": "Color priority is set too low"
-        },
-        {
-          "letter": "D",
-          "text": "Color gain set too high"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": "Excessive color gain amplifies noise until random color appears in anechoic or hypoechoic regions without flow. A high PRF would reduce color display.",
-      "category": "Doppler",
-      "hint": "Random color without flow is an amplification problem.",
-      "keywords": [
-        "color Doppler noise"
-      ]
-    },
-    {
       "id": "spi-mock23-099",
-      "number": 94,
+      "number": 92,
       "question": "What determines axial resolution?",
       "options": [
         {
@@ -2825,7 +2765,7 @@
     },
     {
       "id": "spi-mock23-100",
-      "number": 95,
+      "number": 93,
       "question": "Which method of imaging expands the image beyond normal limits of a single frame?",
       "options": [
         {
@@ -2855,7 +2795,7 @@
     },
     {
       "id": "spi-mock23-101",
-      "number": 96,
+      "number": 94,
       "question": "Which change improves temporal resolution?",
       "options": [
         {
@@ -2884,400 +2824,8 @@
       ]
     },
     {
-      "id": "spi-mock23-102",
-      "number": 97,
-      "question": "Which method of sanitizing the transducer will damage the PZT crystal?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "Bleach"
-        },
-        {
-          "letter": "B",
-          "text": "Glutaraldehyde"
-        },
-        {
-          "letter": "C",
-          "text": "Alcohol"
-        },
-        {
-          "letter": "D",
-          "text": "Autoclave"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": "Autoclaving heats the transducer above the Curie temperature, depolarizing PZT and destroying its piezoelectric properties. Glutaraldehyde is an approved high-level disinfectant for many probes.",
-      "category": "Transducers",
-      "hint": "PZT loses its piezoelectric properties above a critical temperature.",
-      "keywords": [
-        "PZT crystal"
-      ]
-    },
-    {
-      "id": "spi-mock23-103",
-      "number": 98,
-      "question": "What effect does a small aperture have on a sound beam?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "Lengthen the near zone"
-        },
-        {
-          "letter": "B",
-          "text": "Shorten the near zone"
-        },
-        {
-          "letter": "C",
-          "text": "Increase attenuation"
-        },
-        {
-          "letter": "D",
-          "text": "Decrease attenuation"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": "Near zone length is proportional to the square of the aperture diameter, so a smaller aperture produces a shorter near zone (and more far-field divergence). Attenuation depends on frequency and tissue, not aperture.",
-      "category": "Transducers",
-      "hint": "Near zone length depends on diameter squared.",
-      "keywords": [
-        "small aperture"
-      ]
-    },
-    {
-      "id": "spi-mock23-104",
-      "number": 99,
-      "question": "Which statement is true about the physical properties of sound?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "Frequency is inversely related to wavelength"
-        },
-        {
-          "letter": "B",
-          "text": "Propagation speed is directly related to frequency"
-        },
-        {
-          "letter": "C",
-          "text": "Amplitude is inversely related to wavelength"
-        },
-        {
-          "letter": "D",
-          "text": "Frequency is directly related to amplitude"
-        }
-      ],
-      "correctAnswer": "A",
-      "explanation": "In a given medium, wavelength equals propagation speed divided by frequency, so frequency and wavelength are inversely related. Propagation speed is determined by the medium, not frequency.",
-      "category": "Ultrasound Physics",
-      "hint": "Use the wave equation: speed equals frequency times wavelength.",
-      "keywords": [
-        "physical properties of sound"
-      ]
-    },
-    {
-      "id": "spi-mock23-105",
-      "number": 100,
-      "question": "During a 3D volume acquisition the quality of the image is most dependent upon which factor?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "Number of slices acquired"
-        },
-        {
-          "letter": "B",
-          "text": "Power output"
-        },
-        {
-          "letter": "C",
-          "text": "Rendering"
-        },
-        {
-          "letter": "D",
-          "text": "Speed of post processing compression"
-        }
-      ],
-      "correctAnswer": "A",
-      "explanation": "The more closely spaced 2D slices acquired in the volume, the more data available and the better the reconstructed image quality. Rendering only displays the data that was acquired.",
-      "category": "Image Optimization",
-      "hint": "Volume reconstruction quality depends on the density of the acquired data.",
-      "keywords": [
-        "3D volume acquisition"
-      ]
-    },
-    {
-      "id": "spi-mock23-106",
-      "number": 101,
-      "question": "Which unit is used in the measurement of dynamic range?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "MHz"
-        },
-        {
-          "letter": "B",
-          "text": "dB"
-        },
-        {
-          "letter": "C",
-          "text": "Hz"
-        },
-        {
-          "letter": "D",
-          "text": "cm"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": "Dynamic range is a ratio of amplitudes expressed in decibels. MHz and Hz are units of frequency.",
-      "category": "Image Optimization",
-      "hint": "Ratios of signal strength use a logarithmic unit.",
-      "keywords": [
-        "dynamic range"
-      ]
-    },
-    {
-      "id": "spi-mock23-107",
-      "number": 102,
-      "question": "What is the effect on the Doppler spectral waveform when sampling a vessel at greater depth?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "Increased aliasing"
-        },
-        {
-          "letter": "B",
-          "text": "Higher Doppler shift"
-        },
-        {
-          "letter": "C",
-          "text": "Higher velocity measurement"
-        },
-        {
-          "letter": "D",
-          "text": "Increase signal strength"
-        }
-      ],
-      "correctAnswer": "A",
-      "explanation": "Deeper sampling requires a lower maximum PRF, lowering the Nyquist limit and making aliasing more likely. Depth also increases attenuation, which weakens, not strengthens, the signal.",
-      "category": "Doppler",
-      "hint": "Depth limits how often pulses can be sent.",
-      "keywords": [
-        "greater depth"
-      ]
-    },
-    {
-      "id": "spi-mock23-109",
-      "number": 103,
-      "question": "How can spectral Doppler crosstalk be reduced?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "By decreasing the Doppler gain"
-        },
-        {
-          "letter": "B",
-          "text": "By increasing Doppler PRF"
-        },
-        {
-          "letter": "C",
-          "text": "By adjusting the Doppler baseline"
-        },
-        {
-          "letter": "D",
-          "text": "By decreasing the Doppler wall filter"
-        }
-      ],
-      "correctAnswer": "A",
-      "explanation": "Crosstalk (spectral mirror image) is usually caused by excessive Doppler gain and is reduced by lowering the gain or improving the angle. Moving the baseline does not remove the mirrored signal.",
-      "category": "Doppler",
-      "hint": "The mirrored spectral signal is often an overamplification effect.",
-      "keywords": [
-        "crosstalk"
-      ]
-    },
-    {
-      "id": "spi-mock23-110",
-      "number": 104,
-      "question": "What will best resolve edge shadowing due to refraction?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "Dynamic frequency filtering"
-        },
-        {
-          "letter": "B",
-          "text": "Persistence"
-        },
-        {
-          "letter": "C",
-          "text": "Coded excitation"
-        },
-        {
-          "letter": "D",
-          "text": "Spatial compounding"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": "Spatial compounding insonates from multiple angles, filling in edge shadows and other angle-dependent artifacts. Persistence averages frames from the same angle and does not remove shadows.",
-      "category": "Image Optimization",
-      "hint": "Viewing a curved surface from several angles fills in what one angle misses.",
-      "keywords": [
-        "edge shadowing"
-      ]
-    },
-    {
-      "id": "spi-mock23-111",
-      "number": 105,
-      "question": "Which setting should be adjusted to counter the effect of sound wave attenuation?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "Harmonics"
-        },
-        {
-          "letter": "B",
-          "text": "Compression"
-        },
-        {
-          "letter": "C",
-          "text": "Dynamic range"
-        },
-        {
-          "letter": "D",
-          "text": "TGC"
-        }
-      ],
-      "correctAnswer": "D",
-      "explanation": "Time gain compensation increases amplification with depth to make up for attenuation, producing uniform brightness. Compression changes contrast rather than depth-dependent brightness.",
-      "category": "Image Optimization",
-      "hint": "Attenuation increases with depth, so the fix must be depth-specific.",
-      "keywords": [
-        "attenuation"
-      ]
-    },
-    {
-      "id": "spi-mock23-112",
-      "number": 106,
-      "question": "What does the x-axis of the Doppler spectral display represent?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "Depth"
-        },
-        {
-          "letter": "B",
-          "text": "Amplitude"
-        },
-        {
-          "letter": "C",
-          "text": "Time"
-        },
-        {
-          "letter": "D",
-          "text": "Frequency"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": "The horizontal axis of the spectral display is time; the vertical axis is Doppler frequency shift (velocity), and brightness represents amplitude.",
-      "category": "Doppler",
-      "hint": "The waveform scrolls across the screen as the cardiac cycle progresses.",
-      "keywords": [
-        "x-axis"
-      ]
-    },
-    {
-      "id": "spi-mock23-113",
-      "number": 107,
-      "question": "What is required when interrogating high blood velocities at an angle closer to 0 degrees?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "Increase Doppler wall filter settings"
-        },
-        {
-          "letter": "B",
-          "text": "Decrease Doppler wall filter settings"
-        },
-        {
-          "letter": "C",
-          "text": "Increase Doppler scale setting"
-        },
-        {
-          "letter": "D",
-          "text": "Decrease Doppler scale setting"
-        }
-      ],
-      "correctAnswer": "C",
-      "explanation": "At angles near 0 degrees the cosine is near 1, so the Doppler shift is maximal; with high velocities, the scale must be increased to avoid aliasing. Decreasing the scale would cause aliasing.",
-      "category": "Doppler",
-      "hint": "Small insonation angles produce the largest Doppler shifts.",
-      "keywords": [
-        "high blood velocities"
-      ]
-    },
-    {
-      "id": "spi-mock23-115",
-      "number": 108,
-      "question": "Which spectral Doppler artifact may result from using a higher PRF?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "Mirror image"
-        },
-        {
-          "letter": "B",
-          "text": "Range ambiguity"
-        },
-        {
-          "letter": "C",
-          "text": "Spectral broadening"
-        },
-        {
-          "letter": "D",
-          "text": "Aliasing"
-        }
-      ],
-      "correctAnswer": "B",
-      "explanation": "A high PRF sends a new pulse before echoes from the deepest sample site return, creating multiple sample gates and uncertainty about the depth of the signal. Aliasing results from a low, not high, PRF.",
-      "category": "Doppler",
-      "hint": "High PRF Doppler places additional sample gates along the line.",
-      "keywords": [
-        "higher PRF"
-      ]
-    },
-    {
-      "id": "spi-x-015",
-      "number": 109,
-      "question": "A 5 MHz pulsed Doppler beam is aligned parallel (0 degrees) to blood moving at 50 cm/s toward the transducer. Using 1,540 m/s for the speed of sound, approximately what is the Doppler shift?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "3.2 kHz"
-        },
-        {
-          "letter": "B",
-          "text": "1.6 kHz"
-        },
-        {
-          "letter": "C",
-          "text": "6.5 kHz"
-        },
-        {
-          "letter": "D",
-          "text": "0.3 kHz"
-        }
-      ],
-      "category": "Doppler",
-      "correctAnswer": "A",
-      "explanation": "The Doppler equation is shift = 2 x f0 x v x cos(angle) / c = 2 x 5,000,000 Hz x 0.5 m/s x 1 / 1,540 m/s, which is about 3,250 Hz. Answering 1.6 kHz omits the factor of 2 that accounts for the round trip of the sound.",
-      "hint": "Remember the factor of 2 in the Doppler equation and keep units consistent.",
-      "keywords": [
-        "Doppler equation",
-        "Doppler shift",
-        "calculation"
-      ]
-    },
-    {
       "id": "spi-x-039",
-      "number": 110,
+      "number": 95,
       "question": "Diffuse low-level echoes appear in the lumen of an otherwise anechoic gallbladder next to bright duodenal gas, and they disappear when tissue harmonic imaging is turned on. Which artifact is most likely?",
       "options": [
         {
@@ -3306,6 +2854,486 @@
         "gallbladder",
         "harmonic imaging"
       ]
+    },
+    {
+      "id": "spi-mock23-021",
+      "number": 96,
+      "question": "What statement characterizes the primary difference between image A and image B?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Image A demonstrates a better axial resolution"
+        },
+        {
+          "letter": "B",
+          "text": "Image A demonstrates a lower overall gain setting"
+        },
+        {
+          "letter": "C",
+          "text": "Image A demonstrates a shallower field of view"
+        },
+        {
+          "letter": "D",
+          "text": "Image A demonstrates a wider scale of contrast"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Image A appears grayer and flatter with more intermediate shades, while image B is high contrast with darker blacks and brighter whites, indicating image A has a wider dynamic range. Both images have the same depth, and image A is not uniformly darker, so gain is not the difference.",
+      "category": "Image Optimization",
+      "hint": "Compare the number of gray shades between the brightest and darkest echoes in each image.",
+      "keywords": [
+        "image A and image B"
+      ],
+      "imageUrl": "/images/spi/sim/q021.jpg",
+      "imageCaption": "Simulated teaching image: side-by-side grayscale images labeled A and B"
+    },
+    {
+      "id": "spi-mock23-030",
+      "number": 97,
+      "question": "Which setting is the most likely cause of the artifact displayed in this image?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Color gain set too low"
+        },
+        {
+          "letter": "B",
+          "text": "Color gain set too high"
+        },
+        {
+          "letter": "C",
+          "text": "Velocity scale set too high"
+        },
+        {
+          "letter": "D",
+          "text": "Velocity scale set too low"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "The center of the vessel wraps from the bright end of the red scale directly into the bright end of the blue scale without passing through black, which is aliasing caused by a velocity scale (PRF) set too low. Gain too high would cause color bleeding outside the vessel instead.",
+      "category": "Doppler",
+      "hint": "Check whether the color change in the vessel passes through black or jumps between the brightest hues.",
+      "keywords": [
+        "artifact"
+      ],
+      "imageUrl": "/images/spi/sim/q030.jpg",
+      "imageCaption": "Simulated teaching image: color Doppler image of a vessel in long axis"
+    },
+    {
+      "id": "spi-mock23-033",
+      "number": 98,
+      "question": "Which adjustment would eliminate the Doppler artifact in this image?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increase the color gain"
+        },
+        {
+          "letter": "B",
+          "text": "Invert the color Doppler"
+        },
+        {
+          "letter": "C",
+          "text": "Increase the size of color box"
+        },
+        {
+          "letter": "D",
+          "text": "Increase the PRF"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Random color speckles scattered through solid tissue represent flash or noise from tissue motion picked up at a low velocity scale; increasing the PRF (scale) suppresses these low-velocity signals. Increasing color gain would add more noise.",
+      "category": "Doppler",
+      "hint": "Low-velocity tissue motion signals become less visible as the color velocity range widens.",
+      "keywords": [
+        "Doppler artifact"
+      ],
+      "imageUrl": "/images/spi/sim/q033.jpg",
+      "imageCaption": "Simulated teaching image: color Doppler image of the liver"
+    },
+    {
+      "id": "spi-mock23-037",
+      "number": 99,
+      "question": "Which adjustment would improve the display of color flow in this normal vessel?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increase color scale"
+        },
+        {
+          "letter": "B",
+          "text": "Decrease color gain"
+        },
+        {
+          "letter": "C",
+          "text": "Change Doppler angle to flow"
+        },
+        {
+          "letter": "D",
+          "text": "Adjust color box size"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The vessel runs parallel to the transducer face and the color box is not steered, so the beam meets flow near 90 degrees, giving patchy mixed red and blue signals; steering the box or heel-toeing to obtain an angle below 90 degrees fixes this. Increasing the scale would further reduce color filling.",
+      "category": "Doppler",
+      "hint": "Doppler shift depends on the cosine of the angle between the beam and flow.",
+      "keywords": [
+        "normal vessel"
+      ],
+      "imageUrl": "/images/spi/sim/q037.jpg",
+      "imageCaption": "Simulated teaching image: color Doppler image of a vessel imaged with a linear transducer"
+    },
+    {
+      "id": "spi-mock23-116",
+      "number": 100,
+      "question": "Which target group is used to evaluate transverse measurement accuracy in this tissue-mimicking phantom image?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A"
+        },
+        {
+          "letter": "B",
+          "text": "B"
+        },
+        {
+          "letter": "C",
+          "text": "C"
+        },
+        {
+          "letter": "D",
+          "text": "D"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Horizontal (transverse) distance accuracy is tested with a row of pin targets arranged side by side at the same depth, which corresponds to group D. Group B contains anechoic cyst targets used for contrast or cyst evaluation.",
+      "category": "Image Optimization",
+      "hint": "Transverse measurements are made perpendicular to the beam, across a row of targets at one depth.",
+      "keywords": [
+        "transverse measurement accuracy"
+      ],
+      "imageUrl": "/images/spi/sim/q116.jpg",
+      "imageCaption": "Simulated teaching image: tissue-mimicking phantom image with target groups labeled A to D"
+    },
+    {
+      "id": "spi-mock23-117",
+      "number": 101,
+      "question": "In this image, if the acoustic velocity is 1450 m/s in Medium 1 and 1560 m/s in Medium 2, which arrow represents the most likely direction of the sound wave in the second medium?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1"
+        },
+        {
+          "letter": "B",
+          "text": "2"
+        },
+        {
+          "letter": "C",
+          "text": "3"
+        },
+        {
+          "letter": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Because propagation speed increases from medium 1 to medium 2 at oblique incidence, the transmitted beam bends away from the normal, so the transmission angle is greater than the incident angle (arrow 4). Arrow 3 continues straight, which would require equal speeds.",
+      "category": "Ultrasound Physics",
+      "hint": "By Snell's law, sound bends away from the normal when entering a faster medium.",
+      "keywords": [
+        "Medium 2"
+      ],
+      "imageUrl": "/images/spi/sim/q117.jpg",
+      "imageCaption": "Simulated teaching image: diagram of a sound beam crossing from Medium 1 into Medium 2 with numbered arrows"
+    },
+    {
+      "id": "spi-mock23-118",
+      "number": 102,
+      "question": "What adjustment is needed to visualize the borders of the anatomical structures in the image?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decrease depth"
+        },
+        {
+          "letter": "B",
+          "text": "Increase sector width"
+        },
+        {
+          "letter": "C",
+          "text": "Increase dynamic range"
+        },
+        {
+          "letter": "D",
+          "text": "Lower focal zone"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The organ extends to the lateral edges of the narrow sector, so widening the sector is needed to include its borders. Decreasing depth would magnify the anatomy and cut off even more.",
+      "category": "Image Optimization",
+      "hint": "Check whether the anatomy fits inside the lateral edges of the image.",
+      "keywords": [
+        "borders of the anatomical structures"
+      ],
+      "imageUrl": "/images/spi/sim/q118.jpg",
+      "imageCaption": "Simulated teaching image: sector image of an abdominal organ"
+    },
+    {
+      "id": "spi-mock23-119",
+      "number": 103,
+      "question": "Which adjustment would improve the ability to accurately measure the peak velocity in this waveform?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Decrease Doppler scale"
+        },
+        {
+          "letter": "B",
+          "text": "Move baseline down"
+        },
+        {
+          "letter": "C",
+          "text": "Increase transmit frequency"
+        },
+        {
+          "letter": "D",
+          "text": "Adjust wall filter"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The systolic peaks wrap around to the bottom of the display (aliasing); lowering the baseline gives more room above it so the peaks can be displayed and measured. Decreasing the scale or increasing transmit frequency would worsen aliasing.",
+      "category": "Doppler",
+      "hint": "Note where the tops of the systolic peaks are displayed.",
+      "keywords": [
+        "peak velocity"
+      ],
+      "imageUrl": "/images/spi/sim/q119.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler waveform"
+    },
+    {
+      "id": "spi-mock23-120",
+      "number": 104,
+      "question": "Which type of array transducer produced this image?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Linear"
+        },
+        {
+          "letter": "B",
+          "text": "Phased"
+        },
+        {
+          "letter": "C",
+          "text": "Curvilinear"
+        },
+        {
+          "letter": "D",
+          "text": "Endocavity"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The image has a curved top and a diverging sector shape, typical of a curvilinear array. A phased array image comes to a narrow point at the top, and a linear array produces a rectangle.",
+      "category": "Transducers",
+      "hint": "Look at the shape of the top of the image.",
+      "keywords": [
+        "array transducer"
+      ],
+      "imageUrl": "/images/spi/sim/q120.jpg",
+      "imageCaption": "Simulated teaching image: grayscale ultrasound image"
+    },
+    {
+      "id": "spi-mock23-121",
+      "number": 105,
+      "question": "In this image obtained from a tissue-mimicking phantom, which area of the sector is used to evaluate the dead zone?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A"
+        },
+        {
+          "letter": "B",
+          "text": "B"
+        },
+        {
+          "letter": "C",
+          "text": "C"
+        },
+        {
+          "letter": "D",
+          "text": "D"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "The dead zone is the region immediately adjacent to the transducer face where imaging is not possible, labeled A at the very top of the sector. The deeper regions are used for penetration and resolution testing.",
+      "category": "Image Optimization",
+      "hint": "The dead zone lies closest to the transducer.",
+      "keywords": [
+        "dead zone"
+      ],
+      "imageUrl": "/images/spi/sim/q121.jpg",
+      "imageCaption": "Simulated teaching image: tissue-mimicking phantom image with regions labeled A to D"
+    },
+    {
+      "id": "spi-mock23-122",
+      "number": 106,
+      "question": "Which color control adjustment caused the change from image A to image B?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Map"
+        },
+        {
+          "letter": "B",
+          "text": "Velocity scale"
+        },
+        {
+          "letter": "C",
+          "text": "Wall filter"
+        },
+        {
+          "letter": "D",
+          "text": "Color packet size"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Image B shows aliasing (wraparound into blue in the center of the vessel) that is absent in image A, which results from lowering the velocity scale. A color map change would alter colors uniformly rather than creating wraparound in the fastest flow.",
+      "category": "Doppler",
+      "hint": "Compare where the color reverses within the vessel lumen.",
+      "keywords": [
+        "image A to image B"
+      ],
+      "imageUrl": "/images/spi/sim/q122.jpg",
+      "imageCaption": "Simulated teaching image: color Doppler images labeled A and B of the same vessel"
+    },
+    {
+      "id": "spi-mock23-123",
+      "number": 107,
+      "question": "Which Doppler control was used to remove the echoes near the arrows in this image?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Velocity scale"
+        },
+        {
+          "letter": "B",
+          "text": "Gain"
+        },
+        {
+          "letter": "C",
+          "text": "Baseline"
+        },
+        {
+          "letter": "D",
+          "text": "Wall filter"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Low-frequency, high-amplitude echoes along the baseline come from vessel wall and tissue motion and are removed by the wall filter. Baseline only shifts the display and does not remove signals.",
+      "category": "Doppler",
+      "hint": "The echoes indicated lie at very low frequency shifts near the baseline.",
+      "keywords": [
+        "near the arrows"
+      ],
+      "imageUrl": "/images/spi/sim/q123.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler waveform with arrows"
+    },
+    {
+      "id": "spi-mock23-124",
+      "number": 108,
+      "question": "Which transducer was most likely used to create this image?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Curvilinear"
+        },
+        {
+          "letter": "B",
+          "text": "Endocavity"
+        },
+        {
+          "letter": "C",
+          "text": "Phased array"
+        },
+        {
+          "letter": "D",
+          "text": "Linear array"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "The wide curved top and sector shape, with a deep abdominal field of view, are typical of a curvilinear array. A phased array image has a pointed apex and a linear array image is rectangular.",
+      "category": "Transducers",
+      "hint": "Look at the shape of the near field at the top of the image.",
+      "keywords": [
+        "transducer"
+      ],
+      "imageUrl": "/images/spi/sim/q124.jpg",
+      "imageCaption": "Simulated teaching image: abdominal ultrasound image with color Doppler"
+    },
+    {
+      "id": "spi-mock23-125",
+      "number": 109,
+      "question": "Based on this image, which spectral Doppler adjustment should be used to obtain a better Doppler waveform?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Angle correct to 0 degrees"
+        },
+        {
+          "letter": "B",
+          "text": "Change the angle of insonation"
+        },
+        {
+          "letter": "C",
+          "text": "Adjust the Doppler gain setting"
+        },
+        {
+          "letter": "D",
+          "text": "Increase the velocity scale"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The Doppler beam is nearly perpendicular to the vessel, producing a weak bidirectional signal; steering or heel-toeing to an angle of 60 degrees or less improves the waveform. Angle correction only changes the velocity calculation and cannot fix a 90-degree insonation.",
+      "category": "Doppler",
+      "hint": "Look at the angle between the Doppler cursor and the vessel.",
+      "keywords": [
+        "better Doppler waveform"
+      ],
+      "imageUrl": "/images/spi/sim/q125.jpg",
+      "imageCaption": "Simulated teaching image: duplex image with spectral Doppler waveform"
+    },
+    {
+      "id": "spi-mock23-126",
+      "number": 110,
+      "question": "Which adjustment would correct the color Doppler artifact seen in this image of a normal vessel positioned at the level of the focus?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increase scale"
+        },
+        {
+          "letter": "B",
+          "text": "Decrease scale"
+        },
+        {
+          "letter": "C",
+          "text": "Increase gain"
+        },
+        {
+          "letter": "D",
+          "text": "Decrease gain"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "The vessel shows a mosaic of colors throughout, consistent with aliasing from a scale set too low; increasing the scale raises the Nyquist limit. Decreasing gain would not remove wraparound.",
+      "category": "Doppler",
+      "hint": "Check whether the color pattern reflects wraparound rather than spill outside the vessel.",
+      "keywords": [
+        "color Doppler artifact"
+      ],
+      "imageUrl": "/images/spi/sim/q126.jpg",
+      "imageCaption": "Simulated teaching image: color Doppler image of a vessel in long axis"
     }
   ],
   "exam2": [
@@ -11395,6 +11423,458 @@
       "keywords": [
         "Axial resolution",
         "Spatial pulse length"
+      ]
+    },
+    {
+      "id": "spi-mock23-093",
+      "number": 21,
+      "question": "Which machine setting could cause aliasing to occur?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Doppler scale too high"
+        },
+        {
+          "letter": "B",
+          "text": "Doppler scale too low"
+        },
+        {
+          "letter": "C",
+          "text": "Doppler gain too high"
+        },
+        {
+          "letter": "D",
+          "text": "Doppler gain too low"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "A low scale means a low PRF and low Nyquist limit, so higher velocities alias. Gain affects brightness, not the Nyquist limit.",
+      "category": "Doppler",
+      "hint": "Aliasing occurs when the Doppler shift exceeds half the PRF.",
+      "keywords": [
+        "aliasing"
+      ]
+    },
+    {
+      "id": "spi-mock23-098",
+      "number": 22,
+      "question": "Which situation can cause color Doppler noise to override anechoic or hypoechoic areas?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Color packet size set too low"
+        },
+        {
+          "letter": "B",
+          "text": "Color PRF set too high"
+        },
+        {
+          "letter": "C",
+          "text": "Color priority is set too low"
+        },
+        {
+          "letter": "D",
+          "text": "Color gain set too high"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Excessive color gain amplifies noise until random color appears in anechoic or hypoechoic regions without flow. A high PRF would reduce color display.",
+      "category": "Doppler",
+      "hint": "Random color without flow is an amplification problem.",
+      "keywords": [
+        "color Doppler noise"
+      ]
+    },
+    {
+      "id": "spi-mock23-102",
+      "number": 23,
+      "question": "Which method of sanitizing the transducer will damage the PZT crystal?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bleach"
+        },
+        {
+          "letter": "B",
+          "text": "Glutaraldehyde"
+        },
+        {
+          "letter": "C",
+          "text": "Alcohol"
+        },
+        {
+          "letter": "D",
+          "text": "Autoclave"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Autoclaving heats the transducer above the Curie temperature, depolarizing PZT and destroying its piezoelectric properties. Glutaraldehyde is an approved high-level disinfectant for many probes.",
+      "category": "Transducers",
+      "hint": "PZT loses its piezoelectric properties above a critical temperature.",
+      "keywords": [
+        "PZT crystal"
+      ]
+    },
+    {
+      "id": "spi-mock23-103",
+      "number": 24,
+      "question": "What effect does a small aperture have on a sound beam?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lengthen the near zone"
+        },
+        {
+          "letter": "B",
+          "text": "Shorten the near zone"
+        },
+        {
+          "letter": "C",
+          "text": "Increase attenuation"
+        },
+        {
+          "letter": "D",
+          "text": "Decrease attenuation"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Near zone length is proportional to the square of the aperture diameter, so a smaller aperture produces a shorter near zone (and more far-field divergence). Attenuation depends on frequency and tissue, not aperture.",
+      "category": "Transducers",
+      "hint": "Near zone length depends on diameter squared.",
+      "keywords": [
+        "small aperture"
+      ]
+    },
+    {
+      "id": "spi-mock23-104",
+      "number": 25,
+      "question": "Which statement is true about the physical properties of sound?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Frequency is inversely related to wavelength"
+        },
+        {
+          "letter": "B",
+          "text": "Propagation speed is directly related to frequency"
+        },
+        {
+          "letter": "C",
+          "text": "Amplitude is inversely related to wavelength"
+        },
+        {
+          "letter": "D",
+          "text": "Frequency is directly related to amplitude"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "In a given medium, wavelength equals propagation speed divided by frequency, so frequency and wavelength are inversely related. Propagation speed is determined by the medium, not frequency.",
+      "category": "Ultrasound Physics",
+      "hint": "Use the wave equation: speed equals frequency times wavelength.",
+      "keywords": [
+        "physical properties of sound"
+      ]
+    },
+    {
+      "id": "spi-mock23-105",
+      "number": 26,
+      "question": "During a 3D volume acquisition the quality of the image is most dependent upon which factor?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Number of slices acquired"
+        },
+        {
+          "letter": "B",
+          "text": "Power output"
+        },
+        {
+          "letter": "C",
+          "text": "Rendering"
+        },
+        {
+          "letter": "D",
+          "text": "Speed of post processing compression"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "The more closely spaced 2D slices acquired in the volume, the more data available and the better the reconstructed image quality. Rendering only displays the data that was acquired.",
+      "category": "Image Optimization",
+      "hint": "Volume reconstruction quality depends on the density of the acquired data.",
+      "keywords": [
+        "3D volume acquisition"
+      ]
+    },
+    {
+      "id": "spi-mock23-106",
+      "number": 27,
+      "question": "Which unit is used in the measurement of dynamic range?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "MHz"
+        },
+        {
+          "letter": "B",
+          "text": "dB"
+        },
+        {
+          "letter": "C",
+          "text": "Hz"
+        },
+        {
+          "letter": "D",
+          "text": "cm"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dynamic range is a ratio of amplitudes expressed in decibels. MHz and Hz are units of frequency.",
+      "category": "Image Optimization",
+      "hint": "Ratios of signal strength use a logarithmic unit.",
+      "keywords": [
+        "dynamic range"
+      ]
+    },
+    {
+      "id": "spi-mock23-107",
+      "number": 28,
+      "question": "What is the effect on the Doppler spectral waveform when sampling a vessel at greater depth?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increased aliasing"
+        },
+        {
+          "letter": "B",
+          "text": "Higher Doppler shift"
+        },
+        {
+          "letter": "C",
+          "text": "Higher velocity measurement"
+        },
+        {
+          "letter": "D",
+          "text": "Increase signal strength"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Deeper sampling requires a lower maximum PRF, lowering the Nyquist limit and making aliasing more likely. Depth also increases attenuation, which weakens, not strengthens, the signal.",
+      "category": "Doppler",
+      "hint": "Depth limits how often pulses can be sent.",
+      "keywords": [
+        "greater depth"
+      ]
+    },
+    {
+      "id": "spi-mock23-109",
+      "number": 29,
+      "question": "How can spectral Doppler crosstalk be reduced?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "By decreasing the Doppler gain"
+        },
+        {
+          "letter": "B",
+          "text": "By increasing Doppler PRF"
+        },
+        {
+          "letter": "C",
+          "text": "By adjusting the Doppler baseline"
+        },
+        {
+          "letter": "D",
+          "text": "By decreasing the Doppler wall filter"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Crosstalk (spectral mirror image) is usually caused by excessive Doppler gain and is reduced by lowering the gain or improving the angle. Moving the baseline does not remove the mirrored signal.",
+      "category": "Doppler",
+      "hint": "The mirrored spectral signal is often an overamplification effect.",
+      "keywords": [
+        "crosstalk"
+      ]
+    },
+    {
+      "id": "spi-mock23-110",
+      "number": 30,
+      "question": "What will best resolve edge shadowing due to refraction?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Dynamic frequency filtering"
+        },
+        {
+          "letter": "B",
+          "text": "Persistence"
+        },
+        {
+          "letter": "C",
+          "text": "Coded excitation"
+        },
+        {
+          "letter": "D",
+          "text": "Spatial compounding"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Spatial compounding insonates from multiple angles, filling in edge shadows and other angle-dependent artifacts. Persistence averages frames from the same angle and does not remove shadows.",
+      "category": "Image Optimization",
+      "hint": "Viewing a curved surface from several angles fills in what one angle misses.",
+      "keywords": [
+        "edge shadowing"
+      ]
+    },
+    {
+      "id": "spi-mock23-111",
+      "number": 31,
+      "question": "Which setting should be adjusted to counter the effect of sound wave attenuation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Harmonics"
+        },
+        {
+          "letter": "B",
+          "text": "Compression"
+        },
+        {
+          "letter": "C",
+          "text": "Dynamic range"
+        },
+        {
+          "letter": "D",
+          "text": "TGC"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Time gain compensation increases amplification with depth to make up for attenuation, producing uniform brightness. Compression changes contrast rather than depth-dependent brightness.",
+      "category": "Image Optimization",
+      "hint": "Attenuation increases with depth, so the fix must be depth-specific.",
+      "keywords": [
+        "attenuation"
+      ]
+    },
+    {
+      "id": "spi-mock23-112",
+      "number": 32,
+      "question": "What does the x-axis of the Doppler spectral display represent?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Depth"
+        },
+        {
+          "letter": "B",
+          "text": "Amplitude"
+        },
+        {
+          "letter": "C",
+          "text": "Time"
+        },
+        {
+          "letter": "D",
+          "text": "Frequency"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "The horizontal axis of the spectral display is time; the vertical axis is Doppler frequency shift (velocity), and brightness represents amplitude.",
+      "category": "Doppler",
+      "hint": "The waveform scrolls across the screen as the cardiac cycle progresses.",
+      "keywords": [
+        "x-axis"
+      ]
+    },
+    {
+      "id": "spi-mock23-113",
+      "number": 33,
+      "question": "What is required when interrogating high blood velocities at an angle closer to 0 degrees?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Increase Doppler wall filter settings"
+        },
+        {
+          "letter": "B",
+          "text": "Decrease Doppler wall filter settings"
+        },
+        {
+          "letter": "C",
+          "text": "Increase Doppler scale setting"
+        },
+        {
+          "letter": "D",
+          "text": "Decrease Doppler scale setting"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "At angles near 0 degrees the cosine is near 1, so the Doppler shift is maximal; with high velocities, the scale must be increased to avoid aliasing. Decreasing the scale would cause aliasing.",
+      "category": "Doppler",
+      "hint": "Small insonation angles produce the largest Doppler shifts.",
+      "keywords": [
+        "high blood velocities"
+      ]
+    },
+    {
+      "id": "spi-mock23-115",
+      "number": 34,
+      "question": "Which spectral Doppler artifact may result from using a higher PRF?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Mirror image"
+        },
+        {
+          "letter": "B",
+          "text": "Range ambiguity"
+        },
+        {
+          "letter": "C",
+          "text": "Spectral broadening"
+        },
+        {
+          "letter": "D",
+          "text": "Aliasing"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "A high PRF sends a new pulse before echoes from the deepest sample site return, creating multiple sample gates and uncertainty about the depth of the signal. Aliasing results from a low, not high, PRF.",
+      "category": "Doppler",
+      "hint": "High PRF Doppler places additional sample gates along the line.",
+      "keywords": [
+        "higher PRF"
+      ]
+    },
+    {
+      "id": "spi-x-015",
+      "number": 35,
+      "question": "A 5 MHz pulsed Doppler beam is aligned parallel (0 degrees) to blood moving at 50 cm/s toward the transducer. Using 1,540 m/s for the speed of sound, approximately what is the Doppler shift?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "3.2 kHz"
+        },
+        {
+          "letter": "B",
+          "text": "1.6 kHz"
+        },
+        {
+          "letter": "C",
+          "text": "6.5 kHz"
+        },
+        {
+          "letter": "D",
+          "text": "0.3 kHz"
+        }
+      ],
+      "category": "Doppler",
+      "correctAnswer": "A",
+      "explanation": "The Doppler equation is shift = 2 x f0 x v x cos(angle) / c = 2 x 5,000,000 Hz x 0.5 m/s x 1 / 1,540 m/s, which is about 3,250 Hz. Answering 1.6 kHz omits the factor of 2 that accounts for the round trip of the sound.",
+      "hint": "Remember the factor of 2 in the Doppler equation and keep units consistent.",
+      "keywords": [
+        "Doppler equation",
+        "Doppler shift",
+        "calculation"
       ]
     }
   ]

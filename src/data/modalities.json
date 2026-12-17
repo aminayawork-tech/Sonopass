@@ -54,7 +54,7 @@
       "color": "blue",
       "gradient": "from-blue-500 to-blue-600",
       "enabled": true,
-      "questionCount": 372,
+      "questionCount": 389,
       "examModes": [
         {
           "id": "quick-10",
