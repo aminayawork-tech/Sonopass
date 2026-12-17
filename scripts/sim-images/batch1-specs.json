@@ -1,0 +1,942 @@
+[
+ {
+  "id": "vasc-m1-012",
+  "exam": "exam1",
+  "question": "The left vertebral artery spectral waveform is shown, with antegrade (cephalad) flow displayed above the baseline. The left brachial pressure is 40 mmHg lower than the right. How is this vertebral flow pattern best classified?",
+  "caption": "Spectral Doppler of the left vertebral artery",
+  "scene": {
+   "type": "spectral",
+   "title": "LT VERT",
+   "waveform": "steal-complete",
+   "psv": 45,
+   "edv": 12,
+   "scale": 80,
+   "angle": 60,
+   "readout": [],
+   "aliasing": false,
+   "broadening": false,
+   "baseline": "middle"
+  },
+  "why": "Fully reversed flow through the whole cycle with no antegrade component is a complete steal; the partial-steal distractor remains plausible until the trace is read.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-m1-017",
+  "exam": "exam1",
+  "question": "The spectral waveform shown was obtained from the right common carotid artery; the left CCA shows the same pattern, and no carotid plaque is seen. Which condition most likely explains this pattern?",
+  "caption": "Spectral Doppler of the right common carotid artery",
+  "scene": {
+   "type": "spectral",
+   "title": "RT CCA",
+   "waveform": "reversed-diastolic",
+   "psv": 110,
+   "edv": 20,
+   "scale": 150,
+   "angle": 60,
+   "readout": [],
+   "aliasing": false,
+   "broadening": false,
+   "baseline": "middle"
+  },
+  "why": "A sharp systolic peak with holodiastolic reversal in both CCAs points to severe aortic regurgitation; the student must recognise the reversal on the trace.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-x-016",
+  "exam": "exam1",
+  "question": "A dialysis patient has a high-flow left brachiocephalic arteriovenous fistula. The left vertebral artery waveform is shown, with antegrade flow displayed above the baseline. The left subclavian artery has no visible stenosis and shows high-velocity, low-resistance flow. What is the most likely explanation?",
+  "caption": "Spectral Doppler of the left vertebral artery",
+  "scene": {
+   "type": "spectral",
+   "title": "LT VERT",
+   "waveform": "steal-partial",
+   "psv": 50,
+   "edv": 15,
+   "scale": 80,
+   "angle": 60,
+   "readout": [],
+   "aliasing": false,
+   "broadening": false,
+   "baseline": "middle"
+  },
+  "why": "The mid-systolic notch/partial reversal with antegrade diastole is the transitional steal pattern; the fistula context still drives answer A.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-x-053",
+  "exam": "exam1",
+  "question": "The low-level linear echoes indicated by the arrow in the near-field lumen of the common carotid artery stay at the same depth when the vessel moves, fade when the transducer angle is changed, and color fills the area. What do these echoes most likely represent?",
+  "caption": "Gray-scale long-axis image of the right common carotid artery",
+  "scene": {
+   "type": "bmode-artifact",
+   "title": "RT CCA LONG",
+   "artifact": "reverberation",
+   "probe": "linear",
+   "arrows": [
+    [
+     0.56,
+     0.52
+    ]
+   ]
+  },
+  "why": "Shows the parallel, equally spaced near-field echoes so the student identifies them visually; the behaviour clues stay in the stem and the answer is unchanged.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-m1-062",
+  "exam": "exam1",
+  "question": "Both common femoral veins are compressible, and both show the Doppler signal in the image, which does not change even with deep breathing. Where is the obstruction most likely located?",
+  "caption": "Spectral Doppler of the right common femoral vein",
+  "scene": {
+   "type": "spectral",
+   "title": "RT CFV",
+   "waveform": "venous-continuous",
+   "psv": 20,
+   "edv": 15,
+   "scale": 50,
+   "angle": 60,
+   "readout": [],
+   "aliasing": false,
+   "broadening": false,
+   "baseline": "high"
+  },
+  "why": "A continuous, non-phasic venous trace bilaterally indicates a central (IVC) obstruction; the image replaces the words 'continuous, nonphasic'.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-m1-079",
+  "exam": "exam1",
+  "question": "The image shows the great saphenous vein at the saphenofemoral junction during a standing reflux exam, with calf compression and release. How should this result be interpreted?",
+  "caption": "Spectral Doppler of the great saphenous vein at the saphenofemoral junction, standing",
+  "scene": {
+   "type": "spectral",
+   "title": "RT GSV SFJ",
+   "waveform": "venous-reflux",
+   "psv": 30,
+   "edv": 25,
+   "scale": 60,
+   "angle": 60,
+   "readout": [
+    "Reflux 0.7 s"
+   ],
+   "aliasing": false,
+   "broadening": false,
+   "baseline": "middle"
+  },
+  "why": "Augmentation then retrograde flow with a 0.7 s readout exceeds the 0.5 s superficial cut-off, keeping answer D.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-m1-085",
+  "exam": "exam1",
+  "question": "The common femoral artery waveform shown was obtained on the right, and the left side looks the same. What is the most likely location of disease?",
+  "caption": "Spectral Doppler of the right common femoral artery",
+  "scene": {
+   "type": "spectral",
+   "title": "RT CFA",
+   "waveform": "tardus-parvus",
+   "psv": 45,
+   "edv": 12,
+   "scale": 120,
+   "angle": 60,
+   "readout": [],
+   "aliasing": false,
+   "broadening": false,
+   "baseline": "low"
+  },
+  "why": "A bilateral monophasic, delayed-upstroke CFA waveform means inflow (aortoiliac) disease; the student must read the upstroke from the trace.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-x-112",
+  "exam": "exam1",
+  "question": "Five months after a femoral-popliteal vein bypass, surveillance duplex at a mid-graft valve site gives the values shown in the image. What is the most appropriate recommendation?",
+  "caption": "Spectral Doppler at a mid-graft valve site, femoral-popliteal vein bypass",
+  "scene": {
+   "type": "spectral",
+   "title": "MID GRAFT",
+   "waveform": "stenotic",
+   "psv": 380,
+   "edv": 90,
+   "scale": 450,
+   "angle": 60,
+   "readout": [
+    "PSV 380 cm/s",
+    "Vr 4.2",
+    "Graft PSV 40 cm/s"
+   ],
+   "aliasing": false,
+   "broadening": true,
+   "baseline": "low"
+  },
+  "why": "PSV > 300, Vr > 3.5 and low graft velocity on the readout define a high-risk graft stenosis, so the answer stays prompt revision.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-x-110",
+  "exam": "exam1",
+  "question": "The day after a transradial cardiac catheterization, the radial pulse cannot be felt at the wrist, but the hand is warm and pink. The color image of the radial artery at the puncture site is shown, and the radial artery just distal to it at the wrist has reversed flow. What do these findings indicate?",
+  "caption": "Color Doppler of the right radial artery at the puncture site",
+  "scene": {
+   "type": "color-long",
+   "title": "RT RADIAL A",
+   "finding": "thrombus-occlusive",
+   "scale": 20,
+   "toward": 1,
+   "readout": []
+  },
+  "why": "Echoes filling the lumen with no colour show the occlusion; the distal reversed flow stays in the stem, so the palmar-arch answer B is unchanged.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-x-092",
+  "exam": "exam1",
+  "question": "A 38-year-old patient who injects drugs has fever and a tender, warm, pulsatile right groin mass. Blood cultures grow Staphylococcus aureus. Duplex of the common femoral artery is shown, and there is surrounding soft-tissue edema. What is the most likely diagnosis?",
+  "caption": "Color Doppler of the right common femoral artery",
+  "scene": {
+   "type": "color-long",
+   "title": "RT CFA",
+   "finding": "pseudoaneurysm",
+   "scale": 40,
+   "toward": 1,
+   "readout": []
+  },
+  "why": "The sac with yin-yang flow and a neck shows the arterial outpouching; the infection history still makes 'mycotic aneurysm or pseudoaneurysm' the answer.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-x-174",
+  "exam": "exam1",
+  "question": "An asymptomatic 71-year-old man has the infrarenal abdominal aortic aneurysm shown. Under Society for Vascular Surgery guidelines, what is the recommended ultrasound surveillance interval?",
+  "caption": "Transverse image of the infrarenal abdominal aorta with calipers",
+  "scene": {
+   "type": "aorta",
+   "view": "trans",
+   "diameter_cm": 4.3,
+   "thrombus": false,
+   "calipers": true,
+   "title": "AORTA TRV"
+  },
+  "why": "The student reads the 4.3 cm caliper measurement and applies the 4.0-4.9 cm yearly surveillance rule.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-x-221",
+  "exam": "exam1",
+  "question": "The image shows an abdominal aortic aneurysm measured on ultrasound, but catheter angiography shows the aorta as only mildly dilated. What is the most likely explanation?",
+  "caption": "Transverse image of the abdominal aorta with calipers",
+  "scene": {
+   "type": "aorta",
+   "view": "trans",
+   "diameter_cm": 5.4,
+   "thrombus": true,
+   "calipers": true,
+   "title": "AORTA TRV"
+  },
+  "why": "A 5.4 cm outer-wall measurement with mural thrombus around a smaller lumen explains the angiographic underestimate, keeping answer C.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-x-001",
+  "exam": "exam2",
+  "question": "A 79-year-old man with a harsh systolic murmur has a carotid duplex exam. The waveform shown was recorded in the right common carotid artery, and the left CCA, both ICAs and both vertebral arteries look the same. No significant plaque is seen. What is the most likely explanation?",
+  "caption": "Spectral Doppler of the right common carotid artery",
+  "scene": {
+   "type": "spectral",
+   "title": "RT CCA MID",
+   "waveform": "tardus-parvus",
+   "psv": 45,
+   "edv": 15,
+   "scale": 100,
+   "angle": 60,
+   "readout": [
+    "PSV 45 cm/s",
+    "EDV 15 cm/s"
+   ],
+   "aliasing": false,
+   "broadening": false
+  },
+  "why": "A tardus-parvus CCA trace that is symmetric bilaterally with no plaque points to a central cause, severe aortic stenosis.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-x-007",
+  "exam": "exam2",
+  "question": "A patient with a known type A aortic dissection has a carotid duplex exam. Based on the color Doppler image of the right common carotid artery shown, what is the most likely diagnosis?",
+  "caption": "Color Doppler, right common carotid artery, long axis",
+  "scene": {
+   "type": "color-long",
+   "title": "RT CCA",
+   "finding": "dissection-flap",
+   "scale": 40,
+   "toward": 1,
+   "readout": []
+  },
+  "why": "The generator's dissection-flap finding shows the thin intraluminal line with two differently coloured channels described in the stem.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-x-015",
+  "exam": "exam2",
+  "question": "A patient had coronary bypass with the left internal mammary artery grafted to the LAD. He now has chest pain when he works with his left arm. The left brachial pressure is 45 mmHg lower than the right, and the left vertebral artery waveform is shown. Which phenomenon best explains his chest pain?",
+  "caption": "Spectral Doppler of the left vertebral artery",
+  "scene": {
+   "type": "spectral",
+   "title": "LT VERT",
+   "waveform": "steal-complete",
+   "psv": 50,
+   "edv": 15,
+   "scale": 80,
+   "angle": 60,
+   "readout": [],
+   "aliasing": false,
+   "broadening": false
+  },
+  "why": "The learner must recognise fully reversed vertebral flow (subclavian steal) and link it to the LIMA graft; answer unchanged.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-m2-029",
+  "exam": "exam2",
+  "question": "Using the simplified Bernoulli equation and the peak jet velocity measured in the image, what is the estimated pressure gradient across this stenosis, assuming the proximal velocity is negligible?",
+  "caption": "Spectral Doppler at the site of a stenosis",
+  "scene": {
+   "type": "spectral",
+   "title": "LT SFA MID",
+   "waveform": "stenotic",
+   "psv": 300,
+   "edv": 80,
+   "scale": 400,
+   "angle": 60,
+   "readout": [
+    "PSV 300 cm/s"
+   ],
+   "aliasing": false,
+   "broadening": true
+  },
+  "why": "PSV 300 cm/s = 3 m/s on the readout; 4 x 3^2 = 36 mmHg, same answer, but the learner must convert units from the display.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-x-089",
+  "exam": "exam2",
+  "question": "Eight years after an aortobifemoral bypass, a patient has a painless, pulsatile left groin mass. Based on the color Doppler image at the femoral anastomosis shown, what is the most likely diagnosis?",
+  "caption": "Color Doppler, left femoral anastomosis, long axis",
+  "scene": {
+   "type": "color-long",
+   "title": "LT FEM ANAST",
+   "finding": "pseudoaneurysm",
+   "scale": 40,
+   "toward": 1,
+   "readout": []
+  },
+  "why": "Sac with yin-yang colour and a neck at the anastomosis is the classic registry image; distractors (seroma, AVF, occlusion) look different.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-m2-047",
+  "exam": "exam2",
+  "question": "Renal duplex shows the waveform pictured in the right kidney segmental arteries. The left kidney segmental arteries have a sharp upstroke with an acceleration time of 0.04 s. What is the most likely explanation?",
+  "caption": "Spectral Doppler of a right renal segmental artery",
+  "scene": {
+   "type": "spectral",
+   "title": "RT KID SEG A",
+   "waveform": "tardus-parvus",
+   "psv": 25,
+   "edv": 10,
+   "scale": 60,
+   "angle": 0,
+   "readout": [
+    "AT 0.12 s"
+   ],
+   "aliasing": false,
+   "broadening": false
+  },
+  "why": "Tardus-parvus with AT 0.12 s on the image indicates proximal (main renal artery) stenosis.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-m2-056",
+  "exam": "exam2",
+  "question": "Four months after kidney transplantation, a patient has new hypertension and rising creatinine. The image shows the transplant renal artery near the anastomosis, and the intrarenal arteries have tardus-parvus waveforms. What is the most likely diagnosis?",
+  "caption": "Spectral Doppler, transplant renal artery near the anastomosis",
+  "scene": {
+   "type": "spectral",
+   "title": "TX REN A ANAST",
+   "waveform": "stenotic",
+   "psv": 340,
+   "edv": 110,
+   "scale": 400,
+   "angle": 60,
+   "readout": [
+    "PSV 340 cm/s"
+   ],
+   "aliasing": false,
+   "broadening": true
+  },
+  "why": "High PSV 340 cm/s with spectral broadening at the anastomosis plus downstream tardus-parvus = transplant renal artery stenosis.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-m2-057",
+  "exam": "exam2",
+  "question": "Three days after kidney transplantation, the graft is swollen and tender. No flow is detected in the main renal vein, and the intrarenal arterial waveform is shown. What is the most likely diagnosis?",
+  "caption": "Spectral Doppler of an intrarenal artery in a transplant kidney",
+  "scene": {
+   "type": "spectral",
+   "title": "TX KID INTERLOBAR",
+   "waveform": "reversed-diastolic",
+   "psv": 40,
+   "edv": 12,
+   "scale": 60,
+   "angle": 0,
+   "readout": [],
+   "aliasing": false,
+   "broadening": false
+  },
+  "why": "Sharp systolic peaks with reversed diastolic flow plus absent venous flow = renal vein thrombosis; learner reads the waveform.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-m2-059",
+  "exam": "exam2",
+  "question": "A patient with a radiocephalic arteriovenous fistula has a cold, painful hand during dialysis. The waveform shown was recorded in the radial artery distal to the anastomosis, and flow becomes antegrade when the fistula outflow vein is manually compressed. What do these findings suggest?",
+  "caption": "Spectral Doppler, radial artery distal to the fistula anastomosis",
+  "scene": {
+   "type": "spectral",
+   "title": "LT RAD A DIST",
+   "waveform": "steal-complete",
+   "psv": 40,
+   "edv": 10,
+   "scale": 80,
+   "angle": 60,
+   "readout": [],
+   "aliasing": false,
+   "broadening": false
+  },
+  "why": "Fully reversed distal radial flow that corrects with outflow compression = access-related steal; image shows the reversal.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-m2-063",
+  "exam": "exam2",
+  "question": "The right internal jugular and right subclavian veins are compressible where tested, but both show the Doppler pattern pictured, with no response to a sniff. The left-sided veins show normal pulsatile, phasic flow. Where is an obstruction most likely located?",
+  "caption": "Spectral Doppler of the right subclavian vein",
+  "scene": {
+   "type": "spectral",
+   "title": "RT SUBCL V",
+   "waveform": "venous-continuous",
+   "psv": 25,
+   "edv": 20,
+   "scale": 60,
+   "angle": 60,
+   "readout": [],
+   "aliasing": false,
+   "broadening": false
+  },
+  "why": "Continuous non-phasic flow on the right only, with normal left, localises the block to the right brachiocephalic vein.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-x-143",
+  "exam": "exam2",
+  "question": "A patient has a painful, red cord in the forearm at the site of a recent peripheral IV. The image shows the forearm cephalic vein without and with probe compression; there is no extension toward the axillary vein. How is this classified?",
+  "caption": "Transverse forearm cephalic vein, without and with compression",
+  "scene": {
+   "type": "vein-compression",
+   "title": "RT FOREARM CEPH V",
+   "state": "not-compressed",
+   "thrombus": "acute",
+   "labels": true
+  },
+  "why": "Noncompressible cephalic vein with hypoechoic clot; the learner must know the cephalic vein is superficial, so SVT stays correct.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-m2-083",
+  "exam": "exam2",
+  "question": "A patient had a left common iliac vein stent placed for iliac vein compression. Earlier follow-up scans showed normal respiratory phasicity in the left common femoral vein. Today's left common femoral vein waveform is shown. What does this change most likely suggest?",
+  "caption": "Spectral Doppler of the left common femoral vein",
+  "scene": {
+   "type": "spectral",
+   "title": "LT CFV",
+   "waveform": "venous-continuous",
+   "psv": 20,
+   "edv": 15,
+   "scale": 50,
+   "angle": 60,
+   "readout": [],
+   "aliasing": false,
+   "broadening": false
+  },
+  "why": "Loss of phasicity (continuous flow) after previously phasic flow implies central obstruction at or beyond the stent.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-m3-001",
+  "exam": "exam3",
+  "question": "Visible plaque is present in the proximal left internal carotid artery. Using SRU consensus criteria and the spectral Doppler measurements shown in the image, how should this stenosis be graded?",
+  "caption": "Spectral Doppler of the proximal left ICA",
+  "scene": {
+   "type": "spectral",
+   "title": "LT ICA PROX",
+   "waveform": "stenotic",
+   "psv": 265,
+   "edv": 110,
+   "scale": 300,
+   "angle": 60,
+   "readout": [
+    "PSV 265 cm/s",
+    "EDV 110 cm/s",
+    "ICA/CCA 4.6"
+   ],
+   "aliasing": false,
+   "broadening": true
+  },
+  "why": "Readout carries the PSV/EDV/ratio the stem needed; grading still requires applying SRU criteria (answer B).",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-m3-004",
+  "exam": "exam3",
+  "question": "During a carotid duplex exam, the left vertebral artery waveform shown is obtained. The right vertebral artery is normal. What does this most likely indicate?",
+  "caption": "Spectral Doppler of the left vertebral artery",
+  "scene": {
+   "type": "spectral",
+   "title": "LT VERT",
+   "waveform": "steal-partial",
+   "psv": 55,
+   "edv": 15,
+   "scale": 100,
+   "angle": 60,
+   "readout": [],
+   "aliasing": false,
+   "broadening": false
+  },
+  "why": "Mid-systolic notch with antegrade diastolic flow is drawn rather than described; learner must recognise early subclavian steal (C).",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-x-017",
+  "exam": "exam3",
+  "question": "The V2-segment right vertebral artery waveform shown is antegrade. The right subclavian and right CCA waveforms are normal, and the left vertebral artery is normal. Where is the most likely lesion?",
+  "caption": "Spectral Doppler of the right vertebral artery, V2 segment",
+  "scene": {
+   "type": "spectral",
+   "title": "RT VERT V2",
+   "waveform": "tardus-parvus",
+   "psv": 25,
+   "edv": 10,
+   "scale": 60,
+   "angle": 60,
+   "readout": [],
+   "aliasing": false,
+   "broadening": false
+  },
+  "why": "Image shows the slow upstroke and rounded low peaks; localising the lesion to the vertebral origin (B) still needs reasoning.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-m3-031",
+  "exam": "exam3",
+  "question": "A patient develops a pulsatile groin mass after femoral artery catheterization. Based on the colour Doppler image shown, what spectral Doppler pattern is expected within the narrow tract connecting the sac to the artery?",
+  "caption": "Colour Doppler of the right groin mass",
+  "scene": {
+   "type": "color-long",
+   "title": "RT GROIN",
+   "finding": "pseudoaneurysm",
+   "scale": 40,
+   "toward": 1,
+   "readout": []
+  },
+  "why": "Learner must recognise the pseudoaneurysm sac and neck from colour, then predict to-and-fro neck flow (D); the spectral pattern itself is not shown.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-m3-040",
+  "exam": "exam3",
+  "question": "The pulsed-wave Doppler spectrum shown was obtained from a stenotic artery. Which adjustment would NOT help eliminate the artifact seen?",
+  "caption": "Pulsed-wave Doppler spectrum at an arterial stenosis",
+  "scene": {
+   "type": "spectral",
+   "title": "RT SFA",
+   "waveform": "stenotic",
+   "psv": 320,
+   "edv": 100,
+   "scale": 200,
+   "angle": 60,
+   "readout": [],
+   "aliasing": true,
+   "broadening": true
+  },
+  "why": "Learner must identify aliasing (peaks wrapping below baseline) before choosing the fix that would not help (D).",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-m3-043",
+  "exam": "exam3",
+  "question": "The internal carotid artery appears occluded on the colour Doppler image shown. Which adjustment best helps detect a trickle of very slow flow before calling it occluded?",
+  "caption": "Colour Doppler of the right ICA",
+  "scene": {
+   "type": "color-long",
+   "title": "RT ICA",
+   "finding": "occlusion",
+   "scale": 60,
+   "toward": 1,
+   "readout": []
+  },
+  "why": "Image shows the apparent occlusion with a relatively high colour scale; correct optimisation (decrease scale, D) is unchanged.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-m3-057",
+  "exam": "exam3",
+  "question": "A patient referred for leg swelling has patent, compressible deep veins bilaterally. The common femoral vein waveform shown was obtained, and the contralateral side looks the same. What is the most likely explanation?",
+  "caption": "Spectral Doppler of the right common femoral vein",
+  "scene": {
+   "type": "spectral",
+   "title": "RT CFV",
+   "waveform": "venous-pulsatile",
+   "psv": 30,
+   "edv": 20,
+   "scale": 50,
+   "angle": 60,
+   "readout": [],
+   "aliasing": false,
+   "broadening": false
+  },
+  "why": "Cardiac-pulsatile venous flow is shown, bilateral by stem; answer remains elevated central venous pressure (C).",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-m3-064",
+  "exam": "exam3",
+  "question": "A patient has had 3 days of calf pain. Based on the transverse popliteal vein images shown without and with probe compression, what do these findings suggest?",
+  "caption": "Transverse popliteal vein without and with compression",
+  "scene": {
+   "type": "vein-compression",
+   "title": "RT POP V TRV",
+   "state": "not-compressed",
+   "thrombus": "acute",
+   "labels": true
+  },
+  "why": "Noncompressible, distended vein with hypoechoic thrombus is drawn; learner must distinguish acute DVT (D) from chronic change, aneurysm or rouleaux.",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-m3-084",
+  "exam": "exam3",
+  "question": "Three weeks after liver transplantation, the intrahepatic arterial waveform shown is obtained. What is the most likely cause?",
+  "caption": "Spectral Doppler of an intrahepatic artery, liver transplant",
+  "scene": {
+   "type": "spectral",
+   "title": "LIVER TX HA",
+   "waveform": "tardus-parvus",
+   "psv": 36,
+   "edv": 21,
+   "scale": 80,
+   "angle": 60,
+   "readout": [
+    "AT 0.12 s",
+    "RI 0.42"
+   ],
+   "aliasing": false,
+   "broadening": false
+  },
+  "why": "Tardus-parvus trace with AT/RI readout replaces the description; still points to anastomotic hepatic artery stenosis (B).",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-x-170",
+  "exam": "exam3",
+  "question": "An older woman has swelling of the right leg only. The deep veins are compressible, and the right common femoral vein waveform is shown; the left is phasic. Pelvic imaging shows a large right adnexal mass, and no thrombus is seen in the visible iliac veins. What is the most likely cause?",
+  "caption": "Spectral Doppler of the right common femoral vein",
+  "scene": {
+   "type": "spectral",
+   "title": "RT CFV",
+   "waveform": "venous-continuous",
+   "psv": 25,
+   "edv": 18,
+   "scale": 50,
+   "angle": 60,
+   "readout": [],
+   "aliasing": false,
+   "broadening": false
+  },
+  "why": "Non-phasic continuous flow is shown rather than told; unilateral finding plus mass still gives extrinsic iliac compression (D).",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-x-071",
+  "exam": "exam3",
+  "question": "During lower extremity arterial duplex, the image shown is obtained at a focal superficial femoral artery narrowing, with the PSV in the normal segment 2 cm proximal noted on the image. What degree of diameter reduction does this suggest?",
+  "caption": "Duplex of the right superficial femoral artery",
+  "scene": {
+   "type": "duplex",
+   "title": "RT SFA MID",
+   "finding": "stenosis",
+   "toward": 1,
+   "waveform": "stenotic",
+   "psv": 260,
+   "edv": 30,
+   "scale": 300,
+   "angle": 60,
+   "readout": [
+    "PSV 260 cm/s",
+    "PROX PSV 100 cm/s"
+   ],
+   "aliasing": false,
+   "broadening": true
+  },
+  "why": "Focal jet with both PSVs in the readout; learner computes ratio 2.6 for 50-99% (C).",
+  "registry": "vascular"
+ },
+ {
+  "id": "vasc-x-186",
+  "exam": "exam3",
+  "question": "A fasting mesenteric duplex exam at the origin of the superior mesenteric artery (SMA) gives the spectral waveform and measurements shown in the image. How should this be interpreted?",
+  "caption": "Spectral Doppler at the SMA origin (fasting)",
+  "scene": {
+   "type": "spectral",
+   "title": "SMA ORIGIN",
+   "waveform": "stenotic",
+   "psv": 340,
+   "edv": 60,
+   "scale": 400,
+   "angle": 60,
+   "readout": [
+    "PSV 340 cm/s",
+    "EDV 60 cm/s",
+    "CELIAC PSV 150 cm/s"
+   ],
+   "aliasing": false,
+   "broadening": true
+  },
+  "why": "High-velocity trace with broadening and readout values replaces the text; criteria still give SMA stenosis of 70% or more (C).",
+  "registry": "vascular"
+ },
+ {
+  "id": "spi-2024-001",
+  "exam": "exam3",
+  "question": "Which artifact is seen distal to the anechoic structure in this image?",
+  "caption": "Liver with a round anechoic structure, curved probe",
+  "scene": {
+   "type": "bmode-artifact",
+   "title": "RUQ",
+   "artifact": "enhancement",
+   "probe": "curved",
+   "arrows": [
+    [
+     0.5,
+     0.68
+    ]
+   ]
+  },
+  "why": "Cyst with brighter tissue below it is posterior enhancement; options unchanged, answer D Enhancement.",
+  "registry": "spi"
+ },
+ {
+  "id": "spi-2024-013",
+  "exam": "exam3",
+  "question": "This image shows a single structure displayed twice side by side. Which process at an oblique tissue boundary causes this?",
+  "caption": "Abdomen, curved probe",
+  "scene": {
+   "type": "bmode-artifact",
+   "title": "ABD",
+   "artifact": "refraction-duplication",
+   "probe": "curved",
+   "arrows": [
+    [
+     0.45,
+     0.61
+    ],
+    [
+     0.56,
+     0.61
+    ]
+   ]
+  },
+  "why": "Side-by-side duplication is the classic refraction artifact; answer stays C Refraction.",
+  "registry": "spi"
+ },
+ {
+  "id": "spi-2024-031",
+  "exam": "exam3",
+  "question": "In this image, the mass above the diaphragm has a propagation speed lower than the average speed of sound in soft tissue. Where is the diaphragm deep to it displayed?",
+  "caption": "Liver and diaphragm, curved probe",
+  "scene": {
+   "type": "bmode-artifact",
+   "title": "LIVER",
+   "artifact": "speed-error",
+   "probe": "curved",
+   "arrows": [
+    [
+     0.5,
+     0.65
+    ]
+   ]
+  },
+  "why": "The diaphragm segment behind the slow (fatty) mass steps deeper, showing the reflector placed too deep; answer D.",
+  "registry": "spi"
+ },
+ {
+  "id": "spi-2024-054",
+  "exam": "exam3",
+  "question": "Which artifact is shown in this image, resulting from decreased attenuation through the overlying structure?",
+  "caption": "Abdomen, linear probe",
+  "scene": {
+   "type": "bmode-artifact",
+   "title": "ABD",
+   "artifact": "enhancement",
+   "probe": "linear",
+   "arrows": [
+    [
+     0.5,
+     0.7
+    ]
+   ]
+  },
+  "why": "Brighter band below an anechoic cyst is enhancement; answer B.",
+  "registry": "spi"
+ },
+ {
+  "id": "spi-2024-061",
+  "exam": "exam3",
+  "question": "This spectral display was obtained with a PRF less than twice the Doppler shift frequency. Which artifact is shown?",
+  "caption": "Pulsed wave Doppler, internal carotid artery",
+  "scene": {
+   "type": "spectral",
+   "title": "RT ICA",
+   "waveform": "low-resistance",
+   "psv": 170,
+   "edv": 50,
+   "scale": 100,
+   "angle": 60,
+   "readout": [],
+   "aliasing": true,
+   "broadening": false
+  },
+  "why": "Peaks above the scale wrap below the baseline, which is aliasing; answer C.",
+  "registry": "spi"
+ },
+ {
+  "id": "spi-2024-072",
+  "exam": "exam3",
+  "question": "What is the most effective way to reduce the artifact seen in this colour Doppler image?",
+  "caption": "Colour Doppler, artery in long axis, linear probe",
+  "scene": {
+   "type": "color-long",
+   "title": "LT ICA",
+   "finding": "aliasing",
+   "scale": 25,
+   "toward": -1,
+   "readout": []
+  },
+  "why": "Colour wrap-around at the vessel centre is aliasing, corrected by increasing PRF; answer A.",
+  "registry": "spi"
+ },
+ {
+  "id": "spi-x-019",
+  "exam": "exam3",
+  "question": "This spectral Doppler trace was obtained just distal to an internal carotid artery stenosis. What hemodynamic condition does the waveform appearance primarily represent?",
+  "caption": "Pulsed wave Doppler distal to a carotid stenosis",
+  "scene": {
+   "type": "spectral",
+   "title": "RT ICA DIST",
+   "waveform": "post-stenotic-turbulent",
+   "psv": 190,
+   "edv": 60,
+   "scale": 250,
+   "angle": 60,
+   "readout": [],
+   "aliasing": false,
+   "broadening": true
+  },
+  "why": "Filled-in window with broad velocity range is spectral broadening from turbulent flow; answer A.",
+  "registry": "spi"
+ },
+ {
+  "id": "spi-004",
+  "exam": "practice",
+  "question": "Which artifact is shown in this image, caused by the beam bouncing between the transducer and a strong reflector?",
+  "caption": "Abdomen, curved probe",
+  "scene": {
+   "type": "bmode-artifact",
+   "title": "ABD",
+   "artifact": "reverberation",
+   "probe": "curved",
+   "arrows": [
+    [
+     0.5,
+     0.4
+    ]
+   ]
+  },
+  "why": "Multiple equally spaced bright lines are reverberation; answer B.",
+  "registry": "spi"
+ },
+ {
+  "id": "spi-011",
+  "exam": "practice",
+  "question": "Which artifact is seen behind the highly attenuating structure in this image?",
+  "caption": "Gallbladder, curved probe",
+  "scene": {
+   "type": "bmode-artifact",
+   "title": "GB",
+   "artifact": "acoustic-shadow",
+   "probe": "curved",
+   "arrows": [
+    [
+     0.52,
+     0.72
+    ]
+   ]
+  },
+  "why": "Dark band behind a gallstone is acoustic shadowing; answer B.",
+  "registry": "spi"
+ },
+ {
+  "id": "spi-mock23-093",
+  "exam": "practice",
+  "question": "Which machine setting most likely caused the artifact on this spectral display?",
+  "caption": "Pulsed wave Doppler, internal carotid artery",
+  "scene": {
+   "type": "spectral",
+   "title": "RT ICA",
+   "waveform": "low-resistance",
+   "psv": 150,
+   "edv": 45,
+   "scale": 80,
+   "angle": 60,
+   "readout": [],
+   "aliasing": true,
+   "broadening": false
+  },
+  "why": "Aliased peaks wrapping below baseline result from a Doppler scale set too low; answer B.",
+  "registry": "spi"
+ },
+ {
+  "id": "spi-mock23-110",
+  "exam": "practice",
+  "question": "What will best resolve the artifact seen at the lateral edges of the structure in this image?",
+  "caption": "Round anechoic structure, curved probe",
+  "scene": {
+   "type": "bmode-artifact",
+   "title": "ABD",
+   "artifact": "edge-shadow",
+   "probe": "curved",
+   "arrows": [
+    [
+     0.39,
+     0.7
+    ],
+    [
+     0.61,
+     0.7
+    ]
+   ]
+  },
+  "why": "Thin shadows from the cyst edges are refractive edge shadowing, best reduced by spatial compounding; answer D.",
+  "registry": "spi"
+ }
+]

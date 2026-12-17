@@ -67,3 +67,6 @@ dev.db-journal
 
 # feedback email log (member emails)
 scripts/.feedback-sent.json
+
+# python cache
+__pycache__/

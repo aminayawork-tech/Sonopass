@@ -77,11 +77,11 @@ def spectral(spec, out):
     psv = float(spec.get('psv', 90)); edv = float(spec.get('edv', 25))
     scale = float(spec.get('scale', max(40, abs(psv) * 1.35)))
     venous = kind.startswith('venous')
-    baseline = spec.get('baseline') or ('middle' if kind == 'venous-reflux' else 'high' if venous or kind == 'steal-complete' else 'low' if kind in ('low-resistance', 'stenotic', 'monophasic-damped', 'tardus-parvus', 'absent-diastolic', 'post-stenotic-turbulent') else 'middle')
+    baseline = spec.get('baseline') or ('middle' if kind == 'venous-reflux' or spec.get('aliasing') else 'high' if venous or kind == 'steal-complete' else 'low' if kind in ('low-resistance', 'stenotic', 'monophasic-damped', 'tardus-parvus', 'absent-diastolic', 'post-stenotic-turbulent') else 'middle')
     x0, x1, top, bot = 60, W - 120, 150, 720
     base = {'low': bot - 70, 'middle': (top + bot) // 2, 'high': top + 120}[baseline]
     up_px, dn_px = base - top, bot - base
-    px_per = up_px / scale
+    px_per = (dn_px if venous and kind != 'venous-reflux' else up_px) / scale
     cols = np.arange(x0, x1)
     cycle = 300.0 if not venous else 380.0
     t = ((cols - x0) / cycle) % 1.0
@@ -240,8 +240,13 @@ def color_long(spec, out, region=None, rgb_in=None):
     if finding == 'aneurysm':
         swirl = np.sign(y - cy) * (np.abs(x - w * .5) < 170) * 0.9
         v = np.where(np.abs(x - w * .5) < 170, toward * vmax * 0.6 * (0.3 + swirl), v)
+    if finding == 'dissection-flap':
+        v = np.where(y < cy - 6 + 8 * np.sin(x / 60), v * 0.55, v)     # slower false lumen
     col = velocity_color(v, scale)
     rgb = np.where((flowing & box)[..., None], col, rgb)
+    if finding == 'dissection-flap':
+        fl = (np.abs(y - (cy - 6 + 8 * np.sin(x / 60))) < 3) & lumen & m
+        rgb = np.where(fl[..., None], np.float32(235), rgb)
     if finding == 'pseudoaneurysm':
         sac = ellipse(h, w, w * 0.52, cy - R - 95, 85, 70) < 1
         neck = (np.abs(x - w * 0.52) < 9) & (y < cy - R * 0.8) & (y > cy - R - 30)
@@ -273,6 +278,8 @@ def duplex(spec, out):
     tmp = out + '.spec.png'
     s2 = dict(spec)
     s2['title'] = ''
+    s2['readout'] = []
+    s2['angle'] = None
     spectral(s2, tmp)
     spec_img = np.asarray(Image.open(tmp).convert('RGB')).astype(np.float32)
     os.remove(tmp)
@@ -348,7 +355,17 @@ def bmode_artifact(spec, out):
         m, depth = sector_mask(h, w, (w / 2, -200), 270, 880, 34)
     echo, org = abdomen_echo(h, w, w / 2, 470, 330, 260)
     extra_draw = []
-    if art == 'reverberation':
+    if probe == 'linear' and art == 'reverberation':
+        echo = np.full((h, w), 0.95, np.float32) + 0.25 * speckle(h, w, 6)
+        lum = np.abs(y - 400) < 95
+        echo = np.where(lum, 0.04, echo)
+        echo = np.where((np.abs(y - 400) >= 95) & (np.abs(y - 400) < 108), 1.9, echo)
+        sup = np.abs(y - 150) < 8                                     # bright superficial interface
+        echo = np.where(sup, 2.3, echo)
+        for k, yy in enumerate((345, 410, 475)):                      # equally spaced, fading with depth
+            band = lum & (np.abs(y - yy) < 5)
+            echo = np.where(band, 2.4 - k * 0.55, echo)
+    elif art == 'reverberation':
         for k in range(6):
             band = np.abs(y - (180 + k * 70)) < 6
             echo = np.where(band & (np.abs(x - w / 2) < 170), 2.2 - k * 0.28, echo)
