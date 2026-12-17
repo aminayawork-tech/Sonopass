@@ -458,10 +458,16 @@ def aorta(spec, out):
     echo = np.where(lumen, 0.04, echo)
     echo = np.where((dist >= 1.0) & (dist < 1.0 + wall_px), 1.8, echo)
     if thrombus:
-        thr = lumen & (dist > 0.55) & (y > cy - r * 0.2)
+        if view == 'trans':
+            flow = ellipse(h, w, w / 2 + 0.12 * r, cy - 0.22 * r, 0.6 * r, 0.58 * r) < 1   # eccentric flow channel
+        else:
+            flow = np.abs(y - (cy - 0.25 * r * bulge)) < (rad * 0.62 if np.ndim(rad) else rad * 0.62)
+        thr = lumen & ~flow
         echo = np.where(thr, 0.4 + 0.25 * speckle(h, w, 3), echo)
-    echo = np.where(y > cy + r + 60, np.where((np.abs(x - w / 2) < 60) & (y < cy + r + 130), 1.6, echo), echo)  # spine
-    g = bmode(h, w, m, depth, echo, atten=0.45)
+    spine = (y > cy + r + 70) & (np.abs(x - w / 2) < 70) & (y < cy + r + 100)
+    echo = np.where(spine, 2.8, echo)                                                   # vertebral body (shadows)
+    from anatomy import _render
+    g = _render(echo, 'curved', seed=int(diam * 10))
 
     def draw(d):
         header(d, spec.get('title', 'AORTA ' + ('SAG' if view == 'long' else 'TRV')), 'Curved  3.5 MHz', ())
