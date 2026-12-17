@@ -97,10 +97,11 @@ def abd_organ(spec, out):
         if f == 'polyp':
             echo = np.where(ellipse(h, w, w / 2 + 40, 340, 16, 13) < 1, 1.5, echo)       # on the non-dependent wall, no shadow
         if f == 'wes':
-            echo = np.where(lumen, 0.9, echo)
-            echo = np.where(gb < 1.12, echo, echo)
-            echo = np.where((gb < 0.9) & (gb > 0.6) & (y < 400), 3.0, echo)
-            echo = _shadow(echo, x, y, w / 2 + 20, 380, 170, 0.05)
+            echo = np.where(wall, 1.7, echo)                                                    # W: wall
+            echo = np.where((gb < 1) & (gb >= 0.84), 0.03, echo)                               # thin line of bile
+            arc = (gb < 0.84) & (gb >= 0.74) & (y < 400)
+            echo = np.where(arc, 2.9, echo)                                                     # E: echo of the stones
+            echo = np.where((gb < 0.74), 0.6, echo)                                             # S: shadowed
     elif organ == 'liver':
         if f == 'cyst':
             c = ellipse(h, w, w / 2 - 20, 430, 70, 62)
@@ -121,6 +122,7 @@ def abd_organ(spec, out):
             echo = np.where(small, 0.95 + 0.35 * (speckle(h, w, 6) - 0.3), echo)
     elif organ == 'kidney':
         k = _blob(h, w, w / 2, 450, 250, 120, 0.15, 0.04, 26)
+        echo = np.where((k >= 1) & (k < 1.3), 1.35, echo)                             # perirenal fat
         echo = np.where(k < 1, 0.62, echo)                                            # cortex
         sinus = k < 0.38
         echo = np.where(sinus, 1.55, echo)
@@ -135,13 +137,16 @@ def abd_organ(spec, out):
         if f == 'cyst':
             echo = np.where(ellipse(h, w, w / 2 - 170, 420, 62, 58) < 1, 0.02, echo)
         if f == 'angiomyolipoma':
-            echo = np.where(ellipse(h, w, w / 2 - 150, 430, 34, 30) < 1, 2.0, echo)
+            echo = np.where(_blob(h, w, w / 2 - 165, 420, 30, 26, 0, 0.05, 5) < 1, 2.3, echo)       # very bright, no shadow
         if f == 'mass':
             echo = np.where(_blob(h, w, w / 2 - 150, 440, 80, 70, 0, 0.1, 8) < 1, 0.75 + 0.3 * (speckle(h, w, 4) - 0.3), echo)
     elif organ == 'spleen':
-        sp = _blob(h, w, w / 2, 430, 330 if f == 'splenomegaly' else 230, 130, -0.2, 0.03, 30)
-        echo = np.where(liver, _soft_tissue(h, w), echo)
-        echo = np.where(sp < 1, 0.85, echo)
+        L = 330 if f == 'splenomegaly' else 230
+        sp = _blob(h, w, w / 2, 430, L, 130, -0.2, 0.03, 30)
+        echo = 0.55 + 0.35 * (speckle(h, w, 14) - 0.3)
+        echo = np.where(np.abs(y - (300 + 0.0007 * (x - w / 2) ** 2)) < 8, 1.8, echo)           # diaphragm
+        echo = np.where(sp < 1, 1.05 + 0.05 * (speckle(h, w, 20) - 0.3), echo)
+        echo = np.where((sp >= 1) & (sp < 1.07), 1.6, echo)                                      # capsule
         marks.append(('len', (w / 2 - (330 if f == 'splenomegaly' else 230) * 0.97, 470), (w / 2 + (330 if f == 'splenomegaly' else 230) * 0.97, 390), spec.get('length_label')))
     elif organ == 'bladder':
         b = _blob(h, w, w / 2, 400, 230, 170, 0, 0.03, 30)
@@ -165,6 +170,12 @@ def abd_organ(spec, out):
         att = np.where(liver, 2.4, att)                                                   # poor penetration
     g = _render(echo, spec.get('probe', 'curved'), att, seed=hash(spec.get('title', '')) % 1000)
     rgb = to_rgb(g).astype(np.float32)
+    if organ == 'kidney' and f == 'stone' and spec.get('twinkle'):
+        from spi_sim import velocity_color
+        col = (np.abs(x - (w / 2 + 40)) < 16) & (y > 432) & (y < 640)
+        rnd = RNG.random((h, w))
+        tw = col & (rnd > 0.45)
+        rgb = np.where(tw[..., None], velocity_color((RNG.random((h, w)) * 2 - 1) * 60, 25), rgb)
 
     def draw(d):
         header(d, spec.get('title', ''), 'Curved  4.0 MHz', ())
@@ -243,8 +254,10 @@ def ob(spec, out):
             echo = np.where(c < 1, 0.02, echo)
         if f == 'hemorrhagic':
             c = ellipse(h, w, w / 2, 400, 120, 105) < 1
-            lace = (np.sin(x / 6 + 3 * np.sin(y / 17)) * np.sin(y / 7 + 2 * np.sin(x / 13))) > 0.55
-            echo = np.where(c, np.where(lace, 0.7, 0.05), echo)
+            n1 = speckle(h, w, 5)
+            z = (n1 - n1.mean()) / n1.std()
+            lace = (np.abs(z) < 0.1) | (np.abs(z - 1.1) < 0.08)                           # thin interlacing strands
+            echo = np.where(c, np.where(lace, 0.85, 0.04), echo)
         if f == 'endometrioma':
             c = ellipse(h, w, w / 2, 400, 120, 105) < 1
             echo = np.where(c, 0.42 + 0.06 * speckle(h, w, 2), echo)                 # uniform low-level "ground glass"
@@ -260,9 +273,12 @@ def ob(spec, out):
                 a = 2 * math.pi * k / 13
                 echo = np.where(ellipse(h, w, w / 2 + 145 * math.cos(a), 400 + 110 * math.sin(a), 18, 16) < 1, 0.03, echo)
             echo = np.where(ellipse(h, w, w / 2, 400, 95, 70) < 1, 1.15, echo)       # bright central stroma
+    if view == 'ovary' and spec.get('label') and f != 'polycystic':
+        cal.append(((w / 2 - 118, 400), (w / 2 + 118, 400), spec.get('label')))
     if view == 'cervix':
         cx_ = _blob(h, w, w / 2, 380, 320, 95, -0.1, 0.03, 30)
-        echo = np.where(cx_ < 1, 0.85, echo)
+        echo = np.where(m & (cx_ >= 1) & (cx_ < 1.6), 0.55, echo)
+        echo = np.where(cx_ < 1, 1.1 + 0.08 * (speckle(h, w, 10) - 0.3), echo)
         canal = (np.abs(y - (380 - 0.1 * (x - w / 2))) < 5) & (np.abs(x - w / 2) < 230)
         echo = np.where(canal, 1.7, echo)
         if f == 'funneling':
@@ -294,9 +310,10 @@ def ob(spec, out):
         echo = np.where(ellipse(h, w, w / 2 - 40, 320, 120, 90, 0.3) < 1, 0.8, echo)      # fetal part
         echo = np.where(ellipse(h, w, w / 2, 640, 75, 48) < 1, 0.95, echo)                 # cervix
         echo = np.where((np.abs(x - w / 2) < 4) & (y > 600) & (y < 685), 1.7, echo)      # endocervical canal
-        band = (ut < 1) & (ut > 0.62)
-        pl = band & ((y > 470) if f == 'previa' else (y < 260))
-        echo = np.where(pl, 1.25 + 0.3 * (speckle(h, w, 5) - 0.3), echo)
+        band = (ut < 1) & (ut > 0.5)
+        pl = band & ((y > 455) if f == 'previa' else (y < 275))
+        echo = np.where(pl, 1.45 + 0.35 * (speckle(h, w, 5) - 0.3), echo)
+        echo = np.where(pl & (speckle(h, w, 9) > 0.62), 0.35, echo)                        # placental lakes
         if f == 'abruption':
             echo = np.where(_blob(h, w, w / 2 - 230, 210, 110, 40, 0.1, 0.05, 6) < 1, 0.35, echo)
     if view == 'twins':

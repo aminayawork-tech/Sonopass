@@ -1,0 +1,808 @@
+[
+ {
+  "id": "ab-m1-021",
+  "exam": "exam1",
+  "question": "A gallbladder image from a patient with chronic right upper quadrant pain is shown. The appearance in the gallbladder fossa indicates:",
+  "caption": "Gallbladder fossa, longitudinal",
+  "scene": {
+   "type": "abd-organ",
+   "organ": "gallbladder",
+   "finding": "wes",
+   "title": "GB LONG",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Generator draws the wall-echo-shadow triad; options (porcelain, emphysematous, adenomyomatosis) remain plausible distractors.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m1-022",
+  "exam": "exam1",
+  "question": "The echoes in the gallbladder shown shifted slowly when the patient was turned. Based on the image, they most likely represent:",
+  "caption": "Gallbladder, longitudinal",
+  "scene": {
+   "type": "abd-organ",
+   "organ": "gallbladder",
+   "finding": "sludge",
+   "title": "GB LONG",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Layering low-level nonshadowing echoes are drawn; the slow shift with position is kept as history the image can't show.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m1-027",
+  "exam": "exam1",
+  "question": "A small echogenic focus is seen in the gallbladder in the image. Which feature best distinguishes a lesion like this from a gallstone?",
+  "caption": "Gallbladder, longitudinal",
+  "scene": {
+   "type": "abd-organ",
+   "organ": "gallbladder",
+   "finding": "polyp",
+   "title": "GB LONG",
+   "readout": [],
+   "arrows": [
+    [
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  "why": "Generator draws a non-dependent, nonshadowing polyp; answer (fixed, no shadow) is unchanged.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m1-009",
+  "exam": "exam1",
+  "question": "An asymptomatic adult has the liver lesion shown, found incidentally. What is the most likely diagnosis?",
+  "caption": "Right lobe of liver",
+  "scene": {
+   "type": "abd-organ",
+   "organ": "liver",
+   "finding": "hemangioma",
+   "title": "LIVER RT LOBE",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Well-defined homogeneous hyperechoic mass is drawn exactly; FNH, adenoma and hamartoma remain distractors.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m1-008",
+  "exam": "exam1",
+  "question": "In the condition shown in the image, which portion of the liver typically hypertrophies while the right lobe and medial segment of the left lobe atrophy?",
+  "caption": "Liver, right upper quadrant",
+  "scene": {
+   "type": "abd-organ",
+   "organ": "liver",
+   "finding": "cirrhosis",
+   "title": "LIVER",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Small nodular liver with ascites shows cirrhosis; the question still tests caudate lobe hypertrophy.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m1-079",
+  "exam": "exam1",
+  "question": "A patient with tuberous sclerosis has the renal finding shown. It most likely represents:",
+  "caption": "Right kidney, longitudinal",
+  "scene": {
+   "type": "abd-organ",
+   "organ": "kidney",
+   "finding": "angiomyolipoma",
+   "title": "RT KIDNEY LONG",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Small markedly hyperechoic cortical mass is drawn; tuberous sclerosis history is kept.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m1-077",
+  "exam": "exam1",
+  "question": "The color Doppler artifact shown posterior to the echogenic renal focus most strongly supports that the focus is a:",
+  "caption": "Right kidney with color Doppler",
+  "scene": {
+   "type": "abd-organ",
+   "organ": "kidney",
+   "finding": "stone",
+   "twinkle": true,
+   "title": "RT KIDNEY"
+  },
+  "why": "Generator draws colour twinkle behind a stone; the user must recognise the artifact rather than read its name.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m1-075",
+  "exam": "exam1",
+  "question": "The right kidney is shown. Bladder color Doppler shows a normal left ureteral jet but no right ureteral jet. These findings support:",
+  "caption": "Right kidney, longitudinal",
+  "scene": {
+   "type": "abd-organ",
+   "organ": "kidney",
+   "finding": "hydronephrosis",
+   "title": "RT KIDNEY LONG",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Hydronephrosis is shown by the image; the absent jet stays in text so the answer (right ureteral obstruction) is unchanged.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m1-054",
+  "exam": "exam1",
+  "question": "A young adult with fever, sore throat and fatigue has the left upper quadrant finding shown. Which infection classically causes this and leads to advice to avoid contact sports because of rupture risk?",
+  "caption": "Spleen, coronal",
+  "scene": {
+   "type": "abd-organ",
+   "organ": "spleen",
+   "finding": "splenomegaly",
+   "title": "SPLEEN LONG",
+   "readout": [],
+   "arrows": [],
+   "length_label": "15.8 cm"
+  },
+  "why": "Enlarged spleen with 15.8 cm calipers replaces the word splenomegaly; answer remains mononucleosis.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m1-109",
+  "exam": "exam1",
+  "question": "A supine trauma patient is scanned. In the right upper quadrant view shown, where has the free intraperitoneal fluid collected?",
+  "caption": "Right upper quadrant, supine",
+  "scene": {
+   "type": "abd-organ",
+   "organ": "morison",
+   "finding": "free-fluid",
+   "title": "RUQ",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Anechoic stripe between liver and right kidney is drawn; the user must localise it to the hepatorenal recess.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m1-088",
+  "exam": "exam1",
+  "question": "The transverse abdominal aorta shown measures 3.4 cm outer wall to outer wall. It qualifies as an aneurysm because an abdominal aortic aneurysm is generally defined as a diameter of at least:",
+  "caption": "Abdominal aorta, transverse",
+  "scene": {
+   "type": "aorta",
+   "view": "trans",
+   "diameter_cm": 3.4,
+   "thrombus": false,
+   "calipers": true,
+   "title": "AORTA TRV"
+  },
+  "why": "Calipered 3.4 cm transverse aorta illustrates a just-above-threshold AAA; answer 3.0 cm unchanged.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m1-094",
+  "exam": "exam1",
+  "question": "The intrarenal segmental artery Doppler waveform shown most suggests:",
+  "caption": "Spectral Doppler, right kidney segmental artery",
+  "scene": {
+   "type": "spectral",
+   "title": "RT KID SEG A",
+   "waveform": "tardus-parvus",
+   "psv": 22,
+   "edv": 9,
+   "scale": 60,
+   "angle": 0,
+   "readout": [
+    "AT 120 ms"
+   ],
+   "aliasing": false,
+   "broadening": false
+  },
+  "why": "Tardus-parvus trace (delayed upstroke, rounded low peak) replaces the text description; answer remains proximal renal artery stenosis.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m2-014",
+  "exam": "exam2",
+  "question": "A 70-year-old man with a resected colon adenocarcinoma has the liver findings shown in the image. Which diagnosis best fits?",
+  "caption": "Transverse grayscale image of the right hepatic lobe",
+  "scene": {
+   "type": "abd-organ",
+   "organ": "liver",
+   "finding": "metastases",
+   "title": "LIVER RT TRV",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Multiple target (bull's-eye) lesions plus a known colon primary still point to metastases; the distractors (hemangiomas, fatty sparing, candidal microabscesses) must be excluded by appearance.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m2-021",
+  "exam": "exam2",
+  "question": "A critically ill ICU patient on total parenteral nutrition after major trauma develops unexplained fever. The gallbladder is distended and contains sludge, and no stones are identified on a complete survey. Based on the image, what is the most likely diagnosis?",
+  "caption": "Longitudinal image of the gallbladder",
+  "scene": {
+   "type": "abd-organ",
+   "organ": "gallbladder",
+   "finding": "wall-thickening",
+   "title": "GB LONG",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Image shows the thickened layered wall and pericholecystic fluid; the ICU/TPN history and absent stones keep the answer acute acalculous cholecystitis.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m2-060",
+  "exam": "exam2",
+  "question": "An 8-year-old with chronic anemia, intermittent jaundice, and a parent who had a splenectomy undergoes sonography. The spleen is enlarged with homogeneous echotexture, and the gallbladder is shown in the image. What is the most likely underlying condition?",
+  "caption": "Longitudinal image of the gallbladder in an 8-year-old",
+  "scene": {
+   "type": "abd-organ",
+   "organ": "gallbladder",
+   "finding": "stones",
+   "title": "GB LONG",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "The learner must recognize shadowing gallstones in a child and link them with splenomegaly and hemolysis to hereditary spherocytosis.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m2-064",
+  "exam": "exam2",
+  "question": "A 68-year-old man has fatigue, anemia with teardrop-shaped red cells on smear, and a dry bone marrow tap. The spleen, shown in the image, extends into the pelvis. Which condition best explains these findings?",
+  "caption": "Coronal image of the spleen with length measurement",
+  "scene": {
+   "type": "abd-organ",
+   "organ": "spleen",
+   "finding": "splenomegaly",
+   "title": "SPLEEN LONG",
+   "readout": [],
+   "arrows": [],
+   "length_label": "25.0 cm"
+  },
+  "why": "Image shows massive splenomegaly (25 cm) in place of the stated measurement; teardrop cells and dry tap keep myelofibrosis correct.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m2-070",
+  "exam": "exam2",
+  "question": "A 38-year-old woman with tuberous sclerosis has bilateral renal masses, most of which resemble the lesion shown in the image. The largest, on the left, measures 6 cm. What is the main clinical concern regarding the largest lesion?",
+  "caption": "Longitudinal image of the kidney",
+  "scene": {
+   "type": "abd-organ",
+   "organ": "kidney",
+   "finding": "angiomyolipoma",
+   "title": "LT KIDNEY LONG",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "The very hyperechoic cortical mass must be recognized as an angiomyolipoma before applying the >4 cm hemorrhage-risk rule; answer stays spontaneous hemorrhage.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m2-073",
+  "exam": "exam2",
+  "question": "A 35-year-old man has acute left flank pain radiating to the groin with microscopic hematuria. The left kidney is shown in the image. A 5 mm echogenic focus at the left ureterovesical junction twinkles on color Doppler, and only a right ureteral jet is seen during 5 minutes of observation. What is the most likely diagnosis?",
+  "caption": "Longitudinal image of the left kidney",
+  "scene": {
+   "type": "abd-organ",
+   "organ": "kidney",
+   "finding": "hydronephrosis",
+   "title": "LT KIDNEY LONG",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Image shows the collecting-system dilatation that the stem previously stated; with the twinkling UVJ focus and absent jet the answer remains an obstructing distal ureteral stone.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m2-080",
+  "exam": "exam2",
+  "question": "On the second day after kidney transplantation, the graft is enlarged. The image shows the main renal artery spectral waveform, and no flow is detected in the main renal vein. What is the most likely diagnosis?",
+  "caption": "Spectral Doppler of the transplant main renal artery",
+  "scene": {
+   "type": "spectral",
+   "title": "TX MAIN RA",
+   "waveform": "reversed-diastolic",
+   "psv": 70,
+   "edv": 20,
+   "scale": 100,
+   "angle": 60,
+   "readout": [],
+   "aliasing": false,
+   "broadening": false
+  },
+  "why": "Sharp systolic peaks with reversed plateau diastolic flow are now read from the trace; with absent venous flow the answer remains renal vein thrombosis.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m2-086",
+  "exam": "exam2",
+  "question": "A 72-year-old male smoker has the abdominal aortic finding shown in the image (outer-wall-to-outer-wall measurement). He is asymptomatic. Based on widely used guidelines, which statement is correct?",
+  "caption": "Transverse image of the abdominal aorta with caliper measurement",
+  "scene": {
+   "type": "aorta",
+   "view": "trans",
+   "diameter_cm": 5.8,
+   "thrombus": true,
+   "calipers": true,
+   "title": "AORTA TRV"
+  },
+  "why": "Learner reads the 5.8 cm caliper value and sees mural thrombus, then applies the 5.5 cm repair threshold; answer unchanged.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m2-093",
+  "exam": "exam2",
+  "question": "In a renal artery stenosis study, the image shows the spectral waveform from the proximal right renal artery. The aortic peak systolic velocity at the level of the renal arteries is 75 cm/s. How should this be interpreted?",
+  "caption": "Spectral Doppler of the proximal right renal artery",
+  "scene": {
+   "type": "spectral",
+   "title": "RT RENAL A PROX",
+   "waveform": "stenotic",
+   "psv": 300,
+   "edv": 110,
+   "scale": 350,
+   "angle": 60,
+   "readout": [
+    "PSV 300 cm/s"
+   ],
+   "aliasing": false,
+   "broadening": true
+  },
+  "why": "The renal PSV of 300 cm/s is read from the image; 300/75 = 4.0 still gives significant stenosis.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m2-099",
+  "exam": "exam2",
+  "question": "A 70-year-old woman has dyspnea, leg edema, and jugular venous distension. The IVC measures 2.8 cm and collapses less than 50 percent with a sniff, the hepatic veins are distended, and the main portal vein waveform is shown in the image. What is the most likely cause?",
+  "caption": "Spectral Doppler of the main portal vein",
+  "scene": {
+   "type": "spectral",
+   "title": "MPV",
+   "waveform": "venous-pulsatile",
+   "psv": 30,
+   "edv": 10,
+   "scale": 50,
+   "angle": 60,
+   "readout": [],
+   "aliasing": false,
+   "broadening": false
+  },
+  "why": "The markedly pulsatile portal venous trace replaces the text description; with the plethoric IVC the answer stays right heart failure.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "ab-m2-137",
+  "exam": "exam2",
+  "question": "Thirty minutes after a percutaneous liver biopsy, the patient becomes pale and tachycardic with a falling blood pressure. A focused scan, shown in the image, was normal before the procedure. What is the most likely complication?",
+  "caption": "Right upper quadrant view of the hepatorenal space",
+  "scene": {
+   "type": "abd-organ",
+   "organ": "morison",
+   "finding": "free-fluid",
+   "title": "RUQ LONG",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "New fluid in Morison pouch is shown rather than stated; with hypotension after biopsy the answer remains intraperitoneal hemorrhage.",
+  "registry": "abdomen"
+ },
+ {
+  "id": "obgyn-m1-038",
+  "exam": "exam1",
+  "question": "A patient with a positive pregnancy test has a serum hCG above the institutional discriminatory level. Her transvaginal images are shown. What does this combination most strongly suggest?",
+  "caption": "Transvaginal sagittal uterus and right adnexa",
+  "scene": {
+   "type": "ob",
+   "view": "early-pregnancy",
+   "finding": "ectopic",
+   "title": "UTERUS / RT ADNEXA",
+   "label": "",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Empty uterus with an adnexal ring and free fluid above the discriminatory hCG still points to D, increased likelihood of ectopic pregnancy.",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m1-069",
+  "exam": "exam1",
+  "question": "A patient at 9 weeks with vaginal spotting has a live embryo. Based on the finding adjacent to the gestational sac in the image, what is the most likely diagnosis?",
+  "caption": "Transvaginal sagittal uterus, 9 weeks",
+  "scene": {
+   "type": "ob",
+   "view": "early-pregnancy",
+   "finding": "subchorionic",
+   "title": "UTERUS SAG",
+   "label": "",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "The generator draws the crescent of hypoechoic blood beside the sac, which the stem described; answer stays subchorionic hemorrhage.",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m1-019",
+  "exam": "exam1",
+  "question": "An adnexal mass is imaged in a young woman (image). What is the most likely diagnosis?",
+  "caption": "Transvaginal image of the left ovary",
+  "scene": {
+   "type": "ob",
+   "view": "ovary",
+   "finding": "dermoid",
+   "title": "LT OVARY",
+   "label": "",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Echogenic plug with tip-of-the-iceberg shadow and dermoid mesh replaces the stem description; answer stays mature cystic teratoma.",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m1-039",
+  "exam": "exam1",
+  "question": "A premenopausal woman with acute pelvic pain has the ovarian cyst shown. Color Doppler shows no internal flow. What is the most likely diagnosis?",
+  "caption": "Transvaginal image of the right ovary",
+  "scene": {
+   "type": "ob",
+   "view": "ovary",
+   "finding": "hemorrhagic",
+   "title": "RT OVARY",
+   "label": "",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Lacy/reticular internal echoes are drawn; acute pain and absent flow stay in text; answer stays hemorrhagic cyst.",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m1-135",
+  "exam": "exam1",
+  "question": "A woman with chronic pelvic pain and dysmenorrhea has the unilocular ovarian cyst shown, with no internal vascularity on color Doppler. What is the most likely diagnosis?",
+  "caption": "Transvaginal image of the left ovary",
+  "scene": {
+   "type": "ob",
+   "view": "ovary",
+   "finding": "endometrioma",
+   "title": "LT OVARY",
+   "label": "",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Uniform ground-glass low-level echoes are drawn; clinical history and absent flow kept in text; answer stays endometrioma.",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m1-055",
+  "exam": "exam1",
+  "question": "A solid uterine mass is seen on the image. Color Doppler shows peripheral circumferential vascularity. What is the most likely diagnosis?",
+  "caption": "Transvaginal sagittal uterus",
+  "scene": {
+   "type": "ob",
+   "view": "uterus",
+   "finding": "fibroid",
+   "title": "UTERUS SAG",
+   "label": "",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Hypoechoic whorled mass with edge shadows is drawn; peripheral vascularity kept in text; answer stays leiomyoma.",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m1-137",
+  "exam": "exam1",
+  "question": "A 62-year-old obese woman with postmenopausal bleeding has the endometrium shown. It appears heterogeneous with irregular vascularity and an indistinct endometrial-myometrial interface. What is the most concerning diagnosis?",
+  "caption": "Transvaginal sagittal uterus with endometrial measurement",
+  "scene": {
+   "type": "ob",
+   "view": "uterus",
+   "finding": "thick-endometrium",
+   "title": "UTERUS SAG",
+   "label": "ET 18 mm",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Thickened endometrium with 18 mm calipers is shown; postmenopausal bleeding context keeps the answer endometrial carcinoma.",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m1-024",
+  "exam": "exam1",
+  "question": "During transvaginal cervical assessment in a pregnant patient, the image shown is obtained. The external os remains closed. This finding is called:",
+  "caption": "Transvaginal sagittal cervix",
+  "scene": {
+   "type": "ob",
+   "view": "cervix",
+   "finding": "funneling",
+   "title": "CERVIX SAG",
+   "label": "CL 2.1 cm",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Internal os opened into a funnel with a shortened CL is drawn in place of the described Y shape; answer stays funneling.",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m1-040",
+  "exam": "exam1",
+  "question": "In a fetus with open spina bifida, an axial view of the head shows the frontal bone contour seen in the image. What is this called?",
+  "caption": "Axial view of the fetal head",
+  "scene": {
+   "type": "ob",
+   "view": "fetal-head",
+   "finding": "lemon",
+   "title": "FETAL HEAD TRV",
+   "label": "",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Frontal scalloping is drawn so the learner must recognise it; answer stays lemon sign.",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-x-020",
+  "exam": "exam1",
+  "question": "A 25-year-old daycare worker had a flu-like illness early in pregnancy. At 22 weeks, the fetal head is imaged as shown; the fetus also has periventricular echogenic foci, echogenic bowel, and a small head circumference. Which infection is most likely?",
+  "caption": "Axial view of the fetal head at the level of the lateral ventricles",
+  "scene": {
+   "type": "ob",
+   "view": "fetal-head",
+   "finding": "ventriculomegaly",
+   "title": "FETAL HEAD TRV",
+   "label": "ATRIUM 11 mm",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Image shows mild ventriculomegaly (11 mm atrium); other findings the generator cannot draw stay in text; answer stays CMV.",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m1-032",
+  "exam": "exam1",
+  "question": "A patient at 33 weeks presents with painful vaginal bleeding and a tender, firm uterus. The placenta is imaged as shown. Which statement is most accurate?",
+  "caption": "Transabdominal sagittal view of the uterus and placenta, 33 weeks",
+  "scene": {
+   "type": "ob",
+   "view": "placenta",
+   "finding": "normal",
+   "title": "PLACENTA SAG",
+   "label": "",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "A normal fundal placenta with no retroplacental collection is drawn; answer stays that a normal sonogram does not exclude abruption.",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m1-006",
+  "exam": "exam1",
+  "question": "A twin pregnancy at 12 weeks has a single placental mass. Based on the intertwin membrane and its junction with the placenta shown in the image, this most likely represents:",
+  "caption": "Transabdominal view of a twin pregnancy, 12 weeks",
+  "scene": {
+   "type": "ob",
+   "view": "twins",
+   "finding": "monochorionic",
+   "title": "TWINS 12 WK",
+   "label": "",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Thin membrane with T sign is drawn instead of described; answer stays monochorionic diamniotic.",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m2-002",
+  "question": "A 29-year-old with vaginal spotting has the transvaginal image shown, with the mean sac diameter measured as labeled. How should this finding be classified under SRU consensus criteria?",
+  "caption": "Transvaginal sagittal view of the uterus with sac measurement",
+  "scene": {
+   "type": "ob",
+   "view": "early-pregnancy",
+   "finding": "anembryonic",
+   "title": "UTERUS SAG EV",
+   "label": "MSD 26 mm",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Large empty sac with MSD 26 mm calipers shows MSD >=25 mm with no embryo, so the answer stays 'diagnostic of pregnancy failure'.",
+  "exam": "exam2",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m2-011",
+  "question": "A 26-year-old at 8 weeks has painless bleeding. A live embryo was documented. Based on the hypoechoic collection seen in the image, what is the most likely diagnosis?",
+  "caption": "Transvaginal view of an early intrauterine gestation",
+  "scene": {
+   "type": "ob",
+   "view": "early-pregnancy",
+   "finding": "subchorionic",
+   "title": "UTERUS SAG EV",
+   "label": "",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Generator draws a crescent of hypoechoic blood beside the sac, the classic subchorionic hemorrhage appearance; answer remains C.",
+  "exam": "exam2",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m2-015",
+  "question": "A 24-year-old with a positive pregnancy test arrives hypotensive with severe pelvic pain. Transvaginal imaging shows an empty uterus, and the right upper quadrant image shown is obtained. What should the sonographer do first?",
+  "caption": "Right upper quadrant view of the liver and right kidney",
+  "scene": {
+   "type": "abd-organ",
+   "organ": "morison",
+   "finding": "free-fluid",
+   "title": "RUQ",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Free fluid in Morison pouch shown in the image with the clinical picture still points to hemoperitoneum and immediate physician notification (C).",
+  "exam": "exam2",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m2-034",
+  "question": "A severely growth-restricted fetus has the umbilical artery Doppler waveform shown. Which venous Doppler finding most indicates impending fetal decompensation?",
+  "caption": "Spectral Doppler of a free loop of umbilical cord",
+  "scene": {
+   "type": "spectral",
+   "title": "UMB ART",
+   "waveform": "absent-diastolic",
+   "psv": 45,
+   "edv": 0,
+   "scale": 80,
+   "angle": 0,
+   "readout": [
+    "PSV 45 cm/s"
+   ],
+   "aliasing": false,
+   "broadening": false
+  },
+  "why": "Trace shows absent end-diastolic flow that the stem previously stated in words; answer stays reversed DV a-wave (D).",
+  "exam": "exam2",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m2-035",
+  "question": "A 26-year-old has an elevated maternal serum AFP. At 20 weeks the transverse fetal head image shown is obtained; the cerebellum is also curved around the brainstem and the cisterna magna is obliterated. Which additional finding is most likely?",
+  "caption": "Transverse view of the fetal head at 20 weeks",
+  "scene": {
+   "type": "ob",
+   "view": "fetal-head",
+   "finding": "lemon",
+   "title": "FETAL HEAD TRV",
+   "label": "",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Image shows frontal scalloping (lemon sign); with the Chiari II features in the stem the answer remains open myelomeningocele (B).",
+  "exam": "exam2",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m2-037",
+  "question": "At 22 weeks, the lateral ventricle atrium is measured as shown. How is this classified?",
+  "caption": "Transverse fetal head at the level of the lateral ventricle atrium",
+  "scene": {
+   "type": "ob",
+   "view": "fetal-head",
+   "finding": "ventriculomegaly",
+   "title": "FETAL HEAD TRV",
+   "label": "ATRIUM 17 mm",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Enlarged atrium with dangling choroid and 17 mm caliper label; candidate must apply the >15 mm threshold for severe (C).",
+  "exam": "exam2",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m2-055",
+  "question": "A 31-year-old who uses cocaine presents at 33 weeks with painful vaginal bleeding and a firm, tender uterus. Based on the image, what is the most likely diagnosis?",
+  "caption": "Transabdominal view of the placenta and adjacent myometrium",
+  "scene": {
+   "type": "ob",
+   "view": "placenta",
+   "finding": "abruption",
+   "title": "PLACENTA",
+   "label": "",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Hypoechoic collection behind the placenta replaces the described retroplacental collection; answer remains placental abruption (D).",
+  "exam": "exam2",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m2-086",
+  "question": "At 12 weeks, a twin pregnancy shows a single placental mass. Based on the appearance of the intertwin membrane at its placental junction in the image, what is the most likely chorionicity?",
+  "caption": "Twin gestation at 12 weeks, membrane at the placental insertion",
+  "scene": {
+   "type": "ob",
+   "view": "twins",
+   "finding": "monochorionic",
+   "title": "TWINS 12 WK",
+   "label": "",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Thin membrane with a T sign is drawn instead of described, so the answer stays monochorionic diamniotic (C).",
+  "exam": "exam2",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m2-116",
+  "question": "A 38-year-old with polycystic ovary syndrome and irregular bleeding has the sagittal uterine image shown on cycle day 10. What is the most likely cause of the endometrial appearance?",
+  "caption": "Transvaginal sagittal uterus, cycle day 10, endometrial measurement",
+  "scene": {
+   "type": "ob",
+   "view": "uterus",
+   "finding": "thick-endometrium",
+   "title": "UTERUS SAG EV",
+   "label": "EM 18 mm",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Calipered 18 mm endometrium on day 10 with the PCOS history still points to hyperplasia from unopposed estrogen (D).",
+  "exam": "exam2",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m2-118",
+  "question": "A 25-year-old has acute left pelvic pain on cycle day 24. The left ovary contains the 4 cm cyst shown, with no internal flow on color Doppler. What is the most likely diagnosis?",
+  "caption": "Transvaginal view of the left ovary",
+  "scene": {
+   "type": "ob",
+   "view": "ovary",
+   "finding": "hemorrhagic",
+   "title": "LT OVARY",
+   "label": "4.0 cm",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Lacy reticular internal echoes are drawn rather than stated; with no flow and luteal timing the answer stays hemorrhagic cyst (A).",
+  "exam": "exam2",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m2-120",
+  "question": "A 27-year-old has the incidental 6 cm adnexal mass shown. What is the most likely diagnosis?",
+  "caption": "Transvaginal view of a right adnexal mass",
+  "scene": {
+   "type": "ob",
+   "view": "ovary",
+   "finding": "dermoid",
+   "title": "RT ADNEXA",
+   "label": "6.0 cm",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Echogenic shadowing plug (tip of the iceberg) and dermoid mesh lines are drawn, matching the stem's findings; answer stays mature cystic teratoma (D).",
+  "exam": "exam2",
+  "registry": "obgyn"
+ },
+ {
+  "id": "obgyn-m2-128",
+  "question": "A 62-year-old postmenopausal woman has the incidental ovarian cyst shown, measuring 2.5 cm. What is the O-RADS US risk category?",
+  "caption": "Transvaginal view of the right ovary in a postmenopausal woman",
+  "scene": {
+   "type": "ob",
+   "view": "ovary",
+   "finding": "simple-cyst",
+   "title": "RT OVARY",
+   "label": "2.5 cm",
+   "readout": [],
+   "arrows": []
+  },
+  "why": "Unilocular anechoic smooth thin-walled cyst is shown, so the candidate must classify it (O-RADS 2, D) rather than read it from text.",
+  "exam": "exam2",
+  "registry": "obgyn"
+ }
+]

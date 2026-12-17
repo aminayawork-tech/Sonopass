@@ -73,7 +73,7 @@ def render(echo, atten, probe='curved', focus=0.45, dyn_range=52.0, gain=0.0, se
     spec *= 0.6 + 0.8 * rng.random((nb, ns)) ** 2
     # 3. energy lost along each beam: attenuation and reflection at strong interfaces
     step = 3.6 / ns
-    loss = np.cumsum(a * step, axis=1)                                       # stones/bone block sound via their attenuation
+    loss = np.cumsum(a * step, axis=1) - a * step * 0.85                   # a reflector shows before it blocks the sound behind it
     T = np.exp(-loss)
     # time-gain compensation: undo the loss expected in plain soft tissue
     tgc = np.exp(np.cumsum(np.full((1, ns), step), axis=1))
