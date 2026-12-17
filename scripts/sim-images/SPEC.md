@@ -63,3 +63,37 @@ Labels show A (artery) and V (vein). acute thrombus = hypoechoic, chronic = echo
  "caption": "<short description shown under the image, e.g. 'Spectral Doppler of the right ICA'>",
  "scene": {...}, "why": "<one line: why this image matches the question and keeps the same correct answer>"}
 ```
+
+## abd-organ (abdomen, curved probe, realistic B-mode)
+```json
+{"type": "abd-organ", "organ": "<organ>", "finding": "<finding>", "title": "GB LONG", "readout": [], "arrows": [[0.5, 0.6]],
+ "length_label": "15.8 cm (spleen only)"}
+```
+- gallbladder: normal, stones (bright, dependent, shadowing), sludge (layering low-level echoes), polyp (non-dependent, no shadow),
+  wall-thickening (thick layered wall + pericholecystic fluid), wes (wall-echo-shadow: contracted GB full of stones).
+- liver: normal, cyst (anechoic, posterior enhancement), hemangioma (well-defined hyperechoic), metastases (multiple target lesions),
+  fatty (bright liver, poor penetration), cirrhosis (small nodular liver surrounded by ascites).
+- kidney: normal, hydronephrosis (dilated calyces and pelvis), stone (bright with shadow), cyst (simple cortical cyst),
+  angiomyolipoma (small very hyperechoic mass), mass (solid, heterogeneous cortical mass).
+- spleen: normal, splenomegaly (with calipers and `length_label`).
+- bladder: normal, wall-thickening, stone (shadowing), debris (layering).
+- morison: normal, free-fluid (anechoic stripe between liver and right kidney).
+
+## ob (OB/GYN, endovaginal for early pregnancy/ovary/uterus/cervix, curved otherwise)
+```json
+{"type": "ob", "view": "<view>", "finding": "<finding>", "title": "UTERUS SAG", "label": "CRL 1.1 cm", "readout": [], "arrows": []}
+```
+- early-pregnancy: normal (gestational sac only), yolk-sac, embryo (with CRL calipers; `label`), subchorionic (crescent of
+  hypoechoic blood next to the sac), anembryonic (large empty sac with MSD calipers), ectopic (empty uterus with endometrial
+  stripe, adnexal tubal ring, free fluid).
+- uterus: normal, fibroid (hypoechoic whorled mass with edge shadows), iud (bright line with shadow in the cavity),
+  thick-endometrium (calipers; `label`).
+- ovary: normal (few small follicles), simple-cyst, hemorrhagic (lacy/reticular internal echoes), endometrioma (uniform
+  low-level "ground glass"), dermoid (echogenic plug with "tip of the iceberg" shadow and dermoid mesh lines),
+  polycystic (many peripheral follicles, bright central stroma).
+- cervix: normal (long closed canal with CL calipers), funneling (internal os opened into a funnel, shorter CL).
+- fetal-head: normal (transverse head with BPD calipers), lemon (frontal scalloping of the skull), ventriculomegaly
+  (enlarged atrium with dangling choroid plexus, calipers).
+- placenta: normal (fundal placenta), previa (placenta covering the internal os), abruption (hypoechoic collection behind
+  the placenta).
+- twins: dichorionic (thick membrane with lambda/twin-peak sign), monochorionic (thin membrane, T sign).
