@@ -6677,7 +6677,7 @@
     {
       "id": "spi-2024-001",
       "number": 1,
-      "question": "Which artifact is seen as a result of an increased echo amplitude in the tissue located distal to an anechoic structure?",
+      "question": "Which artifact is seen distal to the anechoic structure in this image?",
       "options": [
         {
           "letter": "A",
@@ -6702,7 +6702,9 @@
       "hint": "Think about what happens to beam energy after it crosses a fluid-filled structure that attenuates very little.",
       "keywords": [
         "distal to an anechoic structure"
-      ]
+      ],
+      "imageUrl": "/images/spi/sim/spi-2024-001.jpg",
+      "imageCaption": "Simulated teaching image: liver with a round anechoic structure, curved probe"
     },
     {
       "id": "spi-2024-002",
@@ -6977,7 +6979,7 @@
     {
       "id": "spi-2024-013",
       "number": 11,
-      "question": "What is the term for the change in direction of a sound wave crossing a tissue boundary at an oblique angle?",
+      "question": "This image shows a single structure displayed twice side by side. Which process at an oblique tissue boundary causes this?",
       "options": [
         {
           "letter": "A",
@@ -7003,7 +7005,9 @@
       "keywords": [
         "change in direction",
         "oblique angle"
-      ]
+      ],
+      "imageUrl": "/images/spi/sim/spi-2024-013.jpg",
+      "imageCaption": "Simulated teaching image: abdomen, curved probe"
     },
     {
       "id": "spi-2024-014",
@@ -7490,7 +7494,7 @@
     {
       "id": "spi-2024-031",
       "number": 28,
-      "question": "If the speed of sound in a medium is less than the average speed of sound, where is the reflector positioned?",
+      "question": "In this image, the mass above the diaphragm has a propagation speed lower than the average speed of sound in soft tissue. Where is the diaphragm deep to it displayed?",
       "options": [
         {
           "letter": "A",
@@ -7515,7 +7519,9 @@
       "hint": "Remember the range equation assumes 13 microseconds per cm of depth.",
       "keywords": [
         "less than the average speed of sound"
-      ]
+      ],
+      "imageUrl": "/images/spi/sim/spi-2024-031.jpg",
+      "imageCaption": "Simulated teaching image: liver and diaphragm, curved probe"
     },
     {
       "id": "spi-2024-032",
@@ -8150,7 +8156,7 @@
     {
       "id": "spi-2024-054",
       "number": 50,
-      "question": "Which artifact results from decreased attenuation?",
+      "question": "Which artifact is shown in this image, resulting from decreased attenuation through the overlying structure?",
       "options": [
         {
           "letter": "A",
@@ -8175,7 +8181,9 @@
       "hint": "Compare artifacts caused by too much attenuation with those caused by too little.",
       "keywords": [
         "decreased attenuation"
-      ]
+      ],
+      "imageUrl": "/images/spi/sim/spi-2024-054.jpg",
+      "imageCaption": "Simulated teaching image: abdomen, linear probe"
     },
     {
       "id": "spi-2024-055",
@@ -8360,7 +8368,7 @@
     {
       "id": "spi-2024-061",
       "number": 57,
-      "question": "What happens when the PRF is less than twice the Doppler shift frequency?",
+      "question": "This spectral display was obtained with a PRF less than twice the Doppler shift frequency. Which artifact is shown?",
       "options": [
         {
           "letter": "A",
@@ -8385,7 +8393,9 @@
       "hint": "Relate PRF to the Nyquist limit.",
       "keywords": [
         "less than twice the Doppler shift frequency"
-      ]
+      ],
+      "imageUrl": "/images/spi/sim/spi-2024-061.jpg",
+      "imageCaption": "Simulated teaching image: pulsed wave Doppler, internal carotid artery"
     },
     {
       "id": "spi-2024-062",
@@ -8690,7 +8700,7 @@
     {
       "id": "spi-2024-072",
       "number": 68,
-      "question": "What is the most effective way to reduce aliasing on color Doppler?",
+      "question": "What is the most effective way to reduce the artifact seen in this colour Doppler image?",
       "options": [
         {
           "letter": "A",
@@ -8715,7 +8725,9 @@
       "hint": "Aliasing occurs when the shift exceeds half the PRF.",
       "keywords": [
         "reduce aliasing"
-      ]
+      ],
+      "imageUrl": "/images/spi/sim/spi-2024-072.jpg",
+      "imageCaption": "Simulated teaching image: colour Doppler, artery in long axis, linear probe"
     },
     {
       "id": "spi-2024-073",
@@ -9349,7 +9361,7 @@
     {
       "id": "spi-x-019",
       "number": 89,
-      "question": "In a patient with an internal carotid artery stenosis, the spectral window is filled in and the waveform shows a wide range of velocities just distal to the narrowing. What hemodynamic condition does this spectral broadening primarily represent?",
+      "question": "This spectral Doppler trace was obtained just distal to an internal carotid artery stenosis. What hemodynamic condition does the waveform appearance primarily represent?",
       "options": [
         {
           "letter": "A",
@@ -9376,7 +9388,9 @@
         "spectral broadening",
         "turbulence",
         "stenosis"
-      ]
+      ],
+      "imageUrl": "/images/spi/sim/spi-x-019.jpg",
+      "imageCaption": "Simulated teaching image: pulsed wave Doppler distal to a carotid stenosis"
     },
     {
       "id": "spi-x-030",
@@ -10904,7 +10918,7 @@
     {
       "id": "spi-004",
       "number": 4,
-      "question": "Which artifact occurs when the ultrasound beam encounters a strong reflector, causing multiple echoes?",
+      "question": "Which artifact is shown in this image, caused by the beam bouncing between the transducer and a strong reflector?",
       "options": [
         {
           "letter": "A",
@@ -10930,7 +10944,9 @@
       "keywords": [
         "strong reflector",
         "multiple echoes"
-      ]
+      ],
+      "imageUrl": "/images/spi/sim/spi-004.jpg",
+      "imageCaption": "Simulated teaching image: abdomen, curved probe"
     },
     {
       "id": "spi-005",
@@ -11116,7 +11132,7 @@
     {
       "id": "spi-011",
       "number": 11,
-      "question": "What artifact appears as an anechoic shadow behind highly attenuating structures?",
+      "question": "Which artifact is seen behind the highly attenuating structure in this image?",
       "options": [
         {
           "letter": "A",
@@ -11143,7 +11159,9 @@
         "anechoic shadow",
         "Shadowing",
         "attenuating"
-      ]
+      ],
+      "imageUrl": "/images/spi/sim/spi-011.jpg",
+      "imageCaption": "Simulated teaching image: gallbladder, curved probe"
     },
     {
       "id": "spi-012",
@@ -11428,7 +11446,7 @@
     {
       "id": "spi-mock23-093",
       "number": 21,
-      "question": "Which machine setting could cause aliasing to occur?",
+      "question": "Which machine setting most likely caused the artifact on this spectral display?",
       "options": [
         {
           "letter": "A",
@@ -11453,7 +11471,9 @@
       "hint": "Aliasing occurs when the Doppler shift exceeds half the PRF.",
       "keywords": [
         "aliasing"
-      ]
+      ],
+      "imageUrl": "/images/spi/sim/spi-mock23-093.jpg",
+      "imageCaption": "Simulated teaching image: pulsed wave Doppler, internal carotid artery"
     },
     {
       "id": "spi-mock23-098",
@@ -11698,7 +11718,7 @@
     {
       "id": "spi-mock23-110",
       "number": 30,
-      "question": "What will best resolve edge shadowing due to refraction?",
+      "question": "What will best resolve the artifact seen at the lateral edges of the structure in this image?",
       "options": [
         {
           "letter": "A",
@@ -11723,7 +11743,9 @@
       "hint": "Viewing a curved surface from several angles fills in what one angle misses.",
       "keywords": [
         "edge shadowing"
-      ]
+      ],
+      "imageUrl": "/images/spi/sim/spi-mock23-110.jpg",
+      "imageCaption": "Simulated teaching image: round anechoic structure, curved probe"
     },
     {
       "id": "spi-mock23-111",

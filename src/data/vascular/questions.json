@@ -355,7 +355,7 @@
     {
       "id": "vasc-m1-012",
       "number": 12,
-      "question": "The left vertebral artery shows flow reversed throughout the cardiac cycle, directed caudally toward the subclavian artery, and the left brachial pressure is 40 mmHg lower than the right. How is this vertebral flow pattern best classified?",
+      "question": "The left vertebral artery spectral waveform is shown, with antegrade (cephalad) flow displayed above the baseline. The left brachial pressure is 40 mmHg lower than the right. How is this vertebral flow pattern best classified?",
       "options": [
         {
           "letter": "A",
@@ -382,7 +382,9 @@
         "complete subclavian steal",
         "vertebral flow reversal",
         "steal classification"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m1-012.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the left vertebral artery"
     },
     {
       "id": "vasc-m1-013",
@@ -515,7 +517,7 @@
     {
       "id": "vasc-m1-017",
       "number": 17,
-      "question": "Both common carotid arteries show a sharp systolic peak followed by reversed flow throughout diastole. No carotid plaque is seen. Which condition most likely explains this pattern?",
+      "question": "The spectral waveform shown was obtained from the right common carotid artery; the left CCA shows the same pattern, and no carotid plaque is seen. Which condition most likely explains this pattern?",
       "options": [
         {
           "letter": "A",
@@ -542,7 +544,9 @@
         "aortic regurgitation",
         "diastolic flow reversal",
         "bilateral waveforms"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m1-017.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the right common carotid artery"
     },
     {
       "id": "vasc-m1-018",
@@ -1955,7 +1959,7 @@
     {
       "id": "vasc-m1-062",
       "number": 62,
-      "question": "Both common femoral veins are compressible but show continuous, nonphasic flow that does not change even with deep breathing. Where is the obstruction most likely located?",
+      "question": "Both common femoral veins are compressible, and both show the Doppler signal in the image, which does not change even with deep breathing. Where is the obstruction most likely located?",
       "options": [
         {
           "letter": "A",
@@ -1982,7 +1986,9 @@
         "bilateral continuous venous flow",
         "IVC obstruction",
         "loss of phasicity"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m1-062.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the right common femoral vein"
     },
     {
       "id": "vasc-m1-063",
@@ -2499,7 +2505,7 @@
     {
       "id": "vasc-m1-079",
       "number": 79,
-      "question": "During a standing reflux exam, release of calf compression produces 0.7 seconds of retrograde flow in the great saphenous vein at the saphenofemoral junction. How should this be interpreted?",
+      "question": "The image shows the great saphenous vein at the saphenofemoral junction during a standing reflux exam, with calf compression and release. How should this result be interpreted?",
       "options": [
         {
           "letter": "A",
@@ -2526,7 +2532,9 @@
         "venous reflux",
         "great saphenous vein",
         "reflux duration"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m1-079.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the great saphenous vein at the saphenofemoral junction, standing"
     },
     {
       "id": "vasc-m1-080",
@@ -2691,7 +2699,7 @@
     {
       "id": "vasc-m1-085",
       "number": 85,
-      "question": "The common femoral artery Doppler waveform is monophasic with a delayed systolic upstroke and rounded peak on both sides. What is the most likely location of disease?",
+      "question": "The common femoral artery waveform shown was obtained on the right, and the left side looks the same. What is the most likely location of disease?",
       "options": [
         {
           "letter": "A",
@@ -2718,7 +2726,9 @@
         "monophasic waveform",
         "delayed upstroke",
         "aortoiliac disease"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m1-085.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the right common femoral artery"
     },
     {
       "id": "vasc-m1-086",
@@ -3333,7 +3343,7 @@
     {
       "id": "vasc-x-110",
       "number": 105,
-      "question": "The day after a transradial cardiac catheterization, the radial pulse cannot be felt at the wrist, but the hand is warm and pink. Duplex shows echogenic material filling the radial artery at the puncture site with no flow, and the radial artery just distal to it at the wrist has reversed flow. What do these findings indicate?",
+      "question": "The day after a transradial cardiac catheterization, the radial pulse cannot be felt at the wrist, but the hand is warm and pink. The color image of the radial artery at the puncture site is shown, and the radial artery just distal to it at the wrist has reversed flow. What do these findings indicate?",
       "options": [
         {
           "letter": "A",
@@ -3360,12 +3370,14 @@
         "radial artery occlusion",
         "transradial access",
         "palmar arch"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-x-110.jpg",
+      "imageCaption": "Simulated teaching image: color Doppler of the right radial artery at the puncture site"
     },
     {
       "id": "vasc-x-174",
       "number": 106,
-      "question": "An asymptomatic 71-year-old man has an infrarenal abdominal aortic aneurysm measuring 4.3 cm. Under Society for Vascular Surgery guidelines, what is the recommended ultrasound surveillance interval?",
+      "question": "An asymptomatic 71-year-old man has the infrarenal abdominal aortic aneurysm shown. Under Society for Vascular Surgery guidelines, what is the recommended ultrasound surveillance interval?",
       "options": [
         {
           "letter": "A",
@@ -3392,7 +3404,9 @@
         "AAA surveillance",
         "SVS guidelines",
         "follow-up interval"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-x-174.jpg",
+      "imageCaption": "Simulated teaching image: transverse image of the infrarenal abdominal aorta with calipers"
     },
     {
       "id": "vasc-x-214",
@@ -3493,7 +3507,7 @@
     {
       "id": "vasc-x-112",
       "number": 110,
-      "question": "Five months after a femoral-popliteal vein bypass, surveillance duplex shows a peak systolic velocity of 380 cm/s at a mid-graft valve site, a velocity ratio of 4.2 and a graft velocity of 40 cm/s elsewhere. What is the most appropriate recommendation?",
+      "question": "Five months after a femoral-popliteal vein bypass, surveillance duplex at a mid-graft valve site gives the values shown in the image. What is the most appropriate recommendation?",
       "options": [
         {
           "letter": "A",
@@ -3520,7 +3534,9 @@
         "vein graft surveillance",
         "graft stenosis",
         "revision"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-x-112.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler at a mid-graft valve site, femoral-popliteal vein bypass"
     },
     {
       "id": "vasc-x-176",
@@ -3908,7 +3924,7 @@
     {
       "id": "vasc-x-221",
       "number": 123,
-      "question": "An abdominal aortic aneurysm measures 5.4 cm on ultrasound, but catheter angiography shows the aorta as only mildly dilated. What is the most likely explanation?",
+      "question": "The image shows an abdominal aortic aneurysm measured on ultrasound, but catheter angiography shows the aorta as only mildly dilated. What is the most likely explanation?",
       "options": [
         {
           "letter": "A",
@@ -3935,7 +3951,9 @@
         "angiography correlation",
         "mural thrombus",
         "AAA"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-x-221.jpg",
+      "imageCaption": "Simulated teaching image: transverse image of the abdominal aorta with calipers"
     },
     {
       "id": "vasc-x-068",
@@ -4228,7 +4246,7 @@
     {
       "id": "vasc-x-053",
       "number": 133,
-      "question": "Low-level linear echoes parallel to the anterior wall appear within the near-field lumen of the common carotid artery. They stay at the same depth when the vessel moves and fade when the transducer angle is changed, and color fills the area. What do these echoes most likely represent?",
+      "question": "The low-level linear echoes indicated by the arrow in the near-field lumen of the common carotid artery stay at the same depth when the vessel moves, fade when the transducer angle is changed, and color fills the area. What do these echoes most likely represent?",
       "options": [
         {
           "letter": "A",
@@ -4255,7 +4273,9 @@
         "reverberation",
         "near-field artifact",
         "carotid imaging"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-x-053.jpg",
+      "imageCaption": "Simulated teaching image: gray-scale long-axis image of the right common carotid artery"
     },
     {
       "id": "vasc-x-070",
@@ -4419,7 +4439,7 @@
     {
       "id": "vasc-x-092",
       "number": 139,
-      "question": "A 38-year-old patient who injects drugs has fever and a tender, warm, pulsatile right groin mass. Blood cultures grow Staphylococcus aureus. Duplex shows an irregular, saccular outpouching of the common femoral artery with surrounding soft-tissue edema. What is the most likely diagnosis?",
+      "question": "A 38-year-old patient who injects drugs has fever and a tender, warm, pulsatile right groin mass. Blood cultures grow Staphylococcus aureus. Duplex of the common femoral artery is shown, and there is surrounding soft-tissue edema. What is the most likely diagnosis?",
       "options": [
         {
           "letter": "A",
@@ -4446,7 +4466,9 @@
         "mycotic aneurysm",
         "infection",
         "groin"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-x-092.jpg",
+      "imageCaption": "Simulated teaching image: color Doppler of the right common femoral artery"
     },
     {
       "id": "vasc-x-149",
@@ -4515,7 +4537,7 @@
     {
       "id": "vasc-x-016",
       "number": 142,
-      "question": "A dialysis patient has a high-flow left brachiocephalic arteriovenous fistula. The left vertebral artery shows a mid-systolic flow reversal with antegrade diastolic flow. The left subclavian artery has no visible stenosis and shows high-velocity, low-resistance flow. What is the most likely explanation?",
+      "question": "A dialysis patient has a high-flow left brachiocephalic arteriovenous fistula. The left vertebral artery waveform is shown, with antegrade flow displayed above the baseline. The left subclavian artery has no visible stenosis and shows high-velocity, low-resistance flow. What is the most likely explanation?",
       "options": [
         {
           "letter": "A",
@@ -4542,7 +4564,9 @@
         "vertebral steal",
         "dialysis access",
         "partial steal"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-x-016.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the left vertebral artery"
     },
     {
       "id": "vasc-x-056",
@@ -6340,7 +6364,7 @@
     {
       "id": "vasc-m2-029",
       "number": 29,
-      "question": "Using the simplified Bernoulli equation, what is the estimated pressure gradient across a stenosis with a peak jet velocity of 3 m/s, assuming the proximal velocity is negligible?",
+      "question": "Using the simplified Bernoulli equation and the peak jet velocity measured in the image, what is the estimated pressure gradient across this stenosis, assuming the proximal velocity is negligible?",
       "options": [
         {
           "letter": "A",
@@ -6367,7 +6391,9 @@
         "Bernoulli equation",
         "pressure gradient",
         "worked calculation"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m2-029.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler at the site of a stenosis"
     },
     {
       "id": "vasc-m2-030",
@@ -6917,7 +6943,7 @@
     {
       "id": "vasc-m2-047",
       "number": 47,
-      "question": "Renal duplex shows segmental arteries in the right kidney with a slow systolic upstroke, rounded systolic peaks, and an acceleration time of 0.12 s. The left kidney segmental arteries have a sharp upstroke with an acceleration time of 0.04 s. What is the most likely explanation?",
+      "question": "Renal duplex shows the waveform pictured in the right kidney segmental arteries. The left kidney segmental arteries have a sharp upstroke with an acceleration time of 0.04 s. What is the most likely explanation?",
       "options": [
         {
           "letter": "A",
@@ -6944,7 +6970,9 @@
         "tardus parvus",
         "acceleration time",
         "renal artery stenosis"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m2-047.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of a right renal segmental artery"
     },
     {
       "id": "vasc-m2-048",
@@ -7205,7 +7233,7 @@
     {
       "id": "vasc-m2-056",
       "number": 56,
-      "question": "Four months after kidney transplantation, a patient has new hypertension and rising creatinine. Duplex shows a peak systolic velocity of 340 cm/s with post-stenotic turbulence in the transplant renal artery near the anastomosis, and tardus-parvus waveforms in the intrarenal arteries. What is the most likely diagnosis?",
+      "question": "Four months after kidney transplantation, a patient has new hypertension and rising creatinine. The image shows the transplant renal artery near the anastomosis, and the intrarenal arteries have tardus-parvus waveforms. What is the most likely diagnosis?",
       "options": [
         {
           "letter": "A",
@@ -7232,12 +7260,14 @@
         "renal transplant",
         "transplant renal artery stenosis",
         "anastomosis"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m2-056.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler, transplant renal artery near the anastomosis"
     },
     {
       "id": "vasc-m2-057",
       "number": 57,
-      "question": "Three days after kidney transplantation, the graft is swollen and tender. No flow is detected in the main renal vein, and the intrarenal arteries show sharp systolic peaks with reversed, plateau-like flow throughout diastole. What is the most likely diagnosis?",
+      "question": "Three days after kidney transplantation, the graft is swollen and tender. No flow is detected in the main renal vein, and the intrarenal arterial waveform is shown. What is the most likely diagnosis?",
       "options": [
         {
           "letter": "A",
@@ -7264,7 +7294,9 @@
         "renal transplant",
         "renal vein thrombosis",
         "reversed diastolic flow"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m2-057.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of an intrarenal artery in a transplant kidney"
     },
     {
       "id": "vasc-m2-058",
@@ -7301,7 +7333,7 @@
     {
       "id": "vasc-m2-059",
       "number": 59,
-      "question": "A patient with a radiocephalic arteriovenous fistula has a cold, painful hand during dialysis. Flow in the radial artery distal to the anastomosis is reversed, and it becomes antegrade when the fistula outflow vein is manually compressed. What do these findings suggest?",
+      "question": "A patient with a radiocephalic arteriovenous fistula has a cold, painful hand during dialysis. The waveform shown was recorded in the radial artery distal to the anastomosis, and flow becomes antegrade when the fistula outflow vein is manually compressed. What do these findings suggest?",
       "options": [
         {
           "letter": "A",
@@ -7328,7 +7360,9 @@
         "dialysis access",
         "steal syndrome",
         "radiocephalic fistula"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m2-059.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler, radial artery distal to the fistula anastomosis"
     },
     {
       "id": "vasc-m2-060",
@@ -7429,7 +7463,7 @@
     {
       "id": "vasc-m2-063",
       "number": 63,
-      "question": "The right internal jugular and right subclavian veins are compressible where tested, but their Doppler signals are continuous and nonphasic, with no cardiac pulsatility and no response to a sniff. The left-sided veins show normal pulsatile, phasic flow. Where is an obstruction most likely located?",
+      "question": "The right internal jugular and right subclavian veins are compressible where tested, but both show the Doppler pattern pictured, with no response to a sniff. The left-sided veins show normal pulsatile, phasic flow. Where is an obstruction most likely located?",
       "options": [
         {
           "letter": "A",
@@ -7456,7 +7490,9 @@
         "central venous obstruction",
         "brachiocephalic vein",
         "loss of phasicity"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m2-063.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the right subclavian vein"
     },
     {
       "id": "vasc-m2-064",
@@ -8069,7 +8105,7 @@
     {
       "id": "vasc-m2-083",
       "number": 83,
-      "question": "A patient had a left common iliac vein stent placed for iliac vein compression. Earlier follow-up scans showed normal respiratory phasicity in the left common femoral vein. On today's scan, flow there is continuous and nonphasic. What does this change most likely suggest?",
+      "question": "A patient had a left common iliac vein stent placed for iliac vein compression. Earlier follow-up scans showed normal respiratory phasicity in the left common femoral vein. Today's left common femoral vein waveform is shown. What does this change most likely suggest?",
       "options": [
         {
           "letter": "A",
@@ -8096,7 +8132,9 @@
         "venous stent",
         "iliac vein",
         "stent surveillance"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m2-083.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the left common femoral vein"
     },
     {
       "id": "vasc-m2-084",
@@ -8133,7 +8171,7 @@
     {
       "id": "vasc-x-001",
       "number": 85,
-      "question": "A 79-year-old man with a harsh systolic murmur has a carotid duplex exam. Both common and internal carotid arteries show a symmetrically delayed systolic upstroke with rounded, low-amplitude peaks. No significant plaque is seen, and the vertebral arteries look similar. What is the most likely explanation?",
+      "question": "A 79-year-old man with a harsh systolic murmur has a carotid duplex exam. The waveform shown was recorded in the right common carotid artery, and the left CCA, both ICAs and both vertebral arteries look the same. No significant plaque is seen. What is the most likely explanation?",
       "options": [
         {
           "letter": "A",
@@ -8160,7 +8198,9 @@
         "aortic stenosis",
         "tardus-parvus",
         "cardiac effects"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-x-001.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the right common carotid artery"
     },
     {
       "id": "vasc-x-058",
@@ -9224,7 +9264,7 @@
     {
       "id": "vasc-x-007",
       "number": 119,
-      "question": "A patient with a known type A aortic dissection has a carotid duplex exam. The right common carotid artery contains a thin, mobile echogenic line that divides the lumen into two channels, each with a different color flow pattern. What is the most likely diagnosis?",
+      "question": "A patient with a known type A aortic dissection has a carotid duplex exam. Based on the color Doppler image of the right common carotid artery shown, what is the most likely diagnosis?",
       "options": [
         {
           "letter": "A",
@@ -9251,7 +9291,9 @@
         "dissection",
         "intimal flap",
         "true and false lumen"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-x-007.jpg",
+      "imageCaption": "Simulated teaching image: color Doppler, right common carotid artery, long axis"
     },
     {
       "id": "vasc-x-047",
@@ -9672,7 +9714,7 @@
     {
       "id": "vasc-x-143",
       "number": 133,
-      "question": "A patient has a painful, red cord in the forearm at the site of a recent peripheral IV. Duplex shows noncompressible thrombus in the forearm cephalic vein, with no extension toward the axillary vein. How is this classified?",
+      "question": "A patient has a painful, red cord in the forearm at the site of a recent peripheral IV. The image shows the forearm cephalic vein without and with probe compression; there is no extension toward the axillary vein. How is this classified?",
       "options": [
         {
           "letter": "A",
@@ -9699,7 +9741,9 @@
         "superficial thrombophlebitis",
         "cephalic vein",
         "IV-related thrombosis"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-x-143.jpg",
+      "imageCaption": "Simulated teaching image: transverse forearm cephalic vein, without and with compression"
     },
     {
       "id": "vasc-x-010",
@@ -9959,7 +10003,7 @@
     {
       "id": "vasc-x-089",
       "number": 142,
-      "question": "Eight years after an aortobifemoral bypass, a patient has a painless, pulsatile left groin mass. Duplex at the femoral anastomosis shows a sac outside the graft with swirling color flow that communicates with the anastomosis. What is the most likely diagnosis?",
+      "question": "Eight years after an aortobifemoral bypass, a patient has a painless, pulsatile left groin mass. Based on the color Doppler image at the femoral anastomosis shown, what is the most likely diagnosis?",
       "options": [
         {
           "letter": "A",
@@ -9986,7 +10030,9 @@
         "anastomotic pseudoaneurysm",
         "prosthetic graft",
         "femoral"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-x-089.jpg",
+      "imageCaption": "Simulated teaching image: color Doppler, left femoral anastomosis, long axis"
     },
     {
       "id": "vasc-x-146",
@@ -10087,7 +10133,7 @@
     {
       "id": "vasc-x-015",
       "number": 146,
-      "question": "A patient had coronary bypass with the left internal mammary artery grafted to the LAD. He now has chest pain when he works with his left arm. The left vertebral artery flow is reversed, and the left brachial pressure is 45 mmHg lower than the right. Which phenomenon best explains his chest pain?",
+      "question": "A patient had coronary bypass with the left internal mammary artery grafted to the LAD. He now has chest pain when he works with his left arm. The left brachial pressure is 45 mmHg lower than the right, and the left vertebral artery waveform is shown. Which phenomenon best explains his chest pain?",
       "options": [
         {
           "letter": "A",
@@ -10114,7 +10160,9 @@
         "coronary-subclavian steal",
         "LIMA graft",
         "subclavian stenosis"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-x-015.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the left vertebral artery"
     },
     {
       "id": "vasc-x-073",
@@ -10890,7 +10938,7 @@
     {
       "id": "vasc-m3-001",
       "number": 1,
-      "question": "A carotid duplex exam shows visible plaque in the proximal left internal carotid artery with a peak systolic velocity of 265 cm/s, an end-diastolic velocity of 110 cm/s, and an ICA/CCA peak systolic velocity ratio of 4.6. Using SRU consensus criteria, how should this stenosis be graded?",
+      "question": "Visible plaque is present in the proximal left internal carotid artery. Using SRU consensus criteria and the spectral Doppler measurements shown in the image, how should this stenosis be graded?",
       "options": [
         {
           "letter": "A",
@@ -10917,7 +10965,9 @@
         "SRU carotid criteria",
         "ICA stenosis grading",
         "ICA/CCA ratio"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m3-001.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the proximal left ICA"
     },
     {
       "id": "vasc-m3-002",
@@ -10984,7 +11034,7 @@
     {
       "id": "vasc-m3-004",
       "number": 4,
-      "question": "During a carotid duplex exam, the left vertebral artery waveform shows a sharp mid-systolic deceleration that dips toward, but not below, the baseline, followed by antegrade flow in diastole. The right vertebral artery is normal. What does this most likely indicate?",
+      "question": "During a carotid duplex exam, the left vertebral artery waveform shown is obtained. The right vertebral artery is normal. What does this most likely indicate?",
       "options": [
         {
           "letter": "A",
@@ -11010,7 +11060,9 @@
       "keywords": [
         "subclavian steal",
         "vertebral artery waveform"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m3-004.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the left vertebral artery"
     },
     {
       "id": "vasc-m3-005",
@@ -11835,7 +11887,7 @@
     {
       "id": "vasc-m3-031",
       "number": 31,
-      "question": "A patient develops a pulsatile groin mass after femoral artery catheterization. Duplex shows a rounded sac with swirling color flow connected to the artery by a narrow tract. What spectral Doppler pattern is expected within that tract?",
+      "question": "A patient develops a pulsatile groin mass after femoral artery catheterization. Based on the colour Doppler image shown, what spectral Doppler pattern is expected within the narrow tract connecting the sac to the artery?",
       "options": [
         {
           "letter": "A",
@@ -11862,7 +11914,9 @@
         "pseudoaneurysm",
         "to-and-fro flow",
         "post-catheterization"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m3-031.jpg",
+      "imageCaption": "Simulated teaching image: colour Doppler of the right groin mass"
     },
     {
       "id": "vasc-m3-032",
@@ -12119,7 +12173,7 @@
     {
       "id": "vasc-m3-040",
       "number": 40,
-      "question": "Aliasing is seen on a pulsed-wave Doppler spectrum from a stenotic artery. Which adjustment would NOT help eliminate the aliasing?",
+      "question": "The pulsed-wave Doppler spectrum shown was obtained from a stenotic artery. Which adjustment would NOT help eliminate the artifact seen?",
       "options": [
         {
           "letter": "A",
@@ -12146,7 +12200,9 @@
         "aliasing",
         "Nyquist limit",
         "PRF"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m3-040.jpg",
+      "imageCaption": "Simulated teaching image: pulsed-wave Doppler spectrum at an arterial stenosis"
     },
     {
       "id": "vasc-m3-041",
@@ -12214,7 +12270,7 @@
     {
       "id": "vasc-m3-043",
       "number": 43,
-      "question": "An internal carotid artery appears occluded on color Doppler. Which adjustment best helps detect a trickle of very slow flow before calling it occluded?",
+      "question": "The internal carotid artery appears occluded on the colour Doppler image shown. Which adjustment best helps detect a trickle of very slow flow before calling it occluded?",
       "options": [
         {
           "letter": "A",
@@ -12241,7 +12297,9 @@
         "color Doppler settings",
         "near occlusion",
         "low-flow detection"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m3-043.jpg",
+      "imageCaption": "Simulated teaching image: colour Doppler of the right ICA"
     },
     {
       "id": "vasc-m3-044",
@@ -12661,7 +12719,7 @@
     {
       "id": "vasc-m3-057",
       "number": 57,
-      "question": "A patient referred for leg swelling has bilaterally patent, compressible deep veins, but the common femoral vein Doppler signals are markedly pulsatile on both sides and change with each heartbeat. What is the most likely explanation?",
+      "question": "A patient referred for leg swelling has patent, compressible deep veins bilaterally. The common femoral vein waveform shown was obtained, and the contralateral side looks the same. What is the most likely explanation?",
       "options": [
         {
           "letter": "A",
@@ -12688,7 +12746,9 @@
         "pulsatile venous flow",
         "central venous pressure",
         "right heart failure"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m3-057.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the right common femoral vein"
     },
     {
       "id": "vasc-m3-058",
@@ -12885,7 +12945,7 @@
     {
       "id": "vasc-m3-064",
       "number": 64,
-      "question": "A patient with 3 days of calf pain has a popliteal vein that does not compress. It is distended, larger than the adjacent artery, and filled with hypoechoic material that has a smooth border and seems only loosely attached to the wall. What do these findings suggest?",
+      "question": "A patient has had 3 days of calf pain. Based on the transverse popliteal vein images shown without and with probe compression, what do these findings suggest?",
       "options": [
         {
           "letter": "A",
@@ -12912,7 +12972,9 @@
         "acute DVT",
         "noncompressible vein",
         "thrombus age"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m3-064.jpg",
+      "imageCaption": "Simulated teaching image: transverse popliteal vein without and with compression"
     },
     {
       "id": "vasc-m3-065",
@@ -13525,7 +13587,7 @@
     {
       "id": "vasc-m3-084",
       "number": 84,
-      "question": "Three weeks after liver transplantation, the intrahepatic arterial waveforms have a slow systolic upstroke (acceleration time 0.12 s) and a resistive index of 0.42. What is the most likely cause?",
+      "question": "Three weeks after liver transplantation, the intrahepatic arterial waveform shown is obtained. What is the most likely cause?",
       "options": [
         {
           "letter": "A",
@@ -13552,7 +13614,9 @@
         "liver transplant",
         "hepatic artery stenosis",
         "tardus parvus"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-m3-084.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of an intrahepatic artery, liver transplant"
     },
     {
       "id": "vasc-m3-085",
@@ -15064,7 +15128,7 @@
     {
       "id": "vasc-x-071",
       "number": 132,
-      "question": "During lower extremity arterial duplex, the peak systolic velocity is 260 cm/s at a focal superficial femoral artery narrowing and 100 cm/s in the normal segment 2 cm proximal. What degree of diameter reduction does this suggest?",
+      "question": "During lower extremity arterial duplex, the image shown is obtained at a focal superficial femoral artery narrowing, with the PSV in the normal segment 2 cm proximal noted on the image. What degree of diameter reduction does this suggest?",
       "options": [
         {
           "letter": "A",
@@ -15090,7 +15154,9 @@
       "keywords": [
         "velocity ratio",
         "peripheral stenosis grading"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-x-071.jpg",
+      "imageCaption": "Simulated teaching image: duplex of the right superficial femoral artery"
     },
     {
       "id": "vasc-x-091",
@@ -15191,7 +15257,7 @@
     {
       "id": "vasc-x-186",
       "number": 136,
-      "question": "A fasting mesenteric duplex exam shows a peak systolic velocity of 340 cm/s and an end-diastolic velocity of 60 cm/s at the origin of the superior mesenteric artery (SMA), with post-stenotic turbulence. The celiac artery velocity is 150 cm/s. How should this be interpreted?",
+      "question": "A fasting mesenteric duplex exam at the origin of the superior mesenteric artery (SMA) gives the spectral waveform and measurements shown in the image. How should this be interpreted?",
       "options": [
         {
           "letter": "A",
@@ -15218,7 +15284,9 @@
         "superior mesenteric artery",
         "mesenteric stenosis",
         "velocity criteria"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-x-186.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler at the SMA origin (fasting)"
     },
     {
       "id": "vasc-x-227",
@@ -15255,7 +15323,7 @@
     {
       "id": "vasc-x-017",
       "number": 138,
-      "question": "In the V2 segment, the right vertebral artery shows antegrade flow with a slow systolic upstroke and rounded, low-amplitude peaks. The right subclavian and right CCA waveforms are normal, and the left vertebral artery is normal. Where is the most likely lesion?",
+      "question": "The V2-segment right vertebral artery waveform shown is antegrade. The right subclavian and right CCA waveforms are normal, and the left vertebral artery is normal. Where is the most likely lesion?",
       "options": [
         {
           "letter": "A",
@@ -15282,7 +15350,9 @@
         "vertebral origin stenosis",
         "tardus-parvus",
         "V1 segment"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-x-017.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the right vertebral artery, V2 segment"
     },
     {
       "id": "vasc-x-057",
@@ -16055,7 +16125,7 @@
     {
       "id": "vasc-x-170",
       "number": 163,
-      "question": "An older woman has swelling of the right leg only. The deep veins are compressible, but right common femoral vein flow is continuous without respiratory variation, while the left is phasic. Pelvic imaging shows a large right adnexal mass, and no thrombus is seen in the visible iliac veins. What is the most likely cause?",
+      "question": "An older woman has swelling of the right leg only. The deep veins are compressible, and the right common femoral vein waveform is shown; the left is phasic. Pelvic imaging shows a large right adnexal mass, and no thrombus is seen in the visible iliac veins. What is the most likely cause?",
       "options": [
         {
           "letter": "A",
@@ -16082,7 +16152,9 @@
         "extrinsic compression",
         "iliac veins",
         "pelvic mass"
-      ]
+      ],
+      "imageUrl": "/images/vascular/sim/vasc-x-170.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the right common femoral vein"
     },
     {
       "id": "vasc-x-206",
