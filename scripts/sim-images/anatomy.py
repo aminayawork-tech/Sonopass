@@ -14,6 +14,14 @@ from PIL import Image, ImageDraw
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from spi_sim import W, H, RNG, arrow, bmode, ellipse, font, grid, header, sector_mask, speckle, to_rgb  # noqa: E402
+from realism import render as _physics_render, atten_from_echo, body_wall  # noqa: E402
+
+
+def _render(echo, probe, atten=None, **kw):
+    """B-mode image formed along the beams (see realism.py), with a body wall in the near field."""
+    echo = body_wall(echo, probe)
+    g, _ = _physics_render(echo, atten if atten is not None else atten_from_echo(echo), probe, **kw)
+    return g
 
 
 def _save(rgb, out, draw=None):
@@ -44,7 +52,8 @@ def _blob(h, w, cx, cy, rx, ry, rot=0.0, wob=0.08, seed_blur=22):
 
 
 def _shadow(echo, x, y, cx, top, half, strength=0.06):
-    return np.where((np.abs(x - cx) < half) & (y > top), echo * strength, echo)
+    """Shadows now come from attenuation in the renderer; kept so scene code reads naturally."""
+    return echo
 
 
 def _calipers(d, p0, p1, label=None, at=None):
@@ -96,7 +105,6 @@ def abd_organ(spec, out):
         if f == 'cyst':
             c = ellipse(h, w, w / 2 - 20, 430, 70, 62)
             echo = np.where(c < 1, 0.02, echo)
-            echo = np.where((np.abs(x - (w / 2 - 20)) < 64) & (y > 492), echo * 1.7, echo)
         if f == 'hemangioma':
             echo = np.where(_blob(h, w, w / 2 + 30, 440, 62, 54, 0, 0.04, 6) < 1, 1.9, echo)
         if f == 'metastases':
@@ -106,8 +114,7 @@ def abd_organ(spec, out):
                 echo = np.where(e < 0.45, 0.65, echo)
                 echo = np.where((e >= 1) & (e < 1.35), 0.2, echo)                    # hypoechoic halo (target)
         if f == 'fatty':
-            echo = np.where(liver, 1.55 + 0.1 * (speckle(h, w, 20) - 0.3), echo)
-            depth = np.clip(depth * 1.9, 0, 1)                                        # poor penetration
+            echo = np.where(liver, 1.6 + 0.1 * (speckle(h, w, 20) - 0.3), echo)
         if f == 'cirrhosis':
             small = _blob(h, w, w / 2 - 60, 420, 300, 230, 0.1, 0.22, 10) < 1
             echo = np.where(liver & ~small, 0.04, echo)                               # ascites around a small nodular liver
@@ -153,7 +160,10 @@ def abd_organ(spec, out):
         if f == 'free-fluid':
             stripe = (k >= 1) & (k < 1.45) & (y < 560) & (x < w / 2 + 300)
             echo = np.where(stripe, 0.03, echo)
-    g = bmode(h, w, m, depth, echo, atten=0.5)
+    att = atten_from_echo(echo)
+    if organ == 'liver' and f == 'fatty':
+        att = np.where(liver, 2.4, att)                                                   # poor penetration
+    g = _render(echo, spec.get('probe', 'curved'), att, seed=hash(spec.get('title', '')) % 1000)
     rgb = to_rgb(g).astype(np.float32)
 
     def draw(d):
@@ -230,7 +240,6 @@ def ob(spec, out):
         if f == 'simple-cyst':
             c = ellipse(h, w, w / 2, 400, 120, 105)
             echo = np.where(c < 1, 0.02, echo)
-            echo = np.where((np.abs(x - w / 2) < 110) & (y > 505), echo * 1.6, echo)
         if f == 'hemorrhagic':
             c = ellipse(h, w, w / 2, 400, 120, 105) < 1
             lace = (np.sin(x / 6 + 3 * np.sin(y / 17)) * np.sin(y / 7 + 2 * np.sin(x / 13))) > 0.55
@@ -267,7 +276,7 @@ def ob(spec, out):
             r_norm = r_norm / (1 - dent)
         skull = r_norm ** 2
         echo = np.where(skull < 1, 0.55, echo)
-        echo = np.where(np.abs(skull - 1) < 0.08, 2.6, echo)
+        echo = np.where(np.abs(skull - 1) < 0.08, 2.2, echo)                         # bright skull that still lets sound through
         echo = np.where((np.abs(x - w / 2) < 3) & (skull < 0.95), 1.6, echo)          # midline falx
         if f == 'ventriculomegaly':
             vent = ellipse(h, w, w / 2 + 90, 390, 95, 55, 0.2) < 1
@@ -297,7 +306,7 @@ def ob(spec, out):
         if f == 'dichorionic':
             lam = (np.abs(x - w / 2) < (250 - y) * 0.6) & (y > 200) & (y < 250)
             echo = np.where(lam, 1.6, echo)                                               # lambda (twin peak) sign
-    g = bmode(h, w, m, depth, echo, atten=0.45)
+    g = _render(echo, 'endo' if endo else 'curved', seed=hash(spec.get('title', '')) % 1000)
     rgb = to_rgb(g).astype(np.float32)
 
     def draw(d):
