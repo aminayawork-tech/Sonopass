@@ -206,12 +206,13 @@ def ob(spec, out):
                 echo = np.where((gs2 >= 1) & (gs2 < 1.25), 1.7, echo)
                 echo = np.where(gs2 < 1, 0.03, echo)
                 cal.append(((w / 2 - 150, 375), (w / 2 + 190, 375), spec.get('label', 'MSD')))
-            if f in ('yolk-sac', 'embryo'):
+            if f in ('yolk-sac', 'embryo', 'subchorionic'):
                 ys = ellipse(h, w, w / 2 - 30, 360, 22, 22)
                 echo = np.where(np.abs(ys - 1) < 0.25, 1.9, echo)
-            if f == 'embryo':
+            if f in ('embryo', 'subchorionic'):
                 emb = ellipse(h, w, w / 2 + 45, 395, 46, 18, 0.2) < 1
                 echo = np.where(emb, 1.1, echo)
+            if f == 'embryo':
                 cal.append(((w / 2 + 2, 384), (w / 2 + 89, 408), spec.get('label', 'CRL')))
             if f == 'subchorionic':
                 echo = np.where((_blob(h, w, w / 2 - 120, 330, 80, 30, 0.4, 0.05, 6) < 1) & ~(gs < 1.35), 0.12, echo)
