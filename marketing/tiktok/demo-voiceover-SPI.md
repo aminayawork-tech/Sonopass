@@ -10,7 +10,7 @@ Settings: Eleven Multilingual v2 · young conversational voice · Stability ~40%
 | 0:11–0:16 | Search "Nyquist" | Search any physics term, and get the definition right away. |
 | 0:16–0:22 | "Aliasing" map + questions | Plus every practice question that uses it. |
 | 0:22–0:29 | SPI mock exam | Then take full S-P-I mock exams. One hundred ten questions, two hours, just like the real one. |
-| 0:29–0:33 | End card | Search Sono Buddy Prep. Free on the App Store and Google Play. |
+| 0:29–0:33 | End card | Search Sono Buddy Prep, on the App Store and Google Play. |
 
 ## One block for ElevenLabs
 
@@ -21,7 +21,7 @@ Every answer explains why, <break time="0.3s" /> not just what. <break time="1.6
 Search any physics term, <break time="0.3s" /> and get the definition right away. <break time="1.2s" />
 Plus every practice question that uses it. <break time="2.4s" />
 Then take full S-P-I mock exams. <break time="0.3s" /> One hundred ten questions, <break time="0.2s" /> two hours, <break time="0.2s" /> just like the real one. <break time="1.0s" />
-Search Sono Buddy Prep. <break time="0.4s" /> Free on the App Store and Google Play.
+Search Sono Buddy Prep, <break time="0.2s" /> on the App Store and Google Play.
 ```
 
 Pronunciation: `S-P-I` (otherwise it says "spy"), `Sono Buddy`, `one hundred ten`.

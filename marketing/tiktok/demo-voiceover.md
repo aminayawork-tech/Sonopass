@@ -11,7 +11,7 @@ Settings: Eleven Multilingual v2 · young conversational voice · Stability ~40%
 | 0:11–0:16 | Search "syncope" | Search any term, and get the definition right away. |
 | 0:16–0:22 | "claudication" questions | Plus every practice question that uses it. |
 | 0:22–0:30 | Timed mock exam | Then take full mock exams, timed just like the real one. |
-| 0:30–0:33 | End card | Search SonoBuddy Prep. Free on the App Store and Google Play. |
+| 0:30–0:33 | End card | Search SonoBuddy Prep, on the App Store and Google Play. |
 
 ## One block for ElevenLabs
 
@@ -22,7 +22,7 @@ Every answer explains why, <break time="0.3s" /> not just what. <break time="1.6
 Search any term, <break time="0.3s" /> and get the definition right away. <break time="1.4s" />
 Plus every practice question that uses it. <break time="2.6s" />
 Then take full mock exams, <break time="0.3s" /> timed just like the real one. <break time="2.8s" />
-Search Sono Buddy Prep. <break time="0.4s" /> Free on the App Store and Google Play.
+Search Sono Buddy Prep, <break time="0.2s" /> on the App Store and Google Play.
 ```
 
 ## Pronunciation notes
