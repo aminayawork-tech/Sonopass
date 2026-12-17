@@ -273,11 +273,18 @@ def color_long(spec, out, region=None, rgb_in=None):
     _save(rgb, out, draw)
 
 
+def gate_point(spec):
+    """Centre of the sample gate in the duplex image (pixels). gate_pos: 0 = mid-stream, 1 = on the far wall."""
+    gy = 220 + float(spec.get('gate_pos', 0)) * 44 * 0.95
+    return W // 2 + (gy - 70) * 0.2, gy
+
+
 def duplex(spec, out):
     """Colour image on top, spectral trace below."""
     tmp = out + '.spec.png'
     s2 = dict(spec)
     s2['title'] = ''
+    s2['scale'] = float(spec.get('spectral_scale', max(40, abs(float(spec.get('psv', 90))) * 1.35)))
     s2['readout'] = []
     s2['angle'] = None
     spectral(s2, tmp)
@@ -293,10 +300,13 @@ def duplex(spec, out):
         header(d, spec.get('title', ''), 'Duplex  Linear', ())
         for i, r in enumerate(spec.get('readout', [])):
             d.text((22, 58 + 30 * i), r, fill=(255, 214, 0), font=font(22))
-        gx = W // 2
-        d.line([(gx, 70), (gx + 60, 370)], fill=(255, 255, 255), width=2)
-        d.line([(gx + 18, 212), (gx + 42, 212)], fill=(0, 255, 120), width=4)
-        d.line([(gx + 22, 232), (gx + 46, 232)], fill=(0, 255, 120), width=4)
+        gxp, gyp = gate_point(spec)
+        d.line([(W // 2, 70), (W // 2 + 60, 370)], fill=(255, 255, 255), width=2)             # Doppler line
+        d.line([(gxp - 12, gyp - 10), (gxp + 12, gyp - 10)], fill=(0, 255, 120), width=4)      # sample gate
+        d.line([(gxp - 12, gyp + 10), (gxp + 12, gyp + 10)], fill=(0, 255, 120), width=4)
+        ang = math.radians(float(spec.get('cursor_angle', 0)))                                  # angle-correct cursor
+        dx, dy = 46 * math.cos(ang), -46 * math.sin(ang)
+        d.line([(gxp - dx, gyp - dy), (gxp + dx, gyp + dy)], fill=(255, 214, 0), width=3)
     _save(rgb, out, draw)
 
 

@@ -10,7 +10,7 @@
       "color": "emerald",
       "gradient": "from-emerald-500 to-emerald-600",
       "enabled": true,
-      "questionCount": 510,
+      "questionCount": 519,
       "examModes": [
         {
           "id": "quick-10",
@@ -54,7 +54,7 @@
       "color": "blue",
       "gradient": "from-blue-500 to-blue-600",
       "enabled": true,
-      "questionCount": 389,
+      "questionCount": 397,
       "examModes": [
         {
           "id": "quick-10",

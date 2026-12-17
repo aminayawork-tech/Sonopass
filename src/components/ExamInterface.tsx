@@ -16,6 +16,8 @@ import { ExamStartScreen, QuestionGridSheet, SubmitSheet } from '@/components/Ex
 import { useCountUp } from '@/hooks/useCountUp';
 import { hapticCorrect, hapticWrong } from '@/lib/haptics';
 import ScoreRing from '@/components/ScoreRing';
+import HotspotImage from '@/components/HotspotImage';
+import { isAnswerCorrect, isHotspot, type HotspotTarget } from '@/lib/hotspot';
 import { maybeAskForRating, noteSessionDone } from '@/lib/rating';
 
 // "45 sec" for short absences, "12 min" / "1 h 5 min" for longer ones
@@ -40,6 +42,9 @@ interface Question {
   imageCaption?: string;
   hint?: string;
   keywords?: string[];
+  // "Tap the spot" questions: the answer is a point on the image
+  type?: 'hotspot' | 'choice';
+  targets?: HotspotTarget[];
 }
 
 interface ExamInterfaceProps {
@@ -306,7 +311,7 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
   const answeredCount = Object.keys(answers).length;
 
   const correctById: Record<string, boolean> = Object.fromEntries(
-    questions.map((q) => [q.id, !!answers[q.id] && answers[q.id] === q.correctAnswer]),
+    questions.map((q) => [q.id, isAnswerCorrect(q, answers[q.id])]),
   );
   const flaggedIndexes = questions.map((q, i) => (flagged.has(q.id) ? i : -1)).filter((i) => i >= 0);
   const wrongIndexes = questions.map((q, i) => (correctById[q.id] ? -1 : i)).filter((i) => i >= 0);
@@ -320,7 +325,7 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
 
   const correctAnswers = Object.entries(answers).filter(([id, answer]) => {
     const q = questions.find(q => q.id === id);
-    return q?.correctAnswer === answer;
+    return isAnswerCorrect(q, answer);
   }).length;
 
   const score = answeredCount > 0 ? Math.round((correctAnswers / answeredCount) * 100) : 0;
@@ -365,7 +370,7 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
 
     if (mode === 'practice') {
       onAnswer?.(currentQuestion.id, letter);
-      const isCorrect = currentQuestion.correctAnswer === letter;
+      const isCorrect = isAnswerCorrect(currentQuestion, letter);
       setJustAnswered({ id: currentQuestion.id, correct: isCorrect });
       if (isCorrect) void hapticCorrect();
       else void hapticWrong();
@@ -419,7 +424,7 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
       for (const [id, answer] of Object.entries(answers)) {
         const q = questions.find(q => q.id === id);
         if (q) {
-          const isCorrect = q.correctAnswer === answer;
+          const isCorrect = isAnswerCorrect(q, answer);
           // Mock exams count toward progress but never earn hints
           const result = recordAnswer(isCorrect, q.category, modality, { hints: false });
           latestStats = result.stats;
@@ -885,7 +890,31 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
           </p>
 
           {/* Question image */}
-          {currentQuestion.imageUrl && (
+          {currentQuestion.imageUrl && isHotspot(currentQuestion) && (
+            <div className="mb-5">
+              <HotspotImage
+                src={currentQuestion.imageUrl}
+                alt={currentQuestion.imageCaption || 'Ultrasound image'}
+                answer={answers[currentQuestion.id]}
+                targets={currentQuestion.targets ?? []}
+                reveal={(showAnswer && mode === 'practice') || reviewing}
+                correct={isAnswerCorrect(currentQuestion, answers[currentQuestion.id])}
+                disabled={(showAnswer && mode === 'practice') || reviewing}
+                onTap={(a) => handleAnswer(a)}
+              />
+              <p className="text-[12.5px] font-semibold text-slate-500 mt-2 text-center">
+                {answers[currentQuestion.id]
+                  ? (isExam && !reviewing ? 'Tap again to move your answer' : '')
+                  : 'Tap the image to answer'}
+              </p>
+              {currentQuestion.imageCaption && (
+                <p className="text-[11px] text-gray-400 mt-1 text-center italic leading-snug px-1">
+                  {currentQuestion.imageCaption}
+                </p>
+              )}
+            </div>
+          )}
+          {currentQuestion.imageUrl && !isHotspot(currentQuestion) && (
             <div className="mb-5">
               <img
                 src={currentQuestion.imageUrl}
@@ -1008,7 +1037,18 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
           {/* Explanation */}
           {((showAnswer && mode === 'practice') || reviewing) && (
             <div className="mt-2 flex flex-col gap-2">
-              {answers[currentQuestion.id] !== currentQuestion.correctAnswer && currentQuestion.correctAnswer && (
+              {isHotspot(currentQuestion) && (
+                <div className={cn('p-3 rounded-xl flex items-start gap-2 border', isAnswerCorrect(currentQuestion, answers[currentQuestion.id]) ? 'bg-[#e8f8f2] border-[#3abc83]/30' : 'bg-red-50 border-red-200')}>
+                  {isAnswerCorrect(currentQuestion, answers[currentQuestion.id])
+                    ? <Check className="w-4 h-4 text-[#3abc83] shrink-0 mt-0.5" />
+                    : <X className="w-4 h-4 text-red-500 shrink-0 mt-0.5" />}
+                  <p className="text-[12px] font-bold text-gray-800">
+                    {isAnswerCorrect(currentQuestion, answers[currentQuestion.id]) ? 'Correct spot.' : answers[currentQuestion.id] ? 'Not quite.' : 'Not answered.'}{' '}
+                    The correct area is outlined in green.
+                  </p>
+                </div>
+              )}
+              {!isHotspot(currentQuestion) && answers[currentQuestion.id] !== currentQuestion.correctAnswer && currentQuestion.correctAnswer && (
                 <div className="p-3 bg-[#e8f8f2] border border-[#3abc83]/30 rounded-xl flex items-start gap-2">
                   <Check className="w-4 h-4 text-[#3abc83] shrink-0 mt-0.5" />
                   <p className="text-[12px] font-bold text-gray-800">

@@ -5336,40 +5336,8 @@
       ]
     },
     {
-      "id": "vasc-x-171",
-      "number": 167,
-      "question": "Which location of deep vein thrombosis carries the greatest risk of pulmonary embolism?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "Isolated muscular veins of the calf"
-        },
-        {
-          "letter": "B",
-          "text": "Superficial veins far from the deep junctions"
-        },
-        {
-          "letter": "C",
-          "text": "The paired deep veins of the forearm"
-        },
-        {
-          "letter": "D",
-          "text": "The proximal deep veins: iliac, femoral and popliteal"
-        }
-      ],
-      "category": "Venous Disease",
-      "correctAnswer": "D",
-      "explanation": "Proximal lower extremity DVT is the main source of clinically significant pulmonary emboli, which is why it is treated with anticoagulation. Isolated calf vein thrombosis carries a lower risk and may be followed with serial imaging, mainly because some of these thrombi extend into the proximal veins.",
-      "hint": "Consider which veins are large enough to release a dangerous embolus.",
-      "keywords": [
-        "pulmonary embolism",
-        "proximal DVT",
-        "risk"
-      ]
-    },
-    {
       "id": "vasc-x-207",
-      "number": 168,
+      "number": 167,
       "question": "During penile duplex after intracavernosal injection of a vasoactive agent, the peak systolic velocities in the cavernosal arteries are 18 cm/s on the right and 20 cm/s on the left at 10 minutes. How are these findings best interpreted?",
       "options": [
         {
@@ -5400,40 +5368,8 @@
       ]
     },
     {
-      "id": "vasc-x-038",
-      "number": 169,
-      "question": "Two days after endarterectomy for a high-grade right ICA stenosis, a patient has a severe right-sided headache and a seizure. Transcranial Doppler shows the right MCA mean velocity is more than double the preoperative value, with a low pulsatility index. What is the most likely diagnosis?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "Cerebral vasospasm"
-        },
-        {
-          "letter": "B",
-          "text": "Cerebral hyperperfusion syndrome"
-        },
-        {
-          "letter": "C",
-          "text": "Cerebral circulatory arrest"
-        },
-        {
-          "letter": "D",
-          "text": "Acute thrombosis of the endarterectomy site"
-        }
-      ],
-      "category": "Cerebrovascular",
-      "correctAnswer": "B",
-      "explanation": "After a severe stenosis is corrected, chronically dilated arterioles may not constrict, so flow and MCA velocity rise sharply, causing headache, seizures or hemorrhage. Acute thrombosis would lower, not raise, ipsilateral MCA velocity.",
-      "hint": "Consider what happens when a long-starved vascular bed suddenly receives full pressure.",
-      "keywords": [
-        "hyperperfusion syndrome",
-        "post-CEA",
-        "TCD"
-      ]
-    },
-    {
       "id": "vasc-x-209",
-      "number": 170,
+      "number": 168,
       "question": "A 19-year-old has a painless, partially rigid erection lasting 2 days after a straddle injury. Duplex shows a focal, high-velocity, low-resistance arterial jet flowing into the corpus cavernosum. What is the most likely diagnosis?",
       "options": [
         {
@@ -5461,6 +5397,68 @@
         "priapism",
         "arteriocavernosal fistula",
         "trauma"
+      ]
+    },
+    {
+      "id": "vasc-tap-01",
+      "number": 169,
+      "type": "hotspot",
+      "question": "Tap where peak systolic velocity (PSV) should be measured on this waveform.",
+      "options": [],
+      "correctAnswer": null,
+      "explanation": "Peak systolic velocity is measured at the very top of the systolic peak, on the outer edge (envelope) of the spectrum. Measuring lower on the upstroke or inside the window would underestimate it.",
+      "category": "Cerebrovascular",
+      "hint": "PSV is the highest point of the waveform envelope.",
+      "keywords": [],
+      "imageUrl": "/images/vascular/tap/vasc-tap-01.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the right ICA",
+      "targets": [
+        {
+          "x": 0.3867,
+          "y": 0.3641,
+          "rx": 0.0332,
+          "ry": 0.0443
+        },
+        {
+          "x": 0.0938,
+          "y": 0.3641,
+          "rx": 0.0332,
+          "ry": 0.0443
+        },
+        {
+          "x": 0.6797,
+          "y": 0.3641,
+          "rx": 0.0332,
+          "ry": 0.0443
+        }
+      ]
+    },
+    {
+      "id": "vasc-tap-07",
+      "number": 170,
+      "type": "hotspot",
+      "question": "Transverse images without and with probe compression are shown. Tap the vessel that should collapse with compression but does not.",
+      "options": [],
+      "correctAnswer": null,
+      "explanation": "The larger vessel is the popliteal vein. A normal vein collapses completely with gentle transducer pressure; failure to compress, with low-level echoes in the lumen, indicates deep vein thrombosis. The smaller round vessel is the artery, which normally keeps its shape.",
+      "category": "Venous Disease",
+      "hint": "Normal veins collapse completely with gentle pressure; arteries do not.",
+      "keywords": [],
+      "imageUrl": "/images/vascular/tap/vasc-tap-07.jpg",
+      "imageCaption": "Simulated teaching image: transverse popliteal vessels, without and with compression",
+      "targets": [
+        {
+          "x": 0.1904,
+          "y": 0.5339,
+          "rx": 0.0781,
+          "ry": 0.0911
+        },
+        {
+          "x": 0.6787,
+          "y": 0.5339,
+          "rx": 0.0781,
+          "ry": 0.0911
+        }
       ]
     }
   ],
@@ -10388,42 +10386,8 @@
       ]
     },
     {
-      "id": "vasc-x-096",
-      "number": 154,
-      "question": "In an infrarenal abdominal aortic aneurysm, which finding best distinguishes a dissection flap from laminated mural thrombus?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "It is thick and crescent-shaped and lines the aneurysm wall"
-        },
-        {
-          "letter": "B",
-          "text": "It is thin and mobile, with flow on both sides of it"
-        },
-        {
-          "letter": "C",
-          "text": "It has flow only on the side facing the center of the lumen"
-        },
-        {
-          "letter": "D",
-          "text": "It stays fixed to the wall throughout the cardiac cycle"
-        }
-      ],
-      "category": "Arterial Disease",
-      "correctAnswer": "B",
-      "explanation": "A dissection flap is a thin intimal membrane that moves with each heartbeat and separates two flow channels. Laminated mural thrombus is thick, crescentic and fixed to the wall, with flow only on its luminal side, and echogenic layers within thrombus are a common mimic of a flap.",
-      "hint": "Check what lies on each side of the structure and how it behaves with each beat.",
-      "keywords": [
-        "aortic dissection",
-        "intimal flap",
-        "mural thrombus",
-        "abdominal aortic aneurysm",
-        "pitfall"
-      ]
-    },
-    {
       "id": "vasc-x-153",
-      "number": 155,
+      "number": 154,
       "question": "A patient has varicose veins and a fan-shaped pattern of many small intradermal veins over the medial ankle and foot (corona phlebectatica), without pigmentation, eczema or ulcer. Under the 2020 CEAP update, what is the clinical class?",
       "options": [
         {
@@ -10455,7 +10419,7 @@
     },
     {
       "id": "vasc-x-192",
-      "number": 156,
+      "number": 155,
       "question": "Which hepatic venous finding most strongly supports Budd-Chiari syndrome?",
       "options": [
         {
@@ -10487,7 +10451,7 @@
     },
     {
       "id": "vasc-x-022",
-      "number": 157,
+      "number": 156,
       "question": "A 42-year-old with a stroke has transcranial Doppler monitoring of the MCA while agitated saline is injected into an arm vein. Several microembolic signals appear within seconds after the patient releases a Valsalva maneuver. What does this indicate?",
       "options": [
         {
@@ -10519,7 +10483,7 @@
     },
     {
       "id": "vasc-x-156",
-      "number": 158,
+      "number": 157,
       "question": "Seventy-two hours after great saphenous vein ablation, duplex shows thrombus extending from the treated vein into the common femoral vein, filling about 30% of its lumen. Using the widely used SVS/AVF classification, which class of endothermal heat-induced thrombosis (EHIT) is this?",
       "options": [
         {
@@ -10551,7 +10515,7 @@
     },
     {
       "id": "vasc-x-195",
-      "number": 159,
+      "number": 158,
       "question": "Five days after liver transplantation, liver enzymes rise sharply. No hepatic arterial signal is detected in the porta hepatis or within the liver despite a low color scale, low wall filter and high gain, while portal vein flow is normal. What is the most likely diagnosis, and why is it serious?",
       "options": [
         {
@@ -10583,7 +10547,7 @@
     },
     {
       "id": "vasc-x-025",
-      "number": 160,
+      "number": 159,
       "question": "A 74-year-old woman has a transcranial Doppler exam. No signals can be found through either temporal window despite maximum power and gain, while the orbital and suboccipital windows give normal signals. How should this be reported?",
       "options": [
         {
@@ -10615,7 +10579,7 @@
     },
     {
       "id": "vasc-x-159",
-      "number": 161,
+      "number": 160,
       "question": "A patient has had recurrent pulmonary emboli, but no DVT has been found. Duplex shows a fusiform dilation of the popliteal vein to 2.5 cm, more than twice its normal size, with swirling flow and no thrombus. What is the main clinical significance?",
       "options": [
         {
@@ -10647,7 +10611,7 @@
     },
     {
       "id": "vasc-x-198",
-      "number": 162,
+      "number": 161,
       "question": "Following the common hepatic artery from the celiac trunk toward the liver, the origin of which branch marks where it continues as the proper hepatic artery?",
       "options": [
         {
@@ -10679,7 +10643,7 @@
     },
     {
       "id": "vasc-x-028",
-      "number": 163,
+      "number": 162,
       "question": "A painless lateral neck mass is found. Duplex shows a hypervascular solid mass high in the neck that pushes both the ICA and the ECA forward together, without separating them at the bifurcation. Which diagnosis is most likely?",
       "options": [
         {
@@ -10711,7 +10675,7 @@
     },
     {
       "id": "vasc-x-162",
-      "number": 164,
+      "number": 163,
       "question": "For a unilateral lower extremity venous duplex exam ordered for right leg symptoms, why is spectral Doppler of the left common femoral vein also recorded?",
       "options": [
         {
@@ -10743,7 +10707,7 @@
     },
     {
       "id": "vasc-x-201",
-      "number": 165,
+      "number": 164,
       "question": "In a patient with a duplicated inferior vena cava, how does the left-sided IVC usually drain?",
       "options": [
         {
@@ -10775,7 +10739,7 @@
     },
     {
       "id": "vasc-x-031",
-      "number": 166,
+      "number": 165,
       "question": "Both common carotid artery waveforms show two systolic peaks separated by a midsystolic dip in each cardiac cycle (a bisferiens pattern). Which cardiac condition is classically associated with this pattern?",
       "options": [
         {
@@ -10807,7 +10771,7 @@
     },
     {
       "id": "vasc-x-166",
-      "number": 167,
+      "number": 166,
       "question": "A patient with an IVC filter has new swelling of both legs, and both common femoral veins show continuous, nonphasic flow. Enlarged superficial veins are seen on the lower abdominal wall. If these are collaterals bypassing a caval occlusion, which flow pattern is expected in them?",
       "options": [
         {
@@ -10839,7 +10803,7 @@
     },
     {
       "id": "vasc-x-204",
-      "number": 168,
+      "number": 167,
       "question": "A patient with a forearm loop PTFE dialysis graft has decreasing access flow and prolonged bleeding after needle removal. Where is a stenosis most likely to be found?",
       "options": [
         {
@@ -10870,40 +10834,8 @@
       ]
     },
     {
-      "id": "vasc-x-034",
-      "number": 169,
-      "question": "A patient received neck radiation for lymphoma 12 years ago. Which pattern of carotid disease is most typical of radiation-induced arteriopathy?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "A beaded appearance of the distal cervical ICA"
-        },
-        {
-          "letter": "B",
-          "text": "Long-segment disease of the CCA and other sites within the radiation field"
-        },
-        {
-          "letter": "C",
-          "text": "Disease limited to the intracranial carotid siphon"
-        },
-        {
-          "letter": "D",
-          "text": "A short focal plaque confined to the carotid bulb"
-        }
-      ],
-      "category": "Cerebrovascular",
-      "correctAnswer": "B",
-      "explanation": "Radiation damages the vessel wall throughout the treated field, causing diffuse, long-segment wall thickening and stenosis, often in the CCA and other unusual locations. Ordinary atherosclerosis tends to concentrate at the bulb and proximal ICA.",
-      "hint": "The disease follows the radiation field rather than the usual sites of flow disturbance.",
-      "keywords": [
-        "radiation arteritis",
-        "CCA stenosis",
-        "atypical location"
-      ]
-    },
-    {
       "id": "vasc-x-169",
-      "number": 170,
+      "number": 168,
       "question": "On postpartum day 4, a woman has fever and right-sided abdominal pain. Ultrasound shows a tubular, noncompressible structure with echogenic contents and no flow, running upward from the right adnexa toward the IVC. What is the most likely diagnosis?",
       "options": [
         {
@@ -10931,6 +10863,62 @@
         "ovarian vein thrombosis",
         "postpartum",
         "pelvic venous disorders"
+      ]
+    },
+    {
+      "id": "vasc-tap-03",
+      "number": 169,
+      "type": "hotspot",
+      "question": "Tap the feature of this vertebral waveform that suggests a developing subclavian steal.",
+      "options": [],
+      "correctAnswer": null,
+      "explanation": "The mid-systolic notch, here dipping below the baseline (brief flow reversal), shows that the vertebral artery is partly supplying the arm beyond a subclavian stenosis. This is a partial (transitional) steal; complete steal shows flow fully reversed throughout the cycle.",
+      "category": "Cerebrovascular",
+      "hint": "Look at what happens to flow in mid-systole.",
+      "keywords": [],
+      "imageUrl": "/images/vascular/tap/vasc-tap-03.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the left vertebral artery",
+      "targets": [
+        {
+          "x": 0.4219,
+          "y": 0.7166,
+          "rx": 0.0371,
+          "ry": 0.0521
+        },
+        {
+          "x": 0.1289,
+          "y": 0.7166,
+          "rx": 0.0371,
+          "ry": 0.0521
+        },
+        {
+          "x": 0.7148,
+          "y": 0.7166,
+          "rx": 0.0371,
+          "ry": 0.0521
+        }
+      ]
+    },
+    {
+      "id": "vasc-tap-06",
+      "number": 170,
+      "type": "hotspot",
+      "question": "Tap the neck of this pseudoaneurysm, where you would expect to-and-fro flow.",
+      "options": [],
+      "correctAnswer": null,
+      "explanation": "The neck is the short tract between the artery and the sac. Blood enters the sac in systole and leaves it in diastole through this tract, giving the classic to-and-fro Doppler signal. Neck length and width matter for treatment such as thrombin injection or compression.",
+      "category": "Arterial Disease",
+      "hint": "The neck is the narrow tract connecting the sac to the artery.",
+      "keywords": [],
+      "imageUrl": "/images/vascular/tap/vasc-tap-06.jpg",
+      "imageCaption": "Simulated teaching image: colour Doppler of the right common femoral artery",
+      "targets": [
+        {
+          "x": 0.52,
+          "y": 0.4141,
+          "rx": 0.0312,
+          "ry": 0.0443
+        }
       ]
     }
   ],
@@ -15579,40 +15567,8 @@
       ]
     },
     {
-      "id": "vasc-x-097",
-      "number": 146,
-      "question": "Which factor most increases the risk of a femoral pseudoaneurysm after catheterization?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "Arterial puncture below the common femoral bifurcation, into the superficial or deep femoral artery"
-        },
-        {
-          "letter": "B",
-          "text": "Puncture of the common femoral artery over the femoral head"
-        },
-        {
-          "letter": "C",
-          "text": "Use of a small sheath size"
-        },
-        {
-          "letter": "D",
-          "text": "Prolonged manual compression after sheath removal"
-        }
-      ],
-      "category": "Arterial Disease",
-      "correctAnswer": "A",
-      "explanation": "A low puncture into the smaller superficial or deep femoral artery lacks the femoral head as a firm surface for compression, so bleeding into surrounding tissue is more likely. Larger sheaths, anticoagulation and inadequate compression also increase risk, while a high puncture above the inguinal ligament mainly risks retroperitoneal bleeding.",
-      "hint": "Think about what hemostatic compression is pressed against.",
-      "keywords": [
-        "pseudoaneurysm risk",
-        "femoral puncture",
-        "access complication"
-      ]
-    },
-    {
       "id": "vasc-x-154",
-      "number": 147,
+      "number": 146,
       "question": "In the CEAP classification, what distinguishes varicose veins (C2) from reticular veins (C1)?",
       "options": [
         {
@@ -15644,7 +15600,7 @@
     },
     {
       "id": "vasc-x-191",
-      "number": 148,
+      "number": 147,
       "question": "In portal hypertension, which portosystemic collateral is most commonly seen and supplies gastroesophageal varices?",
       "options": [
         {
@@ -15675,40 +15631,8 @@
       ]
     },
     {
-      "id": "vasc-x-099",
-      "number": 149,
-      "question": "Two weeks after an in situ great saphenous vein bypass, duplex shows high-velocity, low-resistance flow with continuous diastolic flow in the proximal graft. At mid-thigh, flow exits the graft into a superficial vein, and the graft distal to that point has a normal higher-resistance waveform. What is the most likely explanation?",
-      "options": [
-        {
-          "letter": "A",
-          "text": "An arteriovenous fistula from an unligated vein graft tributary"
-        },
-        {
-          "letter": "B",
-          "text": "A normal postoperative hyperemic response throughout the graft"
-        },
-        {
-          "letter": "C",
-          "text": "A stenosis at the distal anastomosis"
-        },
-        {
-          "letter": "D",
-          "text": "Thrombosis of the graft beyond mid-thigh"
-        }
-      ],
-      "category": "Arterial Disease",
-      "correctAnswer": "A",
-      "explanation": "In an in situ graft, the vein's own tributaries must be tied off, and a missed branch creates a low-resistance shunt into the venous system, raising flow and diastolic velocity in the graft upstream of it. Hyperemia would affect the whole graft, and a distal stenosis would cause a focal jet rather than flow out into a vein.",
-      "hint": "The waveform changes only on one side of the point where flow leaves the graft.",
-      "keywords": [
-        "in situ vein graft",
-        "arteriovenous fistula",
-        "graft complication"
-      ]
-    },
-    {
       "id": "vasc-x-023",
-      "number": 150,
+      "number": 148,
       "question": "A patient with a chronic left ICA occlusion has transcranial Doppler testing while breathing a carbon dioxide mixture. Which result indicates exhausted cerebral vasomotor reserve and a higher stroke risk?",
       "options": [
         {
@@ -15740,7 +15664,7 @@
     },
     {
       "id": "vasc-x-157",
-      "number": 151,
+      "number": 149,
       "question": "What is the expected duplex appearance of a successfully thermally ablated great saphenous vein segment 6 to 12 months after treatment?",
       "options": [
         {
@@ -15772,7 +15696,7 @@
     },
     {
       "id": "vasc-x-194",
-      "number": 152,
+      "number": 150,
       "question": "Where does stenosis most commonly develop in a transjugular intrahepatic portosystemic shunt (TIPS)?",
       "options": [
         {
@@ -15804,7 +15728,7 @@
     },
     {
       "id": "vasc-x-026",
-      "number": 153,
+      "number": 151,
       "question": "In a normal adult transcranial Doppler exam, which intracranial artery normally has the highest mean flow velocity?",
       "options": [
         {
@@ -15836,7 +15760,7 @@
     },
     {
       "id": "vasc-x-160",
-      "number": 154,
+      "number": 152,
       "question": "A patient has a soft groin lump that appears when standing and disappears when lying down. Ultrasound shows a round anechoic structure at the saphenofemoral junction that is continuous with the great saphenous vein, fills with color and enlarges with Valsalva, showing reversed flow. What is the most likely diagnosis?",
       "options": [
         {
@@ -15868,7 +15792,7 @@
     },
     {
       "id": "vasc-x-197",
-      "number": 155,
+      "number": 153,
       "question": "Weeks after a piggyback liver transplant, a patient has new ascites and leg swelling. The hepatic veins have flat, monophasic waveforms, and the velocity at the caval anastomosis is about 4 times higher than in the IVC just below it. What is the most likely diagnosis?",
       "options": [
         {
@@ -15900,7 +15824,7 @@
     },
     {
       "id": "vasc-x-029",
-      "number": 156,
+      "number": 154,
       "question": "Which carotid plaque feature on ultrasound is most associated with an increased risk of embolic events?",
       "options": [
         {
@@ -15932,7 +15856,7 @@
     },
     {
       "id": "vasc-x-164",
-      "number": 157,
+      "number": 155,
       "question": "A child has a port-wine stain on the leg, overgrowth of the limb and varicose veins. Duplex shows a large superficial vein running along the lateral thigh and calf. What is this vein, and which syndrome is most likely?",
       "options": [
         {
@@ -15964,7 +15888,7 @@
     },
     {
       "id": "vasc-x-200",
-      "number": 158,
+      "number": 156,
       "question": "Abdominal imaging shows no intrahepatic segment of the IVC; the hepatic veins drain directly into the right atrium, and a large vein runs beside the aorta behind the right diaphragmatic crus into the chest. What is the most likely explanation?",
       "options": [
         {
@@ -15996,7 +15920,7 @@
     },
     {
       "id": "vasc-x-032",
-      "number": 159,
+      "number": 157,
       "question": "A 26-year-old woman has fatigue, arm claudication and unequal arm pressures. Both common carotid arteries show long-segment, smooth, homogeneous, circumferential wall thickening without calcification. What is the most likely diagnosis?",
       "options": [
         {
@@ -16028,7 +15952,7 @@
     },
     {
       "id": "vasc-x-167",
-      "number": 160,
+      "number": 158,
       "question": "A patient with leg swelling has a large Baker cyst. The femoral vein is phasic. The popliteal vein is displaced and narrowed beside the cyst with a focal velocity increase, and flow in the calf veins is continuous rather than phasic. No thrombus is seen and all veins compress. What is the most likely explanation?",
       "options": [
         {
@@ -16060,7 +15984,7 @@
     },
     {
       "id": "vasc-x-203",
-      "number": 161,
+      "number": 159,
       "question": "When measuring volume flow for a forearm radiocephalic arteriovenous fistula, where is the measurement most commonly and reliably obtained?",
       "options": [
         {
@@ -16092,7 +16016,7 @@
     },
     {
       "id": "vasc-x-035",
-      "number": 162,
+      "number": 160,
       "question": "A patient has an occluded left subclavian artery with complete left vertebral flow reversal. On transcranial Doppler through the suboccipital window, the basilar artery signal at 90 mm is directed toward the transducer. What does this finding mean?",
       "options": [
         {
@@ -16124,7 +16048,7 @@
     },
     {
       "id": "vasc-x-170",
-      "number": 163,
+      "number": 161,
       "question": "An older woman has swelling of the right leg only. The deep veins are compressible, and the right common femoral vein waveform is shown; the left is phasic. Pelvic imaging shows a large right adnexal mass, and no thrombus is seen in the visible iliac veins. What is the most likely cause?",
       "options": [
         {
@@ -16158,7 +16082,7 @@
     },
     {
       "id": "vasc-x-206",
-      "number": 164,
+      "number": 162,
       "question": "On surveillance of a mature upper arm arteriovenous fistula, which finding most suggests a hemodynamically significant stenosis that needs referral?",
       "options": [
         {
@@ -16190,7 +16114,7 @@
     },
     {
       "id": "vasc-x-037",
-      "number": 165,
+      "number": 163,
       "question": "When grading an internal carotid artery stenosis, how should the peak systolic velocity be obtained?",
       "options": [
         {
@@ -16222,7 +16146,7 @@
     },
     {
       "id": "vasc-x-208",
-      "number": 166,
+      "number": 164,
       "question": "Penile duplex after intracavernosal injection shows cavernosal artery peak systolic velocities of 45 cm/s, but the end-diastolic velocity remains 9 cm/s and diastolic flow never reverses, and the erection is poor. What do these findings suggest?",
       "options": [
         {
@@ -16254,7 +16178,7 @@
     },
     {
       "id": "vasc-x-039",
-      "number": 167,
+      "number": 165,
       "question": "A patient has dizziness and blurred vision only when turning the head sharply to the left. With the head in neutral position, vertebral artery flow is normal. When the head is rotated to the left, flow in the dominant right vertebral artery drops to near zero and returns when the head is turned back. What is the most likely diagnosis?",
       "options": [
         {
@@ -16286,7 +16210,7 @@
     },
     {
       "id": "vasc-x-210",
-      "number": 168,
+      "number": 166,
       "question": "A 14-year-old boy has sudden, severe left testicular pain. The left testis is enlarged and heterogeneous with no intratesticular color or spectral Doppler flow, while the right testis shows normal flow using identical settings. What is the most likely diagnosis and its implication?",
       "options": [
         {
@@ -16318,7 +16242,7 @@
     },
     {
       "id": "vasc-x-040",
-      "number": 169,
+      "number": 167,
       "question": "A patient has an occlusion of the left common carotid artery from its origin, yet the left internal carotid artery is patent with antegrade flow. Which vessel most likely supplies the left ICA?",
       "options": [
         {
@@ -16350,7 +16274,7 @@
     },
     {
       "id": "vasc-x-211",
-      "number": 170,
+      "number": 168,
       "question": "Which finding best confirms a clinically significant varicocele?",
       "options": [
         {
@@ -16378,6 +16302,324 @@
         "varicocele",
         "pampiniform plexus",
         "Valsalva"
+      ]
+    },
+    {
+      "id": "vasc-tap-04",
+      "number": 169,
+      "type": "hotspot",
+      "question": "Tap where you would place the sample volume to measure the highest velocity in this stenosis.",
+      "options": [],
+      "correctAnswer": null,
+      "explanation": "Flow accelerates through the narrowest part of the lumen and the jet stays fast just beyond it, which is where the colour aliases. Walking the sample volume through this zone finds the peak velocity used to grade the stenosis. Proximal and distal segments are measured for comparison.",
+      "category": "Arterial Disease",
+      "hint": "Velocity is highest where the lumen is narrowest and just beyond it.",
+      "keywords": [],
+      "imageUrl": "/images/vascular/tap/vasc-tap-04.jpg",
+      "imageCaption": "Simulated teaching image: colour Doppler of the right ICA",
+      "targets": [
+        {
+          "x": 0.5091,
+          "y": 0.5078,
+          "rx": 0.0781,
+          "ry": 0.0586
+        }
+      ]
+    },
+    {
+      "id": "vasc-tap-08",
+      "number": 170,
+      "type": "hotspot",
+      "question": "Tap the mural thrombus in this abdominal aortic aneurysm.",
+      "options": [],
+      "correctAnswer": null,
+      "explanation": "The low to mid-level echoes lining the aneurysm wall are mural thrombus; the dark eccentric channel is the flowing lumen. The aneurysm diameter is always measured outer wall to outer wall, including the thrombus, not just the flow channel.",
+      "category": "Arterial Disease",
+      "hint": "Thrombus is the mid-grey material lining the wall around the dark flow channel.",
+      "keywords": [],
+      "imageUrl": "/images/vascular/tap/vasc-tap-08.jpg",
+      "imageCaption": "Simulated teaching image: transverse abdominal aorta",
+      "targets": [
+        {
+          "x": 0.4815,
+          "y": 0.7255,
+          "rx": 0.1144,
+          "ry": 0.0788
+        },
+        {
+          "x": 0.3856,
+          "y": 0.5975,
+          "rx": 0.0554,
+          "ry": 0.123
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "vasc-x-038",
+      "number": 1,
+      "question": "Two days after endarterectomy for a high-grade right ICA stenosis, a patient has a severe right-sided headache and a seizure. Transcranial Doppler shows the right MCA mean velocity is more than double the preoperative value, with a low pulsatility index. What is the most likely diagnosis?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cerebral vasospasm"
+        },
+        {
+          "letter": "B",
+          "text": "Cerebral hyperperfusion syndrome"
+        },
+        {
+          "letter": "C",
+          "text": "Cerebral circulatory arrest"
+        },
+        {
+          "letter": "D",
+          "text": "Acute thrombosis of the endarterectomy site"
+        }
+      ],
+      "category": "Cerebrovascular",
+      "correctAnswer": "B",
+      "explanation": "After a severe stenosis is corrected, chronically dilated arterioles may not constrict, so flow and MCA velocity rise sharply, causing headache, seizures or hemorrhage. Acute thrombosis would lower, not raise, ipsilateral MCA velocity.",
+      "hint": "Consider what happens when a long-starved vascular bed suddenly receives full pressure.",
+      "keywords": [
+        "hyperperfusion syndrome",
+        "post-CEA",
+        "TCD"
+      ]
+    },
+    {
+      "id": "vasc-x-171",
+      "number": 2,
+      "question": "Which location of deep vein thrombosis carries the greatest risk of pulmonary embolism?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Isolated muscular veins of the calf"
+        },
+        {
+          "letter": "B",
+          "text": "Superficial veins far from the deep junctions"
+        },
+        {
+          "letter": "C",
+          "text": "The paired deep veins of the forearm"
+        },
+        {
+          "letter": "D",
+          "text": "The proximal deep veins: iliac, femoral and popliteal"
+        }
+      ],
+      "category": "Venous Disease",
+      "correctAnswer": "D",
+      "explanation": "Proximal lower extremity DVT is the main source of clinically significant pulmonary emboli, which is why it is treated with anticoagulation. Isolated calf vein thrombosis carries a lower risk and may be followed with serial imaging, mainly because some of these thrombi extend into the proximal veins.",
+      "hint": "Consider which veins are large enough to release a dangerous embolus.",
+      "keywords": [
+        "pulmonary embolism",
+        "proximal DVT",
+        "risk"
+      ]
+    },
+    {
+      "id": "vasc-x-034",
+      "number": 3,
+      "question": "A patient received neck radiation for lymphoma 12 years ago. Which pattern of carotid disease is most typical of radiation-induced arteriopathy?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A beaded appearance of the distal cervical ICA"
+        },
+        {
+          "letter": "B",
+          "text": "Long-segment disease of the CCA and other sites within the radiation field"
+        },
+        {
+          "letter": "C",
+          "text": "Disease limited to the intracranial carotid siphon"
+        },
+        {
+          "letter": "D",
+          "text": "A short focal plaque confined to the carotid bulb"
+        }
+      ],
+      "category": "Cerebrovascular",
+      "correctAnswer": "B",
+      "explanation": "Radiation damages the vessel wall throughout the treated field, causing diffuse, long-segment wall thickening and stenosis, often in the CCA and other unusual locations. Ordinary atherosclerosis tends to concentrate at the bulb and proximal ICA.",
+      "hint": "The disease follows the radiation field rather than the usual sites of flow disturbance.",
+      "keywords": [
+        "radiation arteritis",
+        "CCA stenosis",
+        "atypical location"
+      ]
+    },
+    {
+      "id": "vasc-x-096",
+      "number": 4,
+      "question": "In an infrarenal abdominal aortic aneurysm, which finding best distinguishes a dissection flap from laminated mural thrombus?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "It is thick and crescent-shaped and lines the aneurysm wall"
+        },
+        {
+          "letter": "B",
+          "text": "It is thin and mobile, with flow on both sides of it"
+        },
+        {
+          "letter": "C",
+          "text": "It has flow only on the side facing the center of the lumen"
+        },
+        {
+          "letter": "D",
+          "text": "It stays fixed to the wall throughout the cardiac cycle"
+        }
+      ],
+      "category": "Arterial Disease",
+      "correctAnswer": "B",
+      "explanation": "A dissection flap is a thin intimal membrane that moves with each heartbeat and separates two flow channels. Laminated mural thrombus is thick, crescentic and fixed to the wall, with flow only on its luminal side, and echogenic layers within thrombus are a common mimic of a flap.",
+      "hint": "Check what lies on each side of the structure and how it behaves with each beat.",
+      "keywords": [
+        "aortic dissection",
+        "intimal flap",
+        "mural thrombus",
+        "abdominal aortic aneurysm",
+        "pitfall"
+      ]
+    },
+    {
+      "id": "vasc-x-099",
+      "number": 5,
+      "question": "Two weeks after an in situ great saphenous vein bypass, duplex shows high-velocity, low-resistance flow with continuous diastolic flow in the proximal graft. At mid-thigh, flow exits the graft into a superficial vein, and the graft distal to that point has a normal higher-resistance waveform. What is the most likely explanation?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "An arteriovenous fistula from an unligated vein graft tributary"
+        },
+        {
+          "letter": "B",
+          "text": "A normal postoperative hyperemic response throughout the graft"
+        },
+        {
+          "letter": "C",
+          "text": "A stenosis at the distal anastomosis"
+        },
+        {
+          "letter": "D",
+          "text": "Thrombosis of the graft beyond mid-thigh"
+        }
+      ],
+      "category": "Arterial Disease",
+      "correctAnswer": "A",
+      "explanation": "In an in situ graft, the vein's own tributaries must be tied off, and a missed branch creates a low-resistance shunt into the venous system, raising flow and diastolic velocity in the graft upstream of it. Hyperemia would affect the whole graft, and a distal stenosis would cause a focal jet rather than flow out into a vein.",
+      "hint": "The waveform changes only on one side of the point where flow leaves the graft.",
+      "keywords": [
+        "in situ vein graft",
+        "arteriovenous fistula",
+        "graft complication"
+      ]
+    },
+    {
+      "id": "vasc-x-097",
+      "number": 6,
+      "question": "Which factor most increases the risk of a femoral pseudoaneurysm after catheterization?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Arterial puncture below the common femoral bifurcation, into the superficial or deep femoral artery"
+        },
+        {
+          "letter": "B",
+          "text": "Puncture of the common femoral artery over the femoral head"
+        },
+        {
+          "letter": "C",
+          "text": "Use of a small sheath size"
+        },
+        {
+          "letter": "D",
+          "text": "Prolonged manual compression after sheath removal"
+        }
+      ],
+      "category": "Arterial Disease",
+      "correctAnswer": "A",
+      "explanation": "A low puncture into the smaller superficial or deep femoral artery lacks the femoral head as a firm surface for compression, so bleeding into surrounding tissue is more likely. Larger sheaths, anticoagulation and inadequate compression also increase risk, while a high puncture above the inguinal ligament mainly risks retroperitoneal bleeding.",
+      "hint": "Think about what hemostatic compression is pressed against.",
+      "keywords": [
+        "pseudoaneurysm risk",
+        "femoral puncture",
+        "access complication"
+      ]
+    },
+    {
+      "id": "vasc-tap-02",
+      "number": 7,
+      "type": "hotspot",
+      "question": "Tap where end-diastolic velocity (EDV) should be measured on this waveform.",
+      "options": [],
+      "correctAnswer": null,
+      "explanation": "End-diastolic velocity is measured at the last point of diastole, immediately before the next systolic upstroke. In a low-resistance vessel like the ICA there is forward flow throughout diastole, so the EDV is above the baseline.",
+      "category": "Cerebrovascular",
+      "hint": "EDV is taken at the end of diastole, just before the next systolic upstroke.",
+      "keywords": [],
+      "imageUrl": "/images/vascular/tap/vasc-tap-02.jpg",
+      "imageCaption": "Simulated teaching image: spectral Doppler of the right ICA",
+      "targets": [
+        {
+          "x": 0.3428,
+          "y": 0.6829,
+          "rx": 0.0391,
+          "ry": 0.0443
+        },
+        {
+          "x": 0.6357,
+          "y": 0.6829,
+          "rx": 0.0391,
+          "ry": 0.0443
+        }
+      ]
+    },
+    {
+      "id": "vasc-tap-05",
+      "number": 8,
+      "type": "hotspot",
+      "question": "Tap the intimal flap in this image.",
+      "options": [],
+      "correctAnswer": null,
+      "explanation": "The thin echogenic line crossing the lumen is the dissection flap (torn intima). It separates the true lumen from the false lumen, which here fills with slower flow. A flap that moves with each heartbeat is typical.",
+      "category": "Cerebrovascular",
+      "hint": "Look for a thin, bright, linear echo inside the lumen.",
+      "keywords": [],
+      "imageUrl": "/images/vascular/tap/vasc-tap-05.jpg",
+      "imageCaption": "Simulated teaching image: colour Doppler of the right CCA",
+      "targets": [
+        {
+          "x": 0.5,
+          "y": 0.5,
+          "rx": 0.2539,
+          "ry": 0.0339
+        }
+      ]
+    },
+    {
+      "id": "vasc-tap-09",
+      "number": 9,
+      "type": "hotspot",
+      "question": "Before recording velocities in this artery, one setting needs to be corrected. Tap it.",
+      "options": [],
+      "correctAnswer": null,
+      "explanation": "The angle-correct cursor is not aligned with the vessel walls, so the calculated velocity uses the wrong angle and will be inaccurate. Align the cursor parallel to the walls (flow direction) and keep the Doppler angle at 60 degrees or less.",
+      "category": "Physics & Instrumentation",
+      "hint": "Velocity is calculated from the Doppler shift and the angle you set.",
+      "keywords": [],
+      "imageUrl": "/images/vascular/tap/vasc-tap-09.jpg",
+      "imageCaption": "Simulated teaching image: duplex image of the left SFA",
+      "targets": [
+        {
+          "x": 0.5293,
+          "y": 0.2865,
+          "rx": 0.0566,
+          "ry": 0.0651
+        }
       ]
     }
   ]
