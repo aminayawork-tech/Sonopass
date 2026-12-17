@@ -40,6 +40,8 @@ interface Question {
   explanation: string | null;
   imageUrl?: string;
   imageCaption?: string;
+  // Real (licensed) images: who made it and under which licence, shown under the image
+  imageCredit?: string;
   hint?: string;
   keywords?: string[];
   // "Tap the spot" questions: the answer is a point on the image
@@ -924,6 +926,11 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
               {currentQuestion.imageCaption && (
                 <p className="text-[11px] text-gray-400 mt-1.5 text-center italic leading-snug px-1">
                   {currentQuestion.imageCaption}
+                </p>
+              )}
+              {currentQuestion.imageCredit && (
+                <p className="text-[10px] text-gray-400 mt-0.5 text-center leading-snug px-1">
+                  Image: {currentQuestion.imageCredit}
                 </p>
               )}
             </div>
