@@ -1,0 +1,25 @@
+{
+  "id": "vasc-carotid-protocol",
+  "crumb": "RVT · Module 1 · Lesson 2",
+  "segments": [
+    {"say": "Carotid duplex protocol and technique. Velocity criteria are only as good as the way you collect them, so let's build a protocol you can trust.",
+     "scene": {"type": "title", "eyebrow": "Mini lesson · Cerebrovascular", "title": "Carotid duplex <br>*protocol and technique*", "points": ["Setting up the exam", "Where to sample", "Angle, gate and the traps"]}},
+    {"say": "Position the patient supine, head slightly extended and turned away from the side you're scanning. Use a five to twelve megahertz linear transducer, and drop the frequency for deep or heavily calcified vessels. Survey in transverse from the clavicle to the mandible with grayscale and color. Then image in long axis from anterior, lateral and posterior approaches, and pick the best window.",
+     "scene": {"type": "split", "eyebrow": "Setup", "title": "Position, probe, *survey*", "items": [{"text": "Supine, head slightly extended, turned **away**", "at": 0.04}, {"text": "**5–12 MHz** linear; lower it for deep or calcified vessels", "at": 0.2}, {"text": "Transverse sweep: **clavicle → mandible**, grayscale + color", "at": 0.45}, {"text": "Long axis from **anterior, lateral, posterior**", "at": 0.7}],
+      "panel": {"kind": "card", "eyebrow": "Goal of the survey", "text": "Find the anatomy, the plaque and the *best window* before any Doppler.", "at": 0.5}}},
+    {"say": "Record spectral Doppler in the proximal, mid and distal common carotid, the bulb, the proximal, mid and distal internal carotid, the proximal external carotid, the vertebral artery and the subclavian artery. Measure both brachial pressures too.",
+     "scene": {"type": "full", "eyebrow": "Spectral Doppler", "title": "Sample every *segment*", "panel": {"kind": "table", "cols": ["Vessel", "Where to sample"], "rows": [{"cells": ["CCA", "Proximal · mid · distal"]}, {"cells": ["Bulb", "At the bifurcation"]}, {"cells": ["ICA", "Proximal · mid · distal"]}, {"cells": ["ECA", "Proximal"]}, {"cells": ["Vertebral · Subclavian", "Direction and waveform"]}, {"cells": ["Brachial pressures", "**Both arms**"], "hl": "#EEF9F3"}]}}},
+    {"say": "Now the angle. Align the angle cursor parallel to the vessel wall, or to the flow jet, and keep the Doppler angle at sixty degrees or less. Use a consistent angle on both sides. Then use a small sample volume and walk it through any narrowing to capture the highest velocity, and sample just beyond it for post-stenotic turbulence.",
+     "scene": {"type": "split", "eyebrow": "Angle and gate", "title": "Sixty or less, *walk the gate*", "leftWidth": 640, "items": [{"text": "Cursor **parallel** to the wall or the jet", "at": 0.05}, {"text": "Doppler angle **≤ 60°**", "at": 0.18}, {"text": "**Same angle** on both sides", "at": 0.3}, {"text": "Small gate, **walked through** the narrowing", "at": 0.5}, {"text": "Then sample **just beyond** it", "at": 0.78}],
+      "panel": {"kind": "svg", "diagram": "angle", "height": 640}}},
+    {"say": "Optimize the color scale, gain and wall filter so you don't alias, and so you don't miss slow flow. And document plaque location, extent and character.",
+     "scene": {"type": "split", "eyebrow": "Optimize and document", "title": "Clean color, *complete report*", "chips": [{"text": "Color scale", "at": 0.05}, {"text": "Gain", "at": 0.15}, {"text": "Wall filter", "at": 0.25}],
+      "panel": {"kind": "cards", "items": [{"eyebrow": "Scale too low", "text": "~Aliasing~", "at": 0.3}, {"eyebrow": "Scale or filter too high", "text": "~Missed slow flow~", "at": 0.45}, {"eyebrow": "Plaque", "text": "Location · extent · character", "at": 0.7}]}}},
+    {"say": "The traps. Angles above sixty degrees magnify cosine errors, so a small cursor mistake becomes a big velocity error. If you don't walk the gate through a stenosis, you underestimate the peak. Inconsistent angles make side-to-side comparison meaningless. A common trap is aligning the cursor to the wall when the jet runs at an angle. Follow the color jet. And a brachial pressure difference over fifteen to twenty millimeters of mercury points to subclavian disease.",
+     "scene": {"type": "split", "eyebrow": "Exam traps", "tone": "amber", "title": "Technique errors become *velocity errors*", "items": [{"text": "Angle > 60° → **cosine error** grows", "n": "!", "at": 0.04}, {"text": "Gate not walked → **peak underestimated**", "n": "!", "at": 0.24}, {"text": "Inconsistent angles → **no fair comparison**", "n": "!", "at": 0.38}, {"text": "Oblique jet → follow the **color jet**, not the wall", "n": "!", "at": 0.52}, {"text": "Arm pressures differ **> 15–20 mmHg** → subclavian disease", "n": "!", "at": 0.78}],
+      "leftWidth": 1100}},
+    {"say": "Here's the line to remember. Sixty or less, parallel to the jet, walk the gate.",
+     "scene": {"type": "pearl", "lines": ["Sixty or less.", "Parallel to the jet.", "Walk the gate."]}},
+    {"say": "Now try the three-question quick check below this video.", "scene": {"type": "outro"}}
+  ]
+}

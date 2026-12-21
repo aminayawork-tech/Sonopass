@@ -1,0 +1,294 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Video lesson engine</title>
+<!--
+  Renders a video lesson from a spec (window.SPEC, see ../README.md). Each segment has the
+  narration ("say") and one scene. Elements appear at fractions of the segment ("at": 0..1), so
+  the same spec works for estimated timings and for the real voiceover (window.SEG_DURS).
+  window.setT(seconds) draws one frame; render.js screenshots frames one by one.
+-->
+<style>
+@font-face { font-family: J; src: url(../../../src/app/fonts/PlusJakartaSans-latin.woff2); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; }
+body { font-family: J, sans-serif; color: #0E1726; background: #F4F5F7; }
+b, strong { font-weight: 800; }
+.g { color: #2ea873; } .v { color: #7c3aed; } .a { color: #d97706; } .r { color: #e11d48; } .bl { color: #2563eb; }
+#stage { position: absolute; inset: 0; background: radial-gradient(1200px 700px at 15% 0%, #E3F6EC 0%, #F4F5F7 60%); }
+.top { position: absolute; left: 80px; right: 80px; top: 48px; display: flex; align-items: center; gap: 22px; z-index: 5; }
+.logo { font-size: 34px; font-weight: 800; letter-spacing: -0.03em; }
+.crumb { font-size: 20px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #8a94a6; }
+.bar { position: absolute; left: 0; right: 0; bottom: 0; height: 8px; background: rgba(14,23,38,.08); z-index: 5; }
+.bar i { display: block; height: 100%; background: #2ea873; width: 0; }
+.scene { position: absolute; inset: 0; padding: 140px 80px 150px; opacity: 0; }
+.eyebrow { font-size: 22px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8a94a6; }
+h1 { font-size: 88px; font-weight: 800; letter-spacing: -0.04em; line-height: 1.04; }
+h2 { font-size: 54px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.08; margin-top: 10px; }
+.card { background: #fff; border: 1px solid rgba(15,23,42,.06); border-radius: 30px; box-shadow: 0 2px 4px rgba(15,23,42,.04), 0 24px 48px -24px rgba(15,23,42,.18); }
+.fx { opacity: 0; }
+.row { display: flex; gap: 48px; margin-top: 36px; align-items: flex-start; }
+.list li { list-style: none; font-size: 31px; font-weight: 600; line-height: 1.35; margin: 0 0 22px; display: flex; gap: 18px; align-items: flex-start; }
+.num { flex-shrink: 0; width: 50px; height: 50px; border-radius: 15px; background: #EEF9F3; color: #17885a; font-weight: 800; font-size: 24px; display: flex; align-items: center; justify-content: center; margin-top: 0; }
+.num.amber { background: #FFF4DB; color: #b45309; }
+.chip { display: inline-flex; align-items: center; gap: 12px; padding: 13px 22px; border-radius: 99px; background: #fff; border: 1px solid rgba(15,23,42,.08); font-size: 25px; font-weight: 700; margin: 0 10px 12px 0; }
+.doppler { background: #05070b; border-radius: 26px; padding: 22px 28px; color: #cbd5e1; position: relative; }
+.doppler .hd { display: flex; justify-content: space-between; font-size: 21px; font-weight: 700; color: #e2e8f0; }
+.doppler .hd span:last-child { color: #94a3b8; }
+.tag { position: absolute; font-size: 21px; font-weight: 800; color: #0E1726; background: #fff; border-radius: 13px; padding: 8px 14px; box-shadow: 0 8px 20px -10px rgba(0,0,0,.4); white-space: nowrap; }
+table.t { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 27px; }
+table.t th { text-align: left; font-size: 19px; letter-spacing: .1em; text-transform: uppercase; color: #8a94a6; font-weight: 800; padding: 0 20px 14px; }
+table.t td { padding: 17px 20px; font-weight: 600; border-top: 1px solid #eef1f5; }
+table.t td:first-child { font-weight: 800; }
+.big { font-size: 44px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
+.stage-card { flex: 1; }
+.stage-card .lab { font-size: 27px; font-weight: 800; margin-top: 14px; }
+.stage-card .sub { font-size: 22px; color: #64748b; font-weight: 600; margin-top: 4px; }
+.cap { position: absolute; left: 50%; bottom: 44px; transform: translateX(-50%); max-width: 1500px; text-align: center; font-size: 30px; font-weight: 600; line-height: 1.35; color: #fff; background: rgba(14,23,38,.84); padding: 13px 28px; border-radius: 18px; z-index: 6; }
+.foot { position: absolute; right: 80px; bottom: 112px; font-size: 17px; color: #94a3b8; z-index: 4; }
+</style></head>
+<body>
+<div id="stage">
+  <div class="top"><span class="logo">Sono<span class="g">Buddy</span></span><span class="crumb" id="crumb"></span></div>
+  <div id="scenes"></div>
+  <div class="cap" id="cap"></div>
+  <div class="bar"><i id="bar"></i></div>
+</div>
+<script>
+const SPEC = window.SPEC;
+document.getElementById('crumb').textContent = SPEC.crumb;
+
+// ---------- text markup: *accent* (green), _violet_, ~amber~, **bold** ----------
+const md = (s) => String(s ?? '')
+  .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+  .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+  .replace(/\*(.+?)\*/g, '<span class="g">$1</span>')
+  .replace(/_(.+?)_/g, '<span class="v">$1</span>')
+  .replace(/~(.+?)~/g, '<span class="a">$1</span>');
+
+// ---------- waveforms (velocity over one cycle, t 0..1; + toward, - away) ----------
+const gs = (t, c, s) => Math.exp(-(((t - c) / s) ** 2));
+const saw = (t, f) => { const x = (t * f) % 1; return x < .5 ? x * 2 : 2 - x * 2; };
+const WAVES = {
+  ica: (t) => 0.36 + 0.52 * gs(t, .17, .1) + 0.14 * gs(t, .33, .07) - 0.07 * t,
+  eca: (t) => 0.06 + 0.9 * gs(t, .12, .04) - 0.14 * gs(t, .24, .035) + 0.16 * gs(t, .32, .04) - 0.02 * t,
+  cca: (t) => 0.2 + 0.72 * gs(t, .14, .055) + 0.14 * gs(t, .3, .05) - 0.06 * t,
+  stenotic: (t) => 0.5 + 0.45 * gs(t, .18, .11) - 0.08 * t,
+  stringsign: (t) => 0.08 + 0.12 * gs(t, .2, .12),
+  vertebral: (t) => 0.22 + 0.4 * gs(t, .16, .09) + 0.08 * gs(t, .32, .06) - 0.05 * t,
+  'steal-latent': (t) => 0.2 + 0.55 * gs(t, .11, .045) - 0.32 * gs(t, .21, .045) + 0.3 * gs(t, .32, .07) - 0.04 * t,
+  'steal-partial': (t) => 0.06 + 0.55 * gs(t, .11, .045) - 0.75 * gs(t, .23, .05) + 0.2 * gs(t, .4, .12),
+  'steal-complete': (t) => -(0.15 + 0.55 * gs(t, .14, .07) + 0.08 * gs(t, .32, .06)),
+  mca: (t) => 0.42 + 0.45 * gs(t, .17, .1) + 0.1 * gs(t, .33, .07) - 0.08 * t,
+  aca: (t) => -(0.36 + 0.42 * gs(t, .17, .1) + 0.08 * gs(t, .33, .07) - 0.07 * t),
+  oscillating: (t) => 0.5 * gs(t, .14, .05) - 0.45 * gs(t, .36, .08),
+};
+
+function waveSVG(key, { cycles = 3, baseline = 'low', h = 500 } = {}) {
+  const fn = WAVES[key], W = 1060;
+  const base = baseline === 'mid' ? h / 2 : baseline === 'high' ? 90 : h - 70;
+  const amp = baseline === 'mid' ? h / 2 - 50 : h - 150;
+  const pts = [];
+  for (let i = 0; i <= 600; i++) {
+    const x = 20 + (i / 600) * W, t = ((i / 600) * cycles) % 1;
+    pts.push(`${x.toFixed(1)},${(base - fn(t) * amp).toFixed(1)}`);
+  }
+  return `<svg viewBox="0 0 1100 ${h}" width="100%" height="100%" preserveAspectRatio="none">
+    <line x1="20" y1="${base}" x2="1080" y2="${base}" stroke="#64748b" stroke-width="2"/>
+    <path class="wfill" d="M20,${base} L${pts.join(' L')} L1080,${base} Z" fill="rgba(226,232,240,.16)"/>
+    <path class="wline" d="M${pts.join(' L')}" fill="none" stroke="#f8fafc" stroke-width="5" stroke-linejoin="round"/>
+  </svg>`;
+}
+
+// ---------- panels (right side of a split scene, or full width) ----------
+const tagsHTML = (tags = []) => tags.map((g) =>
+  `<div class="tag fx" data-at="${g.at ?? .5}" style="left:${g.x}px;top:${g.y}px;${g.bg ? `background:${g.bg};color:#fff` : ''}">${md(g.text)}</div>`).join('');
+
+const PANELS = {
+  wave: (p) => `<div class="doppler fx" data-at="${p.at ?? .1}" data-wave style="height:${p.height ?? 600}px">
+      <div class="hd"><span>${md(p.label)}</span><span>${md(p.sub ?? '')}</span></div>
+      <div style="height:${(p.height ?? 600) - 70}px;margin-top:10px">${waveSVG(p.wave, p)}</div>${tagsHTML(p.tags)}</div>`,
+  table: (p) => `<div class="card fx" data-at="${p.at ?? .05}" style="padding:26px 22px 14px">
+      <table class="t"><tr>${p.cols.map((c) => `<th>${md(c)}</th>`).join('')}</tr>
+      ${p.rows.map((r, i) => `<tr class="fx" data-at="${(p.rowAt ?? [])[i] ?? (0.1 + (0.75 * i) / Math.max(1, p.rows.length))}" ${r.hl ? `style="background:${r.hl}"` : ''}>${r.cells.map((c) => `<td>${md(c)}</td>`).join('')}</tr>`).join('')}
+      </table>${p.note ? `<p class="fx" data-at="${p.noteAt ?? .85}" style="font-size:21px;color:#64748b;padding:14px 20px 6px">${md(p.note)}</p>` : ''}</div>`,
+  card: (p) => `<div class="card fx" data-at="${p.at ?? .1}" style="padding:34px 40px;${p.bg ? `background:${p.bg}` : ''}">
+      ${p.eyebrow ? `<p class="eyebrow">${md(p.eyebrow)}</p>` : ''}<p class="big" style="margin-top:${p.eyebrow ? 10 : 0}px">${md(p.text)}</p>
+      ${p.sub ? `<p style="font-size:26px;color:#64748b;font-weight:600;margin-top:14px;line-height:1.4">${md(p.sub)}</p>` : ''}</div>`,
+  cards: (p) => p.items.map((c, i) => PANELS.card({ ...c, at: c.at ?? (0.1 + (0.7 * i) / p.items.length) })).join('<div style="height:18px"></div>'),
+  svg: (p) => `<div class="card fx" data-at="${p.at ?? .05}" style="height:${p.height ?? 680}px;padding:20px;position:relative">${DIAGRAMS[p.diagram]()}${tagsHTML(p.tags)}</div>`,
+  stages: (p) => `<div style="display:flex;gap:26px">${p.items.map((s, i) => `
+      <div class="stage-card fx" data-at="${s.at ?? (0.1 + (0.7 * i) / p.items.length)}">
+        <div class="doppler" data-wave style="height:330px"><div class="hd"><span>${md(s.label)}</span><span></span></div>
+        <div style="height:260px;margin-top:8px">${waveSVG(s.wave, { cycles: 2, baseline: s.baseline ?? 'mid', h: 420 })}</div></div>
+        <p class="lab">${md(s.title)}</p><p class="sub">${md(s.sub ?? '')}</p></div>`).join('')}</div>`,
+};
+
+// ---------- lesson-specific diagrams (SVG, drawn in with .draw paths) ----------
+const DIAGRAMS = {
+  // Doppler angle: vessel, beam steered at 60°, angle-correct cursor parallel to flow, gate walking through a stenosis
+  angle: () => `<svg viewBox="0 0 900 640" width="100%" height="100%">
+      <path d="M 40 300 L 330 300 C 380 300, 400 340, 450 340 C 500 340, 520 300, 570 300 L 860 300" fill="none" stroke="#0E1726" stroke-width="6"/>
+      <path d="M 40 440 L 330 440 C 380 440, 400 400, 450 400 C 500 400, 520 440, 570 440 L 860 440" fill="none" stroke="#0E1726" stroke-width="6"/>
+      <path d="M 40 306 L 330 306 C 380 306, 400 346, 450 346 C 500 346, 520 306, 570 306 L 860 306 L 860 434 L 570 434 C 520 434, 500 394, 450 394 C 400 394, 380 434, 330 434 L 40 434 Z" fill="#fee2e2"/>
+      <path class="draw" data-at=".12" data-len-t=".18" d="M 300 40 L 450 370" stroke="#2563eb" stroke-width="5" stroke-dasharray="14 10" fill="none"/>
+      <path class="draw" data-at=".22" data-len-t=".12" d="M 380 370 L 520 370" stroke="#16a34a" stroke-width="6" fill="none"/>
+      <path class="fx" data-at=".3" d="M 450 370 m -95 0 a 95 95 0 0 0 -43 -80" fill="none" stroke="#d97706" stroke-width="5"/>
+      <text class="fx" data-at=".3" x="250" y="250" font-size="34" font-weight="800" fill="#b45309">≤ 60°</text>
+      <rect class="gate" x="436" y="356" width="28" height="28" fill="none" stroke="#e11d48" stroke-width="5"/>
+      <text x="50" y="520" font-size="26" font-weight="800" fill="#0E1726">Flow →</text>
+      <text class="fx" data-at=".55" x="300" y="600" font-size="26" font-weight="800" fill="#e11d48">Walk the gate through the narrowing</text>
+    </svg>`,
+  // Plaque types and IMT measurement on the far wall
+  plaque: () => `<svg viewBox="0 0 900 640" width="100%" height="100%">
+      <rect x="40" y="110" width="820" height="16" fill="#cbd5e1"/><rect x="40" y="430" width="820" height="16" fill="#cbd5e1"/>
+      <rect x="40" y="126" width="820" height="304" fill="#0b0f16"/>
+      <g class="fx" data-at=".15"><path d="M 140 430 C 170 360, 260 350, 300 430 Z" fill="#3b4150"/><text x="120" y="490" font-size="24" font-weight="800" fill="#0E1726">Hypoechoic, soft</text><text x="120" y="520" font-size="20" fill="#e11d48" font-weight="700">More likely unstable</text></g>
+      <g class="fx" data-at=".35"><path d="M 420 430 C 450 370, 540 370, 570 430 Z" fill="#f1f5f9"/><path d="M 430 446 L 420 640 L 570 640 L 560 446 Z" fill="rgba(15,23,42,.25)"/><text x="410" y="490" font-size="24" font-weight="800" fill="#0E1726">Calcified</text><text x="410" y="520" font-size="20" fill="#475569" font-weight="700">Casts a shadow</text></g>
+      <g class="fx" data-at=".55"><path d="M 640 126 C 660 180, 700 180, 700 140 C 720 190, 780 190, 800 126 Z" fill="#8b93a3"/><path d="M 690 150 L 710 150 L 710 172 L 690 172 Z" fill="#0b0f16"/><text x="600" y="90" font-size="24" font-weight="800" fill="#0E1726">Ulcerated surface</text></g>
+      <text x="460" y="40" text-anchor="middle" font-size="22" fill="#94a3b8">Teaching diagram · long axis</text>
+    </svg>`,
+  imt: () => `<svg viewBox="0 0 900 640" width="100%" height="100%">
+      <text x="450" y="50" text-anchor="middle" font-size="24" font-weight="800" fill="#0E1726">Far wall · distal CCA · ~1 cm below the bulb · end diastole</text>
+      <rect x="40" y="90" width="820" height="250" fill="#0b0f16"/>
+      <rect x="40" y="340" width="820" height="22" fill="#e2e8f0"/><rect x="40" y="362" width="820" height="40" fill="#5b6472"/><rect x="40" y="402" width="820" height="60" fill="#f8fafc"/>
+      <text x="870" y="356" text-anchor="end" font-size="20" font-weight="700" fill="#0E1726">intima</text>
+      <text x="870" y="390" text-anchor="end" font-size="20" font-weight="700" fill="#fff">media</text>
+      <text x="870" y="440" text-anchor="end" font-size="20" font-weight="700" fill="#0E1726">adventitia</text>
+      <g class="fx" data-at=".3"><line x1="300" y1="340" x2="560" y2="340" stroke="#16a34a" stroke-width="5"/><line x1="300" y1="402" x2="560" y2="402" stroke="#16a34a" stroke-width="5"/>
+      <line x1="430" y1="340" x2="430" y2="402" stroke="#16a34a" stroke-width="4"/><text x="440" y="530" text-anchor="middle" font-size="28" font-weight="800" fill="#17885a">IMT: leading edge → leading edge</text>
+      <text x="60" y="335" font-size="20" font-weight="700" fill="#94a3b8">lumen–intima</text><text x="60" y="425" font-size="20" font-weight="700" fill="#cbd5e1">media–adventitia</text></g>
+      <text x="450" y="610" text-anchor="middle" font-size="20" fill="#94a3b8">Teaching diagram, not to scale</text>
+    </svg>`,
+  dissection: () => `<svg viewBox="0 0 900 640" width="100%" height="100%">
+      <path d="M 40 200 L 380 200 C 520 200, 600 260, 860 280 M 40 440 L 380 440 C 520 440, 600 380, 860 360" fill="none" stroke="#0E1726" stroke-width="6"/>
+      <path d="M 40 206 L 380 206 C 520 206, 600 266, 860 286 L 860 354 C 600 374, 520 434, 380 434 L 40 434 Z" fill="#fee2e2"/>
+      <path class="draw" data-at=".2" data-len-t=".2" d="M 420 220 C 520 300, 640 300, 860 312" stroke="#0E1726" stroke-width="5" fill="none"/>
+      <text class="fx" data-at=".3" x="560" y="190" font-size="24" font-weight="800" fill="#be123c">False lumen ↓</text>
+      <text class="fx" data-at=".3" x="520" y="370" font-size="24" font-weight="800" fill="#0E1726">True lumen</text>
+      <text class="fx" data-at=".4" x="230" y="270" font-size="24" font-weight="800" fill="#0E1726">Intimal flap →</text>
+      <text class="fx" data-at=".55" x="60" y="520" font-size="26" font-weight="800" fill="#2563eb">Smooth, tapering ICA narrowing beyond the bulb</text>
+      <text x="450" y="610" text-anchor="middle" font-size="20" fill="#94a3b8">Teaching diagram</text>
+    </svg>`,
+  // Subclavian steal: arch, left subclavian blocked, flow up right vertebral and down left vertebral
+  steal: () => `<svg viewBox="0 0 900 680" width="100%" height="100%">
+      <path d="M 180 600 C 200 430, 700 430, 720 600" fill="none" stroke="#e11d48" stroke-width="40" stroke-linecap="round"/>
+      <path d="M 300 480 L 270 390 L 130 360" fill="none" stroke="#e11d48" stroke-width="20" stroke-linecap="round"/>
+      <path d="M 600 470 L 660 400 L 820 380" fill="none" stroke="#e11d48" stroke-width="20" stroke-linecap="round"/>
+      <rect class="fx" data-at=".05" x="612" y="430" width="36" height="22" fill="#0E1726" transform="rotate(-48 630 441)"/>
+      <path d="M 200 372 L 220 120 M 740 390 L 700 120 M 220 120 C 300 60, 620 60, 700 120" fill="none" stroke="#f472b6" stroke-width="12" stroke-linecap="round"/>
+      <path class="draw" data-at=".25" data-len-t=".25" d="M 230 330 L 245 140 C 320 90, 600 90, 680 140 L 712 350" fill="none" stroke="#2563eb" stroke-width="7" stroke-dasharray="20 14" marker-end="url(#ar)"/>
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+      <text x="40" y="250" font-size="24" font-weight="800" fill="#0E1726">R vertebral ↑</text>
+      <text x="720" y="250" font-size="24" font-weight="800" fill="#2563eb">L vertebral ↓</text>
+      <text x="450" y="50" text-anchor="middle" font-size="24" font-weight="800" fill="#0E1726">Basilar</text>
+      <text class="fx" data-at=".05" x="400" y="415" font-size="24" font-weight="800" fill="#0E1726">Blocked L subclavian →</text>
+      <text class="fx" data-at=".45" x="800" y="355" font-size="24" font-weight="800" fill="#e11d48">To arm</text>
+      <text x="450" y="660" text-anchor="middle" font-size="20" fill="#94a3b8">Teaching diagram (patient's right on the left)</text>
+    </svg>`,
+  // TCD windows on a head outline
+  tcd: () => `<svg viewBox="0 0 900 680" width="100%" height="100%">
+      <ellipse cx="450" cy="330" rx="230" ry="270" fill="#f1f5f9" stroke="#0E1726" stroke-width="5"/>
+      <path d="M 640 300 C 700 320, 700 380, 650 400" fill="none" stroke="#0E1726" stroke-width="5"/>
+      <g class="fx" data-at=".05"><circle cx="270" cy="300" r="26" fill="#2ea873"/><text x="20" y="232" font-size="26" font-weight="800" fill="#17885a">Transtemporal</text><text x="20" y="262" font-size="21" font-weight="600" fill="#475569">MCA · ACA · PCA</text></g>
+      <g class="fx" data-at=".35"><circle cx="560" cy="220" r="24" fill="#7c3aed"/><text x="600" y="110" font-size="26" font-weight="800" fill="#6d28d9">Transorbital</text><text x="600" y="140" font-size="21" font-weight="600" fill="#475569">Ophthalmic · siphon · ≤10% power</text></g>
+      <g class="fx" data-at=".6"><circle cx="420" cy="590" r="24" fill="#2563eb"/><text x="80" y="640" font-size="26" font-weight="800" fill="#1d4ed8">Suboccipital</text><text x="80" y="668" font-size="21" font-weight="600" fill="#475569">Vertebral · basilar</text></g>
+      <g class="fx" data-at=".8"><circle cx="560" cy="520" r="24" fill="#d97706"/><text x="610" y="560" font-size="26" font-weight="800" fill="#b45309">Submandibular</text><text x="610" y="590" font-size="21" font-weight="600" fill="#475569">Distal extracranial ICA</text></g>
+    </svg>`,
+};
+
+// ---------- scenes ----------
+function sceneHTML(sc) {
+  switch (sc.type) {
+    case 'title':
+      return `<div style="margin-top:100px"><p class="eyebrow fx" data-at=".02">${md(sc.eyebrow)}</p>
+        <h1 class="fx" data-at=".04" style="margin-top:20px">${md(sc.title)}</h1>
+        <ul class="list" style="margin-top:46px">${sc.points.map((p, i) => `<li class="fx" data-at="${0.35 + i * 0.17}"><span class="num">${i + 1}</span><span>${md(p)}</span></li>`).join('')}</ul></div>`;
+    case 'split': {
+      const items = sc.items ?? [];
+      return `<p class="eyebrow fx" data-at=".01" ${sc.tone === 'amber' ? 'style="color:#d97706"' : ''}>${md(sc.eyebrow)}</p><h2 class="fx" data-at=".02">${md(sc.title)}</h2>
+        <div class="row"><div style="width:${sc.leftWidth ?? 700}px;flex-shrink:0">
+          ${sc.chips ? sc.chips.map((c, i) => `<div class="chip fx" data-at="${c.at ?? (0.06 + i * 0.1)}"><span style="width:13px;height:13px;border-radius:50%;background:${c.color ?? '#2ea873'}"></span>${md(c.text ?? c)}</div>`).join('') : ''}
+          <ul class="list" ${sc.chips ? 'style="margin-top:20px"' : ''}>${items.map((it, i) => `<li class="fx" data-at="${it.at ?? (0.06 + (0.8 * i) / Math.max(1, items.length))}"><span class="num ${sc.tone === 'amber' ? 'amber' : ''}">${it.n ?? i + 1}</span><span>${md(it.text ?? it)}</span></li>`).join('')}</ul>
+          ${sc.leftCard ? PANELS.card(sc.leftCard) : ''}
+        </div><div style="flex:1;min-width:0">${sc.panel ? PANELS[sc.panel.kind](sc.panel) : ''}</div></div>`;
+    }
+    case 'full':
+      return `<p class="eyebrow fx" data-at=".01" ${sc.tone === 'amber' ? 'style="color:#d97706"' : ''}>${md(sc.eyebrow)}</p><h2 class="fx" data-at=".02">${md(sc.title)}</h2>
+        <div style="margin-top:34px">${PANELS[sc.panel.kind](sc.panel)}</div>`;
+    case 'pearl':
+      return `<div style="margin-top:110px"><p class="eyebrow fx" data-at=".02">Remember</p>
+        <div class="fx" data-at=".1" style="margin-top:30px;border-radius:40px;padding:56px 66px;color:#fff;background:linear-gradient(135deg,#0f9f6a,#2ea873 55%,#3abc83);box-shadow:0 40px 80px -40px rgba(46,168,115,.9)">
+        ${sc.lines.map((l, i) => `<p class="fx" data-at="${0.15 + i * 0.25}" style="font-size:62px;font-weight:800;letter-spacing:-.03em;line-height:1.25;margin-top:${i ? 14 : 0}px">${md(l)}</p>`).join('')}</div></div>`;
+    case 'outro':
+      return `<div style="margin-top:170px;text-align:center"><p class="eyebrow fx" data-at=".02">Up next</p>
+        <h1 class="fx" data-at=".08" style="margin-top:20px">Quick check: <span class="g">3 questions</span></h1>
+        <p class="fx" data-at=".25" style="font-size:34px;color:#64748b;margin-top:26px">Right below this video</p></div>`;
+  }
+  return '';
+}
+
+const host = document.getElementById('scenes');
+SPEC.segments.forEach((seg, i) => {
+  const el = document.createElement('section');
+  el.className = 'scene';
+  el.innerHTML = sceneHTML(seg.scene) + (seg.scene.foot ? `<div class="foot">${md(seg.scene.foot)}</div>` : '');
+  host.appendChild(el);
+});
+
+// ---------- timing ----------
+const words = (s) => s.split(/\s+/).length;
+const DURS = window.SEG_DURS || SPEC.segments.map((s) => words(s.say) / 2.45 + 0.8);
+const STARTS = DURS.reduce((a, d, i) => (a.push(i ? a[i - 1] + DURS[i - 1] : 0), a), []);
+const TOTAL = STARTS[STARTS.length - 1] + DURS[DURS.length - 1] + 1.2;
+window.TOTAL = TOTAL;
+const scenes = [...document.querySelectorAll('.scene')];
+const easeOut = (x) => 1 - (1 - Math.min(1, Math.max(0, x))) ** 3;
+document.querySelectorAll('path.draw, .wline').forEach((p) => {
+  const L = p.getTotalLength();
+  p.dataset.len = L;
+  if (!p.getAttribute('stroke-dasharray')) p.style.strokeDasharray = L;
+});
+
+window.setT = function (t) {
+  scenes.forEach((sc, i) => {
+    const s0 = STARTS[i], d = DURS[i], local = t - s0;
+    const last = i === scenes.length - 1;
+    const op = local < 0 || (!last && local > d + 0.2) ? 0 : Math.min(easeOut(local / 0.5), last ? 1 : 1 - easeOut((local - d + 0.35) / 0.35));
+    sc.style.opacity = op;
+    if (!op) return;
+    sc.querySelectorAll('.fx').forEach((el) => {
+      const x = easeOut((local - parseFloat(el.dataset.at) * d) / 0.6);
+      el.style.opacity = x;
+      if (el.tagName !== 'tr' && el.tagName !== 'TR' && !(el instanceof SVGElement)) el.style.transform = `translateY(${(1 - x) * 22}px)`;
+    });
+    sc.querySelectorAll('path.draw').forEach((p) => {
+      const x = easeOut((local - parseFloat(p.dataset.at) * d) / (parseFloat(p.dataset.lenT ?? .15) * d));
+      if (p.getAttribute('stroke-dasharray')) p.style.opacity = x;
+      else p.style.strokeDashoffset = p.dataset.len * (1 - x);
+    });
+    sc.querySelectorAll('[data-wave]').forEach((dp) => {
+      const holder = dp.classList.contains('fx') ? dp : dp.closest('.fx');
+      const at = holder ? parseFloat(holder.dataset.at) * d : 0;
+      const x = Math.min(1, Math.max(0, (local - at - 0.4) / 3));
+      dp.querySelectorAll('.wline').forEach((p) => (p.style.strokeDashoffset = p.dataset.len * (1 - x)));
+      dp.querySelectorAll('.wfill').forEach((p) => (p.style.clipPath = `inset(0 ${(1 - x) * 100}% 0 0)`));
+    });
+    sc.querySelectorAll('.gate').forEach((g) => {
+      const x = Math.min(1, Math.max(0, (local / d - 0.5) / 0.4));
+      g.setAttribute('x', 300 + 260 * x);
+    });
+  });
+  const i = Math.max(0, STARTS.findIndex((s, j) => t >= s && t < s + DURS[j]));
+  const seg = SPEC.segments[i].say.replace(/\[[^\]]*\]/g, ''), local = t - STARTS[i];
+  const sentences = seg.match(/[^.!?]+[.!?]+/g) || [seg];
+  const total = sentences.reduce((n, s) => n + s.length, 0);
+  let acc = 0, cap = sentences[0];
+  for (const s of sentences) { if (local < ((acc + s.length) / total) * (DURS[i] - 0.8)) { cap = s; break; } acc += s.length; cap = s; }
+  const show = t < TOTAL - 1.2;
+  document.getElementById('cap').textContent = show ? (SPEC.captionFix ? SPEC.captionFix(cap.trim()) : cap.trim()) : '';
+  document.getElementById('cap').style.opacity = show ? 1 : 0;
+  document.getElementById('bar').style.width = `${Math.min(100, (t / TOTAL) * 100)}%`;
+};
+window.setT(0);
+</script>
+</body></html>

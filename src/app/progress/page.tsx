@@ -12,6 +12,7 @@ import {
   Award, ClipboardCheck, FileText, Trophy, Lock, type LucideIcon,
 } from 'lucide-react';
 import AppLayout from '@/components/layout/AppLayout';
+import LessonProgress from '@/components/lessons/LessonProgress';
 import GradientIcon, { gradientCss, gradientFor, type GradientName } from '@/components/GradientIcon';
 import AppFooter from '@/components/Disclaimer';
 
@@ -185,6 +186,9 @@ export default function ProgressPage() {
             </div>
           </div>
         </div>
+
+        {/* Mini lessons */}
+        {currentModality && <LessonProgress modality={currentModality.id} stats={stats} />}
 
         {/* Focus area */}
         {weakest && (

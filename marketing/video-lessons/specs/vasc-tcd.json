@@ -1,0 +1,24 @@
+{
+  "id": "vasc-tcd",
+  "crumb": "RVT · Module 1 · Lesson 6",
+  "segments": [
+    {"say": "Transcranial Doppler essentials. Through the thin temple bone, at a depth of about five centimeters, the brain's busiest artery runs straight toward you.",
+     "scene": {"type": "title", "eyebrow": "Mini lesson · Cerebrovascular", "title": "Transcranial Doppler <br>*essentials*", "points": ["The four windows", "Identifying vessels by depth and direction", "Vasospasm, hyperemia and sickle cell screening"]}},
+    {"say": "Transcranial Doppler uses a two megahertz pulsed transducer, either nonimaging, or as transcranial color duplex. There are four windows. Transtemporal, for the middle, anterior and posterior cerebral arteries, and the terminal ICA. Transorbital, for the ophthalmic artery and carotid siphon, with power reduced to about ten percent or less. Suboccipital, for the vertebral and basilar arteries. And submandibular, for the distal extracranial ICA.",
+     "scene": {"type": "split", "eyebrow": "Windows", "title": "Four ways *in*", "leftWidth": 560, "items": [{"text": "**2 MHz** pulsed transducer", "at": 0.03}, {"text": "Nonimaging or **color duplex**", "at": 0.1}],
+      "panel": {"kind": "svg", "diagram": "tcd", "height": 680}}},
+    {"say": "Vessels are identified by depth and direction. The middle cerebral artery lies about thirty to sixty millimeters deep, with flow toward the probe, and a mean velocity around fifty-five to sixty-five in adults. The anterior cerebral, at sixty to seventy-five millimeters, flows away. The posterior cerebral lies at sixty to seventy. Time-averaged mean velocity is the main parameter, and the pulsatility index normally runs about point six to one point one.",
+     "scene": {"type": "full", "eyebrow": "Transtemporal vessels", "title": "Depth + direction = *identity*", "panel": {"kind": "table", "cols": ["Vessel", "Depth (mm)", "Direction", "Notes"], "rowAt": [0.05, 0.38, 0.5],
+      "rows": [{"cells": ["MCA", "30–60", "**Toward** the probe", "Mean ~55–65 cm/s"], "hl": "#EEF9F3"}, {"cells": ["ACA", "60–75", "**Away**", ""]}, {"cells": ["PCA", "60–70", "", ""]}],
+      "note": "Main parameter: time-averaged mean velocity. Normal pulsatility index ≈ 0.6–1.1.", "noteAt": 0.7}}},
+    {"say": "After a subarachnoid hemorrhage, a middle cerebral mean velocity above one hundred twenty, with a Lindegaard ratio above three, suggests vasospasm. The Lindegaard ratio is the MCA velocity divided by the extracranial ICA velocity. A ratio below three suggests hyperemia instead, and above six is severe spasm. In children with sickle cell disease, a mean velocity of two hundred or more is abnormal, and one seventy to one ninety-nine is conditional.",
+     "scene": {"type": "split", "eyebrow": "Clinical uses", "title": "Spasm or *hyperemia*?", "leftWidth": 820,
+      "items": [{"text": "After SAH: MCA mean **> 120 cm/s**", "at": 0.04}, {"text": "**Lindegaard > 3** → vasospasm · **< 3** → hyperemia", "at": 0.2}, {"text": "**> 6** → severe vasospasm", "at": 0.5}, {"text": "Sickle cell (children): **≥ 200** abnormal · **170–199** conditional", "at": 0.66}],
+      "panel": {"kind": "card", "eyebrow": "Lindegaard ratio", "text": "MCA mean ÷ *extracranial ICA* mean", "at": 0.3}}},
+    {"say": "The traps. A high MCA velocity alone does not prove vasospasm, because hyperemia and anemia raise velocities too. That's what the Lindegaard ratio is for. Sickle cell screening uses the time-averaged mean of the maximum velocity, not peak systolic velocity. Temporal windows fail in a meaningful minority of patients, more often in older women. And brain death produces oscillating flow, or small systolic spikes.",
+     "scene": {"type": "split", "eyebrow": "Exam traps", "tone": "amber", "title": "Fast doesn't always mean *spasm*", "leftWidth": 1150, "items": [{"text": "High MCA velocity alone ≠ vasospasm (**hyperemia, anemia**)", "n": "!", "at": 0.04}, {"text": "Sickle cell screening: **time-averaged mean**, not PSV", "n": "!", "at": 0.3}, {"text": "Temporal window fails more often in **older women**", "n": "!", "at": 0.55}, {"text": "Brain death: **oscillating flow** or small systolic spikes", "n": "!", "at": 0.78}]}},
+    {"say": "Here's the line to remember. MCA: temporal, toward, thirty to sixty millimeters. Lindegaard over three means spasm.",
+     "scene": {"type": "pearl", "lines": ["MCA: temporal, toward, 30–60 mm.", "Lindegaard > 3 means spasm."]}},
+    {"say": "Now try the three-question quick check below this video.", "scene": {"type": "outro"}}
+  ]
+}

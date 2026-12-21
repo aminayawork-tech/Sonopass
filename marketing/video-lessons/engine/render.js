@@ -1,0 +1,33 @@
+// Renders a video lesson's frames: node render.js <spec.json> <framesDir> [segDursJSON] [--keys t1,t2,...]
+const { chromium } = require('playwright');
+const fs = require('fs');
+const path = require('path');
+const FPS = 24;
+(async () => {
+  const [specPath, outDir, dursArg, keysFlag, keysArg] = process.argv.slice(2);
+  const spec = JSON.parse(fs.readFileSync(specPath, 'utf8'));
+  const durs = dursArg && dursArg !== '-' ? JSON.parse(dursArg) : null;
+  fs.mkdirSync(outDir, { recursive: true });
+  const b = await chromium.launch();
+  const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
+  p.on('pageerror', (e) => console.error('page error:', e.message));
+  await p.addInitScript(([s, d]) => { window.SPEC = s; if (d) window.SEG_DURS = d; }, [spec, durs]);
+  await p.goto('file://' + path.join(__dirname, 'lesson.html'));
+  await p.waitForTimeout(800);
+  const total = await p.evaluate(() => window.TOTAL);
+  if (keysFlag === '--keys') {
+    const ts = keysArg.split(',').map(Number);
+    for (const t of ts) {
+      await p.evaluate((t) => window.setT(t), t);
+      await p.screenshot({ path: path.join(outDir, `key-${t}.jpg`), type: 'jpeg', quality: 80 });
+    }
+  } else {
+    const n = Math.ceil(total * FPS);
+    for (let i = 0; i < n; i++) {
+      await p.evaluate((t) => window.setT(t), i / FPS);
+      await p.screenshot({ path: path.join(outDir, `f${String(i).padStart(5, '0')}.jpg`), type: 'jpeg', quality: 88 });
+    }
+  }
+  console.log(JSON.stringify({ total }));
+  await b.close();
+})();

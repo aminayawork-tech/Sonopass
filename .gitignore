@@ -70,3 +70,4 @@ scripts/.feedback-sent.json
 
 # python cache
 __pycache__/
+marketing/video-lessons/out/

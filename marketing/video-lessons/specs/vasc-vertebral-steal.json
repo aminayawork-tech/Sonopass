@@ -1,0 +1,27 @@
+{
+  "id": "vasc-vertebral-steal",
+  "crumb": "RVT · Module 1 · Lesson 5",
+  "segments": [
+    {"say": "Vertebral arteries and subclavian steal. When the arm is hungry and the subclavian is blocked, the brain lends it blood by running a neck artery backward.",
+     "scene": {"type": "title", "eyebrow": "Mini lesson · Cerebrovascular", "title": "Vertebral arteries <br>*and subclavian steal*", "points": ["Normal vertebral anatomy and flow", "How steal happens", "The three stages on Doppler"]}},
+    {"say": "The vertebral arteries usually arise from the first portion of the subclavian arteries. They climb through the transverse foramina from about C6 to C1, and join inside the skull to form the basilar artery. The left is often dominant. On duplex, you'll find the vertebral between the acoustic shadows of the transverse processes, with its vein alongside. Normal flow is antegrade, low resistance, and in the same direction as the common carotid.",
+     "scene": {"type": "split", "eyebrow": "Normal vertebral", "title": "Between the *shadows*", "leftWidth": 640, "items": [{"text": "From the **first part of the subclavian**", "at": 0.03}, {"text": "Through the **transverse foramina**, C6 → C1", "at": 0.14}, {"text": "Join to form the **basilar artery**", "at": 0.26}, {"text": "Left often **dominant**", "at": 0.36}, {"text": "Antegrade, **low resistance**, same direction as the CCA", "at": 0.75}],
+      "panel": {"kind": "wave", "wave": "vertebral", "label": "Vertebral · PW Doppler", "sub": "Normal", "height": 560, "at": 0.6, "tags": [{"text": "Antegrade, low resistance", "x": 300, "y": 120, "at": 0.8, "bg": "#2ea873"}]}}},
+    {"say": "Subclavian steal happens when a proximal subclavian stenosis or occlusion, more often on the left, or an innominate lesion, lowers pressure in the arm. Blood then flows up one vertebral and down the other, to supply the arm.",
+     "scene": {"type": "split", "eyebrow": "The mechanism", "title": "Up one vertebral, *down the other*", "leftWidth": 560, "items": [{"text": "Proximal **subclavian** lesion (more often **left**) or **innominate**", "at": 0.05}, {"text": "Arm pressure **drops**", "at": 0.35}, {"text": "Blood goes **up one vertebral, down the other**", "at": 0.6}],
+      "panel": {"kind": "svg", "diagram": "steal", "height": 660}}},
+    {"say": "On Doppler, steal progresses in stages. First, a midsystolic deceleration notch: latent, or pre-steal. Then alternating, bidirectional flow: partial steal. Then complete reversal.",
+     "scene": {"type": "full", "eyebrow": "Doppler stages", "title": "Notch, *alternate*, reverse", "panel": {"kind": "stages", "items": [
+       {"label": "Vertebral", "wave": "steal-latent", "baseline": "mid", "title": "Latent (pre-steal)", "sub": "Midsystolic notch", "at": 0.22},
+       {"label": "Vertebral", "wave": "steal-partial", "baseline": "mid", "title": "Partial", "sub": "Alternating, bidirectional", "at": 0.5},
+       {"label": "Vertebral", "wave": "steal-complete", "baseline": "mid", "title": "Complete", "sub": "Fully reversed", "at": 0.78}]}}},
+    {"say": "The arm on the affected side shows a lower brachial pressure, typically by more than fifteen to twenty millimeters of mercury, and monophasic subclavian or axillary waveforms. Arm exercise, or reactive hyperemia after a cuff is released, can unmask or increase the steal.",
+     "scene": {"type": "split", "eyebrow": "The arm", "title": "Lower pressure, *damped waveforms*", "items": [{"text": "Brachial pressure **> 15–20 mmHg lower**", "at": 0.05}, {"text": "**Monophasic** subclavian or axillary waveforms", "at": 0.35}, {"text": "**Exercise** or **cuff release** can unmask it", "at": 0.62}],
+      "panel": {"kind": "card", "eyebrow": "Provocative test", "text": "Inflate the arm cuff, release it, and *watch the vertebral*.", "at": 0.6}}},
+    {"say": "The traps. Reversed vertebral flow is easy to miss if you don't compare its direction with the common carotid, and easy to over-call if the color map is inverted. Most steal is asymptomatic, so it matters mainly as a marker of subclavian disease. And watch for look-alikes: a hypoplastic vertebral has high resistance and low velocity, and a distal vertebral occlusion gives a high-resistance signal without reversal.",
+     "scene": {"type": "split", "eyebrow": "Exam traps", "tone": "amber", "title": "Check the *direction*", "leftWidth": 1150, "items": [{"text": "Always compare vertebral direction with the **CCA**", "n": "!", "at": 0.04}, {"text": "Inverted color map → **false reversal**", "n": "!", "at": 0.2}, {"text": "Most steal is **asymptomatic**: a marker of subclavian disease", "n": "!", "at": 0.34}, {"text": "Hypoplastic vertebral: **high resistance, low velocity**", "n": "!", "at": 0.6}, {"text": "Distal vertebral occlusion: high resistance, **no reversal**", "n": "!", "at": 0.8}]}},
+    {"say": "Here's the line to remember. Notch, then alternate, then reverse: latent, partial, complete steal.",
+     "scene": {"type": "pearl", "lines": ["Notch → alternate → reverse.", "Latent · partial · complete."]}},
+    {"say": "Now try the three-question quick check below this video.", "scene": {"type": "outro"}}
+  ]
+}
