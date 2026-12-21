@@ -26,7 +26,7 @@ const navItems: NavItem[] = [
     label: 'Study Mode',
     icon: BookOpen,
     route: '/practice',
-    matchPaths: ['/exam/study', '/study-guide', '/glossary', '/learn']
+    matchPaths: ['/exam/study', '/study-guide', '/glossary', '/learn', '/lessons']
   },
   {
     id: 'exams',

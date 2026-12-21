@@ -27,6 +27,7 @@ import GradientIcon, { type GradientName } from '@/components/GradientIcon';
 import AppFooter from '@/components/Disclaimer';
 import SonoBuddyPromo from '@/components/SonoBuddyPromo';
 import TodayCard from '@/components/TodayCard';
+import CourseCard from '@/components/lessons/CourseCard';
 import { ReminderPrompt } from '@/components/ReminderCards';
 import { useAuth } from '@/contexts/AuthContext';
 import { getOnboarding, saveOnboarding, daysUntil } from '@/lib/onboarding';
@@ -153,6 +154,7 @@ export default function DashboardPage() {
           <div className="px-5 mb-7 space-y-3">
             <TodayCard stats={stats} modality={currentModality.id} isPro={isPro} quickTenFree={quickTenFree} />
             <ReminderPrompt stats={stats} />
+            <CourseCard modality={currentModality.id} shortName={currentModality.shortName} stats={stats} isPro={isPro} />
           </div>
         )}
 

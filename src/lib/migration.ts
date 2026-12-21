@@ -35,6 +35,8 @@ export interface NewUserStats {
   // Missed-question review queue and questions already seen, per registry (see review.ts)
   review?: Record<string, Record<string, { due: string; step: number }>>;
   seen?: Record<string, string[]>;
+  // Mini lessons finished, per registry (see lessons.ts)
+  lessons?: Record<string, Record<string, { done: string; score: number; total: number }>>;
   // Local YYYY-MM-DD of the last streak freeze (one per 7 days)
   lastFreeze?: string;
 

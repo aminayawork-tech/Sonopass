@@ -1,5 +1,6 @@
 import type { UserStats } from '@/lib/userStats';
 import { mergeReview, mergeSeen } from '@/lib/review';
+import { mergeLessons } from '@/lib/lessons';
 
 // What gets synced to the account. Stats are the same object the app keeps in localStorage.
 export interface ProgressData {
@@ -106,6 +107,7 @@ export function mergeProgress(account: ProgressData, guest: ProgressData): Progr
       badges: Array.from(new Set([...(a.badges ?? []), ...(g.badges ?? [])])),
       review: mergeReview(a.review, g.review),
       seen: mergeSeen(a.seen, g.seen),
+      lessons: mergeLessons(a.lessons, g.lessons),
       modalities,
     },
     completedTopics,
