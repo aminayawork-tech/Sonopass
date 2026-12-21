@@ -48,7 +48,7 @@ is the answer to that feeling.
 
 ---
 
-## 3. Release 1: "Today" (P0)
+## 3. Release 1: "Today" (P0) — built in version 3.0 (44)
 
 These pieces work as one system. All of it runs **on the device**: no new server
 and no push service.

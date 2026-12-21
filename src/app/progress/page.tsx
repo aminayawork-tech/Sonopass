@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
-import { subscribeStats,
+import { subscribeStats, liveStreak,
   getStats, getCurrentModalityStats, getRegistryReadiness, BADGES, type UserStats,
 } from '@/lib/userStats';
 import { useModality } from '@/contexts/ModalityContext';
@@ -100,7 +100,7 @@ export default function ProgressPage() {
   const ringCircumference = 2 * Math.PI * ringRadius;
 
   const statTiles: { label: string; value: string; icon: LucideIcon; gradient: GradientName }[] = [
-    { label: 'Day streak', value: String(stats?.streak ?? 0), icon: Flame, gradient: 'orange' },
+    { label: 'Day streak', value: String(liveStreak(stats)), icon: Flame, gradient: 'orange' },
     { label: 'Accuracy', value: `${accuracy}%`, icon: Target, gradient: 'emerald' },
     { label: 'Answered', value: String(answered), icon: ListChecks, gradient: 'indigo' },
     { label: `${modalityStats?.xp ?? 0} XP`, value: `Level ${modalityStats?.level ?? 1}`, icon: Star, gradient: 'amber' },

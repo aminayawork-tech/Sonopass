@@ -376,7 +376,7 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
       setJustAnswered({ id: currentQuestion.id, correct: isCorrect });
       if (isCorrect) void hapticCorrect();
       else void hapticWrong();
-      const result = recordAnswer(isCorrect, currentQuestion.category, modality);
+      const result = recordAnswer(isCorrect, currentQuestion.category, modality, { questionId: currentQuestion.id, hinted: !!showHint[currentQuestion.id] });
       setStats(result.stats);
       if (isCorrect) showXpFlash(result.xpGained, true);
       if (result.hintEarned && !isPro) {
@@ -428,7 +428,7 @@ export default function ExamInterface({ questions: initialQuestions, title, mode
         if (q) {
           const isCorrect = isAnswerCorrect(q, answer);
           // Mock exams count toward progress but never earn hints
-          const result = recordAnswer(isCorrect, q.category, modality, { hints: false });
+          const result = recordAnswer(isCorrect, q.category, modality, { hints: false, questionId: q.id });
           latestStats = result.stats;
         }
       }

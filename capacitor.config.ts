@@ -16,6 +16,11 @@ const config: CapacitorConfig = {
     SystemBars: {
       style: 'LIGHT',
     },
+    // Study reminders (src/lib/reminders.ts). Android status-bar icon: res/drawable/ic_stat_sonobuddy.xml
+    LocalNotifications: {
+      smallIcon: 'ic_stat_sonobuddy',
+      iconColor: '#2ea873',
+    },
     SplashScreen: {
       launchShowDuration: 600,
       launchAutoHide: true,

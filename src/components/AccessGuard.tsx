@@ -11,7 +11,7 @@ import { quickTenAccess } from '@/lib/freeQuota';
 import { isNativeApp } from '@/lib/platform';
 
 // Everything except Quick 10 (and the free pages: home, progress, account, info pages) needs Pro
-const PRO_PATHS = ['/practice', '/exam/study', '/exam/mock-exams', '/exam/mock-1', '/exam/mock-2', '/exam/mock-3', '/exam/mock-4', '/study-guide', '/learn', '/glossary', '/test'];
+const PRO_PATHS = ['/practice', '/exam/study', '/exam/review', '/exam/mock-exams', '/exam/mock-1', '/exam/mock-2', '/exam/mock-3', '/exam/mock-4', '/study-guide', '/learn', '/glossary', '/test'];
 
 export function normalizePath(pathname: string | null): string {
   return (pathname ?? '/').replace(/\.html$/, '').replace(/\/$/, '') || '/';

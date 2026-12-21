@@ -16,6 +16,7 @@ import AccessGuard from "@/components/AccessGuard";
 import WebAnalytics from "@/components/WebAnalytics";
 import ProCelebrationHost from "@/components/ProCelebrationHost";
 import AnalyticsTracker from "@/components/AnalyticsTracker";
+import ReminderHost from "@/components/ReminderHost";
 import HeatmapOverlay from "@/components/HeatmapOverlay";
 
 export const metadata: Metadata = {
@@ -77,6 +78,7 @@ export default function RootLayout({
               </AppInitializer>
               <ProCelebrationHost />
               <AnalyticsTracker />
+              <ReminderHost />
               <HeatmapOverlay />
             </AuthProvider>
           </ModalityProvider>

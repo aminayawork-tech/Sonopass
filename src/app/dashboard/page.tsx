@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
-import { subscribeStats, getStats, getCurrentModalityStats, type UserStats } from '@/lib/userStats';
+import { subscribeStats, getStats, liveStreak, getCurrentModalityStats, type UserStats } from '@/lib/userStats';
 import { useModality } from '@/contexts/ModalityContext';
 import {
   Zap,
@@ -26,6 +26,8 @@ import { ModalitySelectorDropdown } from '@/components/ModalitySelector';
 import GradientIcon, { type GradientName } from '@/components/GradientIcon';
 import AppFooter from '@/components/Disclaimer';
 import SonoBuddyPromo from '@/components/SonoBuddyPromo';
+import TodayCard from '@/components/TodayCard';
+import { ReminderPrompt } from '@/components/ReminderCards';
 import { useAuth } from '@/contexts/AuthContext';
 import { getOnboarding, saveOnboarding, daysUntil } from '@/lib/onboarding';
 import { quickTenAccess } from '@/lib/freeQuota';
@@ -55,7 +57,11 @@ export default function DashboardPage() {
   const [quickTenFree, setQuickTenFree] = useState<boolean | null>(null);
 
   // Keep hints, XP and streak current (app resumed, new day, other screens or devices)
-  useEffect(() => subscribeStats(() => setStats(getStats())), []);
+  useEffect(() => subscribeStats(() => {
+    setStats(getStats());
+    const id = currentModality?.id;
+    if (id) setQuickTenFree(quickTenAccess(id).allowed);
+  }), [currentModality?.id]);
 
   useEffect(() => {
     if (!ready || syncing) return;
@@ -82,7 +88,7 @@ export default function DashboardPage() {
     : 0;
 
   const statItems: { label: string; value: string; icon: LucideIcon; gradient: GradientName }[] = [
-    { label: 'Day streak', value: String(stats?.streak ?? 0), icon: Flame, gradient: 'orange' },
+    { label: 'Day streak', value: String(liveStreak(stats)), icon: Flame, gradient: 'orange' },
     { label: 'Accuracy', value: `${accuracy}%`, icon: Target, gradient: 'emerald' },
     { label: 'Answered', value: String(modalityStats?.totalAnswered ?? 0), icon: ListChecks, gradient: 'indigo' },
   ];
@@ -141,6 +147,14 @@ export default function DashboardPage() {
             )}
           </div>
         </div>
+
+        {/* Today: one clear next step */}
+        {currentModality && (
+          <div className="px-5 mb-7 space-y-3">
+            <TodayCard stats={stats} modality={currentModality.id} isPro={isPro} quickTenFree={quickTenFree} />
+            <ReminderPrompt stats={stats} />
+          </div>
+        )}
 
         {/* Study modes — 2x2 tiles */}
         <div className="px-5 mb-7">

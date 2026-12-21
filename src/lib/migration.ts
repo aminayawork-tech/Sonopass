@@ -32,6 +32,11 @@ export interface NewUserStats {
   hintDay?: string;
   hintsLeft?: number;
   badges: string[];
+  // Missed-question review queue and questions already seen, per registry (see review.ts)
+  review?: Record<string, Record<string, { due: string; step: number }>>;
+  seen?: Record<string, string[]>;
+  // Local YYYY-MM-DD of the last streak freeze (one per 7 days)
+  lastFreeze?: string;
 
   // Per-modality stats
   modalities: Record<string, {

@@ -6,6 +6,7 @@ import { useRouter } from 'next/navigation';
 import { Smartphone, Laptop, LogOut, CloudUpload, Crown } from 'lucide-react';
 import AppLayout from '@/components/layout/AppLayout';
 import GradientIcon from '@/components/GradientIcon';
+import { ReminderSettingsCard } from '@/components/ReminderCards';
 import { useAuth } from '@/contexts/AuthContext';
 import { getSupabase } from '@/lib/supabase/client';
 import { getDeviceId } from '@/lib/device';
@@ -77,6 +78,8 @@ export default function AccountPage() {
     <AppLayout>
       <div className="min-h-screen px-5 pt-14 pb-10" style={{ backgroundColor: '#F4F5F7' }}>
         <h1 className="text-[30px] font-extrabold tracking-[-0.03em] text-ink leading-tight">Account</h1>
+
+        <ReminderSettingsCard />
 
         {!user ? (
           <div className="surface rounded-[24px] p-5 mt-6">

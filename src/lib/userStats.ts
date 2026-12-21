@@ -1,5 +1,7 @@
 import { markLocalProgressChanged, PROGRESS_CHANGED_EVENT, PROGRESS_REPLACED_EVENT } from './progressSync';
 import { isNativeApp } from './platform';
+import { applyReviewResult } from './review';
+import { trackEvent } from './analytics';
 import { performMigrationIfNeeded, getDefaultStats as getDefaultStatsFromMigration, getDefaultModalityStats, type NewUserStats } from './migration';
 
 const STORAGE_KEY = 'sonopass_stats';
@@ -120,6 +122,31 @@ function getYesterday(): string {
   return d.toISOString().split('T')[0];
 }
 
+function daysAgo(n: number): string {
+  const d = new Date();
+  d.setDate(d.getDate() - n);
+  return d.toISOString().split('T')[0];
+}
+
+// A streak freeze is available once every 7 days
+export function canUseFreeze(stats: UserStats): boolean {
+  return !stats.lastFreeze || stats.lastFreeze <= daysAgo(7);
+}
+
+// The streak as it stands today: 0 once it can no longer continue (two or more days missed,
+// or one missed day with the weekly freeze already used)
+export function liveStreak(stats: UserStats | null): number {
+  if (!stats || !stats.streak) return 0;
+  const last = stats.lastStudyDate;
+  if (last === getToday() || last === getYesterday()) return stats.streak;
+  if (stats.streak >= 2 && last === daysAgo(2) && canUseFreeze(stats)) return stats.streak;
+  return 0;
+}
+
+export function studiedToday(stats: UserStats | null): boolean {
+  return stats?.lastStudyDate === getToday();
+}
+
 function updateStreak(stats: UserStats): void {
   const today = getToday();
   const modalityStats = getCurrentModalityStats(stats);
@@ -127,6 +154,11 @@ function updateStreak(stats: UserStats): void {
   // Update global streak
   if (stats.lastStudyDate !== today) {
     if (stats.lastStudyDate === getYesterday()) {
+      stats.streak += 1;
+    } else if (stats.streak >= 2 && stats.lastStudyDate === daysAgo(2) && canUseFreeze(stats)) {
+      // One missed day a week doesn't break the streak
+      stats.lastFreeze = today;
+      trackEvent('streak_freeze_used', String(stats.streak));
       stats.streak += 1;
     } else {
       stats.streak = 1;
@@ -226,7 +258,7 @@ export function recordAnswer(
   correct: boolean,
   category: string,
   modality?: string,
-  options: { hints?: boolean } = {}
+  options: { hints?: boolean; questionId?: string; hinted?: boolean } = {}
 ): { stats: UserStats; xpGained: number; newBadges: string[]; hintEarned: boolean } {
   const useHints = options.hints !== false;
   const stats = getStats();
@@ -268,6 +300,8 @@ export function recordAnswer(
     // Wrong answers never cost anything
     modalityStats.correctStreak = 0;
   }
+
+  if (options.questionId) applyReviewResult(stats, modalityId, options.questionId, correct, options.hinted);
 
   const newBadges = checkBadges(stats, modalityId);
   saveStats(stats);

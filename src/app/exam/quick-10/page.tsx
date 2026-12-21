@@ -7,6 +7,9 @@ import { shuffleQuestions } from '@/lib/shuffle';
 import { useModality } from '@/contexts/ModalityContext';
 import { useAuth } from '@/contexts/AuthContext';
 import { allQuestions } from '@/lib/questions';
+import { pickSmartTen } from '@/lib/review';
+import { getStats } from '@/lib/userStats';
+import { trackEvent } from '@/lib/analytics';
 import { completeTodaysQuickTen, quickTenAccess, recordQuickTenAnswer, startTodaysQuickTen, type QuickTenAccess } from '@/lib/freeQuota';
 
 export default function Quick10Page() {
@@ -27,7 +30,7 @@ export default function Quick10Page() {
         if (isPro) {
           setBlocked(null);
           setSavedAnswers(undefined);
-          setQuestions(shuffleQuestions(all).slice(0, 10));
+          setQuestions(shuffleQuestions(pickSmartTen(all, getStats(), currentModality.id)));
           return;
         }
         // Free: one set of 10 per day, on one registry; coming back resumes the same 10
@@ -46,7 +49,8 @@ export default function Quick10Page() {
             return;
           }
         }
-        const picked = shuffleQuestions(all).slice(0, 10);
+        // Smart set: questions due for review, the weakest topic, then new questions
+        const picked = shuffleQuestions(pickSmartTen(all, getStats(), currentModality.id));
         startTodaysQuickTen(currentModality.id, picked.map((q) => q.id));
         setSavedAnswers({});
         setQuestions(picked);
@@ -88,7 +92,10 @@ export default function Quick10Page() {
       mode="practice"
       examId="quick-10"
       modality={currentModality.id}
-      onComplete={isPro ? undefined : completeTodaysQuickTen}
+      onComplete={() => {
+        if (!isPro) completeTodaysQuickTen();
+        trackEvent('quick10_complete');
+      }}
       initialAnswers={isPro ? undefined : savedAnswers}
       onAnswer={isPro ? undefined : recordQuickTenAnswer}
       onRestart={() => setKey(k => k + 1)}
