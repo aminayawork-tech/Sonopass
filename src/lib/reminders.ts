@@ -50,9 +50,16 @@ export function formatTime(hour: number, minute: number): string {
   return `${h}:${String(minute).padStart(2, '0')} ${hour < 12 ? 'AM' : 'PM'}`;
 }
 
+// The plugin is wrapped in an object on purpose: a Capacitor plugin answers to any property,
+// including `then`, so returning it bare from an async function makes the promise wait forever.
 async function plugin() {
   const { LocalNotifications } = await import('@capacitor/local-notifications');
-  return LocalNotifications;
+  return { LN: LocalNotifications };
+}
+
+// Never let a stuck native call hold up the app
+function within<T>(p: Promise<T>, ms: number, fallback: T): Promise<T> {
+  return Promise.race([p, new Promise<T>((resolve) => setTimeout(() => resolve(fallback), ms))]);
 }
 
 // Turns reminders on (asking the OS for permission) or off. Returns the saved settings;
@@ -62,16 +69,17 @@ export async function setReminders(enabled: boolean, hour?: number, minute?: num
   const next: ReminderSettings = { ...prev, asked: true, hour: hour ?? prev.hour, minute: minute ?? prev.minute, enabled };
   if (enabled && remindersSupported()) {
     try {
-      const LN = await plugin();
+      const { LN } = await plugin();
       let perm = await LN.checkPermissions();
-      if (perm.display !== 'granted') perm = await LN.requestPermissions();
+      // The system prompt waits for the student; give up after 2 minutes so the app never stalls
+      if (perm.display !== 'granted') perm = await within(LN.requestPermissions(), 120_000, { display: 'denied' } as typeof perm);
       next.enabled = perm.display === 'granted';
     } catch {
       next.enabled = false;
     }
   }
   saveReminderSettings(next);
-  await rescheduleReminders();
+  await within(rescheduleReminders(), 5000, undefined);
   return next;
 }
 
@@ -124,7 +132,7 @@ export function rescheduleReminders(): Promise<void> {
   if (!remindersSupported()) return Promise.resolve();
   const run = async () => {
     try {
-      const LN = await plugin();
+      const { LN } = await plugin();
       await LN.cancel({ notifications: IDS.map((id) => ({ id })) });
       const settings = getReminderSettings();
       if (!settings.enabled) return;
@@ -156,6 +164,7 @@ export function rescheduleReminders(): Promise<void> {
       // Notifications unavailable; studying still works
     }
   };
-  pending = (pending ?? Promise.resolve()).then(run, run);
+  const guarded = () => within(run(), 10_000, undefined);
+  pending = (pending ?? Promise.resolve()).then(guarded, guarded);
   return pending;
 }

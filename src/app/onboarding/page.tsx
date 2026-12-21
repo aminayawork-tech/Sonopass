@@ -69,6 +69,7 @@ export default function OnboardingPage() {
   const [remind, setRemind] = useState(true);
   const [remindAt, setRemindAt] = useState<[number, number]>([19, 0]);
   const [canRemind, setCanRemind] = useState(false);
+  const [busy, setBusy] = useState(false);
   useEffect(() => setCanRemind(remindersSupported()), []);
 
   // Starter check
@@ -122,9 +123,12 @@ export default function OnboardingPage() {
   const next = async () => {
     if (step === 'exam' && examFocus) switchModality(examFocus);
     if (step === 'goal' && canRemind) {
+      if (busy) return;
       if (remind) {
+        setBusy(true);
         const r = await setReminders(true, remindAt[0], remindAt[1]);
         trackEvent('reminder_permission', r.enabled ? 'granted-onboarding' : 'declined-onboarding');
+        setBusy(false);
       } else {
         markRemindersAsked();
         trackEvent('reminder_permission', 'off-onboarding');
@@ -478,7 +482,7 @@ export default function OnboardingPage() {
                     disabled={(step === 'exam' && !examFocus) || (step === 'date' && !examDate)}
                     className="btn-primary w-full py-4 rounded-2xl text-[16px] font-bold disabled:opacity-40 active:scale-[0.98] transition-transform"
                   >
-                    {step === 'welcome' ? 'Get started' : 'Continue'}
+                    {step === 'welcome' ? 'Get started' : busy ? 'One moment…' : 'Continue'}
                   </button>
                 )}
                 {step === 'welcome' && configured && !user && (
