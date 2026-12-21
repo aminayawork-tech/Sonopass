@@ -33,7 +33,7 @@ They appear only in the description, used descriptively alongside the "not affil
 ### Promotional text (170) — can be changed any time without a new version
 
 ```
-SonoBuddy Pro Lifetime: one payment, no subscription. 3,200+ practice questions, 20 full-length mock exams and flashcards for all 9 registry exams.
+New: 3-minute mini lessons for every registry. SonoBuddy Pro: 3,200+ questions, 20 mock exams, lessons and flashcards for all 9 exams. Yearly or Lifetime.
 ```
 
 ### Description (4,000)
@@ -79,7 +79,9 @@ Sign in with your Google or Apple account and your stats, streak and flashcards 
 
 FREE & PRO
 Try SonoBuddy Prep free with one Quick 10 and 3 hints every day. SonoBuddy Pro unlocks every question, every mock exam, Study Mode, all the flashcards and unlimited hints for all 9 registries.
-• Pro Lifetime: one payment, yours for every registry you take. No subscription, nothing renews.
+• Pro Yearly: one year of everything, renews yearly. Cancel anytime in your account settings.
+• Pro Monthly: billed monthly, cancel anytime.
+• Pro Lifetime: one payment, yours for every registry you take. Nothing renews.
 
 SonoBuddy Prep is an independent study tool and is not affiliated with, endorsed by, or sponsored by the American Registry for Diagnostic Medical Sonography (ARDMS). ARDMS, RDMS, RDCS, RVT and RMSKS are trademarks of their respective owners. Practice questions are original and are not actual exam questions.
 
@@ -101,7 +103,7 @@ Welcome to SonoBuddy! Practice questions, timed mock exams and flashcards for 9 
 SonoBuddy works without an account (guest mode). Students sign in with Sign in with Apple or Google. To review signed-in and Pro features with the demo account below: tap Sign in, then the small "Admin sign-in" link at the bottom, and enter the email and password.
 Account deletion: Account > Delete account.
 Sign-in methods: Sign in with Apple and Google (email/password only for the demo account).
-In-app purchases: Pro Lifetime (non-consumable, sonopass_pro_lifetime). Hints: free users get 3 hints a day (light bulb in the question header); Pro has unlimited hints. Free users get one Quick 10 per day; all other study modes open the Pro offer. Restore Purchases is on the offer screen and in Menu > My Plan. Pro Monthly (sonopass_pro_monthly) is no longer offered in the app; it stays active only so existing subscribers keep Pro.
+In-app purchases: Pro Yearly (auto-renewable, sonopass_pro_yearly), Pro Monthly (auto-renewable, sonopass_pro_monthly) and Pro Lifetime (non-consumable, sonopass_pro_lifetime). Yearly and Monthly are in the same subscription group. Hints: free users get 3 hints a day (light bulb in the question header); Pro has unlimited hints. Free users get one Quick 10 per day; all other study modes open the Pro offer. Restore Purchases is on the offer screen and in Menu > My Plan.
 ```
 Create the demo account in Supabase → Authentication → Users → Add user (for example
 review@sonopass.com with a password, "Auto confirm" on), optionally make it an admin with

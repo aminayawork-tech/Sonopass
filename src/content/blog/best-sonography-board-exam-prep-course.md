@@ -88,7 +88,7 @@ Here's what you get with SonoBuddy:
 - **Progress tracking per registry**: accuracy, streak and weak categories, plus an **exam-date countdown**.
 - **iPhone and Android apps plus sonopass.com**, with progress synced to your account so you can switch devices anytime.
 
-And the pricing is straightforward. The **free plan** includes one Quick 10 a day. **SonoBuddy Pro** unlocks everything for **$49.99 one-time** (Pro Lifetime).
+And the pricing is straightforward. The **free plan** includes one Quick 10 a day. **SonoBuddy Pro** unlocks everything for **$39.99 a year**, or **$79.99 one-time** with Pro Lifetime.
 
 ## When a textbook still helps
 
@@ -125,4 +125,4 @@ A: SonoBuddy has 3,200+ practice questions across 9 registries, and every questi
 Q: Does SonoBuddy include full-length mock exams?
 A: Yes. SonoBuddy includes 20 full-length mock exams timed like the real exams: SPI mocks are 110 questions in 2 hours, and RVT and specialty mocks are 170 questions in 3 hours.
 Q: How much does SonoBuddy cost?
-A: The free plan includes one Quick 10 a day. SonoBuddy Pro Lifetime is $49.99 one-time.
+A: The free plan includes one Quick 10 a day. SonoBuddy Pro is $39.99 a year, or $79.99 one-time for Pro Lifetime.
