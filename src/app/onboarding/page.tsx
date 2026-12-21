@@ -1,32 +1,55 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import localFont from 'next/font/local';
 import { useRouter } from 'next/navigation';
-import { ArrowLeft, Check, CalendarDays, Timer, BookMarked, Layers, CloudUpload } from 'lucide-react';
+import { ArrowLeft, Check, X, CalendarDays, Timer, RotateCcw, Zap, CloudUpload, Bell } from 'lucide-react';
 import { useModality } from '@/contexts/ModalityContext';
 import { useAuth } from '@/contexts/AuthContext';
 import { getSupabase } from '@/lib/supabase/client';
-import { saveOnboarding } from '@/lib/onboarding';
+import { saveOnboarding, daysUntil } from '@/lib/onboarding';
+import { recordAnswer, getStats } from '@/lib/userStats';
+import { focusCategory } from '@/lib/review';
+import { shuffleQuestions } from '@/lib/shuffle';
+import { isAnswerCorrect } from '@/lib/hotspot';
+import { allQuestions } from '@/lib/questions';
+import { formatTime, markRemindersAsked, remindersSupported, setReminders } from '@/lib/reminders';
+import { trackEvent } from '@/lib/analytics';
 import { styleFor } from '@/components/ModalitySelector';
 import GradientIcon from '@/components/GradientIcon';
 import OfferPanel from '@/components/OfferPanel';
 import { OAuthButtons } from '@/components/auth/AuthShell';
 import { cn } from '@/lib/utils';
 
-const handwriting = localFont({ src: '../fonts/Kalam-latin.woff2', weight: '400', display: 'swap' });
+type Step = 'welcome' | 'exam' | 'date' | 'goal' | 'check' | 'result' | 'offer' | 'account';
+type Goal = 5 | 10 | 20;
 
-// ✏️ Founder's note: replace with your own words
-const FOUNDER_NOTE = [
-  'When I was studying for my registry, prep was either expensive or scattered: a $300 review seminar, a stack of books, and apps charging hundreds for questions that didn’t feel like the real exam.',
-  'I wanted one place to practice every day, take real timed mock exams, and see exactly where I was weak, without spending a fortune.',
-  'So I built SonoBuddy, the prep app I wish I’d had. Every registry is included, every question explains the why, and it costs less than one review book.',
-  'I hope it gets you to that pass.',
+const GOALS: { value: Goal; title: string; sub: string }[] = [
+  { value: 5, title: '5 minutes a day', sub: 'One Quick 10' },
+  { value: 10, title: '10 minutes a day', sub: 'Quick 10 + your reviews · recommended' },
+  { value: 20, title: '20 minutes a day', sub: 'Plus a weak-topic set' },
 ];
-const FOUNDER_SIGNATURE = '— Founder of SonoBuddy';
+const REMINDER_TIMES: [number, number][] = [[8, 0], [12, 0], [19, 0], [21, 0]];
+const CHECK_SIZE = 5;
 
-type Step = 'fact' | 'welcome' | 'exam' | 'date' | 'founder' | 'offer' | 'account';
+interface CheckQuestion {
+  id: string;
+  question: string;
+  category: string;
+  options: { letter: string; text: string }[];
+  correctAnswer: string | null;
+  explanation: string | null;
+}
+
+// One question from each of the registry's biggest topics (plain multiple choice, no images)
+function pickStarterCheck(all: any[]): CheckQuestion[] {
+  const usable = all.filter((q) => q.type !== 'hotspot' && !q.image && !q.imageUrl && q.correctAnswer && q.options?.length >= 2 && q.question.length < 220);
+  const byCat = new Map<string, any[]>();
+  usable.forEach((q) => byCat.set(q.category, [...(byCat.get(q.category) ?? []), q]));
+  const cats = Array.from(byCat.entries()).sort((a, b) => b[1].length - a[1].length).slice(0, CHECK_SIZE);
+  const picked = cats.map(([, qs]) => qs[Math.floor(Math.random() * qs.length)]);
+  return shuffleQuestions(picked) as CheckQuestion[];
+}
 
 const GREEN = '#2ea873';
 
@@ -39,12 +62,33 @@ export default function OnboardingPage() {
   const { allModalities, currentModality, switchModality } = useModality();
   const { configured, user, isPro } = useAuth();
   const registries = allModalities.filter((m) => m.enabled);
-  const [step, setStep] = useState<Step>('fact');
+  const [step, setStep] = useState<Step>('welcome');
   const [examFocus, setExamFocus] = useState<string | null>(currentModality?.id ?? null);
   const [examDate, setExamDate] = useState('');
+  const [goal, setGoal] = useState<Goal>(10);
+  const [remind, setRemind] = useState(true);
+  const [remindAt, setRemindAt] = useState<[number, number]>([19, 0]);
+  const [canRemind, setCanRemind] = useState(false);
+  useEffect(() => setCanRemind(remindersSupported()), []);
+
+  // Starter check
+  const [check, setCheck] = useState<CheckQuestion[] | null>(null);
+  const [checkIndex, setCheckIndex] = useState(0);
+  const [checkAnswers, setCheckAnswers] = useState<Record<string, string>>({});
+  const loadedFor = useMemo(() => ({ id: '' }), []);
+  useEffect(() => {
+    if (step !== 'check' || !examFocus || loadedFor.id === examFocus) return;
+    loadedFor.id = examFocus;
+    setCheck(null);
+    setCheckIndex(0);
+    setCheckAnswers({});
+    import(`@/data/${examFocus}/questions.json`)
+      .then((m) => setCheck(pickStarterCheck(allQuestions<any>(m.default ?? m))))
+      .catch(() => setCheck([]));
+  }, [step, examFocus, loadedFor]);
 
   const steps: Step[] = useMemo(() => {
-    const list: Step[] = ['fact', 'welcome', 'exam', 'date', 'founder'];
+    const list: Step[] = ['welcome', 'exam', 'date', 'goal', 'check', 'result'];
     if (!isPro) list.push('offer');
     if (configured && !user) list.push('account');
     return list;
@@ -53,7 +97,7 @@ export default function OnboardingPage() {
   const today = new Date().toISOString().slice(0, 10);
 
   const persist = async () => {
-    const answers = { examFocus, examDate: examDate || null, completedAt: new Date().toISOString() };
+    const answers = { examFocus, examDate: examDate || null, completedAt: new Date().toISOString(), dailyGoal: goal };
     saveOnboarding(answers);
     if (examFocus) switchModality(examFocus);
     const supabase = getSupabase();
@@ -75,10 +119,46 @@ export default function OnboardingPage() {
     if (target) setStep(target);
     else router.replace('/dashboard');
   };
-  const next = () => goTo(steps[index + 1]);
+  const next = async () => {
+    if (step === 'exam' && examFocus) switchModality(examFocus);
+    if (step === 'goal' && canRemind) {
+      if (remind) {
+        const r = await setReminders(true, remindAt[0], remindAt[1]);
+        trackEvent('reminder_permission', r.enabled ? 'granted-onboarding' : 'declined-onboarding');
+      } else {
+        markRemindersAsked();
+        trackEvent('reminder_permission', 'off-onboarding');
+      }
+    }
+    if (step === 'result') trackEvent('starter_check_complete', `${checkScore}/${check?.length ?? 0}`);
+    return goTo(steps[index + 1]);
+  };
   const back = () => index > 0 && setStep(steps[index - 1]);
   // Skip never skips the offer: it jumps straight to it (or finishes if already Pro)
-  const skip = () => goTo(steps.includes('offer') ? 'offer' : steps[steps.length - 1] === 'account' ? 'account' : undefined);
+  const skip = () => {
+    if (examFocus) switchModality(examFocus);
+    return goTo(steps.includes('offer') ? 'offer' : steps[steps.length - 1] === 'account' ? 'account' : undefined);
+  };
+
+  // Starter check answers count like any practice answer: stats, weak topics and the review queue
+  const current = check?.[checkIndex];
+  const answered = current ? checkAnswers[current.id] : undefined;
+  const answerCheck = (letter: string) => {
+    if (!current || answered || !examFocus) return;
+    setCheckAnswers((a) => ({ ...a, [current.id]: letter }));
+    recordAnswer(isAnswerCorrect(current, letter), current.category, examFocus, { hints: false, questionId: current.id });
+  };
+  const checkScore = (check ?? []).filter((q) => checkAnswers[q.id] && isAnswerCorrect(q, checkAnswers[q.id])).length;
+  const missed = (check ?? []).filter((q) => checkAnswers[q.id] && !isAnswerCorrect(q, checkAnswers[q.id]));
+  // Same topic the first Quick 10 will lean on
+  const weakTopic = missed.length && examFocus ? focusCategory(getStats(), examFocus)?.name ?? missed[0].category : null;
+  const examDays = daysUntil(examDate || null);
+  const registryName = registries.find((m) => m.id === examFocus)?.shortName ?? 'registry';
+  const nextCheck = () => {
+    if (!check) return;
+    if (checkIndex < check.length - 1) setCheckIndex(checkIndex + 1);
+    else void goTo('result');
+  };
   const beforeOffer = steps.includes('offer') ? index < steps.indexOf('offer') : step !== 'account';
 
   return (
@@ -106,41 +186,18 @@ export default function OnboardingPage() {
       </div>
 
       <div className="flex-1 px-5 pt-8 pb-6 max-w-lg w-full mx-auto">
-        {step === 'fact' && (
-          <div className="slide-up">
-            <p className="eyebrow">Did you know</p>
-            <h1 className="text-[34px] font-extrabold tracking-[-0.035em] text-ink leading-[1.08] mt-3">
-              More than 1 in 4 first-time test takers <Accent>don’t pass the SPI.</Accent>
-            </h1>
-            <div className="grid grid-cols-2 gap-3 mt-7">
-              <div className="bg-white rounded-[22px] p-4 surface">
-                <p className="text-[34px] font-extrabold text-ink leading-none tracking-tight">72%</p>
-                <p className="text-[13px] text-slate-500 mt-2 leading-snug">of first-time takers passed the SPI in 2023</p>
-              </div>
-              <div className="bg-white rounded-[22px] p-4 surface">
-                <p className="text-[34px] font-extrabold text-ink leading-none tracking-tight">65%</p>
-                <p className="text-[13px] text-slate-500 mt-2 leading-snug">passed across all attempts, including retakes</p>
-              </div>
-            </div>
-            <p className="text-slate-600 text-[16px] mt-6 leading-relaxed">
-              A retake means another exam fee and more weeks of studying. The students who pass practice under exam conditions and fix their weak spots early.
-            </p>
-            <p className="text-[11.5px] text-slate-400 mt-4">Source: Inteleos/ARDMS published SPI exam statistics, 2023.</p>
-          </div>
-        )}
-
         {step === 'welcome' && (
           <div className="slide-up">
-            <p className="eyebrow">That’s where we come in</p>
+            <p className="eyebrow">Registry prep that knows you</p>
             <h1 className="text-[34px] font-extrabold tracking-[-0.035em] text-ink leading-[1.08] mt-3">
-              Pass your registry exam <Accent>with confidence.</Accent>
+              Know exactly <Accent>what to study next.</Accent>
             </h1>
-            <p className="text-slate-500 text-[16px] mt-3 leading-relaxed">Practice questions, timed mock exams and flashcards for every major ARDMS registry.</p>
+            <p className="text-slate-500 text-[16px] mt-3 leading-relaxed">A few minutes a day. SonoBuddy remembers what you miss, brings it back, and shows your weak spots.</p>
             <div className="mt-6 flex flex-col gap-3">
               {[
-                { icon: Layers, gradient: 'blue' as const, title: '3,200+ practice questions', sub: 'With explanations and hints for every one' },
+                { icon: Zap, gradient: 'emerald' as const, title: 'A fresh 10 every day', sub: 'Built from your missed questions and weak topics' },
+                { icon: RotateCcw, gradient: 'blue' as const, title: '3,200+ questions, every one explained', sub: 'Misses come back until you’ve got them' },
                 { icon: Timer, gradient: 'violet' as const, title: 'Full-length mock exams', sub: 'Same length and time limit as the real registry' },
-                { icon: BookMarked, gradient: 'amber' as const, title: 'Flashcards for every topic', sub: 'Study anywhere, swipe to review' },
               ].map((f) => (
                 <div key={f.title} className="bg-white surface rounded-[20px] p-3.5 flex items-center gap-3.5">
                   <GradientIcon icon={f.icon} gradient={f.gradient} size={40} />
@@ -211,33 +268,174 @@ export default function OnboardingPage() {
                 )}
               </div>
             </label>
-            <button onClick={() => { setExamDate(''); next(); }} className="mt-4 text-[14px] font-semibold text-slate-500">
+            <button onClick={() => { setExamDate(''); void goTo('goal'); }} className="mt-4 text-[14px] font-semibold text-slate-500">
               I haven’t scheduled it yet
             </button>
           </div>
         )}
 
-        {step === 'founder' && (
+        {step === 'goal' && (
           <div className="slide-up">
-            <p className="eyebrow">From the founder</p>
-            <h1 className="text-[34px] font-extrabold tracking-[-0.035em] text-ink leading-[1.08] mt-3">
-              I built the app <Accent>I wish I’d had.</Accent>
+            <p className="eyebrow">Your daily goal</p>
+            <h1 className="text-[30px] font-extrabold tracking-[-0.03em] text-ink leading-[1.1] mt-3">
+              How much time <Accent>can you give it?</Accent>
             </h1>
-            <div className="bg-white rounded-[24px] p-5 mt-6 surface">
-              <div className={cn(handwriting.className, 'text-[19px] leading-[1.55] text-slate-700 space-y-4')}>
-                {FOUNDER_NOTE.map((p) => <p key={p}>{p}</p>)}
-                <p className="text-ink">{FOUNDER_SIGNATURE}</p>
-              </div>
+            <p className="text-slate-500 text-[15px] mt-1.5 leading-relaxed">
+              {examDays !== null && examDays > 0
+                ? `Your ${registryName} exam is ${examDays} ${examDays === 1 ? 'day' : 'days'} away. Small daily sessions beat cramming.`
+                : 'Small daily sessions beat cramming.'}
+            </p>
+            <div className="mt-5 flex flex-col gap-2.5">
+              {GOALS.map((g) => {
+                const active = goal === g.value;
+                return (
+                  <button
+                    key={g.value}
+                    onClick={() => setGoal(g.value)}
+                    className={cn('rounded-2xl p-3.5 flex items-center gap-3 text-left border-2 active:scale-[0.99] transition-transform', active ? 'border-[#2ea873] bg-[#EEF9F3]' : 'bg-white surface border-transparent')}
+                  >
+                    <span className="flex-1 min-w-0">
+                      <span className="block text-[15px] font-bold text-ink leading-tight">{g.title}</span>
+                      <span className="block text-[12.5px] text-slate-400 font-medium mt-0.5">{g.sub}</span>
+                    </span>
+                    {active && (
+                      <span className="w-6 h-6 rounded-full flex items-center justify-center shrink-0" style={{ backgroundColor: GREEN }}>
+                        <Check size={14} strokeWidth={3} className="text-white" />
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
             </div>
+            {canRemind && (
+              <div className="bg-white surface rounded-[20px] p-4 mt-4">
+                <div className="flex items-center gap-3">
+                  <GradientIcon icon={Bell} gradient="amber" size={36} />
+                  <div className="flex-1 min-w-0">
+                    <p className="text-[15px] font-bold text-ink">Remind me to study</p>
+                    <p className="text-[12.5px] text-slate-400 font-medium">One a day at most, none if you’ve studied</p>
+                  </div>
+                  <button
+                    role="switch"
+                    aria-checked={remind}
+                    aria-label="Remind me to study"
+                    onClick={() => setRemind(!remind)}
+                    className="relative w-[50px] h-[30px] rounded-full transition-colors shrink-0"
+                    style={{ backgroundColor: remind ? GREEN : '#cbd5e1' }}
+                  >
+                    <span className="absolute top-[3px] w-6 h-6 rounded-full bg-white shadow transition-all" style={{ left: remind ? 23 : 3 }} />
+                  </button>
+                </div>
+                {remind && (
+                  <div className="grid grid-cols-4 gap-2 mt-3">
+                    {REMINDER_TIMES.map(([h, m]) => {
+                      const on = remindAt[0] === h && remindAt[1] === m;
+                      return (
+                        <button
+                          key={h}
+                          onClick={() => setRemindAt([h, m])}
+                          className={cn('h-9 rounded-xl text-[12.5px] font-bold transition-colors', on ? 'text-white' : 'bg-slate-100 text-slate-600')}
+                          style={on ? { backgroundColor: GREEN } : undefined}
+                        >
+                          {formatTime(h, m)}
+                        </button>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
+            )}
+          </div>
+        )}
+
+        {step === 'check' && (
+          <div className="slide-up">
+            {!check ? (
+              <p className="text-slate-400 text-[15px] mt-10 text-center">Picking your questions…</p>
+            ) : check.length === 0 || !current ? (
+              <p className="text-slate-500 text-[15px] mt-10 text-center">No starter questions for this registry yet. Tap Skip to continue.</p>
+            ) : (
+              <>
+                <p className="eyebrow">Starter check · {checkIndex + 1} of {check.length}</p>
+                <div className="flex gap-1.5 mt-2.5">
+                  {check.map((q, i) => (
+                    <div key={q.id} className="h-1 flex-1 rounded-full" style={{ backgroundColor: i <= checkIndex ? GREEN : 'rgba(14,23,38,0.10)' }} />
+                  ))}
+                </div>
+                <p className="text-[12px] font-bold text-blue-600 uppercase tracking-wide mt-4">{current.category}</p>
+                <p className="text-[19px] font-extrabold text-ink tracking-[-0.02em] leading-snug mt-1.5">{current.question}</p>
+                <div className="mt-4 flex flex-col gap-2.5">
+                  {current.options.map((o) => {
+                    const chosen = answered === o.letter;
+                    const isRight = o.letter === current.correctAnswer;
+                    const show = !!answered;
+                    return (
+                      <button
+                        key={o.letter}
+                        onClick={() => answerCheck(o.letter)}
+                        disabled={show}
+                        className={cn(
+                          'rounded-2xl p-3.5 flex items-start gap-3 text-left border-2 text-[14.5px] font-semibold leading-snug text-ink',
+                          show && isRight ? 'border-[#2ea873] bg-[#EEF9F3]' : show && chosen ? 'border-rose-400 bg-rose-50' : 'bg-white surface border-transparent'
+                        )}
+                      >
+                        <span className={cn('w-7 h-7 rounded-lg flex items-center justify-center text-[13px] font-extrabold shrink-0', show && isRight ? 'text-white' : show && chosen ? 'bg-rose-500 text-white' : 'bg-slate-100 text-slate-600')} style={show && isRight ? { backgroundColor: GREEN } : undefined}>
+                          {show && isRight ? <Check size={14} strokeWidth={3} /> : show && chosen ? <X size={14} strokeWidth={3} /> : o.letter}
+                        </span>
+                        <span className="pt-0.5">{o.text}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+                {answered && current.explanation && (
+                  <p className="text-[13.5px] text-slate-600 leading-relaxed bg-white surface rounded-2xl p-3.5 mt-3">{current.explanation}</p>
+                )}
+                {!answered && (
+                  <p className="text-[11.5px] text-slate-400 text-center mt-4">5 quick questions to find your starting point. No pressure, it’s not graded.</p>
+                )}
+              </>
+            )}
+          </div>
+        )}
+
+        {step === 'result' && (
+          <div className="slide-up">
+            <p className="eyebrow">Your starting point</p>
+            <h1 className="text-[31px] font-extrabold tracking-[-0.035em] text-ink leading-[1.1] mt-3">
+              {checkScore} of {check?.length ?? 0}. <Accent>Here’s your plan.</Accent>
+            </h1>
+            <div className="bg-white surface rounded-[20px] px-4 py-1.5 mt-5">
+              {(check ?? []).map((q) => {
+                const ok = !!checkAnswers[q.id] && isAnswerCorrect(q, checkAnswers[q.id]);
+                return (
+                  <div key={q.id} className="flex items-center gap-2.5 py-2.5 border-t first:border-t-0 border-slate-100 text-[14px] font-semibold text-ink">
+                    {ok ? <Check size={16} strokeWidth={3} style={{ color: GREEN }} /> : <X size={16} strokeWidth={3} className="text-rose-500" />}
+                    {q.category}
+                  </div>
+                );
+              })}
+            </div>
+            <div className="rounded-[22px] p-4.5 mt-3.5 text-white" style={{ padding: 18, background: 'linear-gradient(135deg, #0f9f6a 0%, #2ea873 55%, #3abc83 100%)' }}>
+              <p className="text-[11.5px] font-extrabold tracking-[0.08em] uppercase text-white/80">Your Today plan is ready</p>
+              <ul className="text-[15px] font-bold mt-2 leading-relaxed list-disc pl-5">
+                {missed.length > 0 && <li>The {missed.length === 1 ? 'one' : missed.length} you missed {missed.length === 1 ? 'comes' : 'come'} back tomorrow</li>}
+                <li>{weakTopic ? `Today’s Quick 10 leans on ${weakTopic}` : 'Today’s Quick 10 is ready: great start'}</li>
+                <li>{examDays !== null && examDays > 0 ? `${examDays} days to go · ${goal} min a day` : `${goal} min a day`}</li>
+              </ul>
+            </div>
+            <p className="text-[11.5px] text-slate-400 mt-3 leading-snug">
+              Students who fix weak topics early do best. This is a study starting point, not a prediction of your exam result.
+            </p>
           </div>
         )}
 
         {step === 'offer' && (
           <div className="slide-up">
-            <p className="eyebrow">Launch offer</p>
-            <h1 className="text-[32px] font-extrabold tracking-[-0.035em] text-ink leading-[1.08] mt-3 mb-5">
-              Everything you need <Accent>to pass.</Accent>
+            <p className="eyebrow">SonoBuddy Pro</p>
+            <h1 className="text-[32px] font-extrabold tracking-[-0.035em] text-ink leading-[1.08] mt-3">
+              {weakTopic ? <>Fix {weakTopic} <Accent>faster.</Accent></> : <>Unlock <Accent>everything.</Accent></>}
             </h1>
+            <p className="text-slate-500 text-[15px] mt-1.5 mb-5">Your free Quick 10 is ready today. Pro opens everything else.</p>
             <OfferPanel onPurchased={next} onContinueFree={next} continueFreeLabel="Continue with free (1 Quick 10 a day)" />
           </div>
         )}
@@ -266,17 +464,27 @@ export default function OnboardingPage() {
               <button onClick={() => goTo(undefined)} className="block w-full text-center text-[15px] font-semibold text-slate-500 py-3">Maybe later</button>
             ) : (
               <>
-                <button
-                  onClick={next}
-                  disabled={(step === 'exam' && !examFocus) || (step === 'date' && !examDate)}
-                  className="btn-primary w-full py-4 rounded-2xl text-[16px] font-bold disabled:opacity-40 active:scale-[0.98] transition-transform"
-                >
-                  {step === 'fact' ? 'Show me how' : step === 'welcome' ? 'Get started' : 'Continue'}
-                </button>
-                {step === 'fact' && configured && !user && (
+                {step === 'check' ? (
+                  <button
+                    onClick={nextCheck}
+                    disabled={!answered}
+                    className="btn-primary w-full py-4 rounded-2xl text-[16px] font-bold disabled:opacity-40 active:scale-[0.98] transition-transform"
+                  >
+                    {check && checkIndex === check.length - 1 ? 'See my starting point' : 'Next'}
+                  </button>
+                ) : (
+                  <button
+                    onClick={() => void next()}
+                    disabled={(step === 'exam' && !examFocus) || (step === 'date' && !examDate)}
+                    className="btn-primary w-full py-4 rounded-2xl text-[16px] font-bold disabled:opacity-40 active:scale-[0.98] transition-transform"
+                  >
+                    {step === 'welcome' ? 'Get started' : 'Continue'}
+                  </button>
+                )}
+                {step === 'welcome' && configured && !user && (
                   <Link href="/login?next=/dashboard" className="block text-center text-[14px] font-semibold text-slate-500 mt-3">I already have an account</Link>
                 )}
-                {step !== 'fact' && beforeOffer && (
+                {step !== 'welcome' && step !== 'result' && beforeOffer && (
                   <button onClick={skip} className="block w-full text-center text-[14px] font-semibold text-slate-400 mt-3">Skip</button>
                 )}
               </>

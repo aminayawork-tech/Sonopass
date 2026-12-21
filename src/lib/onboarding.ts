@@ -4,6 +4,7 @@ export interface OnboardingAnswers {
   examFocus: string | null;   // registry id
   examDate: string | null;    // YYYY-MM-DD
   completedAt: string | null;
+  dailyGoal?: 5 | 10 | 20;    // minutes a day the student chose
 }
 
 export function getOnboarding(): OnboardingAnswers {

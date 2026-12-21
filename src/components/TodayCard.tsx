@@ -3,7 +3,7 @@
 import { useRouter } from 'next/navigation';
 import { ArrowRight, CheckCircle2, RotateCcw, Zap, Target } from 'lucide-react';
 import { studiedToday, type UserStats } from '@/lib/userStats';
-import { dueIds, weakestCategory } from '@/lib/review';
+import { dueIds, focusCategory } from '@/lib/review';
 import { trackEvent } from '@/lib/analytics';
 
 interface Action {
@@ -27,7 +27,7 @@ export default function TodayCard({ stats, modality, isPro, quickTenFree }: {
   if (!stats) return null;
 
   const due = dueIds(stats, modality).length;
-  const weak = weakestCategory(stats, modality);
+  const weak = focusCategory(stats, modality);
   const done = studiedToday(stats);
   const minutes = (n: number) => `About ${Math.max(2, Math.round(n * 0.5))} min`;
 

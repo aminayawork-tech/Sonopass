@@ -77,6 +77,12 @@ export function weakestCategory(stats: UserStats | null, modality: string, minAn
   return best && best.pct < 85 ? best : null;
 }
 
+// The topic to lean on: the weakest with 5+ answers, or early on (e.g. right after the starter
+// check) any topic with a miss
+export function focusCategory(stats: UserStats | null, modality: string): { name: string; pct: number } | null {
+  return weakestCategory(stats, modality) ?? weakestCategory(stats, modality, 1);
+}
+
 function shuffle<T>(a: T[]): T[] {
   const r = [...a];
   for (let i = r.length - 1; i > 0; i--) {
@@ -100,7 +106,7 @@ export function pickSmartTen<Q extends { id: string; category: string }>(all: Q[
 
   dueIds(stats, modality).slice(0, 4).forEach((id) => take(byId.get(id)));
 
-  const weak = weakestCategory(stats, modality);
+  const weak = focusCategory(stats, modality);
   if (weak) {
     const seen = seenIds(stats, modality);
     const pool = all.filter((q) => q.category === weak.name && !used.has(q.id));
