@@ -3,20 +3,34 @@
 import { isNativeApp } from '@/lib/platform';
 import { logPurchase } from '@/lib/analytics';
 
-export type PaidPlan = 'monthly' | 'lifetime';
+export type PaidPlan = 'monthly' | 'yearly' | 'lifetime';
 
 // Must match the product IDs created in App Store Connect and Play Console (see MOBILE_BUILD.md)
+// Monthly and Yearly are auto-renewable subscriptions in the same subscription group (Apple), so a
+// subscriber can switch between them; Lifetime is a non-consumable one-time purchase.
 export const PRODUCT_IDS: Record<PaidPlan, string> = {
-  monthly: 'sonopass_pro_monthly',   // auto-renewable subscription
-  lifetime: 'sonopass_pro_lifetime', // non-consumable (one-time purchase)
+  monthly: 'sonopass_pro_monthly',
+  yearly: 'sonopass_pro_yearly',
+  lifetime: 'sonopass_pro_lifetime',
 };
-const ANDROID_MONTHLY_BASE_PLAN = 'monthly';
+// Google Play base plan of each subscription
+const ANDROID_BASE_PLAN: Partial<Record<PaidPlan, string>> = { monthly: 'monthly', yearly: 'yearly' };
+const SUBSCRIPTIONS: PaidPlan[] = ['monthly', 'yearly'];
+export const isSubscription = (plan: PaidPlan) => SUBSCRIPTIONS.includes(plan);
 
 // The $0.99 Hearts Refill (sonopass_hearts_refill) was retired when hearts became daily hints:
 // Pro now includes unlimited hints. The product stays in the stores but the app no longer sells it.
 
 // Shown on the web and until the store answers
-export const FALLBACK_PRICES: Record<PaidPlan, string> = { monthly: '$9.99', lifetime: '$49.99' };
+export const FALLBACK_PRICES: Record<PaidPlan, string> = { monthly: '$12.99', yearly: '$39.99', lifetime: '$79.99' };
+
+// A store price with its number (for per-month and savings maths) and any free trial
+export interface StorePrice {
+  priceString: string;
+  price: number | null;
+  currencySymbol: string | null;
+  trialDays: number | null; // free trial length, when the store offers one to this account
+}
 
 const CACHE_KEY = 'sonopass_store_pro';
 
@@ -65,19 +79,26 @@ function cacheStorePro(pro: boolean) {
   }
 }
 
-export async function getStorePrices(): Promise<Partial<Record<PaidPlan, string>>> {
+export async function getStorePrices(): Promise<Partial<Record<PaidPlan, StorePrice>>> {
   if (!storeAvailable()) return {};
   try {
     const { NativePurchases, PURCHASE_TYPE } = await plugin();
     const [subs, inapp] = await Promise.all([
-      NativePurchases.getProducts({ productIdentifiers: [PRODUCT_IDS.monthly], productType: PURCHASE_TYPE.SUBS }),
+      NativePurchases.getProducts({ productIdentifiers: [PRODUCT_IDS.monthly, PRODUCT_IDS.yearly], productType: PURCHASE_TYPE.SUBS }),
       NativePurchases.getProducts({ productIdentifiers: [PRODUCT_IDS.lifetime], productType: PURCHASE_TYPE.INAPP }),
     ]);
-    const prices: Partial<Record<PaidPlan, string>> = {};
-    const monthly = subs.products.find((p) => p.identifier === PRODUCT_IDS.monthly);
-    const lifetime = inapp.products.find((p) => p.identifier === PRODUCT_IDS.lifetime);
-    if (monthly) prices.monthly = monthly.priceString;
-    if (lifetime) prices.lifetime = lifetime.priceString;
+    const prices: Partial<Record<PaidPlan, StorePrice>> = {};
+    for (const plan of ['monthly', 'yearly', 'lifetime'] as PaidPlan[]) {
+      const list = plan === 'lifetime' ? inapp.products : subs.products;
+      const p = list.find((x) => x.identifier === PRODUCT_IDS[plan]) as
+        | { priceString: string; price?: number; currencySymbol?: string; introductoryPrice?: { price: number; numberOfPeriods: number; subscriptionPeriod?: { numberOfUnits: number; unitString?: string } } | null }
+        | undefined;
+      if (!p) continue;
+      const intro = p.introductoryPrice;
+      const unitDays = { day: 1, week: 7, month: 30, year: 365 }[intro?.subscriptionPeriod?.unitString ?? ''] ?? 0;
+      const trialDays = intro && intro.price === 0 && unitDays ? unitDays * (intro.subscriptionPeriod?.numberOfUnits ?? 1) * Math.max(1, intro.numberOfPeriods || 1) : null;
+      prices[plan] = { priceString: p.priceString, price: typeof p.price === 'number' ? p.price : null, currencySymbol: p.currencySymbol ?? null, trialDays };
+    }
     return prices;
   } catch {
     return {};
@@ -102,10 +123,8 @@ export async function getStorePlan(): Promise<PaidPlan | null> {
     const { purchases } = await NativePurchases.getPurchases({ onlyCurrentEntitlements: true });
     const valid = purchases.filter((t) => !t.revocationDate && (!isAndroid() || t.purchaseState === '1'));
     const has = (id: string) => valid.some((t) => t.productIdentifier === id);
-    const monthlyActive = valid.some(
-      (t) => t.productIdentifier === PRODUCT_IDS.monthly && (isAndroid() || t.isActive !== false),
-    );
-    const plan: PaidPlan | null = has(PRODUCT_IDS.lifetime) ? 'lifetime' : monthlyActive ? 'monthly' : null;
+    const active = (id: string) => valid.some((t) => t.productIdentifier === id && (isAndroid() || t.isActive !== false));
+    const plan: PaidPlan | null = has(PRODUCT_IDS.lifetime) ? 'lifetime' : active(PRODUCT_IDS.yearly) ? 'yearly' : active(PRODUCT_IDS.monthly) ? 'monthly' : null;
     cacheStorePro(plan !== null);
     return plan;
   } catch {
@@ -124,13 +143,13 @@ export async function buy(plan: PaidPlan): Promise<BuyResult> {
     const { NativePurchases, PURCHASE_TYPE } = await plugin();
     await NativePurchases.purchaseProduct({
       productIdentifier: PRODUCT_IDS[plan],
-      productType: plan === 'monthly' ? PURCHASE_TYPE.SUBS : PURCHASE_TYPE.INAPP,
-      ...(plan === 'monthly' && isAndroid() ? { planIdentifier: ANDROID_MONTHLY_BASE_PLAN } : {}),
+      productType: isSubscription(plan) ? PURCHASE_TYPE.SUBS : PURCHASE_TYPE.INAPP,
+      ...(isSubscription(plan) && isAndroid() ? { planIdentifier: ANDROID_BASE_PLAN[plan] } : {}),
       quantity: 1,
     });
     const owned = await getStorePlan();
     if (!owned) return { ok: false, cancelled: false, message: 'The purchase is pending. Pro unlocks as soon as it completes.' };
-    void recordPurchase(PRODUCT_IDS[plan], plan === 'monthly' ? 'subs' : 'inapp');
+    void recordPurchase(PRODUCT_IDS[plan], isSubscription(plan) ? 'subs' : 'inapp');
     return { ok: true };
   } catch (err) {
     const message = (err as Error)?.message ?? 'Purchase failed';

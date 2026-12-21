@@ -22,7 +22,8 @@ const SOURCES: { key: SourceKey; label: string; long: string; platform: 'web' | 
 
 const PRODUCTS: Record<string, { name: string; full: number }> = {
   sonopass_pro_monthly: { name: 'Pro Monthly', full: 9.99 },
-  sonopass_pro_lifetime: { name: 'Pro Lifetime', full: 49.99 },
+  sonopass_pro_lifetime: { name: 'Pro Lifetime', full: 79.99 },
+  sonopass_pro_yearly: { name: 'Pro Yearly', full: 39.99 },
   sonopass_hearts_refill: { name: 'Hearts Refill', full: 0.99 },
 };
 

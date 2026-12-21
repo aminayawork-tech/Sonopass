@@ -109,9 +109,13 @@ own currency (`src/lib/store.ts`).
 2. Your app → **Monetization → Subscriptions** → create a subscription group **SonoPass Pro** →
    **+** subscription:
    - Reference name `Pro Monthly`, Product ID **`sonopass_pro_monthly`**, duration **1 month**,
-     price **$9.99**, add a display name and description, and a review screenshot of the offer screen.
+     price **$12.99** (raised from $9.99; existing subscribers keep their price), display name,
+     description and a review screenshot of the offer screen.
+   - Reference name `Pro Yearly`, Product ID **`sonopass_pro_yearly`**, duration **1 year**, price
+     **$39.99**, in the **same group**. Optional: an introductory offer of a **7-day free trial**
+     (the paywall shows it automatically when the store reports one).
 3. Your app → **Monetization → In-App Purchases** → **+** → type **Non-Consumable**:
-   - Reference name `Pro Lifetime`, Product ID **`sonopass_pro_lifetime`**, price **$49.99**, display
+   - Reference name `Pro Lifetime`, Product ID **`sonopass_pro_lifetime`**, price **$79.99**, display
      name, description and review screenshot.
 4. Your app → **Monetization → In-App Purchases** → **+** → type **Consumable**:
    - Reference name `Hearts Refill`, Product ID **`sonopass_hearts_refill`**, price **$0.99**
@@ -126,8 +130,10 @@ To test before release: TestFlight builds use the sandbox automatically, so purc
 
 ### Google Play Console
 1. **Monetize → Subscriptions → Create subscription**: Product ID **`sonopass_pro_monthly`**, add a base
-   plan with ID **`monthly`**, auto-renewing, 1 month, $9.99. Activate it.
-2. **Monetize → In-app products → Create product**: Product ID **`sonopass_pro_lifetime`**, $49.99.
+   plan with ID **`monthly`**, auto-renewing, 1 month, $12.99. Activate it.
+   **Create subscription**: Product ID **`sonopass_pro_yearly`**, base plan ID **`yearly`**,
+   auto-renewing, 1 year, $39.99. Optional: a free-trial offer (7 days) on that base plan. Activate it.
+2. **Monetize → In-app products → Create product**: Product ID **`sonopass_pro_lifetime`**, $79.99.
    Activate it.
 3. **Monetize → In-app products → Create product**: Product ID **`sonopass_hearts_refill`**, $0.99.
    Activate it (the app consumes it after each purchase, so it can be bought again).

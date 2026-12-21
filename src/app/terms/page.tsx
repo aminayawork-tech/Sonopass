@@ -29,6 +29,16 @@ export default function TermsPage() {
             You are responsible for maintaining the confidentiality of your account and for all activities that occur under your account.
           </p>
 
+          <h3 className="text-lg font-bold text-gray-900 mb-2">Purchases and Subscriptions</h3>
+          <p className="text-gray-600 mb-4">
+            SonoBuddy Pro is sold through the Apple App Store and Google Play and is billed to your Apple ID or Google Play account.
+            Pro Monthly and Pro Yearly are auto-renewing subscriptions: they renew at the end of each period at the price shown at
+            purchase unless you cancel at least 24 hours before the period ends. If a free trial is offered, you are charged when the
+            trial ends unless you cancel before then. You can manage or cancel a subscription in your App Store or Google Play account
+            settings; cancelling stops future renewals, and Pro stays active until the end of the period you paid for. Pro Lifetime is
+            a one-time purchase that does not renew. Refunds are handled by Apple or Google under their policies.
+          </p>
+
           <h3 className="text-lg font-bold text-gray-900 mb-2">Disclaimer</h3>
           <p className="text-gray-600">
             SonoBuddy is a study tool and does not guarantee exam success. Results may vary based on individual effort and preparation.

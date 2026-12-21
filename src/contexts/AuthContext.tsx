@@ -16,7 +16,7 @@ import { isNativeApp, APP_AUTH_CALLBACK } from '@/lib/platform';
 import { safeNext } from '@/lib/safeNext';
 import { cachedStorePro, getStorePlan, storeAvailable, type PaidPlan } from '@/lib/store';
 
-export type Plan = 'free' | 'monthly' | 'lifetime';
+export type Plan = 'free' | 'monthly' | 'yearly' | 'lifetime';
 
 interface AuthValue {
   configured: boolean;

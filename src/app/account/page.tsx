@@ -17,7 +17,7 @@ interface DeviceRow {
   last_seen_at: string;
 }
 
-const PLAN_LABEL = { free: 'Free', monthly: 'Pro · Monthly', lifetime: 'Pro · Lifetime' } as const;
+const PLAN_LABEL = { free: 'Free', monthly: 'Pro · Monthly', yearly: 'Pro · Yearly', lifetime: 'Pro · Lifetime' } as const;
 
 function lastSeen(iso: string) {
   const mins = Math.round((Date.now() - new Date(iso).getTime()) / 60000);

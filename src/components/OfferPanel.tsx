@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { Layers, Timer, BookMarked, Target, Lightbulb, CloudUpload, Check, type LucideIcon } from 'lucide-react';
 import GradientIcon, { type GradientName } from '@/components/GradientIcon';
 import { useAuth } from '@/contexts/AuthContext';
-import { buy, restore, getStorePrices, storeAvailable, FALLBACK_PRICES, type PaidPlan } from '@/lib/store';
+import { buy, restore, getStorePrices, storeAvailable, FALLBACK_PRICES, isSubscription, type PaidPlan, type StorePrice } from '@/lib/store';
 import { cn } from '@/lib/utils';
 import { storePlatform } from '@/lib/platform';
 import { styleFor } from '@/components/ModalitySelector';
@@ -22,7 +22,6 @@ const VALUE_STACK: { icon: LucideIcon; gradient: GradientName; label: string; va
   { icon: Lightbulb, gradient: 'orange', label: 'Unlimited Hints & Explanations', value: 49 },
   { icon: CloudUpload, gradient: 'cyan', label: 'Progress Synced Everywhere', value: 29 },
 ];
-const TOTAL_VALUE = VALUE_STACK.reduce((sum, v) => sum + v.value, 0);
 
 // Every registry Pro unlocks (the big difference from prep that's sold one exam at a time)
 const SHORT_LABEL: Record<string, string> = {
@@ -33,22 +32,28 @@ type ModalityRow = { id: string; name: string; icon: string; enabled?: boolean }
 const ALL_REGISTRIES = ((Array.isArray(modalitiesData) ? modalitiesData : (modalitiesData as { modalities: ModalityRow[] }).modalities) as ModalityRow[])
   .filter((m) => m.enabled !== false);
 
-// Black Friday sale: shown until the end of Cyber Monday (local time), then hidden automatically.
-// The price itself always comes from the App Store / Google Play, so set the sale price there.
-const SALE_NAME = 'Black Friday';
-const SALE_ENDS = new Date(2026, 11, 1); // midnight starting Dec 1 = end of Mon Nov 30
-const SALE_ENDS_LABEL = 'Nov 30';
-const REGULAR_LIFETIME_USD = 49.99;
+// Plans on the paywall, in display order. Yearly is preselected.
+const PLAN_ORDER: PaidPlan[] = ['yearly', 'lifetime', 'monthly'];
+const PLAN_TITLE: Record<PaidPlan, string> = { yearly: 'Yearly', lifetime: 'Lifetime', monthly: 'Monthly' };
 
-function saleActive(): boolean {
-  return Date.now() < SALE_ENDS.getTime();
+const fallback = (plan: PaidPlan): StorePrice => ({
+  priceString: FALLBACK_PRICES[plan],
+  price: parseFloat(FALLBACK_PRICES[plan].replace(/[^0-9.]/g, '')),
+  currencySymbol: '$',
+  trialDays: null,
+});
+
+// "$3.33" from a yearly price, in the store's currency (only when the store gives a number)
+function perMonth(p: StorePrice): string | null {
+  if (p.price === null || !p.currencySymbol) return null;
+  return `${p.currencySymbol}${(Math.floor((p.price / 12) * 100) / 100).toFixed(2)}`;
 }
 
-// Cross out the regular price only when the store's price really is lower (US dollar prices)
-function isDiscounted(price: string): boolean {
-  if (!price.trim().startsWith('$')) return false;
-  const n = parseFloat(price.replace(/[^0-9.]/g, ''));
-  return Number.isFinite(n) && n < REGULAR_LIFETIME_USD;
+// Saving of a year on Yearly vs 12 months on Monthly, rounded down so it's never overstated
+function yearlySaving(y: StorePrice, m: StorePrice): number | null {
+  if (y.price === null || m.price === null || m.price <= 0) return null;
+  const pct = Math.floor((1 - y.price / (m.price * 12)) * 100);
+  return pct >= 10 ? pct : null;
 }
 
 // What students typically spend elsewhere (approximate, US)
@@ -70,10 +75,8 @@ export default function OfferPanel({
   const { notify, refreshPro } = useAuth();
   const platform = storePlatform();
   const account = platform === 'ios' ? 'Apple ID' : platform === 'android' ? 'Google Play account' : 'Apple ID or Google Play account';
-  // Pro is sold as a one-time Lifetime purchase only (Monthly was retired; existing subscribers keep Pro)
-  const selected: PaidPlan = 'lifetime';
-  const [prices, setPrices] = useState<Record<PaidPlan, string>>(FALLBACK_PRICES);
-  const onSale = saleActive();
+  const [selected, setSelected] = useState<PaidPlan>('yearly');
+  const [prices, setPrices] = useState<Record<PaidPlan, StorePrice>>({ monthly: fallback('monthly'), yearly: fallback('yearly'), lifetime: fallback('lifetime') });
   // The value-stack reveal plays once, when the list scrolls into view; switching plans afterwards
   // just pops the new price
   const revealDone = useRef(false);
@@ -104,7 +107,6 @@ export default function OfferPanel({
     const t = setTimeout(() => { revealDone.current = true; }, 2200);
     return () => clearTimeout(t);
   }, [inView]);
-  const lifetimeDiscounted = isDiscounted(prices.lifetime);
   const [busy, setBusy] = useState<'buy' | 'restore' | null>(null);
 
   // Paywall funnel for the admin dashboard: seen → tapped unlock → bought, or left without buying
@@ -156,20 +158,6 @@ export default function OfferPanel({
 
   return (
     <div>
-      {onSale && (
-        <div className="mb-4 rounded-[20px] px-4 py-3 flex items-center justify-between gap-3" style={{ background: 'linear-gradient(135deg, #0E1726 0%, #1B2A44 100%)' }}>
-          <div>
-            <p className="text-[12px] font-extrabold uppercase tracking-widest" style={{ color: '#4fd49a' }}>{SALE_NAME} sale</p>
-            <p className="text-[14px] font-bold text-white leading-snug mt-0.5">
-              Pro Lifetime {lifetimeDiscounted ? <>for <span style={{ color: '#4fd49a' }}>{prices.lifetime}</span></> : 'deal'} · all 9 registries
-            </p>
-          </div>
-          <span className="shrink-0 px-2.5 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-wider text-ink bg-white">
-            Ends {SALE_ENDS_LABEL}
-          </span>
-        </div>
-      )}
-
       {/* All registries in one plan */}
       <div className="bg-white rounded-[24px] p-4 mb-4" style={{ boxShadow: '0 10px 30px -18px rgba(14,23,38,0.35)' }}>
         <div className="flex items-center justify-between gap-3">
@@ -218,28 +206,47 @@ export default function OfferPanel({
         ))}
       </div>
 
-      {/* Price */}
-      <div className="mt-4 rounded-[24px] p-5" style={{ background: 'linear-gradient(135deg, #0E1726 0%, #1B2A44 100%)', boxShadow: '0 14px 30px -16px rgba(14,23,38,0.65)' }}>
-        <p className="text-[14px] text-slate-400">
-          Total value <span className={cn('strike-reveal', !inView && 'strike-wait')} style={{ animationDelay: `${420 + VALUE_STACK.length * 140}ms` }}>${TOTAL_VALUE}</span>
-        </p>
-        <div className="flex items-end justify-between gap-3 mt-1">
-          <p className="text-[30px] font-extrabold text-white leading-none tracking-tight">
-            Today:{' '}
-            {lifetimeDiscounted && (
-              <span className="text-[18px] font-bold text-slate-400 line-through mr-1">${REGULAR_LIFETIME_USD}</span>
-            )}
-            <span key={selected} className={inView ? 'anim-price-pop' : 'opacity-0'} style={{ color: '#4fd49a', animationDelay: revealDone.current ? '0ms' : `${620 + VALUE_STACK.length * 140}ms` }}>{prices.lifetime}</span>
-          </p>
-          <span className="shrink-0 px-3 py-1.5 rounded-full text-[12px] font-extrabold uppercase tracking-wider text-ink" style={{ backgroundColor: '#4fd49a' }}>
-            One-time
-          </span>
-        </div>
-        {onSale && (
-          <p className="text-[12.5px] font-semibold mt-2" style={{ color: '#4fd49a' }}>
-            {`${SALE_NAME} sale · ends ${SALE_ENDS_LABEL}`}
-          </p>
-        )}
+      {/* Plans */}
+      <div className="mt-4 flex flex-col gap-2.5" role="radiogroup" aria-label="Choose a plan">
+        {PLAN_ORDER.map((plan) => {
+          const p = prices[plan];
+          const on = selected === plan;
+          const saving = plan === 'yearly' ? yearlySaving(prices.yearly, prices.monthly) : null;
+          const pm = plan === 'yearly' ? perMonth(p) : null;
+          return (
+            <button
+              key={plan}
+              role="radio"
+              aria-checked={on}
+              onClick={() => setSelected(plan)}
+              className={cn('relative rounded-[20px] p-4 flex items-center gap-3 text-left border-2 transition-colors', on ? 'border-[#2ea873] bg-[#EEF9F3]' : 'border-transparent bg-white')}
+              style={on ? undefined : { boxShadow: '0 10px 30px -18px rgba(14,23,38,0.35)' }}
+            >
+              <span className={cn('w-6 h-6 rounded-full border-2 flex items-center justify-center shrink-0', on ? 'border-[#2ea873]' : 'border-slate-300')} style={on ? { backgroundColor: '#2ea873' } : undefined}>
+                {on && <Check size={13} strokeWidth={3.5} className="text-white" />}
+              </span>
+              <span className="flex-1 min-w-0">
+                <span className="flex items-center gap-2 flex-wrap">
+                  <span className="text-[16px] font-extrabold text-ink">{PLAN_TITLE[plan]}</span>
+                  {plan === 'yearly' && (
+                    <span className="px-2 py-0.5 rounded-full text-[10.5px] font-extrabold uppercase tracking-wider text-white" style={{ backgroundColor: '#2ea873' }}>
+                      Best value{saving ? ` · Save ${saving}%` : ''}
+                    </span>
+                  )}
+                </span>
+                <span className="block text-[12.5px] text-slate-500 font-medium mt-0.5">
+                  {plan === 'yearly'
+                    ? p.trialDays ? `${p.trialDays}-day free trial, then billed yearly` : pm ? `Just ${pm} a month, billed yearly` : 'Billed yearly'
+                    : plan === 'lifetime' ? 'Pay once, Pro forever' : 'Billed monthly, cancel anytime'}
+                </span>
+              </span>
+              <span className="text-right shrink-0">
+                <span className="block text-[18px] font-extrabold text-ink leading-tight">{p.priceString}</span>
+                <span className="block text-[11.5px] text-slate-400 font-semibold">{plan === 'yearly' ? 'per year' : plan === 'monthly' ? 'per month' : 'one-time'}</span>
+              </span>
+            </button>
+          );
+        })}
       </div>
 
       <button
@@ -247,7 +254,11 @@ export default function OfferPanel({
         disabled={busy !== null}
         className="btn-primary w-full py-4 rounded-2xl text-[16px] font-bold mt-4 disabled:opacity-60 active:scale-[0.98] transition-transform"
       >
-        {busy === 'buy' ? 'Opening…' : 'Unlock Lifetime Access'}
+        {busy === 'buy'
+          ? 'Opening…'
+          : selected === 'lifetime'
+            ? 'Unlock Lifetime Access'
+            : prices[selected].trialDays ? `Start ${prices[selected].trialDays}-day free trial` : `Start ${PLAN_TITLE[selected]}`}
       </button>
 
       {onContinueFree && (
@@ -257,7 +268,9 @@ export default function OfferPanel({
       )}
 
       <p className="text-[11.5px] text-slate-400 text-center mt-4 leading-relaxed">
-        {`Lifetime is a single ${prices.lifetime} payment charged to your ${account}. No subscription, nothing renews.`}
+        {isSubscription(selected)
+          ? `${prices[selected].trialDays ? `Free for ${prices[selected].trialDays} days, then ` : ''}${prices[selected].priceString} per ${selected === 'yearly' ? 'year' : 'month'}, charged to your ${account}. Renews automatically unless you cancel at least 24 hours before the end of the current period. Manage or cancel anytime in your ${account} settings.`
+          : `Lifetime is a single ${prices.lifetime.priceString} payment charged to your ${account}. No subscription, nothing renews.`}
       </p>
       <div className="flex items-center justify-center gap-4 mt-2 text-[12px] font-semibold text-slate-400">
         <button onClick={handleRestore} disabled={busy !== null}>{busy === 'restore' ? 'Restoring…' : 'Restore purchases'}</button>
