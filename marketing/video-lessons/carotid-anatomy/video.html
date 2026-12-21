@@ -1,0 +1,331 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Carotid anatomy video</title>
+<style>
+@font-face { font-family: J; src: url(../../../src/app/fonts/PlusJakartaSans-latin.woff2); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; }
+body { font-family: J, sans-serif; color: #0E1726; background: #F4F5F7; }
+.g { color: #2ea873; }
+#stage { position: absolute; inset: 0; background: radial-gradient(1200px 700px at 15% 0%, #E3F6EC 0%, #F4F5F7 60%); }
+.top { position: absolute; left: 80px; right: 80px; top: 48px; display: flex; align-items: center; gap: 22px; z-index: 5; }
+.logo { font-size: 34px; font-weight: 800; letter-spacing: -0.03em; }
+.crumb { font-size: 20px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #8a94a6; }
+.bar { position: absolute; left: 0; right: 0; bottom: 0; height: 8px; background: rgba(14,23,38,.08); z-index: 5; }
+.bar i { display: block; height: 100%; background: #2ea873; width: 0; }
+.scene { position: absolute; inset: 0; padding: 150px 80px 140px; opacity: 0; }
+.eyebrow { font-size: 22px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8a94a6; }
+h1 { font-size: 92px; font-weight: 800; letter-spacing: -0.04em; line-height: 1.02; }
+h2 { font-size: 58px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.08; margin-top: 10px; }
+.card { background: #fff; border: 1px solid rgba(15,23,42,.06); border-radius: 32px; box-shadow: 0 2px 4px rgba(15,23,42,.04), 0 24px 48px -24px rgba(15,23,42,.18); }
+.fx { opacity: 0; transform: translateY(24px); }
+.chip { display: inline-flex; align-items: center; gap: 12px; padding: 14px 24px; border-radius: 99px; background: #fff; border: 1px solid rgba(15,23,42,.08); font-size: 26px; font-weight: 700; margin: 0 10px 12px 0; }
+.dot { width: 14px; height: 14px; border-radius: 50%; }
+.list li { list-style: none; font-size: 34px; font-weight: 600; line-height: 1.35; margin: 18px 0; display: flex; gap: 18px; align-items: flex-start; }
+.num { flex-shrink: 0; width: 52px; height: 52px; border-radius: 16px; background: #EEF9F3; color: #17885a; font-weight: 800; font-size: 26px; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
+.doppler { background: #05070b; border-radius: 28px; padding: 26px 30px; color: #cbd5e1; position: relative; }
+.doppler .hd { display: flex; justify-content: space-between; font-size: 22px; font-weight: 700; color: #e2e8f0; }
+.doppler .hd span:last-child { color: #94a3b8; }
+.tag { position: absolute; font-size: 22px; font-weight: 800; color: #0E1726; background: #fff; border-radius: 14px; padding: 8px 14px; box-shadow: 0 8px 20px -10px rgba(0,0,0,.4); white-space: nowrap; }
+.cap { position: absolute; left: 50%; bottom: 46px; transform: translateX(-50%); max-width: 1500px; text-align: center; font-size: 30px; font-weight: 600; line-height: 1.35; color: #fff; background: rgba(14,23,38,.82); padding: 14px 28px; border-radius: 18px; z-index: 6; }
+.note { position: absolute; right: 80px; bottom: 112px; font-size: 18px; color: #94a3b8; z-index: 5; }
+</style></head>
+<body>
+<div id="stage">
+  <div class="top"><span class="logo">Sono<span class="g">Buddy</span></span><span class="crumb">RVT · Module 1 · Lesson 1</span></div>
+
+  <!-- 1 Intro -->
+  <section class="scene" data-seg="0">
+    <div style="margin-top:110px">
+      <p class="eyebrow fx" data-in="0.2">Mini lesson · Cerebrovascular</p>
+      <h1 class="fx" data-in="0.5" style="margin-top:20px">Carotid anatomy<br><span class="g">and normal waveforms</span></h1>
+      <ul class="list" style="margin-top:50px">
+        <li class="fx" data-in="5.2"><span class="num">1</span>Where the carotids come from</li>
+        <li class="fx" data-in="7.0"><span class="num">2</span>Internal vs external: anatomy and waveform</li>
+        <li class="fx" data-in="9.5"><span class="num">3</span>The traps the registry loves</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 Origins -->
+  <section class="scene" data-seg="1">
+    <div style="display:flex;gap:60px;align-items:flex-start">
+      <div style="width:720px">
+        <p class="eyebrow fx" data-in="0.1">Origins</p>
+        <h2 class="fx" data-in="0.3">Arch → common carotids → <span class="g">bifurcation</span></h2>
+        <ul class="list" style="margin-top:36px">
+          <li class="fx" data-in="2.2"><span class="num">R</span><span>Right CCA from the <b>brachiocephalic</b> (innominate) trunk</span></li>
+          <li class="fx" data-in="8.5"><span class="num">L</span><span>Left CCA straight off the <b>aortic arch</b></span></li>
+          <li class="fx" data-in="12.5"><span class="num">↑</span><span>No branches as it climbs the neck</span></li>
+          <li class="fx" data-in="16.0"><span class="num">⑂</span><span>Divides at the <b>upper thyroid cartilage</b>, about <b>C3–C4</b></span></li>
+        </ul>
+      </div>
+      <div class="card fx" data-in="0.6" style="flex:1;height:690px;position:relative">
+        <svg viewBox="0 0 900 760" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+          <!-- arch -->
+          <path class="draw" data-draw="1.0" data-dur="2.2" d="M 180 640 C 200 470, 700 470, 720 640" fill="none" stroke="#e11d48" stroke-width="46" stroke-linecap="round"/>
+          <!-- brachiocephalic -> right CCA (viewer's left) -->
+          <path class="draw" data-draw="2.6" data-dur="1.4" d="M 300 520 L 260 420" fill="none" stroke="#e11d48" stroke-width="26" stroke-linecap="round"/>
+          <path class="draw" data-draw="3.6" data-dur="1.0" d="M 262 425 L 150 400" fill="none" stroke="#f472b6" stroke-width="18" stroke-linecap="round"/>
+          <path class="draw" data-draw="4.2" data-dur="2.6" d="M 262 425 L 262 190" fill="none" stroke="#e11d48" stroke-width="20" stroke-linecap="round"/>
+          <!-- left CCA from arch -->
+          <path class="draw" data-draw="9.0" data-dur="2.6" d="M 450 486 L 600 190" fill="none" stroke="#e11d48" stroke-width="20" stroke-linecap="round" transform="translate(0,0)"/>
+          <path class="draw" data-draw="10.2" data-dur="1.2" d="M 580 506 L 740 430" fill="none" stroke="#f472b6" stroke-width="18" stroke-linecap="round"/>
+          <!-- bifurcations -->
+          <g class="fx" data-in="16.5">
+            <path d="M 262 190 L 228 70" stroke="#2ea873" stroke-width="18" stroke-linecap="round" fill="none"/>
+            <path d="M 262 190 L 300 80" stroke="#7c3aed" stroke-width="14" stroke-linecap="round" fill="none"/>
+            <path d="M 600 190 L 640 70" stroke="#2ea873" stroke-width="18" stroke-linecap="round" fill="none"/>
+            <path d="M 600 190 L 560 80" stroke="#7c3aed" stroke-width="14" stroke-linecap="round" fill="none"/>
+            <line x1="120" y1="190" x2="780" y2="190" stroke="#94a3b8" stroke-width="3" stroke-dasharray="12 10"/>
+            <text x="780" y="180" text-anchor="end" font-size="24" font-weight="700" fill="#64748b">C3–C4</text>
+          </g>
+          <g font-size="26" font-weight="800">
+            <text class="fx" data-in="1.6" x="450" y="700" text-anchor="middle" fill="#0E1726">Aortic arch</text>
+            <text class="fx" data-in="2.8" x="30" y="505" fill="#0E1726">Brachiocephalic →</text>
+            <text class="fx" data-in="5.0" x="70" y="320" fill="#0E1726">R CCA</text>
+            <text class="fx" data-in="3.9" x="70" y="385" fill="#be185d" font-size="22">R subclavian</text>
+            <text class="fx" data-in="9.8" x="620" y="320" fill="#0E1726">L CCA</text>
+            <text class="fx" data-in="10.8" x="700" y="470" fill="#be185d" font-size="22">L subclavian</text>
+            <text class="fx" data-in="18.5" x="150" y="50" fill="#17885a" font-size="24">ICA</text>
+            <text class="fx" data-in="18.5" x="310" y="70" fill="#6d28d9" font-size="24">ECA</text>
+          </g>
+          <text x="450" y="745" text-anchor="middle" font-size="18" fill="#94a3b8">Teaching diagram (patient's right on the left of the screen)</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 ICA -->
+  <section class="scene" data-seg="2">
+    <p class="eyebrow fx" data-in="0.1">The internal carotid (ICA)</p>
+    <h2 class="fx" data-in="0.3">Feeds the brain: <span class="g">low resistance</span></h2>
+    <div style="display:flex;gap:40px;margin-top:40px">
+      <div style="width:560px">
+        <div class="chip fx" data-in="1.0"><span class="dot" style="background:#2ea873"></span>Usually larger</div>
+        <div class="chip fx" data-in="2.6"><span class="dot" style="background:#2ea873"></span>Posterolateral</div>
+        <div class="chip fx" data-in="4.2"><span class="dot" style="background:#2ea873"></span>No branches in the neck</div>
+        <div class="chip fx" data-in="6.4"><span class="dot" style="background:#2ea873"></span>Supplies the brain</div>
+        <div class="card fx" data-in="10.5" style="padding:28px 32px;margin-top:22px;font-size:30px;font-weight:600;line-height:1.4">The brain needs blood <b>all through the cardiac cycle</b>, so diastolic flow never stops.</div>
+      </div>
+      <div class="doppler fx" data-in="12.0" style="flex:1;height:620px">
+        <div class="hd"><span>ICA · PW Doppler</span><span>Low-resistance</span></div>
+        <svg id="w-ica" viewBox="0 0 1100 520" width="100%" height="540"></svg>
+        <div class="tag fx" data-in="15.0" style="left:250px;top:110px">Broad systolic peak</div>
+        <div class="tag fx" data-in="17.5" style="left:170px;top:430px;background:#2ea873;color:#fff">Continuous forward diastolic flow</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 ECA -->
+  <section class="scene" data-seg="3">
+    <p class="eyebrow fx" data-in="0.1">The external carotid (ECA)</p>
+    <h2 class="fx" data-in="0.3">Feeds the face and scalp: <span style="color:#7c3aed">high resistance</span></h2>
+    <div style="display:flex;gap:40px;margin-top:40px">
+      <div style="width:560px">
+        <div class="chip fx" data-in="1.0"><span class="dot" style="background:#7c3aed"></span>Smaller</div>
+        <div class="chip fx" data-in="2.2"><span class="dot" style="background:#7c3aed"></span>Anteromedial</div>
+        <div class="chip fx" data-in="3.6"><span class="dot" style="background:#7c3aed"></span>Has branches in the neck</div>
+        <div class="card fx" data-in="5.0" style="padding:26px 30px;margin-top:22px">
+          <p style="font-size:20px;font-weight:800;letter-spacing:.1em;color:#8a94a6;text-transform:uppercase">First branch</p>
+          <p style="font-size:38px;font-weight:800;margin-top:6px">Superior thyroid artery</p>
+        </div>
+      </div>
+      <div class="doppler fx" data-in="9.5" style="flex:1;height:620px">
+        <div class="hd"><span>ECA · PW Doppler</span><span>High-resistance</span></div>
+        <svg id="w-eca" viewBox="0 0 1100 520" width="100%" height="540"></svg>
+        <div class="tag fx" data-in="12.0" style="left:270px;top:80px">Sharp systolic peak</div>
+        <div class="tag fx" data-in="13.8" style="left:470px;top:390px;background:#7c3aed;color:#fff">Low diastolic flow</div>
+        <div class="tag fx" data-in="15.8" style="left:330px;top:500px;background:#fde68a">Sometimes a brief reversal</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 Tap, CCA, bulb -->
+  <section class="scene" data-seg="4">
+    <p class="eyebrow fx" data-in="0.1">Confirm it</p>
+    <h2 class="fx" data-in="0.3">Temporal tap, the CCA and the <span class="g">bulb</span></h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px;margin-top:40px">
+      <div class="fx" data-in="1.0">
+        <div class="doppler" style="height:400px">
+          <div class="hd"><span>ECA + temporal tap</span><span></span></div>
+          <svg id="w-tap" viewBox="0 0 1100 520" width="100%" height="330"></svg>
+        </div>
+        <p class="fx" data-in="5.5" style="font-size:28px;font-weight:700;margin-top:18px">Sawtooth oscillations in diastole = <span style="color:#7c3aed">ECA</span></p>
+      </div>
+      <div class="fx" data-in="10.0">
+        <div class="doppler" style="height:400px">
+          <div class="hd"><span>CCA</span><span></span></div>
+          <svg id="w-cca" viewBox="0 0 1100 520" width="100%" height="330"></svg>
+        </div>
+        <p style="font-size:28px;font-weight:700;margin-top:18px">A blend of ICA and ECA</p>
+      </div>
+      <div class="fx" data-in="13.0">
+        <div class="card" style="height:400px;padding:20px;position:relative;overflow:hidden">
+          <svg viewBox="0 0 520 360" width="100%" height="100%">
+            <path d="M 20 150 L 210 150 C 260 150, 270 95, 330 95 L 500 60 M 20 230 L 210 230 C 260 230, 290 290, 350 280 L 500 300" fill="none" stroke="#0E1726" stroke-width="5"/>
+            <path d="M 300 175 L 500 165 M 300 215 L 500 225" fill="none" stroke="#0E1726" stroke-width="5"/>
+            <rect x="20" y="153" width="200" height="74" fill="#ef4444" opacity=".75"/>
+            <path d="M 220 153 C 260 153, 270 100, 330 100 L 500 66 L 500 162 L 300 172 Z" fill="#ef4444" opacity=".75"/>
+            <path class="pulse" d="M 222 227 C 262 227, 292 285, 352 276 L 420 270 L 410 236 L 300 222 Z" fill="#3b82f6" opacity=".85"/>
+            <path d="M 300 218 L 500 228 L 500 296 L 420 268 Z" fill="#ef4444" opacity=".75"/>
+            <text x="250" y="335" text-anchor="middle" font-size="24" font-weight="800" fill="#2563eb">Low / reversed flow along the outer wall</text>
+          </svg>
+        </div>
+        <p class="fx" data-in="17.5" style="font-size:28px;font-weight:700;margin-top:18px">Bulb flow separation is <span class="g">normal</span></p>
+      </div>
+    </div>
+    <div class="card fx" data-in="23.5" style="position:absolute;left:80px;bottom:150px;padding:20px 30px;font-size:32px;font-weight:800">Normal ICA PSV <span class="g">&lt; 125 cm/s</span></div>
+  </section>
+
+  <!-- 6 Traps -->
+  <section class="scene" data-seg="5">
+    <p class="eyebrow fx" data-in="0.1" style="color:#d97706">Exam traps</p>
+    <h2 class="fx" data-in="0.3">Sample the <span style="color:#d97706">right vessel</span> first</h2>
+    <div style="display:flex;gap:50px;margin-top:40px">
+      <ul class="list" style="width:900px">
+        <li class="fx" data-in="2.5"><span class="num" style="background:#FFF4DB;color:#b45309">!</span><span>ECA mistaken for ICA → a normal study can look like a <b>stenosis</b></span></li>
+        <li class="fx" data-in="16.5"><span class="num" style="background:#FFF4DB;color:#b45309">!</span><span>The tap can transmit into the <b>ICA</b> too</span></li>
+        <li class="fx" data-in="19.0"><span class="num" style="background:#FFF4DB;color:#b45309">!</span><span>ICA occluded → the ECA can <b>internalize</b> (gain diastolic flow)</span></li>
+        <li class="fx" data-in="25.0"><span class="num" style="background:#FFF4DB;color:#b45309">!</span><span>Bulb flow reversal is normal. <b>Don’t report it as disease.</b></span></li>
+      </ul>
+      <div class="card fx" data-in="8.0" style="flex:1;padding:34px;background:#FFF8EB">
+        <p style="font-size:22px;font-weight:800;letter-spacing:.1em;color:#b45309;text-transform:uppercase">Use clues together</p>
+        <div style="margin-top:20px">
+          <div class="chip fx" data-in="9.0">Size</div><div class="chip fx" data-in="9.8">Position</div>
+          <div class="chip fx" data-in="10.6">Branches</div><div class="chip fx" data-in="11.4">Waveform</div>
+          <div class="chip fx" data-in="12.4">Temporal tap</div>
+        </div>
+        <p class="fx" data-in="13.5" style="font-size:26px;font-weight:600;margin-top:16px;color:#7c5a12">No single clue is perfect alone.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 Pearl -->
+  <section class="scene" data-seg="6">
+    <div style="margin-top:100px">
+      <p class="eyebrow fx" data-in="0.1">Remember</p>
+      <div class="fx" data-in="1.8" style="margin-top:30px;border-radius:40px;padding:60px 70px;color:#fff;background:linear-gradient(135deg,#0f9f6a,#2ea873 55%,#3abc83);box-shadow:0 40px 80px -40px rgba(46,168,115,.9)">
+        <p style="font-size:68px;font-weight:800;letter-spacing:-.03em;line-height:1.25"><b>ICA</b>: <u>I</u>nside the skull, <u>I</u>nto diastole.</p>
+        <p class="fx" data-in="4.6" style="font-size:68px;font-weight:800;letter-spacing:-.03em;line-height:1.25;margin-top:16px"><b>ECA</b>: <u>E</u>xternal branches, <u>E</u>xpect low diastole.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 Outro -->
+  <section class="scene" data-seg="7">
+    <div style="margin-top:170px;text-align:center">
+      <p class="eyebrow fx" data-in="0.1">Up next</p>
+      <h1 class="fx" data-in="0.4" style="margin-top:20px">Quick check: <span class="g">3 questions</span></h1>
+      <p class="fx" data-in="1.2" style="font-size:34px;color:#64748b;margin-top:26px">Right below this video</p>
+    </div>
+  </section>
+
+  <div class="cap" id="cap"></div>
+  <div class="bar"><i id="bar"></i></div>
+</div>
+
+<script>
+// Narration segments: text and duration (seconds). Durations are replaced with the real
+// voiceover timings once the MP3 is in (window.SEG_DURS).
+const SEGMENTS = [
+  "Carotid anatomy and normal waveforms. In the next few minutes: where the carotids come from, how to tell the internal from the external, and the traps the registry loves.",
+  "Start at the aortic arch. On the right, the common carotid artery comes off the brachiocephalic, or innominate, trunk. On the left, the common carotid comes straight off the arch. Each common carotid climbs the neck with no branches, then divides near the upper border of the thyroid cartilage, around C3 to C4, into the internal and external carotid arteries.",
+  "The internal carotid is usually the larger branch. It sits posterolateral, and it has no branches in the neck. It feeds the brain, a low-resistance bed that needs blood all through the cardiac cycle. So the ICA waveform has a broad systolic peak, and continuous forward flow in diastole.",
+  "The external carotid is smaller, sits anteromedial, and gives off branches. The first one is the superior thyroid artery. It feeds the face and scalp, a high-resistance bed. So the ECA shows a sharp systolic peak and low diastolic flow, sometimes with a brief reversal.",
+  "To confirm the ECA, tap the superficial temporal artery, just in front of the ear. The taps show up as sawtooth oscillations in the ECA waveform. The common carotid looks like a blend of the two. In the carotid bulb, a zone of low or reversed flow along the outer wall is normal. It's called boundary layer separation. And a normal ICA peak systolic velocity is under one hundred twenty-five centimeters per second.",
+  "Now the traps. Every stenosis grade assumes you sampled the right vessel. Call the ECA the ICA, and a normal study can look like a stenosis. So use several clues together: size, position, branches, waveform, and the temporal tap. The tap can travel into the ICA too. And if the ICA is occluded, the ECA can internalize and gain diastolic flow. Finally, flow reversal in the bulb is normal. Don't report it as disease.",
+  "Here's the line to remember. ICA: inside the skull, into diastole. ECA: external branches, expect low diastole.",
+  "Now try the three-question quick check below this video.",
+];
+const DURS = window.SEG_DURS || SEGMENTS.map((s) => s.split(/\s+/).length / 2.45 + 0.8);
+// Cue times inside each scene (data-in, data-draw) were written for the estimated durations;
+// scale them to the real duration so they stay in step with the voice.
+const EST = SEGMENTS.map((s) => s.split(/\s+/).length / 2.45 + 0.8);
+const STARTS = DURS.reduce((a, d, i) => (a.push(i ? a[i - 1] + DURS[i - 1] : 0), a), []);
+const TOTAL = STARTS[STARTS.length - 1] + DURS[DURS.length - 1] + 1.2;
+window.TOTAL = TOTAL;
+
+// Waveforms (velocity 0..1 over one cardiac cycle, t 0..1)
+const gs = (t, c, s) => Math.exp(-(((t - c) / s) ** 2));
+const WAVES = {
+  ica: (t) => 0.36 + 0.52 * gs(t, 0.17, 0.1) + 0.14 * gs(t, 0.33, 0.07) - 0.07 * t,
+  eca: (t) => 0.06 + 0.9 * gs(t, 0.12, 0.04) - 0.14 * gs(t, 0.24, 0.035) + 0.16 * gs(t, 0.32, 0.04) - 0.02 * t,
+  tap: (t) => WAVES.eca(t) + (t > 0.42 ? 0.09 * (((t * 22) % 1) < 0.5 ? ((t * 22) % 1) * 2 : 2 - ((t * 22) % 1) * 2) : 0),
+  cca: (t) => 0.2 + 0.72 * gs(t, 0.14, 0.055) + 0.14 * gs(t, 0.3, 0.05) - 0.06 * t,
+};
+function wavePath(fn, cycles = 3) {
+  const W = 1060, base = 430, h = 360, pts = [];
+  for (let i = 0; i <= 600; i++) {
+    const x = 20 + (i / 600) * W;
+    const t = ((i / 600) * cycles) % 1;
+    pts.push(`${x.toFixed(1)},${(base - fn(t) * h).toFixed(1)}`);
+  }
+  return { line: 'M' + pts.join(' L'), fill: `M20,${base} L` + pts.join(' L') + ` L${20 + W},${base} Z`, base };
+}
+for (const [id, key] of [['w-ica', 'ica'], ['w-eca', 'eca'], ['w-tap', 'tap'], ['w-cca', 'cca']]) {
+  const svg = document.getElementById(id);
+  const p = wavePath(WAVES[key]);
+  svg.innerHTML = `
+    <line x1="20" y1="${p.base}" x2="1080" y2="${p.base}" stroke="#64748b" stroke-width="2"/>
+    <path class="wfill" d="${p.fill}" fill="rgba(226,232,240,.16)"/>
+    <path class="wline" d="${p.line}" fill="none" stroke="#f8fafc" stroke-width="5" stroke-linejoin="round"/>
+    <text x="1078" y="${p.base + 30}" text-anchor="end" font-size="20" fill="#64748b">0 cm/s</text>`;
+}
+
+const scenes = [...document.querySelectorAll('.scene')];
+const easeOut = (x) => 1 - (1 - Math.min(1, Math.max(0, x))) ** 3;
+document.querySelectorAll('path.draw').forEach((p) => {
+  const L = p.getTotalLength();
+  p.style.strokeDasharray = L;
+  p.dataset.len = L;
+});
+document.querySelectorAll('.wline').forEach((p) => {
+  const L = p.getTotalLength();
+  p.style.strokeDasharray = L;
+  p.dataset.len = L;
+});
+
+// Draws the frame at time t (seconds). Deterministic, so frames can be rendered one by one.
+window.setT = function (t) {
+  scenes.forEach((sc, i) => {
+    const s0 = STARTS[i], d = DURS[i], k = d / EST[i];
+    const local = t - s0;
+    const fadeIn = easeOut(local / 0.5), fadeOut = i < scenes.length - 1 ? 1 - easeOut((local - d + 0.35) / 0.35) : 1;
+    sc.style.opacity = local < 0 || local > d + 0.2 && i < scenes.length - 1 ? 0 : Math.min(fadeIn, fadeOut);
+    if (sc.style.opacity == 0) return;
+    sc.querySelectorAll('.fx').forEach((el) => {
+      const x = easeOut((local - parseFloat(el.dataset.in) * k) / 0.6);
+      el.style.opacity = x;
+      el.style.transform = `translateY(${(1 - x) * 24}px)`;
+    });
+    sc.querySelectorAll('path.draw').forEach((p) => {
+      const x = easeOut((local - parseFloat(p.dataset.draw) * k) / (parseFloat(p.dataset.dur) * k));
+      p.style.strokeDashoffset = p.dataset.len * (1 - x);
+    });
+    sc.querySelectorAll('.doppler').forEach((dp) => {
+      const host = dp.classList.contains('fx') ? dp : dp.closest('.fx');
+      const at = host ? parseFloat(host.dataset.in) * k : 0;
+      const x = Math.min(1, Math.max(0, (local - at - 0.4) / 3.2));
+      dp.querySelectorAll('.wline').forEach((p) => (p.style.strokeDashoffset = p.dataset.len * (1 - x)));
+      dp.querySelectorAll('.wfill').forEach((p) => (p.style.clipPath = `inset(0 ${(1 - x) * 100}% 0 0)`));
+    });
+    sc.querySelectorAll('.pulse').forEach((p) => (p.style.opacity = 0.55 + 0.35 * Math.sin(local * 3)));
+  });
+  // Captions: the sentence being spoken
+  const i = Math.max(0, STARTS.findIndex((s, j) => t >= s && t < s + DURS[j]));
+  const seg = SEGMENTS[i], local = t - STARTS[i];
+  const sentences = seg.match(/[^.!?]+[.!?]+/g) || [seg];
+  const total = sentences.reduce((n, s) => n + s.length, 0);
+  let acc = 0, cap = sentences[0];
+  for (const s of sentences) {
+    if (local < ((acc + s.length) / total) * (DURS[i] - 0.8)) { cap = s; break; }
+    acc += s.length; cap = s;
+  }
+  document.getElementById('cap').textContent = t < TOTAL - 1.2 ? cap.trim() : '';
+  document.getElementById('cap').style.opacity = t < TOTAL - 1.2 ? 1 : 0;
+  document.getElementById('bar').style.width = `${Math.min(100, (t / TOTAL) * 100)}%`;
+};
+window.setT(0);
+</script>
+</body></html>
