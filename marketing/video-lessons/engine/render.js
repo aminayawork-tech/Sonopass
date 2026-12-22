@@ -15,6 +15,22 @@ const FPS = 24;
   await p.goto('file://' + path.join(__dirname, 'lesson.html'));
   await p.waitForTimeout(800);
   const total = await p.evaluate(() => window.TOTAL);
+  // Refuse to render if any on-screen text still shows raw markup (e.g. a literal <br> or **)
+  const leaks = await p.evaluate(() => {
+    const out = [];
+    document.querySelectorAll('.scene').forEach((sc, i) => {
+      sc.style.opacity = 1;
+      const t = sc.innerText;
+      const m = t.match(/<\/?[a-z][^>]*>|\*\*|&[a-z]+;/i);
+      if (m) out.push(`segment ${i + 1}: "${m[0]}"`);
+      sc.style.opacity = 0;
+    });
+    return out;
+  });
+  if (leaks.length) {
+    console.error('Raw markup on screen: ' + leaks.join(', '));
+    process.exit(2);
+  }
   if (keysFlag === '--keys') {
     const ts = keysArg.split(',').map(Number);
     for (const t of ts) {

@@ -60,6 +60,7 @@ document.getElementById('crumb').textContent = SPEC.crumb;
 // ---------- text markup: *accent* (green), _violet_, ~amber~, **bold** ----------
 const md = (s) => String(s ?? '')
   .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+  .replace(/&lt;br\s*\/?>/gi, '<br>')
   .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
   .replace(/\*(.+?)\*/g, '<span class="g">$1</span>')
   .replace(/_(.+?)_/g, '<span class="v">$1</span>')
