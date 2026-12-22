@@ -1,0 +1,146 @@
+{
+ "id": "vasc-stenosis-flow",
+ "crumb": "RVT · Module 2 · Lesson 6",
+ "segments": [
+  {
+   "say": "What a stenosis does to flow. Learn this sequence, and you can prove a stenosis is real.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Arterial hemodynamics",
+    "title": "What a stenosis <br>*does to flow*",
+    "points": [
+     "At the narrowing",
+     "Before and after it",
+     "When it becomes significant"
+    ]
+   }
+  },
+  {
+   "say": "Through a narrowing, the same flow must pass through a smaller area, so velocity rises. That's the continuity equation. Systolic and diastolic velocities both rise, and pressure falls. Just after the narrowing, within one to two centimeters, you'll find turbulence. Further downstream, flow is dampened, with a tardus parvus pattern.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "The sequence",
+    "title": "Before, at, *after*",
+    "panel": {
+     "kind": "svg",
+     "diagram": "stenosisflow",
+     "height": 640
+    }
+   }
+  },
+  {
+   "say": "The jet itself has high systolic and diastolic velocities. Just beyond it, the spectrum fills in with broadening, and forward and reverse flow at the same time. A velocity step-up alone can be an angle error. But a step-up, plus turbulence, plus distal dampening, is convincing.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "On Doppler",
+    "title": "Three pieces of *proof*",
+    "panel": {
+     "kind": "stages",
+     "items": [
+      {
+       "label": "At the narrowing",
+       "wave": "jet",
+       "baseline": "low",
+       "title": "Velocity step-up",
+       "sub": "PSV and EDV both rise",
+       "at": 0.05
+      },
+      {
+       "label": "Just beyond",
+       "wave": "jet",
+       "baseline": "low",
+       "broad": true,
+       "title": "Turbulence",
+       "sub": "Broadening, forward + reverse",
+       "at": 0.3
+      },
+      {
+       "label": "Far downstream",
+       "wave": "tardus",
+       "baseline": "low",
+       "title": "Dampened",
+       "sub": "Tardus parvus",
+       "at": 0.55
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "A stenosis usually becomes hemodynamically significant at about fifty percent diameter reduction, which is seventy-five percent area reduction. In peripheral arteries, a velocity ratio of two or more suggests fifty percent or greater, and four or more suggests about seventy-five percent. And the simplified Bernoulli equation: the gradient equals four times the velocity squared.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Significance",
+    "title": "50% diameter = *75% area*",
+    "items": [
+     {
+      "text": "Significant at **~50% diameter** (75% area)",
+      "at": 0.04
+     },
+     {
+      "text": "Peripheral PSV ratio **≥ 2** → ≥ 50%",
+      "at": 0.42
+     },
+     {
+      "text": "Ratio **≥ 4** → ~75%",
+      "at": 0.6
+     }
+    ],
+    "panel": {
+     "kind": "card",
+     "eyebrow": "Simplified Bernoulli",
+     "text": "ΔP (mmHg) = *4 v²* (v in m/s)",
+     "at": 0.78
+    }
+   }
+  },
+  {
+   "say": "The traps. Velocity falls again as a lesion approaches near occlusion, because volume flow drops. You'll miss a lesion if you only sample before or after it. Don't over-call turbulence at normal bifurcations. And two moderate stenoses in a row can act like one severe one.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "tone": "amber",
+    "title": "Walk *through* it",
+    "leftWidth": 1100,
+    "items": [
+     {
+      "text": "Near occlusion: velocity **falls again**",
+      "n": "!",
+      "at": 0.04
+     },
+     {
+      "text": "Sampling only before or after → **missed lesion**",
+      "n": "!",
+      "at": 0.3
+     },
+     {
+      "text": "Normal bifurcation disturbance ≠ **turbulence**",
+      "n": "!",
+      "at": 0.52
+     },
+     {
+      "text": "Tandem moderate lesions ≈ **one severe**",
+      "n": "!",
+      "at": 0.72
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here's the line to remember. Fifty percent diameter equals seventy-five percent area.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Fifty percent diameter",
+     "equals seventy-five percent area."
+    ]
+   }
+  },
+  {
+   "say": "Now try the three-question quick check below this video.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

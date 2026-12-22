@@ -1,0 +1,151 @@
+{
+ "id": "vasc-le-arteries",
+ "crumb": "RVT · Module 3 · Lesson 3",
+ "segments": [
+  {
+   "say": "The lower extremity arteries. Segmental pressures and leg duplex depend on knowing where every segment starts and ends.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Arterial anatomy",
+    "title": "Lower extremity <br>*arteries*",
+    "points": [
+     "Iliacs to the groin",
+     "Thigh and knee",
+     "Below the knee"
+    ]
+   }
+  },
+  {
+   "say": "The common iliac divides into the internal and external iliac arteries near the sacroiliac joint. The external iliac becomes the common femoral artery as it passes under the inguinal ligament.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Iliacs to the groin",
+    "title": "Under the *inguinal ligament*",
+    "leftWidth": 520,
+    "items": [
+     {
+      "text": "Common iliac → **internal + external**",
+      "at": 0.05
+     },
+     {
+      "text": "External iliac → **CFA** under the **inguinal ligament**",
+      "at": 0.5
+     }
+    ],
+    "panel": {
+     "kind": "svg",
+     "diagram": "le-arteries",
+     "height": 680
+    }
+   }
+  },
+  {
+   "say": "A few centimeters below, the common femoral divides into the profunda femoris, which runs posterolaterally and is a major collateral, and the femoral artery, traditionally called the superficial femoral, which runs medially through the adductor canal. Leaving the adductor hiatus, it becomes the popliteal artery behind the knee.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Thigh and knee",
+    "title": "Profunda and *femoral*",
+    "leftWidth": 520,
+    "items": [
+     {
+      "text": "**Profunda**: posterolateral, the key **collateral**",
+      "at": 0.05
+     },
+     {
+      "text": "**Femoral (SFA)**: medial, through the **adductor canal**",
+      "at": 0.35
+     },
+     {
+      "text": "Adductor hiatus → **popliteal**",
+      "at": 0.75
+     }
+    ],
+    "panel": {
+     "kind": "svg",
+     "diagram": "le-arteries",
+     "height": 680
+    }
+   }
+  },
+  {
+   "say": "Below the knee, the popliteal first gives off the anterior tibial artery, which continues as the dorsalis pedis. Then it becomes the tibioperoneal trunk, which divides into the posterior tibial artery, behind the medial malleolus, and the peroneal artery. Velocities fall as you go down, from about one hundred in the common femoral to fifty to seventy at the popliteal and tibials.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Below the knee",
+    "title": "Anterior tibial *first*",
+    "leftWidth": 520,
+    "items": [
+     {
+      "text": "First branch: **anterior tibial** → dorsalis pedis",
+      "at": 0.05
+     },
+     {
+      "text": "Then the **tibioperoneal trunk**",
+      "at": 0.35
+     },
+     {
+      "text": "→ **posterior tibial** (medial malleolus) + **peroneal**",
+      "at": 0.5
+     },
+     {
+      "text": "PSV: CFA **≈100** → popliteal/tibials **≈50–70 cm/s**",
+      "at": 0.8
+     }
+    ],
+    "panel": {
+     "kind": "svg",
+     "diagram": "le-arteries",
+     "height": 680
+    }
+   }
+  },
+  {
+   "say": "The traps. The adductor canal is the most common site of femoropopliteal disease. The superficial femoral artery is now called the femoral artery, so don't confuse it with the femoral vein. The anterior tibial is the first branch, not part of the trunk. And the common femoral is the usual catheter puncture site, so it's where pseudoaneurysms usually show up.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "tone": "amber",
+    "title": "Name it *right*",
+    "leftWidth": 1100,
+    "items": [
+     {
+      "text": "**Adductor canal**: most common femoropopliteal disease site",
+      "n": "!",
+      "at": 0.04
+     },
+     {
+      "text": "SFA renamed **femoral artery**: don't confuse with the femoral vein",
+      "n": "!",
+      "at": 0.3
+     },
+     {
+      "text": "Anterior tibial is the **first branch**, not part of the trunk",
+      "n": "!",
+      "at": 0.55
+     },
+     {
+      "text": "CFA puncture site → usual **pseudoaneurysm** location",
+      "n": "!",
+      "at": 0.76
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here's the line to remember. Anterior tibial leaves first and becomes dorsalis pedis.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Anterior tibial leaves first",
+     "and becomes dorsalis pedis."
+    ]
+   }
+  },
+  {
+   "say": "Now try the three-question quick check below this video.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

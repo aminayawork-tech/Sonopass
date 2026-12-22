@@ -1,0 +1,164 @@
+{
+ "id": "vasc-energy-resistance",
+ "crumb": "RVT · Module 2 · Lesson 1",
+ "segments": [
+  {
+   "say": "Energy, pressure and resistance. These few rules explain almost every hemodynamics question on the exam.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Arterial hemodynamics",
+    "title": "Energy, pressure <br>*and resistance*",
+    "points": [
+     "How blood actually moves",
+     "Poiseuille and resistance",
+     "Series, parallel and gravity"
+    ]
+   }
+  },
+  {
+   "say": "Blood moves from higher total energy to lower total energy, not simply from higher to lower pressure. Total energy is pressure energy, plus kinetic energy, plus gravitational energy. And Bernoulli's principle says that where velocity rises, as in a stenosis, pressure falls, because pressure energy turns into kinetic energy.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Total fluid energy",
+    "title": "Energy, not just *pressure*",
+    "items": [
+     {
+      "text": "Flow goes from **high to low total energy**",
+      "at": 0.03
+     },
+     {
+      "text": "Total = **pressure + kinetic + gravitational**",
+      "at": 0.25
+     },
+     {
+      "text": "Bernoulli: velocity **up** → pressure **down**",
+      "at": 0.6
+     }
+    ],
+    "panel": {
+     "kind": "card",
+     "eyebrow": "In a stenosis",
+     "text": "Pressure energy becomes *kinetic energy*, so the jet is fast and the pressure drops.",
+     "at": 0.6
+    }
+   }
+  },
+  {
+   "say": "Poiseuille's law describes steady laminar flow. Resistance equals eight times viscosity times length, divided by pi times the radius to the fourth power. So radius dominates. Halve the radius and resistance rises sixteen-fold. Flow equals the pressure gradient divided by resistance, just like Ohm's law.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Poiseuille's law",
+    "title": "Radius to the *fourth power*",
+    "items": [
+     {
+      "text": "R = **8 η L ÷ π r⁴**",
+      "at": 0.05
+     },
+     {
+      "text": "Halve the radius → resistance **× 16**",
+      "at": 0.45
+     },
+     {
+      "text": "Flow = **ΔP ÷ R** (like Ohm's law)",
+      "at": 0.72
+     }
+    ],
+    "panel": {
+     "kind": "cards",
+     "items": [
+      {
+       "eyebrow": "Radius",
+       "text": "*Biggest effect* (4th power)",
+       "at": 0.35
+      },
+      {
+       "eyebrow": "Length · viscosity",
+       "text": "Direct, much smaller effect",
+       "at": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Resistances in series add together, while parallel pathways, like collaterals, lower the total. Energy is also lost to friction, and at entrances, exits, curves and branches. And hydrostatic pressure is about point eight millimeters of mercury for every centimeter below the heart.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Putting it together",
+    "title": "Series, parallel, *gravity*",
+    "items": [
+     {
+      "text": "Series resistances **add**",
+      "at": 0.04
+     },
+     {
+      "text": "Parallel paths (collaterals) **lower** total resistance",
+      "at": 0.18
+     },
+     {
+      "text": "Losses at **entrances, exits, curves, branches**",
+      "at": 0.42
+     },
+     {
+      "text": "Hydrostatic: **~0.8 mmHg per cm** below the heart",
+      "at": 0.7
+     }
+    ],
+    "panel": {
+     "kind": "card",
+     "eyebrow": "Standing up",
+     "text": "Ankle pressures rise about *100 mmHg* compared with lying down.",
+     "at": 0.75
+    }
+   }
+  },
+  {
+   "say": "The traps. Flow doesn't follow pressure alone; gravity and kinetic energy matter. Length and viscosity matter far less than radius. Collaterals always have higher resistance than the native vessel they replace. And limb position changes measured pressures, because of hydrostatic pressure.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "tone": "amber",
+    "title": "Radius *rules*",
+    "leftWidth": 1100,
+    "items": [
+     {
+      "text": "Flow ≠ pressure alone: **gravity and kinetic energy** count",
+      "n": "!",
+      "at": 0.04
+     },
+     {
+      "text": "Length and viscosity are **minor** next to radius",
+      "n": "!",
+      "at": 0.3
+     },
+     {
+      "text": "Collaterals: **higher resistance** than the native vessel",
+      "n": "!",
+      "at": 0.5
+     },
+     {
+      "text": "Limb position changes pressure (**hydrostatic**)",
+      "n": "!",
+      "at": 0.75
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here's the line to remember. Radius to the fourth power rules resistance.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Radius to the fourth power",
+     "rules resistance."
+    ]
+   }
+  },
+  {
+   "say": "Now try the three-question quick check below this video.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

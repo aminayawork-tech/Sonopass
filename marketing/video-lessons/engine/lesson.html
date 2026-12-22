@@ -81,9 +81,19 @@ const WAVES = {
   mca: (t) => 0.42 + 0.45 * gs(t, .17, .1) + 0.1 * gs(t, .33, .07) - 0.08 * t,
   aca: (t) => -(0.36 + 0.42 * gs(t, .17, .1) + 0.08 * gs(t, .33, .07) - 0.07 * t),
   oscillating: (t) => 0.5 * gs(t, .14, .05) - 0.45 * gs(t, .36, .08),
+  triphasic: (t) => 0.95 * gs(t, .1, .035) - 0.28 * gs(t, .2, .04) + 0.12 * gs(t, .3, .05),
+  biphasic: (t) => 0.9 * gs(t, .1, .04) - 0.25 * gs(t, .21, .045),
+  'mono-low': (t) => 0.28 + 0.4 * gs(t, .16, .1) - 0.06 * t,
+  'mono-high': (t) => 0.32 * gs(t, .12, .05) + 0.02,
+  tardus: (t) => 0.45 / (1 + Math.exp(-(t - .2) / .045)) * Math.exp(-Math.max(t - .36, 0) / .6) + 0.12,
+  jet: (t) => 0.55 + 0.42 * gs(t, .16, .1) - 0.08 * t,
+  'sma-fasting': (t) => 0.75 * gs(t, .1, .04) - 0.18 * gs(t, .2, .04) + 0.06 * gs(t, .3, .05) + 0.03,
+  'sma-fed': (t) => 0.9 * gs(t, .12, .06) + 0.32 - 0.1 * t,
+  renal: (t) => 0.3 + 0.5 * gs(t, .14, .07) + 0.08 * gs(t, .3, .06) - 0.08 * t,
 };
 
-function waveSVG(key, { cycles = 3, baseline = 'low', h = 500 } = {}) {
+function waveSVG(key, opts = {}) {
+  const { cycles = 3, baseline = 'low', h = 500 } = opts;
   const fn = WAVES[key], W = 1060;
   const base = baseline === 'mid' ? h / 2 : baseline === 'high' ? 90 : h - 70;
   const amp = baseline === 'mid' ? h / 2 - 50 : h - 150;
@@ -94,7 +104,8 @@ function waveSVG(key, { cycles = 3, baseline = 'low', h = 500 } = {}) {
   }
   return `<svg viewBox="0 0 1100 ${h}" width="100%" height="100%" preserveAspectRatio="none">
     <line x1="20" y1="${base}" x2="1080" y2="${base}" stroke="#64748b" stroke-width="2"/>
-    <path class="wfill" d="M20,${base} L${pts.join(' L')} L1080,${base} Z" fill="rgba(226,232,240,.16)"/>
+    <path class="wfill" d="M20,${base} L${pts.join(' L')} L1080,${base} Z" fill="${opts.broad ? 'rgba(226,232,240,.62)' : 'rgba(226,232,240,.16)'}"/>
+    ${opts.broad ? `<path class="wfill" d="M20,${base} ${Array.from({ length: 120 }, (_, i) => `L${20 + i * 9},${base + 12 + 22 * Math.abs(Math.sin(i * 1.7))}`).join(' ')} L1080,${base} Z" fill="rgba(226,232,240,.35)"/>` : ''}
     <path class="wline" d="M${pts.join(' L')}" fill="none" stroke="#f8fafc" stroke-width="5" stroke-linejoin="round"/>
   </svg>`;
 }
@@ -119,7 +130,7 @@ const PANELS = {
   stages: (p) => `<div style="display:flex;gap:26px">${p.items.map((s, i) => `
       <div class="stage-card fx" data-at="${s.at ?? (0.1 + (0.7 * i) / p.items.length)}">
         <div class="doppler" data-wave style="height:330px"><div class="hd"><span>${md(s.label)}</span><span></span></div>
-        <div style="height:260px;margin-top:8px">${waveSVG(s.wave, { cycles: 2, baseline: s.baseline ?? 'mid', h: 420 })}</div></div>
+        <div style="height:260px;margin-top:8px">${waveSVG(s.wave, { cycles: 2, baseline: s.baseline ?? 'mid', h: 420, broad: s.broad })}</div></div>
         <p class="lab">${md(s.title)}</p><p class="sub">${md(s.sub ?? '')}</p></div>`).join('')}</div>`,
 };
 
@@ -184,6 +195,87 @@ const DIAGRAMS = {
       <text class="fx" data-at=".05" x="400" y="415" font-size="24" font-weight="800" fill="#0E1726">Blocked L subclavian →</text>
       <text class="fx" data-at=".45" x="800" y="355" font-size="24" font-weight="800" fill="#e11d48">To arm</text>
       <text x="450" y="660" text-anchor="middle" font-size="20" fill="#94a3b8">Teaching diagram (patient's right on the left)</text>
+    </svg>`,
+  // Flow profiles: plug (large arteries), parabolic (small vessels/veins), turbulent
+  profiles: () => {
+    const tube = (y, label, arrows, at) => `<g class="fx" data-at="${at}"><rect x="140" y="${y}" width="640" height="130" rx="8" fill="#fff1f2" stroke="#0E1726" stroke-width="4"/>
+      ${arrows}<text x="120" y="${y + 74}" text-anchor="end" font-size="24" font-weight="800" fill="#0E1726">${label}</text></g>`;
+    const arrow = (x, y, len, ang = 0) => `<g transform="translate(${x},${y}) rotate(${ang})"><line x1="0" y1="0" x2="${len}" y2="0" stroke="#e11d48" stroke-width="5"/><path d="M${len},0 l-14,-8 v16 z" fill="#e11d48"/></g>`;
+    const ys = [20, 52, 85, 118];
+    const plug = [0, 1, 2, 3].map((i) => arrow(300, 40 + i * 28, 300)).join('');
+    const para = [0, 1, 2, 3].map((i) => arrow(300, 225 + i * 28, [150, 300, 300, 150][i])).join('');
+    const turb = [[300, 400, 200, 0], [520, 420, 140, -30], [360, 450, 160, 160], [560, 470, 150, 25], [420, 495, 120, -150]].map(([x, y, l, a]) => arrow(x, y, l, a)).join('');
+    return `<svg viewBox="0 0 900 640" width="100%" height="100%">
+      ${tube(20, 'Plug', plug, 0.05)}${tube(205, 'Parabolic', para, 0.35)}${tube(385, 'Turbulent', turb, 0.65)}
+      <text x="460" y="600" text-anchor="middle" font-size="20" fill="#94a3b8">Teaching diagram · arrow length = velocity</text></svg>`;
+  },
+  // What happens before, at and after a stenosis
+  stenosisflow: () => `<svg viewBox="0 0 900 640" width="100%" height="100%">
+      <path d="M 30 200 L 330 200 C 390 200, 400 270, 450 270 C 500 270, 510 200, 570 200 L 870 200 M 30 420 L 330 420 C 390 420, 400 350, 450 350 C 500 350, 510 420, 570 420 L 870 420" fill="none" stroke="#0E1726" stroke-width="6"/>
+      <path d="M 30 206 L 330 206 C 390 206, 400 276, 450 276 C 500 276, 510 206, 570 206 L 870 206 L 870 414 L 570 414 C 510 414, 500 344, 450 344 C 400 344, 390 414, 330 414 L 30 414 Z" fill="#fee2e2"/>
+      <g class="fx" data-at=".05"><text x="150" y="160" text-anchor="middle" font-size="26" font-weight="800" fill="#0E1726">Before</text><text x="150" y="480" text-anchor="middle" font-size="21" font-weight="600" fill="#475569">Normal, or higher</text><text x="150" y="506" text-anchor="middle" font-size="21" font-weight="600" fill="#475569">resistance if severe</text></g>
+      <g class="fx" data-at=".2"><text x="450" y="160" text-anchor="middle" font-size="26" font-weight="800" fill="#e11d48">At the narrowing</text><text x="450" y="480" text-anchor="middle" font-size="21" font-weight="600" fill="#475569">Velocity ↑ · pressure ↓</text></g>
+      <g class="fx" data-at=".45"><text x="650" y="110" text-anchor="middle" font-size="26" font-weight="800" fill="#d97706">Just after</text><text x="650" y="540" text-anchor="middle" font-size="21" font-weight="600" fill="#475569">Turbulence (1–2 cm)</text></g>
+      <g class="fx" data-at=".6"><text x="810" y="160" text-anchor="middle" font-size="26" font-weight="800" fill="#2563eb">Far after</text><text x="810" y="480" text-anchor="middle" font-size="21" font-weight="600" fill="#475569">Tardus parvus</text></g>
+      <path class="draw" data-at=".2" data-len-t=".15" d="M 340 310 L 560 310" stroke="#e11d48" stroke-width="8" fill="none"/>
+      <path class="fx" data-at=".45" d="M 590 260 q 20 -30 40 0 t 40 0 M 600 360 q 20 30 40 0 t 40 0 M 610 310 q 25 -20 50 0" fill="none" stroke="#d97706" stroke-width="5"/>
+      <text x="450" y="600" text-anchor="middle" font-size="20" fill="#94a3b8">Teaching diagram · flow →</text></svg>`,
+  // Arch branches, then the upper extremity chain with its landmarks
+  'arch-ue': () => `<svg viewBox="0 0 900 680" width="100%" height="100%">
+      <path d="M 60 600 C 80 470, 420 470, 440 600" fill="none" stroke="#e11d48" stroke-width="34" stroke-linecap="round"/>
+      <g class="fx" data-at=".03"><path d="M 150 500 L 130 420 M 130 420 L 70 400 M 130 420 L 130 300" fill="none" stroke="#e11d48" stroke-width="16" stroke-linecap="round"/><text x="40" y="645" font-size="20" font-weight="800" fill="#0E1726">① Brachiocephalic (innominate)</text><text x="60" y="290" font-size="19" font-weight="700" fill="#475569">R CCA</text><text x="20" y="385" font-size="19" font-weight="700" fill="#475569">R subcl.</text></g>
+      <g class="fx" data-at=".12"><path d="M 250 476 L 255 300" fill="none" stroke="#e11d48" stroke-width="16" stroke-linecap="round"/><text x="265" y="300" font-size="20" font-weight="800" fill="#0E1726">② L CCA</text></g>
+      <g class="fx" data-at=".2"><path d="M 340 490 L 400 420 L 470 410" fill="none" stroke="#e11d48" stroke-width="16" stroke-linecap="round"/><text x="320" y="395" font-size="20" font-weight="800" fill="#0E1726">③ L subclavian</text></g>
+      <text x="250" y="676" text-anchor="middle" font-size="18" font-weight="700" fill="#64748b">Arch branches, right → left</text>
+      <g class="fx" data-at=".55">
+        <line x1="660" y1="60" x2="660" y2="560" stroke="#e11d48" stroke-width="16" stroke-linecap="round"/>
+        <path d="M 660 560 L 610 640 M 660 560 L 710 640" stroke="#e11d48" stroke-width="12" stroke-linecap="round" fill="none"/>
+        <text x="690" y="110" font-size="22" font-weight="800" fill="#0E1726">Subclavian</text>
+        <line x1="620" y1="180" x2="700" y2="180" stroke="#94a3b8" stroke-width="3" stroke-dasharray="8 6"/><text x="710" y="186" font-size="18" font-weight="700" fill="#64748b">lateral border, 1st rib</text>
+        <text x="690" y="250" font-size="22" font-weight="800" fill="#0E1726">Axillary</text>
+        <line x1="620" y1="320" x2="700" y2="320" stroke="#94a3b8" stroke-width="3" stroke-dasharray="8 6"/><text x="710" y="326" font-size="18" font-weight="700" fill="#64748b">lower border, teres major</text>
+        <text x="690" y="420" font-size="22" font-weight="800" fill="#0E1726">Brachial</text>
+        <text x="540" y="665" font-size="20" font-weight="800" fill="#0E1726">Radial</text><text x="715" y="665" font-size="20" font-weight="800" fill="#0E1726">Ulnar</text>
+      </g></svg>`,
+  // Sagittal abdominal aorta: anterior is to the right, head at the top
+  'abd-aorta': () => `<svg viewBox="0 0 900 680" width="100%" height="100%">
+      <rect x="330" y="40" width="70" height="580" rx="30" fill="#fecdd3" stroke="#e11d48" stroke-width="5"/>
+      <line x1="200" y1="90" x2="700" y2="90" stroke="#64748b" stroke-width="4" stroke-dasharray="14 8"/><text x="710" y="96" font-size="20" font-weight="700" fill="#64748b">Diaphragm</text>
+      <g font-size="20" font-weight="700" fill="#94a3b8"><text x="250" y="140">T12</text><text x="250" y="230">L1</text><text x="250" y="330">L2</text><text x="250" y="450">L3</text><text x="250" y="590">L4</text></g>
+      <g class="fx" data-at=".12"><path d="M 400 160 L 480 140 M 480 140 l 40 -30 M 480 140 l 45 10 M 480 140 l 30 35" fill="none" stroke="#e11d48" stroke-width="12" stroke-linecap="round"/><text x="540" y="130" font-size="24" font-weight="800" fill="#0E1726">Celiac (first)</text><text x="540" y="158" font-size="18" font-weight="600" fill="#475569">hepatic · splenic · left gastric</text></g>
+      <g class="fx" data-at=".35"><path d="M 400 210 C 460 215, 470 260, 470 360 L 470 520" fill="none" stroke="#e11d48" stroke-width="12" stroke-linecap="round"/><text x="490" y="300" font-size="24" font-weight="800" fill="#0E1726">SMA (~1 cm below)</text><text x="490" y="328" font-size="18" font-weight="600" fill="#475569">runs parallel, anterior</text></g>
+      <g class="fx" data-at=".45"><ellipse cx="435" cy="250" rx="22" ry="14" fill="#3b82f6"/><text x="70" y="190" font-size="20" font-weight="800" fill="#1d4ed8">Left renal vein →</text><text x="70" y="214" font-size="17" font-weight="600" fill="#475569">between SMA and aorta</text></g>
+      <g class="fx" data-at=".6"><text x="60" y="320" font-size="20" font-weight="800" fill="#0E1726">Renal arteries</text><text x="60" y="344" font-size="17" font-weight="600" fill="#475569">lateral, just below SMA</text></g>
+      <g class="fx" data-at=".72"><path d="M 400 450 L 450 470" stroke="#e11d48" stroke-width="10" stroke-linecap="round"/><text x="470" y="480" font-size="22" font-weight="800" fill="#0E1726">IMA (left, ~L3)</text></g>
+      <g class="fx" data-at=".82"><text x="420" y="660" font-size="20" font-weight="800" fill="#0E1726">Bifurcation into common iliacs (~L4)</text></g>
+      <text x="840" y="660" text-anchor="end" font-size="16" fill="#94a3b8">Teaching diagram · sagittal</text></svg>`,
+  // Lower extremity arterial tree with naming landmarks
+  'le-arteries': () => `<svg viewBox="0 0 900 680" width="100%" height="100%">
+      <g stroke="#e11d48" stroke-linecap="round" fill="none">
+        <path class="draw" data-at=".03" data-len-t=".12" d="M 450 20 L 450 90" stroke-width="18"/>
+        <path class="draw" data-at=".06" data-len-t=".1" d="M 450 90 L 360 140" stroke-width="12"/>
+        <path class="draw" data-at=".08" data-len-t=".15" d="M 450 90 L 470 200 L 470 260" stroke-width="16"/>
+        <path class="draw" data-at=".3" data-len-t=".12" d="M 470 260 L 400 360" stroke-width="12"/>
+        <path class="draw" data-at=".32" data-len-t=".2" d="M 470 260 L 500 440 L 500 500" stroke-width="14"/>
+        <path class="draw" data-at=".6" data-len-t=".12" d="M 500 500 L 590 590 L 610 660" stroke-width="10"/>
+        <path class="draw" data-at=".68" data-len-t=".1" d="M 500 500 L 480 560" stroke-width="12"/>
+        <path class="draw" data-at=".74" data-len-t=".1" d="M 480 560 L 420 660 M 480 560 L 500 660" stroke-width="9"/>
+      </g>
+      <g font-size="20" font-weight="800" fill="#0E1726">
+        <text class="fx" data-at=".03" x="470" y="45">Common iliac</text>
+        <text class="fx" data-at=".06" x="180" y="140">Internal iliac</text>
+        <text class="fx" data-at=".08" x="490" y="160">External iliac</text>
+        <text class="fx" data-at=".18" x="490" y="245">CFA</text>
+        <text class="fx" data-at=".3" x="160" y="365">Profunda (posterolateral)</text>
+        <text class="fx" data-at=".34" x="520" y="360">Femoral (SFA), adductor canal</text>
+        <text class="fx" data-at=".5" x="520" y="500">Popliteal</text>
+        <text class="fx" data-at=".6" x="620" y="590">Anterior tibial → DP</text>
+        <text class="fx" data-at=".68" x="250" y="560">Tibioperoneal trunk</text>
+        <text class="fx" data-at=".74" x="230" y="660">Posterior tibial</text>
+        <text class="fx" data-at=".74" x="515" y="660">Peroneal</text>
+      </g>
+      <g class="fx" data-at=".15"><line x1="330" y1="215" x2="620" y2="215" stroke="#64748b" stroke-width="3" stroke-dasharray="10 7"/><text x="630" y="221" font-size="17" font-weight="700" fill="#64748b">inguinal ligament</text></g>
+      <g class="fx" data-at=".45"><line x1="360" y1="455" x2="640" y2="455" stroke="#64748b" stroke-width="3" stroke-dasharray="10 7"/><text x="650" y="461" font-size="17" font-weight="700" fill="#64748b">adductor hiatus</text></g>
     </svg>`,
   // TCD windows on a head outline
   tcd: () => `<svg viewBox="0 0 900 680" width="100%" height="100%">

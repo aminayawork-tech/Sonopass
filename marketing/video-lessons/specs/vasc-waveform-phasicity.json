@@ -1,0 +1,173 @@
+{
+ "id": "vasc-waveform-phasicity",
+ "crumb": "RVT · Module 2 · Lesson 3",
+ "segments": [
+  {
+   "say": "Triphasic, biphasic and monophasic waveforms. Waveform shape is your first clue to disease above or below where you're sampling.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Arterial hemodynamics",
+    "title": "Triphasic, biphasic <br>*and monophasic*",
+    "points": [
+     "The normal resting waveform",
+     "When monophasic is normal",
+     "Current consensus terms"
+    ]
+   }
+  },
+  {
+   "say": "A normal resting peripheral artery feeds a high-resistance bed, so it's multiphasic, or triphasic: a sharp upstroke and peak, a brief early diastolic reversal from reflected waves, and a small late forward component.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Normal resting artery",
+    "title": "Triphasic, *high resistance*",
+    "leftWidth": 560,
+    "items": [
+     {
+      "text": "Sharp **upstroke and peak**",
+      "at": 0.05
+     },
+     {
+      "text": "Brief **early diastolic reversal**",
+      "at": 0.35
+     },
+     {
+      "text": "Small **late forward** flow",
+      "at": 0.65
+     }
+    ],
+    "panel": {
+     "kind": "wave",
+     "wave": "triphasic",
+     "baseline": "mid",
+     "label": "Common femoral · PW Doppler",
+     "sub": "Resting",
+     "height": 560,
+     "at": 0.05,
+     "tags": [
+      {
+       "text": "Reversal",
+       "x": 360,
+       "y": 330,
+       "at": 0.4,
+       "bg": "#2563eb"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Biphasic waveforms keep the reversal but lose the late forward phase, which can be normal in older, stiffer arteries. Monophasic flows in one direction only. It can be low resistance, with continuous diastolic flow, or high resistance, with little or no diastolic flow, just before an occlusion.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Phasicity",
+    "title": "Three to *one*",
+    "panel": {
+     "kind": "stages",
+     "items": [
+      {
+       "label": "Biphasic",
+       "wave": "biphasic",
+       "title": "Biphasic",
+       "sub": "Can be normal in older patients",
+       "at": 0.05
+      },
+      {
+       "label": "Monophasic",
+       "wave": "mono-low",
+       "baseline": "low",
+       "title": "Monophasic, low resistance",
+       "sub": "Distal to disease, exercise, heat",
+       "at": 0.35
+      },
+      {
+       "label": "Monophasic",
+       "wave": "mono-high",
+       "baseline": "low",
+       "title": "Monophasic, high resistance",
+       "sub": "Just proximal to an occlusion",
+       "at": 0.7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Low-resistance monophasic flow appears distal to significant disease, but also after exercise, with warming, infection, or vasodilating drugs. That's why the 2020 consensus asks you to describe flow direction, resistance and upstroke, not just count phases.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "2020 SVM / SVU consensus",
+    "title": "Describe it *three ways*",
+    "items": [
+     {
+      "text": "Low-resistance monophasic: disease **or exercise, heat, infection, drugs**",
+      "at": 0.04
+     }
+    ],
+    "panel": {
+     "kind": "cards",
+     "items": [
+      {
+       "eyebrow": "Direction",
+       "text": "Multiphasic or *monophasic*",
+       "at": 0.45
+      },
+      {
+       "eyebrow": "Resistance",
+       "text": "High or *low*",
+       "at": 0.58
+      },
+      {
+       "eyebrow": "Upstroke",
+       "text": "Normal or *prolonged*",
+       "at": 0.7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "The traps. Monophasic doesn't always mean disease; exercise, heat, inflammation and fistulas lower resistance in a healthy limb. A multiphasic signal with a slow upstroke still suggests proximal disease. And always compare limbs at the same level.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "tone": "amber",
+    "title": "Look at the *upstroke*",
+    "leftWidth": 1100,
+    "items": [
+     {
+      "text": "Monophasic ≠ always disease (**exercise, heat, fistula**)",
+      "n": "!",
+      "at": 0.04
+     },
+     {
+      "text": "Multiphasic + **slow upstroke** → proximal disease",
+      "n": "!",
+      "at": 0.45
+     },
+     {
+      "text": "Compare limbs at the **same level**",
+      "n": "!",
+      "at": 0.75
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here's the line to remember. Describe direction, resistance and upstroke, not just the number of phases.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Direction · resistance · upstroke.",
+     "Not just the number of phases."
+    ]
+   }
+  },
+  {
+   "say": "Now try the three-question quick check below this video.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

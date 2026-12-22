@@ -1,23 +1,217 @@
 {
-  "id": "vasc-carotid-stenosis",
-  "crumb": "RVT · Module 1 · Lesson 3",
-  "segments": [
-    {"say": "Grading carotid stenosis. This is the most heavily tested topic in the cerebrovascular section, because these numbers drive decisions about surgery and stenting.",
-     "scene": {"type": "title", "eyebrow": "Mini lesson · Cerebrovascular", "title": "Grading <br>*carotid stenosis*", "points": ["The SRU consensus criteria", "Near occlusion and occlusion", "When one number misleads you"]}},
-    {"say": "The 2003 Society of Radiologists in Ultrasound consensus grades internal carotid stenosis by diameter reduction, using the NASCET method. ICA peak systolic velocity is the primary parameter. The ICA to CCA peak systolic velocity ratio, and the ICA end-diastolic velocity, are supporting parameters.",
-     "scene": {"type": "split", "eyebrow": "SRU consensus, 2003", "title": "One primary, *two supporting*", "items": [{"text": "Graded by **diameter reduction** (NASCET method)", "at": 0.05}, {"text": "Primary: **ICA PSV**", "at": 0.45}, {"text": "Supporting: **ICA/CCA ratio** and **ICA EDV**", "at": 0.65}],
-      "panel": {"kind": "wave", "wave": "stenotic", "label": "ICA · PW Doppler", "sub": "Where to measure", "height": 560, "at": 0.4, "tags": [{"text": "PSV: primary", "x": 300, "y": 90, "at": 0.55}, {"text": "EDV: supporting", "x": 130, "y": 300, "at": 0.8, "bg": "#2ea873"}]}}},
-    {"say": "Normal: peak systolic velocity below one hundred twenty-five centimeters per second, with no visible plaque. Less than fifty percent: still below one twenty-five, but with visible plaque. Fifty to sixty-nine percent: one twenty-five to two thirty, a ratio of two to four, and end-diastolic velocity of forty to one hundred. Seventy percent or more: above two thirty, a ratio above four, and end-diastolic velocity above one hundred.",
-     "scene": {"type": "full", "eyebrow": "The criteria", "title": "Know these *cold*", "panel": {"kind": "table", "cols": ["Stenosis", "ICA PSV (cm/s)", "ICA/CCA ratio", "ICA EDV (cm/s)"], "rowAt": [0.03, 0.22, 0.4, 0.72],
-      "rows": [{"cells": ["Normal", "< 125, no plaque", "< 2.0", "< 40"]}, {"cells": ["< 50%", "< 125, **plaque seen**", "< 2.0", "< 40"]}, {"cells": ["50–69%", "**125–230**", "**2.0–4.0**", "**40–100**"], "hl": "#FFF8EB"}, {"cells": ["≥ 70% (not near occlusion)", "**> 230**", "**> 4.0**", "**> 100**"], "hl": "#FDECEC"}],
-      "note": "SRU consensus 2003. Many labs validate their own thresholds.", "noteAt": 0.9}}},
-    {"say": "Near occlusion is different. Velocities may be high, low, or even undetectable, so the diagnosis rests on a markedly narrowed color lumen, the string sign. Total occlusion means no detectable patent lumen and no flow. Many labs validate their own thresholds, and some add tiers, like end-diastolic velocity above one forty for eighty percent or more.",
-     "scene": {"type": "split", "eyebrow": "Near occlusion vs occlusion", "title": "When velocities *stop helping*", "items": [{"text": "Near occlusion: velocities **high, low or absent**", "at": 0.04}, {"text": "Diagnosis: threadlike color lumen, the **string sign**", "at": 0.2}, {"text": "Occlusion: **no lumen, no flow**", "at": 0.42}, {"text": "Some labs add tiers, e.g. **EDV > 140 → ≥ 80%**", "at": 0.66}],
-      "panel": {"kind": "wave", "wave": "stringsign", "label": "Distal ICA · near occlusion", "sub": "String sign", "height": 560, "at": 0.15, "tags": [{"text": "Low, blunted flow", "x": 340, "y": 280, "at": 0.3, "bg": "#e11d48"}]}}},
-    {"say": "The key trap is relying on one number. A contralateral occlusion raises velocities on the open side, and overestimates disease. Low cardiac output, a proximal common carotid stenosis, or tandem distal disease lower them. The ICA to CCA ratio corrects for many of these systemic effects. And remember: near occlusion is where velocities fall as the lumen tightens. A low velocity with a threadlike lumen is critical, not reassuring.",
-     "scene": {"type": "split", "eyebrow": "Exam traps", "tone": "amber", "title": "Never trust *one number*", "leftWidth": 1100, "items": [{"text": "Contralateral occlusion → velocities **too high** (overestimates)", "n": "!", "at": 0.1}, {"text": "Low output · proximal CCA stenosis · tandem disease → velocities **too low**", "n": "!", "at": 0.3}, {"text": "The **ICA/CCA ratio** corrects for many systemic effects", "n": "✓", "at": 0.55}, {"text": "Low PSV + threadlike lumen = **near occlusion**, critical", "n": "!", "at": 0.75}]}},
-    {"say": "Here's the line to remember. One twenty-five, two thirty. Ratio two and four. End-diastolic velocity forty and one hundred.",
-     "scene": {"type": "pearl", "lines": ["PSV: 125 · 230", "Ratio: 2 · 4", "EDV: 40 · 100"]}},
-    {"say": "Now try the three-question quick check below this video.", "scene": {"type": "outro"}}
-  ]
+ "id": "vasc-carotid-stenosis",
+ "crumb": "RVT · Module 1 · Lesson 3",
+ "segments": [
+  {
+   "say": "Grading carotid stenosis. This is the most heavily tested topic in the cerebrovascular section, because these numbers drive decisions about surgery and stenting.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Cerebrovascular",
+    "title": "Grading <br>*carotid stenosis*",
+    "points": [
+     "The SRU consensus criteria",
+     "Near occlusion and occlusion",
+     "When one number misleads you"
+    ]
+   }
+  },
+  {
+   "say": "The 2003 Society of Radiologists in Ultrasound consensus grades internal carotid stenosis by diameter reduction, using the NASCET method. ICA peak systolic velocity is the primary parameter. The ICA to CCA peak systolic velocity ratio, and the ICA end-diastolic velocity, are supporting parameters.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "SRU consensus, 2003",
+    "title": "One primary, *two supporting*",
+    "items": [
+     {
+      "text": "Graded by **diameter reduction** (NASCET method)",
+      "at": 0.05
+     },
+     {
+      "text": "Primary: **ICA PSV**",
+      "at": 0.45
+     },
+     {
+      "text": "Supporting: **ICA/CCA ratio** and **ICA EDV**",
+      "at": 0.65
+     }
+    ],
+    "panel": {
+     "kind": "wave",
+     "wave": "stenotic",
+     "label": "ICA · PW Doppler",
+     "sub": "Where to measure",
+     "height": 560,
+     "at": 0.4,
+     "tags": [
+      {
+       "text": "PSV: primary",
+       "x": 300,
+       "y": 90,
+       "at": 0.55
+      },
+      {
+       "text": "EDV: supporting",
+       "x": 130,
+       "y": 300,
+       "at": 0.8,
+       "bg": "#2ea873"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Normal: peak systolic velocity below one hundred twenty-five centimeters per second, with no visible plaque. Less than fifty percent: still below one twenty-five, but with visible plaque. Fifty to sixty-nine percent: one twenty-five to two thirty, a ratio of two to four, and end-diastolic velocity of forty to one hundred. Seventy percent or more: above two thirty, a ratio above four, and end-diastolic velocity above one hundred.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "The criteria",
+    "title": "Know these *cold*",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Stenosis",
+      "ICA PSV (cm/s)",
+      "ICA/CCA ratio",
+      "ICA EDV (cm/s)"
+     ],
+     "rowAt": [
+      0.03,
+      0.22,
+      0.4,
+      0.72
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Normal",
+        "< 125, no plaque",
+        "< 2.0",
+        "< 40"
+       ]
+      },
+      {
+       "cells": [
+        "< 50%",
+        "< 125, **plaque seen**",
+        "< 2.0",
+        "< 40"
+       ]
+      },
+      {
+       "cells": [
+        "50–69%",
+        "**125–230**",
+        "**2.0–4.0**",
+        "**40–100**"
+       ],
+       "hl": "#FFF8EB"
+      },
+      {
+       "cells": [
+        "≥ 70% (not near occlusion)",
+        "**> 230**",
+        "**> 4.0**",
+        "**> 100**"
+       ],
+       "hl": "#FDECEC"
+      }
+     ],
+     "note": "SRU consensus 2003. Many labs validate their own thresholds.",
+     "noteAt": 0.9
+    }
+   }
+  },
+  {
+   "say": "Near occlusion is different. Velocities may be high, low, or even undetectable, so the diagnosis rests on a markedly narrowed color lumen, the string sign. Total occlusion means no detectable patent lumen and no flow. Many labs validate their own thresholds, and some add tiers, like end-diastolic velocity above one forty for eighty percent or more.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Near occlusion vs occlusion",
+    "title": "When velocities *stop helping*",
+    "items": [
+     {
+      "text": "Near occlusion: velocities **high, low or absent**",
+      "at": 0.04
+     },
+     {
+      "text": "Diagnosis: threadlike color lumen, the **string sign**",
+      "at": 0.2
+     },
+     {
+      "text": "Occlusion: **no lumen, no flow**",
+      "at": 0.42
+     },
+     {
+      "text": "Some labs add tiers, e.g. **EDV > 140 → ≥ 80%**",
+      "at": 0.66
+     }
+    ],
+    "panel": {
+     "kind": "wave",
+     "wave": "stringsign",
+     "label": "Distal ICA · near occlusion",
+     "sub": "String sign",
+     "height": 560,
+     "at": 0.15,
+     "tags": [
+      {
+       "text": "Low, blunted flow",
+       "x": 340,
+       "y": 280,
+       "at": 0.3,
+       "bg": "#e11d48"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "The key trap is relying on one number. A contralateral occlusion raises velocities on the open side, and overestimates disease. Low cardiac output, a proximal common carotid stenosis, or tandem distal disease lower them. The ICA to CCA ratio corrects for many of these systemic effects. And remember: near occlusion is where velocities fall as the lumen tightens. A low velocity with a threadlike lumen is critical, not reassuring.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "tone": "amber",
+    "title": "Never trust *one number*",
+    "leftWidth": 1100,
+    "items": [
+     {
+      "text": "Contralateral occlusion → velocities **too high** (overestimates)",
+      "n": "!",
+      "at": 0.1
+     },
+     {
+      "text": "Low output · proximal CCA stenosis · tandem disease → velocities **too low**",
+      "n": "!",
+      "at": 0.3
+     },
+     {
+      "text": "The **ICA/CCA ratio** corrects for many systemic effects",
+      "n": "✓",
+      "at": 0.55
+     },
+     {
+      "text": "Low PSV + threadlike lumen = **near occlusion**, critical",
+      "n": "!",
+      "at": 0.75
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here's the line to remember. One twenty-five, two thirty. Ratio two and four. End-diastolic velocity forty and one hundred.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "PSV: 125 · 230",
+     "Ratio: 2 · 4",
+     "EDV: 40 · 100"
+    ]
+   }
+  },
+  {
+   "say": "Now try the three-question quick check below this video.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
 }

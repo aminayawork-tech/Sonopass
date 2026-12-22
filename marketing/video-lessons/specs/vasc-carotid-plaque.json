@@ -1,23 +1,183 @@
 {
-  "id": "vasc-carotid-plaque",
-  "crumb": "RVT · Module 1 · Lesson 4",
-  "segments": [
-    {"say": "Plaque, intima-media thickness and dissection. Dark and soft is dangerous, bright and shadowed is old, and a flapping line in a young neck is a different story.",
-     "scene": {"type": "title", "eyebrow": "Mini lesson · Cerebrovascular", "title": "Plaque, IMT <br>*and dissection*", "points": ["Describing plaque", "Measuring intima-media thickness", "Recognizing dissection"]}},
-    {"say": "Plaque is a focal wall thickening that protrudes into the lumen, often defined as at least one and a half millimeters, or fifty percent thicker than the surrounding wall. Describe its location, length, echogenicity, texture and surface. Hypoechoic plaque suggests lipid or hemorrhage and is more likely to be unstable. Echogenic or calcified plaque casts acoustic shadows. And an ulcer crater is usually two millimeters deep or more.",
-     "scene": {"type": "split", "eyebrow": "Plaque", "title": "Describe it *five ways*", "leftWidth": 620, "chips": [{"text": "Location", "at": 0.22}, {"text": "Length", "at": 0.25}, {"text": "Echogenicity", "at": 0.28}, {"text": "Texture", "at": 0.31}, {"text": "Surface", "at": 0.34}],
-      "items": [{"text": "Plaque: **≥ 1.5 mm** or **50%** thicker than the wall", "at": 0.03}, {"text": "Ulcer crater: usually **≥ 2 mm** deep", "at": 0.85}],
-      "panel": {"kind": "svg", "diagram": "plaque", "height": 640}}},
-    {"say": "Intima-media thickness is measured on the far wall of the distal common carotid, about one centimeter below the bulb, at end diastole. Measure from the leading edge of the lumen-intima interface to the leading edge of the media-adventitia interface. Values are compared with age and sex percentiles, though routine IMT for risk prediction is no longer widely recommended.",
-     "scene": {"type": "split", "eyebrow": "Intima-media thickness", "title": "Far wall, *leading edges*", "leftWidth": 560, "items": [{"text": "**Far wall**, distal CCA", "at": 0.04}, {"text": "About **1 cm below the bulb**", "at": 0.12}, {"text": "At **end diastole**", "at": 0.2}, {"text": "Compared with **age and sex** percentiles", "at": 0.72}],
-      "panel": {"kind": "svg", "diagram": "imt", "height": 640}}},
-    {"say": "Dissection shows an intimal flap, true and false lumens, or an intramural hematoma. Often you'll see a smooth, tapering internal carotid narrowing that starts beyond the bulb. Proximal flow may be high resistance, or bidirectional.",
-     "scene": {"type": "split", "eyebrow": "Dissection", "title": "A flap, two lumens, *a taper*", "leftWidth": 560, "items": [{"text": "**Intimal flap**, true and false lumens", "at": 0.04}, {"text": "Or an **intramural hematoma**", "at": 0.2}, {"text": "Smooth **tapering** ICA, beyond the bulb", "at": 0.38}, {"text": "Proximal flow: **high resistance** or **bidirectional**", "at": 0.7}],
-      "panel": {"kind": "svg", "diagram": "dissection", "height": 640}}},
-    {"say": "The traps. Plaque character matters, because hypoechoic, heterogeneous or ulcerated plaque is linked to stroke even when the stenosis is modest. Don't measure IMT on the near wall. Don't confuse a reverberation artifact with a flap. And don't call shadowing plaque an occlusion without looking for flow beyond the shadow. Dissection is a leading cause of stroke in young adults, often after minor neck trauma, and it usually spares the bulb, where atherosclerosis concentrates.",
-     "scene": {"type": "split", "eyebrow": "Exam traps", "tone": "amber", "title": "Character matters, *not just percent*", "leftWidth": 1150, "items": [{"text": "Hypoechoic · heterogeneous · ulcerated → **embolic risk**", "n": "!", "at": 0.04}, {"text": "IMT on the **near wall** → less accurate", "n": "!", "at": 0.25}, {"text": "**Reverberation** can mimic a flap", "n": "!", "at": 0.33}, {"text": "Shadowing plaque ≠ occlusion: **look beyond the shadow**", "n": "!", "at": 0.43}, {"text": "Young adult + neck pain + tapered ICA → **dissection** (spares the bulb)", "n": "!", "at": 0.66}]}},
-    {"say": "Here's the line to remember. IMT: far wall, distal common carotid, end diastole, leading edge to leading edge.",
-     "scene": {"type": "pearl", "lines": ["IMT: far wall, distal CCA,", "end diastole,", "leading edge to leading edge."]}},
-    {"say": "Now try the three-question quick check below this video.", "scene": {"type": "outro"}}
-  ]
+ "id": "vasc-carotid-plaque",
+ "crumb": "RVT · Module 1 · Lesson 4",
+ "segments": [
+  {
+   "say": "Plaque, intima-media thickness and dissection. Dark and soft is dangerous, bright and shadowed is old, and a flapping line in a young neck is a different story.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Cerebrovascular",
+    "title": "Plaque, IMT <br>*and dissection*",
+    "points": [
+     "Describing plaque",
+     "Measuring intima-media thickness",
+     "Recognizing dissection"
+    ]
+   }
+  },
+  {
+   "say": "Plaque is a focal wall thickening that protrudes into the lumen, often defined as at least one and a half millimeters, or fifty percent thicker than the surrounding wall. Describe its location, length, echogenicity, texture and surface. Hypoechoic plaque suggests lipid or hemorrhage and is more likely to be unstable. Echogenic or calcified plaque casts acoustic shadows. And an ulcer crater is usually two millimeters deep or more.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Plaque",
+    "title": "Describe it *five ways*",
+    "leftWidth": 620,
+    "chips": [
+     {
+      "text": "Location",
+      "at": 0.22
+     },
+     {
+      "text": "Length",
+      "at": 0.25
+     },
+     {
+      "text": "Echogenicity",
+      "at": 0.28
+     },
+     {
+      "text": "Texture",
+      "at": 0.31
+     },
+     {
+      "text": "Surface",
+      "at": 0.34
+     }
+    ],
+    "items": [
+     {
+      "text": "Plaque: **≥ 1.5 mm** or **50%** thicker than the wall",
+      "at": 0.03
+     },
+     {
+      "text": "Ulcer crater: usually **≥ 2 mm** deep",
+      "at": 0.85
+     }
+    ],
+    "panel": {
+     "kind": "svg",
+     "diagram": "plaque",
+     "height": 640
+    }
+   }
+  },
+  {
+   "say": "Intima-media thickness is measured on the far wall of the distal common carotid, about one centimeter below the bulb, at end diastole. Measure from the leading edge of the lumen-intima interface to the leading edge of the media-adventitia interface. Values are compared with age and sex percentiles, though routine IMT for risk prediction is no longer widely recommended.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Intima-media thickness",
+    "title": "Far wall, *leading edges*",
+    "leftWidth": 560,
+    "items": [
+     {
+      "text": "**Far wall**, distal CCA",
+      "at": 0.04
+     },
+     {
+      "text": "About **1 cm below the bulb**",
+      "at": 0.12
+     },
+     {
+      "text": "At **end diastole**",
+      "at": 0.2
+     },
+     {
+      "text": "Compared with **age and sex** percentiles",
+      "at": 0.72
+     }
+    ],
+    "panel": {
+     "kind": "svg",
+     "diagram": "imt",
+     "height": 640
+    }
+   }
+  },
+  {
+   "say": "Dissection shows an intimal flap, true and false lumens, or an intramural hematoma. Often you'll see a smooth, tapering internal carotid narrowing that starts beyond the bulb. Proximal flow may be high resistance, or bidirectional.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Dissection",
+    "title": "A flap, two lumens, *a taper*",
+    "leftWidth": 560,
+    "items": [
+     {
+      "text": "**Intimal flap**, true and false lumens",
+      "at": 0.04
+     },
+     {
+      "text": "Or an **intramural hematoma**",
+      "at": 0.2
+     },
+     {
+      "text": "Smooth **tapering** ICA, beyond the bulb",
+      "at": 0.38
+     },
+     {
+      "text": "Proximal flow: **high resistance** or **bidirectional**",
+      "at": 0.7
+     }
+    ],
+    "panel": {
+     "kind": "svg",
+     "diagram": "dissection",
+     "height": 640
+    }
+   }
+  },
+  {
+   "say": "The traps. Plaque character matters, because hypoechoic, heterogeneous or ulcerated plaque is linked to stroke even when the stenosis is modest. Don't measure IMT on the near wall. Don't confuse a reverberation artifact with a flap. And don't call shadowing plaque an occlusion without looking for flow beyond the shadow. Dissection is a leading cause of stroke in young adults, often after minor neck trauma, and it usually spares the bulb, where atherosclerosis concentrates.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "tone": "amber",
+    "title": "Character matters, *not just percent*",
+    "leftWidth": 1150,
+    "items": [
+     {
+      "text": "Hypoechoic · heterogeneous · ulcerated → **embolic risk**",
+      "n": "!",
+      "at": 0.04
+     },
+     {
+      "text": "IMT on the **near wall** → less accurate",
+      "n": "!",
+      "at": 0.25
+     },
+     {
+      "text": "**Reverberation** can mimic a flap",
+      "n": "!",
+      "at": 0.33
+     },
+     {
+      "text": "Shadowing plaque ≠ occlusion: **look beyond the shadow**",
+      "n": "!",
+      "at": 0.43
+     },
+     {
+      "text": "Young adult + neck pain + tapered ICA → **dissection** (spares the bulb)",
+      "n": "!",
+      "at": 0.66
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here's the line to remember. IMT: far wall, distal common carotid, end diastole, leading edge to leading edge.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "IMT: far wall, distal CCA,",
+     "end diastole,",
+     "leading edge to leading edge."
+    ]
+   }
+  },
+  {
+   "say": "Now try the three-question quick check below this video.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
 }

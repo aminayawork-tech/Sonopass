@@ -1,0 +1,151 @@
+{
+ "id": "vasc-abd-aorta-branches",
+ "crumb": "RVT · Module 3 · Lesson 2",
+ "segments": [
+  {
+   "say": "The abdominal aorta and its visceral branches. This anatomy is the foundation of renal and mesenteric duplex.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Arterial anatomy",
+    "title": "Abdominal aorta <br>*and visceral branches*",
+    "points": [
+     "Levels and size",
+     "The branches in order",
+     "Variants and look-alikes"
+    ]
+   }
+  },
+  {
+   "say": "The aorta enters the abdomen at about T12, and bifurcates into the common iliac arteries at about L4, near the umbilicus. Normal diameter is under three centimeters, tapering as it goes down. The first anterior branch is the celiac axis, a short trunk that divides into the common hepatic, splenic and left gastric arteries. In transverse, that makes the seagull sign.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Sagittal view",
+    "title": "*Celiac* first",
+    "leftWidth": 560,
+    "items": [
+     {
+      "text": "Enters at **T12**, bifurcates at **L4**",
+      "at": 0.04
+     },
+     {
+      "text": "Normal diameter **< 3 cm**, tapering",
+      "at": 0.25
+     },
+     {
+      "text": "**Celiac**: hepatic · splenic · left gastric",
+      "at": 0.5
+     },
+     {
+      "text": "Transverse: the **seagull** sign",
+      "at": 0.78
+     }
+    ],
+    "panel": {
+     "kind": "svg",
+     "diagram": "abd-aorta",
+     "height": 660
+    }
+   }
+  },
+  {
+   "say": "About one centimeter below, the superior mesenteric artery arises and runs parallel and anterior to the aorta. The left renal vein crosses between the SMA and the aorta. The renal arteries arise laterally just below the SMA, and the right renal artery passes behind the IVC. The inferior mesenteric artery arises from the left anterior aorta at about L3.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "In order",
+    "title": "SMA, renals, *IMA*",
+    "leftWidth": 560,
+    "items": [
+     {
+      "text": "**SMA** ~1 cm below the celiac, runs parallel",
+      "at": 0.04
+     },
+     {
+      "text": "**Left renal vein** between SMA and aorta",
+      "at": 0.28
+     },
+     {
+      "text": "**Renals** lateral; right renal artery **behind the IVC**",
+      "at": 0.5
+     },
+     {
+      "text": "**IMA** left anterior, ~L3",
+      "at": 0.8
+     }
+    ],
+    "panel": {
+     "kind": "svg",
+     "diagram": "abd-aorta",
+     "height": 660
+    }
+   }
+  },
+  {
+   "say": "Variants include a replaced right hepatic artery coming off the SMA, and accessory renal arteries, found in roughly a quarter to a third of people.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Variants",
+    "title": "Expect *extras*",
+    "items": [
+     {
+      "text": "**Replaced right hepatic** from the SMA",
+      "at": 0.05
+     },
+     {
+      "text": "**Accessory renal arteries**: ~1 in 4 to 1 in 3 people",
+      "at": 0.4
+     }
+    ],
+    "panel": {
+     "kind": "card",
+     "eyebrow": "Why it matters",
+     "text": "A missed accessory renal artery can cause *renovascular hypertension*.",
+     "at": 0.6
+    }
+   }
+  },
+  {
+   "say": "The traps. Don't mistake a replaced hepatic or a large accessory renal artery for the main vessel. And know the look-alikes: compression of the left renal vein between the SMA and aorta is nutcracker, and compression of the celiac by the median arcuate ligament mimics true stenosis.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "tone": "amber",
+    "title": "Know the *look-alikes*",
+    "leftWidth": 1100,
+    "items": [
+     {
+      "text": "Replaced hepatic or accessory renal ≠ **main vessel**",
+      "n": "!",
+      "at": 0.04
+     },
+     {
+      "text": "Left renal vein squeezed by SMA and aorta: **nutcracker**",
+      "n": "!",
+      "at": 0.35
+     },
+     {
+      "text": "Celiac squeezed by the **median arcuate ligament**",
+      "n": "!",
+      "at": 0.65
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here's the line to remember. Celiac first, SMA second, renals just below, IMA on the left near L3.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Celiac first, SMA second,",
+     "renals just below,",
+     "IMA on the left near L3."
+    ]
+   }
+  },
+  {
+   "say": "Now try the three-question quick check below this video.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

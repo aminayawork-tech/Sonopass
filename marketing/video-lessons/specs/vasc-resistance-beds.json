@@ -1,0 +1,180 @@
+{
+ "id": "vasc-resistance-beds",
+ "crumb": "RVT · Module 2 · Lesson 5",
+ "segments": [
+  {
+   "say": "High and low resistance vascular beds. Know what each vessel should look like, and the wrong signal jumps out at you.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Arterial hemodynamics",
+    "title": "High- and low-<br>*resistance beds*",
+    "points": [
+     "Which vessels are low resistance",
+     "How physiology changes it",
+     "Externalized and internalized"
+    ]
+   }
+  },
+  {
+   "say": "Organs that need constant blood flow are low-resistance beds, with continuous forward diastolic flow: the internal carotid and vertebral arteries, the renal, hepatic and splenic arteries, the celiac, and the SMA after a meal. High-resistance beds show sharp peaks with little diastolic flow, or early reversal: the external carotid, resting limb arteries, the fasting SMA, and the infrarenal aorta.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Know them cold",
+    "title": "Low vs *high*",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Low resistance (continuous diastolic flow)",
+      "High resistance (little or reversed)"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "ICA · vertebral",
+        "ECA"
+       ]
+      },
+      {
+       "cells": [
+        "Renal · hepatic · splenic",
+        "Resting limb arteries"
+       ]
+      },
+      {
+       "cells": [
+        "**Celiac** (always)",
+        "**Fasting** SMA"
+       ]
+      },
+      {
+       "cells": [
+        "**Fed** SMA",
+        "Infrarenal aorta"
+       ]
+      }
+     ],
+     "rowAt": [
+      0.05,
+      0.25,
+      0.4,
+      0.6
+     ]
+    }
+   }
+  },
+  {
+   "say": "Physiology changes resistance. A meal lowers SMA resistance, roughly doubling diastolic velocity. Exercise, heat and inflammation lower limb resistance, and cold raises it. The resistive index measures this: peak systolic minus end diastolic, divided by peak systolic. Normal adult renal RI is below about point seven.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "The SMA before and after a meal",
+    "title": "Resistance *changes*",
+    "panel": {
+     "kind": "stages",
+     "items": [
+      {
+       "label": "SMA",
+       "wave": "sma-fasting",
+       "baseline": "mid",
+       "title": "Fasting",
+       "sub": "High resistance, can reverse",
+       "at": 0.05
+      },
+      {
+       "label": "SMA",
+       "wave": "sma-fed",
+       "baseline": "low",
+       "title": "After a meal",
+       "sub": "Low resistance, diastole ~doubles",
+       "at": 0.3
+      },
+      {
+       "label": "Renal",
+       "wave": "renal",
+       "baseline": "low",
+       "title": "Renal, RI < ~0.70",
+       "sub": "RI = (PSV − EDV) ÷ PSV",
+       "at": 0.65
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Distal obstruction raises the resistance you see upstream. So an internal carotid feeding an occluded distal segment can look like an external carotid. That's called externalized. And an external carotid acting as a collateral to an occluded internal carotid can gain diastolic flow. That's internalized.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Wrong signal in the wrong vessel",
+    "title": "*Externalized* vs internalized",
+    "items": [
+     {
+      "text": "Distal obstruction → **higher resistance** upstream",
+      "at": 0.04
+     }
+    ],
+    "panel": {
+     "kind": "cards",
+     "items": [
+      {
+       "eyebrow": "Externalized ICA",
+       "text": "Distal occlusion makes the ICA look like an *ECA*",
+       "at": 0.35
+      },
+      {
+       "eyebrow": "Internalized ECA",
+       "text": "ECA as collateral gains *diastolic flow*",
+       "at": 0.7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "The traps. Don't call a fasting SMA abnormal because diastolic flow is low. The celiac stays low resistance, fasting or fed, because it supplies the liver and spleen. High resistance in a normally low-resistance vessel suggests distal obstruction. Low resistance in a normally high-resistance vessel suggests vasodilation, inflammation, or a fistula.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "tone": "amber",
+    "title": "Expect the *right* pattern",
+    "leftWidth": 1100,
+    "items": [
+     {
+      "text": "Fasting SMA with low diastole is **normal**",
+      "n": "!",
+      "at": 0.04
+     },
+     {
+      "text": "Celiac stays **low resistance**, fasting or fed",
+      "n": "!",
+      "at": 0.22
+     },
+     {
+      "text": "Unexpected high resistance → **distal obstruction**",
+      "n": "!",
+      "at": 0.45
+     },
+     {
+      "text": "Unexpected low resistance → **vasodilation, inflammation, fistula**",
+      "n": "!",
+      "at": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here's the line to remember. Celiac always low. SMA low only after eating.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Celiac always low.",
+     "SMA low only after eating."
+    ]
+   }
+  },
+  {
+   "say": "Now try the three-question quick check below this video.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

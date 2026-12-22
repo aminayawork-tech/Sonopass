@@ -1,0 +1,178 @@
+{
+ "id": "vasc-tardus-parvus",
+ "crumb": "RVT · Module 2 · Lesson 4",
+ "segments": [
+  {
+   "say": "Proximal disease and the tardus parvus waveform. This waveform lets you find disease you can't even see.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Arterial hemodynamics",
+    "title": "Tardus parvus <br>*and proximal disease*",
+    "points": [
+     "What tardus parvus looks like",
+     "Locating the lesion",
+     "The bilateral trap"
+    ]
+   }
+  },
+  {
+   "say": "Tardus means slow, and parvus means small. The waveform has a delayed upstroke, a rounded, low peak, and relatively preserved diastolic flow, because the downstream bed dilates to compensate. It appears distal to a significant stenosis or occlusion.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Tardus parvus",
+    "title": "Slow and *small*",
+    "leftWidth": 560,
+    "items": [
+     {
+      "text": "**Delayed** upstroke (long acceleration time)",
+      "at": 0.1
+     },
+     {
+      "text": "**Rounded, low** peak",
+      "at": 0.35
+     },
+     {
+      "text": "**Preserved** diastolic flow",
+      "at": 0.55
+     },
+     {
+      "text": "Found **downstream** of the lesion",
+      "at": 0.78
+     }
+    ],
+    "panel": {
+     "kind": "wave",
+     "wave": "tardus",
+     "label": "Distal artery · PW Doppler",
+     "sub": "Tardus parvus",
+     "height": 560,
+     "at": 0.08,
+     "tags": [
+      {
+       "text": "Slow upstroke",
+       "x": 120,
+       "y": 250,
+       "at": 0.2,
+       "bg": "#2563eb"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "In the legs, a dampened common femoral waveform points to aortoiliac inflow disease. A normal femoral with a dampened popliteal points to femoral disease in between. In the kidneys, an acceleration time over about seventy to one hundred milliseconds in segmental arteries suggests main renal artery stenosis.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Where's the lesion?",
+    "title": "Look *upstream*",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Finding",
+      "Points to"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Dampened **common femoral**",
+        "**Aortoiliac** (inflow) disease"
+       ]
+      },
+      {
+       "cells": [
+        "Normal femoral, dampened **popliteal**",
+        "**Femoral** disease between them"
+       ]
+      },
+      {
+       "cells": [
+        "Renal segmental AT **> ~70–100 ms**",
+        "**Main renal artery** stenosis"
+       ],
+       "hl": "#EEF9F3"
+      }
+     ],
+     "rowAt": [
+      0.05,
+      0.35,
+      0.65
+     ],
+     "note": "Acceleration-time thresholds vary by lab.",
+     "noteAt": 0.85
+    }
+   }
+  },
+  {
+   "say": "If both carotids show tardus parvus, think aortic valve stenosis, or low cardiac output, not local carotid disease. And just before an occlusion, you get the opposite: a high-resistance, low-velocity thump with little or no diastolic flow.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Bilateral and proximal",
+    "title": "Two patterns to *recognize*",
+    "panel": {
+     "kind": "stages",
+     "items": [
+      {
+       "label": "Both carotids",
+       "wave": "tardus",
+       "baseline": "low",
+       "title": "Bilateral tardus parvus",
+       "sub": "Aortic stenosis or low output",
+       "at": 0.05
+      },
+      {
+       "label": "Before an occlusion",
+       "wave": "mono-high",
+       "baseline": "low",
+       "title": "High-resistance thump",
+       "sub": "Little or no diastolic flow",
+       "at": 0.55
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "The traps. The abnormal waveform is downstream of the problem. Symmetric dampening points upstream, to the heart or aorta. And don't let poor technique fool you: high angles and heavy wall filters can blunt peaks too.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "tone": "amber",
+    "title": "The bad waveform is *downstream*",
+    "leftWidth": 1100,
+    "items": [
+     {
+      "text": "Abnormal waveform is **distal** to the lesion",
+      "n": "!",
+      "at": 0.04
+     },
+     {
+      "text": "Both sides dampened → think **heart or aorta**",
+      "n": "!",
+      "at": 0.3
+     },
+     {
+      "text": "High angle · heavy wall filter → **fake dampening**",
+      "n": "!",
+      "at": 0.62
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here's the line to remember. The bad waveform is downstream; look upstream for the lesion.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "The bad waveform is downstream.",
+     "Look upstream for the lesion."
+    ]
+   }
+  },
+  {
+   "say": "Now try the three-question quick check below this video.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

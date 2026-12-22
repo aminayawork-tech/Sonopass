@@ -1,0 +1,172 @@
+{
+ "id": "vasc-flow-patterns",
+ "crumb": "RVT · Module 2 · Lesson 2",
+ "segments": [
+  {
+   "say": "Laminar, disturbed and turbulent flow. Knowing the difference keeps you from calling normal flow disease.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Arterial hemodynamics",
+    "title": "Laminar, disturbed <br>*and turbulent flow*",
+    "points": [
+     "Flow profiles",
+     "Disturbed vs turbulent",
+     "How turbulence looks on Doppler"
+    ]
+   }
+  },
+  {
+   "say": "Laminar flow moves in layers, fastest in the center and slowest at the wall. In small vessels and veins, the profile is parabolic. In large arteries in early systole, it's blunt, or plug-shaped, so most cells move at similar speeds, and the spectral window under the peak stays clear.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Laminar flow",
+    "title": "Plug vs *parabolic*",
+    "leftWidth": 600,
+    "items": [
+     {
+      "text": "Layers: fastest **center**, slowest **wall**",
+      "at": 0.04
+     },
+     {
+      "text": "Small vessels, veins: **parabolic**",
+      "at": 0.3
+     },
+     {
+      "text": "Large arteries, early systole: **plug**",
+      "at": 0.5
+     },
+     {
+      "text": "Plug flow keeps a **clear spectral window**",
+      "at": 0.75
+     }
+    ],
+    "panel": {
+     "kind": "svg",
+     "diagram": "profiles",
+     "height": 640
+    }
+   }
+  },
+  {
+   "say": "Disturbed flow departs from orderly layers without true chaos. You'll see it at bifurcations, curves and the carotid bulb. Turbulent flow is truly chaotic, with eddies moving in many directions at once. The Reynolds number predicts turbulence. It rises with higher velocity, a larger diameter, and lower viscosity, as in anemia.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Disturbed vs turbulent",
+    "title": "Normal disorder vs *chaos*",
+    "items": [
+     {
+      "text": "Disturbed: bifurcations, curves, **carotid bulb**",
+      "at": 0.04
+     },
+     {
+      "text": "Turbulent: **eddies in every direction**",
+      "at": 0.28
+     },
+     {
+      "text": "Reynolds number ↑ with **velocity, diameter**",
+      "at": 0.55
+     },
+     {
+      "text": "…and ↓ viscosity (**anemia**)",
+      "at": 0.75
+     }
+    ],
+    "panel": {
+     "kind": "card",
+     "eyebrow": "Reynolds number",
+     "text": "Re = density × velocity × diameter ÷ *viscosity*",
+     "sub": "Turbulence starts around 2000 in steady flow, lower in pulsatile blood.",
+     "at": 0.5
+    }
+   }
+  },
+  {
+   "say": "On Doppler, turbulence shows spectral broadening that fills the window, simultaneous forward and reverse flow, a color mosaic, and sometimes a bruit, or a palpable thrill.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "How turbulence looks",
+    "title": "A filled-in *window*",
+    "leftWidth": 560,
+    "items": [
+     {
+      "text": "**Spectral broadening** fills the window",
+      "at": 0.05
+     },
+     {
+      "text": "Forward **and** reverse at once",
+      "at": 0.3
+     },
+     {
+      "text": "Color **mosaic**",
+      "at": 0.5
+     },
+     {
+      "text": "**Bruit** or palpable **thrill**",
+      "at": 0.68
+     }
+    ],
+    "panel": {
+     "kind": "wave",
+     "wave": "jet",
+     "broad": true,
+     "label": "Post-stenotic · PW Doppler",
+     "sub": "Turbulent",
+     "height": 560,
+     "at": 0.08,
+     "tags": [
+      {
+       "text": "Window filled in",
+       "x": 300,
+       "y": 250,
+       "at": 0.3,
+       "bg": "#d97706"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "The traps. Disturbed flow at the bulb or a branch is normal, not turbulence from disease. Spectral broadening can also come from a large sample volume, high gain, or sampling near the wall. And anemia, high cardiac output and dialysis fistulas can cause turbulence without any stenosis.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "tone": "amber",
+    "title": "Not all broadening is *disease*",
+    "leftWidth": 1100,
+    "items": [
+     {
+      "text": "Bulb and branch disturbance is **normal**",
+      "n": "!",
+      "at": 0.04
+     },
+     {
+      "text": "Large gate · high gain · near the wall → **fake broadening**",
+      "n": "!",
+      "at": 0.28
+     },
+     {
+      "text": "Anemia · high output · fistula → turbulence **without stenosis**",
+      "n": "!",
+      "at": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here's the line to remember. Faster, wider, thinner blood: more likely turbulent.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Faster, wider, thinner blood:",
+     "more likely turbulent."
+    ]
+   }
+  },
+  {
+   "say": "Now try the three-question quick check below this video.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

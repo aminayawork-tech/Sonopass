@@ -1,0 +1,177 @@
+{
+ "id": "vasc-arch-ue-arteries",
+ "crumb": "RVT · Module 3 · Lesson 1",
+ "segments": [
+  {
+   "say": "The aortic arch and upper extremity arteries. These naming landmarks show up on almost every exam.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Arterial anatomy",
+    "title": "Aortic arch and <br>*upper extremity arteries*",
+    "points": [
+     "Arch branches and variants",
+     "Where each artery changes name",
+     "The palmar arches"
+    ]
+   }
+  },
+  {
+   "say": "The usual arch gives three branches, from right to left. First, the brachiocephalic, or innominate, trunk, which divides into the right subclavian and right common carotid. Then the left common carotid. Then the left subclavian.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Arch branches",
+    "title": "Three branches, *right to left*",
+    "leftWidth": 560,
+    "items": [
+     {
+      "text": "① **Brachiocephalic** → R subclavian + R CCA",
+      "at": 0.05
+     },
+     {
+      "text": "② **Left CCA**",
+      "at": 0.45
+     },
+     {
+      "text": "③ **Left subclavian**",
+      "at": 0.7
+     }
+    ],
+    "panel": {
+     "kind": "svg",
+     "diagram": "arch-ue",
+     "height": 660
+    }
+   }
+  },
+  {
+   "say": "Common variants: a shared origin of the innominate and left common carotid, often called a bovine arch; a left vertebral artery coming straight off the arch; and an aberrant right subclavian passing behind the esophagus. Subclavian branches include the vertebral, internal thoracic, thyrocervical and costocervical trunks.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Variants and branches",
+    "title": "Know the *variants*",
+    "items": [
+     {
+      "text": "**Bovine arch**: innominate + L CCA share an origin",
+      "at": 0.04
+     },
+     {
+      "text": "**Left vertebral** straight off the arch",
+      "at": 0.25
+     },
+     {
+      "text": "**Aberrant right subclavian** behind the esophagus",
+      "at": 0.4
+     }
+    ],
+    "panel": {
+     "kind": "card",
+     "eyebrow": "Subclavian branches",
+     "text": "Vertebral · internal thoracic · *thyrocervical* · costocervical",
+     "at": 0.65
+    }
+   }
+  },
+  {
+   "say": "Now the arm. The subclavian becomes the axillary at the lateral border of the first rib. The axillary becomes the brachial at the lower border of the teres major. And the brachial divides just below the elbow into the radial and ulnar arteries.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Name changes",
+    "title": "First rib, *teres major*",
+    "leftWidth": 560,
+    "items": [
+     {
+      "text": "Subclavian → **axillary** at the **lateral border of the 1st rib**",
+      "at": 0.04
+     },
+     {
+      "text": "Axillary → **brachial** at the **lower border of teres major**",
+      "at": 0.35
+     },
+     {
+      "text": "Brachial → **radial + ulnar** below the elbow",
+      "at": 0.7
+     }
+    ],
+    "panel": {
+     "kind": "svg",
+     "diagram": "arch-ue",
+     "height": 660
+    }
+   }
+  },
+  {
+   "say": "In the hand, the superficial palmar arch is supplied mainly by the ulnar artery, and the deep palmar arch mainly by the radial. Normal resting arm waveforms are multiphasic and high resistance.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "The hand",
+    "title": "Two *palmar arches*",
+    "items": [
+     {
+      "text": "Superficial arch: mainly **ulnar**",
+      "at": 0.05
+     },
+     {
+      "text": "Deep arch: mainly **radial**",
+      "at": 0.3
+     },
+     {
+      "text": "Resting arm: **multiphasic, high resistance**",
+      "at": 0.6
+     }
+    ],
+    "panel": {
+     "kind": "wave",
+     "wave": "triphasic",
+     "baseline": "mid",
+     "label": "Brachial · PW Doppler",
+     "sub": "Resting",
+     "height": 520,
+     "at": 0.55
+    }
+   }
+  },
+  {
+   "say": "The traps. Innominate disease can lower both the right arm pressure and right carotid flow. An incomplete palmar arch raises the risk of radial artery harvest or cannulation, which is why an Allen test or Doppler check is done first. And the subclavian passes between the anterior and middle scalenes, a key site for thoracic outlet compression.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "tone": "amber",
+    "title": "Landmarks *matter*",
+    "leftWidth": 1100,
+    "items": [
+     {
+      "text": "Innominate disease → **R arm pressure and R carotid** both affected",
+      "n": "!",
+      "at": 0.04
+     },
+     {
+      "text": "Incomplete palmar arch → check (**Allen test / Doppler**) before radial access",
+      "n": "!",
+      "at": 0.32
+     },
+     {
+      "text": "Subclavian between **anterior and middle scalenes**: thoracic outlet",
+      "n": "!",
+      "at": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here's the line to remember. First rib makes it axillary; teres major makes it brachial.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "First rib makes it axillary.",
+     "Teres major makes it brachial."
+    ]
+   }
+  },
+  {
+   "say": "Now try the three-question quick check below this video.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

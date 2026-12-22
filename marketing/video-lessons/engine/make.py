@@ -71,6 +71,7 @@ def main(lesson_id):
        '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'slow', '-crf', '21', '-pix_fmt', 'yuv420p',
        '-c:a', 'aac', '-b:a', '128k', '-ar', '44100', '-shortest', '-movflags', '+faststart', out)
     json.dump(durs, open(os.path.join(out_dir, f'{lesson_id}.durs.json'), 'w'))
+    sh('rm', '-rf', frames)  # frames are large; the MP4 is the output
     print(lesson_id, f'{dur(out):.1f}s', f'{os.path.getsize(out) / 1e6:.1f} MB', sum(len(s) for s in says), 'characters')
 
 
