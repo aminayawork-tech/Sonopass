@@ -67,3 +67,38 @@ About 2,100 characters per lesson, so roughly 100,000 per registry and 900,000 f
 - Diagrams are labeled "Teaching diagram". Simulated scans are labeled "Simulated".
 - Fix hard terms with phonetic respelling in the script (e.g. "brack-ee-oh-seh-FAL-ik"), never by changing the on-screen text.
 - No claims about pass rates or results.
+
+---
+
+## RVT coverage: anatomy, waveforms, pathology
+
+Every video follows the same teaching order where it applies: **anatomy → normal waveform →
+what disease does to it → exam traps → one line to remember**. Normal and abnormal waveforms are
+shown side by side so students learn to tell them apart.
+
+| Module | Lessons | Anatomy | Waveforms | Pathology | Status |
+|---|---|---|---|---|---|
+| 1 Cerebrovascular | 6 | Arch → CCA → ICA/ECA, vertebral, TCD windows | ICA vs ECA vs CCA, temporal tap, steal stages, string sign | Stenosis grading (SRU table), plaque types, IMT, dissection, steal, vasospasm | Scripted · rendering |
+| 2 Arterial hemodynamics | 6 | — | Triphasic → biphasic → monophasic, tardus parvus, fasting vs fed SMA, renal RI, post-stenotic turbulence | What a stenosis does before, at and after the narrowing | Scripted · rendering |
+| 3 Arterial anatomy | 3 | Arch and upper extremity with naming landmarks; abdominal aorta and branches (sagittal); leg arteries with inguinal ligament and adductor hiatus | Resting arm waveform | Look-alikes: nutcracker, median arcuate ligament | Scripted · rendering |
+| 4 Arterial disease and testing | 9 | Pressure-cuff levels | PVR shapes, segmental pressure drops, post-exercise ABI | PAD, ABI/TBI grading, acute ischemia, aneurysm and pseudoaneurysm (to-and-fro neck flow), graft and stent surveillance, Raynaud, nonatherosclerotic disease | Next |
+| 5 Venous anatomy | 3 | Deep veins, saphenous compartment ("Egyptian eye"), perforators, arm veins | — | Duplicated femoral vein, naming traps | Next |
+| 6 Venous hemodynamics | 3 | Calf muscle pump | Phasic, continuous, pulsatile; augmentation; reflux timing | Reflux thresholds by segment | Next |
+| 7 Venous testing and disease | 6 | Compression points | Loss of phasicity (proximal obstruction) | Acute vs chronic DVT, calf and superficial thrombus, upper extremity DVT, CEAP, vein mapping and ablation | Next |
+| 8 Abdominal and visceral | 5 | Renal, mesenteric, portal and hepatic veins, dialysis access | Renal tardus parvus, mesenteric fasting/fed, hepatic vein triphasic, portal hepatopetal | Renal stenosis criteria, mesenteric ischemia, EVAR endoleak types, portal hypertension, access stenosis | Next |
+| 9 Physics and instrumentation | 5 | — | Aliasing, angle error, broadening from settings | Artifacts and how to fix them | Next |
+| 10 Quick reference | 2 | — | — | Criteria tables and critical findings | Next |
+
+### What makes these better than a talking-head course
+
+- **Short and focused:** about 2–3 minutes per topic, one idea per screen, captions always on.
+- **Waveforms drawn, not described:** every waveform the exam asks about is animated, and normal and abnormal are shown together.
+- **Criteria as tables** that build line by line (SRU carotid, renal, reflux, ABI), and are then repeated in the "Remember" card.
+- **Exam traps in every lesson:** the wrong answers the registry likes to offer.
+- **Each video ends in a 3-question quick check.** Misses go into the review queue, so the video connects to spaced repetition.
+
+### Still to build before videos go in the app
+
+- A video player on the lesson page (captions, 1×/1.25×/1.5×) and a ▶ badge on lessons with video.
+- Hosting: Supabase Storage bucket `lesson-videos` (720p, ~3–4 MB each).
+- Founder review of each module before it goes live.
