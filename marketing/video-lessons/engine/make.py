@@ -60,18 +60,19 @@ def main(lesson_id):
     open(lst, 'w').write(''.join(f"file '{w}'\nfile '{gap}'\n" for w in wavs))
     voice = os.path.join(work, 'voice.wav')
     sh('ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, voice)
-    frames = os.path.join(work, 'frames')
-    sh('rm', '-rf', frames)
-    print(sh('node', os.path.join(HERE, 'render.js'), spec_path, frames, json.dumps(durs)).strip())
     out_dir = os.path.join(ROOT, 'out')
     os.makedirs(out_dir, exist_ok=True)
     out = os.path.join(out_dir, f'{lesson_id}.mp4')
-    sh('ffmpeg', '-y', '-loglevel', 'error', '-framerate', '24', '-i', os.path.join(frames, 'f%05d.jpg'), '-i', voice,
+    # Frames stream from the renderer straight into ffmpeg (no frames on disk)
+    render = subprocess.Popen(['node', os.path.join(HERE, 'render.js'), spec_path, '-', json.dumps(durs)], stdout=subprocess.PIPE)
+    enc = subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', '24', '-c:v', 'mjpeg', '-i', '-', '-i', voice,
        '-filter_complex', '[0:v]scale=1280:720:flags=lanczos[v];[1:a]adelay=300|300,apad,loudnorm=I=-16:TP=-1.5:LRA=11[a]',
        '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'slow', '-crf', '21', '-pix_fmt', 'yuv420p',
-       '-c:a', 'aac', '-b:a', '128k', '-ar', '44100', '-shortest', '-movflags', '+faststart', out)
+       '-c:a', 'aac', '-b:a', '128k', '-ar', '44100', '-shortest', '-movflags', '+faststart', out], stdin=render.stdout, capture_output=False)
+    render.stdout.close()
+    if render.wait() != 0 or enc.returncode != 0:
+        raise SystemExit(f'render/encode failed for {lesson_id}')
     json.dump(durs, open(os.path.join(out_dir, f'{lesson_id}.durs.json'), 'w'))
-    sh('rm', '-rf', frames)  # frames are large; the MP4 is the output
     print(lesson_id, f'{dur(out):.1f}s', f'{os.path.getsize(out) / 1e6:.1f} MB', sum(len(s) for s in says), 'characters')
 
 

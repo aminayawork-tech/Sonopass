@@ -7,7 +7,7 @@ const FPS = 24;
   const [specPath, outDir, dursArg, keysFlag, keysArg] = process.argv.slice(2);
   const spec = JSON.parse(fs.readFileSync(specPath, 'utf8'));
   const durs = dursArg && dursArg !== '-' ? JSON.parse(dursArg) : null;
-  fs.mkdirSync(outDir, { recursive: true });
+  if (outDir !== '-') fs.mkdirSync(outDir, { recursive: true });
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
   p.on('pageerror', (e) => console.error('page error:', e.message));
@@ -21,6 +21,14 @@ const FPS = 24;
       await p.evaluate((t) => window.setT(t), t);
       await p.screenshot({ path: path.join(outDir, `key-${t}.jpg`), type: 'jpeg', quality: 80 });
     }
+  } else if (outDir === '-') {
+    // Stream JPEG frames to stdout (piped into ffmpeg), so nothing is written to disk
+    const n = Math.ceil(total * FPS);
+    for (let i = 0; i < n; i++) {
+      await p.evaluate((t) => window.setT(t), i / FPS);
+      const buf = await p.screenshot({ type: 'jpeg', quality: 88 });
+      if (!process.stdout.write(buf)) await new Promise((r) => process.stdout.once('drain', r));
+    }
   } else {
     const n = Math.ceil(total * FPS);
     for (let i = 0; i < n; i++) {
@@ -28,6 +36,6 @@ const FPS = 24;
       await p.screenshot({ path: path.join(outDir, `f${String(i).padStart(5, '0')}.jpg`), type: 'jpeg', quality: 88 });
     }
   }
-  console.log(JSON.stringify({ total }));
+  if (outDir !== '-') console.log(JSON.stringify({ total }));
   await b.close();
 })();
