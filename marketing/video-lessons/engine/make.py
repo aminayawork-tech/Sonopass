@@ -7,7 +7,7 @@ Needs network access to api.elevenlabs.io with the key supplied by the environme
 secret on the `xi-api-key` header). Segments are cached by text, so re-running only regenerates
 segments whose narration changed. Output: 1280x720 H.264 + AAC, loudness-normalized.
 """
-import hashlib, json, os, subprocess, sys, tempfile
+import hashlib, json, os, re, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -21,7 +21,16 @@ def sh(*a, **k):
     return subprocess.run(a, check=True, capture_output=True, text=True, **k).stdout
 
 
+# In narration, {spoken|shown} says `spoken` (a phonetic respelling) while captions show `shown`
+SAY_RE = re.compile(r'\{([^|}]*)\|([^}]*)\}')
+
+
+def spoken(text):
+    return SAY_RE.sub(r'\1', text)
+
+
 def tts(text, prev, nxt, out):
+    text, prev, nxt = spoken(text), prev and spoken(prev), nxt and spoken(nxt)
     body = {'text': text, 'model_id': MODEL,
             'voice_settings': {'stability': 0.5, 'similarity_boost': 0.75, 'style': 0.05, 'use_speaker_boost': True, 'speed': 1.0}}
     if prev: body['previous_text'] = prev

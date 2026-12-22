@@ -372,7 +372,7 @@ window.setT = function (t) {
     });
   });
   const i = Math.max(0, STARTS.findIndex((s, j) => t >= s && t < s + DURS[j]));
-  const seg = SPEC.segments[i].say.replace(/\[[^\]]*\]/g, ''), local = t - STARTS[i];
+  const seg = SPEC.segments[i].say.replace(/\{([^|}]*)\|([^}]*)\}/g, '$2').replace(/\[[^\]]*\]/g, ''), local = t - STARTS[i];
   const sentences = seg.match(/[^.!?]+[.!?]+/g) || [seg];
   const total = sentences.reduce((n, s) => n + s.length, 0);
   let acc = 0, cap = sentences[0];

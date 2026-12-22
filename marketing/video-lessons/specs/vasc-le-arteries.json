@@ -68,7 +68,7 @@
    }
   },
   {
-   "say": "Below the knee, the popliteal first gives off the anterior tibial artery, which continues as the dorsalis pedis. Then it becomes the tibioperoneal trunk, which divides into the posterior tibial artery, behind the medial malleolus, and the peroneal artery. Velocities fall as you go down, from about one hundred in the common femoral to fifty to seventy at the popliteal and tibials.",
+   "say": "Below the knee, the popliteal first gives off the anterior tibial artery, which continues as the {dor-SAL-iss PEE-diss|dorsalis pedis}. Then it becomes the tibioperoneal trunk, which divides into the posterior tibial artery, behind the medial malleolus, and the peroneal artery. Velocities fall as you go down, from about one hundred in the common femoral to fifty to seventy at the popliteal and tibials.",
    "scene": {
     "type": "split",
     "eyebrow": "Below the knee",
@@ -100,7 +100,7 @@
    }
   },
   {
-   "say": "The traps. The adductor canal is the most common site of femoropopliteal disease. The superficial femoral artery is now called the femoral artery, so don't confuse it with the femoral vein. The anterior tibial is the first branch, not part of the trunk. And the common femoral is the usual catheter puncture site, so it's where pseudoaneurysms usually show up.",
+   "say": "The traps. The adductor canal is the most common site of femoropopliteal disease. The superficial femoral artery is now called the femoral artery, so don't confuse it with the femoral vein. The anterior tibial is the first branch, not part of the trunk. And the common femoral is the usual catheter puncture site, so it's where {soo-doh AN-yoo-rizms|pseudoaneurysms} usually show up.",
    "scene": {
     "type": "split",
     "eyebrow": "Exam traps",
@@ -132,7 +132,7 @@
    }
   },
   {
-   "say": "Here's the line to remember. Anterior tibial leaves first and becomes dorsalis pedis.",
+   "say": "Here's the line to remember. Anterior tibial leaves first and becomes {dor-SAL-iss PEE-diss|dorsalis pedis}.",
    "scene": {
     "type": "pearl",
     "lines": [
