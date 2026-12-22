@@ -70,8 +70,16 @@ def main(lesson_id):
        '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'slow', '-crf', '21', '-pix_fmt', 'yuv420p',
        '-c:a', 'aac', '-b:a', '128k', '-ar', '44100', '-shortest', '-movflags', '+faststart', out], stdin=render.stdout, capture_output=False)
     render.stdout.close()
-    if render.wait() != 0 or enc.returncode != 0:
-        raise SystemExit(f'render/encode failed for {lesson_id}')
+    rc = render.wait()
+    # ffmpeg can exit non-zero after writing a complete file (audio padding at the end); trust a
+    # file that decodes and is as long as the narration, otherwise fail
+    try:
+        got = dur(out)
+    except Exception:
+        got = 0
+    expected = sum(durs)
+    if rc != 0 or got < expected - 1:
+        raise SystemExit(f'render/encode failed for {lesson_id} (got {got:.1f}s, expected ~{expected:.1f}s)')
     json.dump(durs, open(os.path.join(out_dir, f'{lesson_id}.durs.json'), 'w'))
     for f in os.listdir(work):  # keep the cached MP3s, drop the large intermediate WAVs
         if f.endswith('.wav'):
@@ -80,5 +88,12 @@ def main(lesson_id):
 
 
 if __name__ == '__main__':
+    failed = []
     for a in sys.argv[1:]:
-        main(a)
+        try:
+            main(a)
+        except SystemExit as e:
+            print(e)
+            failed.append(a)
+    if failed:
+        print('FAILED:', ' '.join(failed))
