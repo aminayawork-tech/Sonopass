@@ -73,6 +73,9 @@ def main(lesson_id):
     if render.wait() != 0 or enc.returncode != 0:
         raise SystemExit(f'render/encode failed for {lesson_id}')
     json.dump(durs, open(os.path.join(out_dir, f'{lesson_id}.durs.json'), 'w'))
+    for f in os.listdir(work):  # keep the cached MP3s, drop the large intermediate WAVs
+        if f.endswith('.wav'):
+            os.remove(os.path.join(work, f))
     print(lesson_id, f'{dur(out):.1f}s', f'{os.path.getsize(out) / 1e6:.1f} MB', sum(len(s) for s in says), 'characters')
 
 
