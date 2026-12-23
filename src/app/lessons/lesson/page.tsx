@@ -13,6 +13,8 @@ import { isAnswerCorrect } from '@/lib/hotspot';
 import { allQuestions } from '@/lib/questions';
 import { trackEvent } from '@/lib/analytics';
 import { cn } from '@/lib/utils';
+import { lessonVideo } from '@/lib/lessonVideos';
+import { LessonVideoCard } from '@/components/lessons/LessonVideoCard';
 
 const GREEN = '#2ea873';
 
@@ -136,6 +138,7 @@ function LessonPlayer() {
     );
   }
 
+  const video = lessonVideo(lesson.id);
   const answered = step?.type === 'quiz' ? answers[step.q.id] : undefined;
   const after = lessonAfter(course, lesson.id);
   const afterOpen = after && (isPro || isFreeLesson(course, after.id));
@@ -170,6 +173,8 @@ function LessonPlayer() {
             {lesson.hook && <p className="text-[15px] text-slate-500 italic mt-2 leading-snug">“{lesson.hook}”</p>}
           </div>
         )}
+
+        {stepIndex === 0 && video && <LessonVideoCard lessonId={lesson.id} video={video} />}
 
         {step?.type === 'card' && (() => {
           const s = CARD_STYLE[step.card.kind];

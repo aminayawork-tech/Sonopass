@@ -10,6 +10,7 @@ import { useAuth } from '@/contexts/AuthContext';
 import { subscribeStats, getStats, type UserStats } from '@/lib/userStats';
 import { allLessons, isFreeLesson, lessonResults, loadCourse, nextLesson, type Course } from '@/lib/lessons';
 import { cn } from '@/lib/utils';
+import { hasVideo } from '@/lib/lessonVideos';
 
 const GREEN = '#2ea873';
 
@@ -136,6 +137,11 @@ export default function LessonsPage() {
                                     <span className={cn('block text-[14.5px] font-semibold leading-snug', locked ? 'text-slate-400' : 'text-ink')}>{l.title}</span>
                                     <span className="flex items-center gap-1 text-[12px] text-slate-400 mt-0.5">
                                       <Clock size={11} /> {l.minutes} min{r ? ` · ${r.score}/${r.total} on the check` : li === 0 && !isPro ? ' · Free' : ''}
+                                      {hasVideo(l.id) && (
+                                        <span className="inline-flex items-center gap-0.5 ml-1 font-semibold" style={{ color: locked ? undefined : GREEN }}>
+                                          <PlayCircle size={11} /> Video
+                                        </span>
+                                      )}
                                     </span>
                                   </span>
                                   {locked && <Lock size={15} className="text-slate-300 shrink-0" />}
