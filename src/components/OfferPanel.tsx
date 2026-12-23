@@ -93,8 +93,12 @@ export default function OfferPanel({
   const [pricesFailed, setPricesFailed] = useState(false);
   const pricesReady = PLAN_ORDER.every((p) => prices[p]);
   const shownPlans = PLAN_ORDER.filter((p) => prices[p]);
-  // US-dollar comparisons only for buyers whose store currency is US dollars
-  const showUsd = pricesReady && PLAN_ORDER.every((p) => prices[p]!.currencyCode === 'USD');
+  // Store apps show only prices that come from the store, exactly as the store formats them.
+  // Google Play rejected any other amount (US-dollar comparisons, a computed monthly figure) as
+  // "currency differences with prominent display price", even for buyers billed in USD.
+  const [inStore, setInStore] = useState(true);
+  useEffect(() => setInStore(storeAvailable()), []);
+  const showUsd = !inStore && pricesReady;
   // The value-stack reveal plays once, when the list scrolls into view; switching plans afterwards
   // just pops the new price
   const revealDone = useRef(false);
@@ -261,7 +265,7 @@ export default function OfferPanel({
           const p = prices[plan]!;
           const on = selected === plan;
           const saving = plan === 'yearly' && prices.yearly && prices.monthly && prices.yearly.currencyCode === prices.monthly.currencyCode ? yearlySaving(prices.yearly, prices.monthly) : null;
-          const pm = plan === 'yearly' ? perMonth(p) : null;
+          const pm = plan === 'yearly' && !inStore ? perMonth(p) : null;
           return (
             <button
               key={plan}
