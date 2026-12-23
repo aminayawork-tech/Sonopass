@@ -36,17 +36,28 @@ const ALL_REGISTRIES = ((Array.isArray(modalitiesData) ? modalitiesData : (modal
 const PLAN_ORDER: PaidPlan[] = ['yearly', 'lifetime', 'monthly'];
 const PLAN_TITLE: Record<PaidPlan, string> = { yearly: 'Yearly', lifetime: 'Lifetime', monthly: 'Monthly' };
 
+// Website only: the store apps never show these, because a store's prices are in the buyer's own
+// currency and the paywall must match the store's checkout (Google Play Subscriptions policy)
 const fallback = (plan: PaidPlan): StorePrice => ({
   priceString: FALLBACK_PRICES[plan],
   price: parseFloat(FALLBACK_PRICES[plan].replace(/[^0-9.]/g, '')),
   currencySymbol: '$',
+  currencyCode: 'USD',
   trialDays: null,
 });
 
-// "$3.33" from a yearly price, in the store's currency (only when the store gives a number)
+// Monthly equivalent of the yearly price, formatted in the store's currency the way the device
+// formats money. Null when the store didn't give a number and a currency code.
 function perMonth(p: StorePrice): string | null {
-  if (p.price === null || !p.currencySymbol) return null;
-  return `${p.currencySymbol}${(Math.floor((p.price / 12) * 100) / 100).toFixed(2)}`;
+  if (p.price === null || !p.currencyCode) return null;
+  try {
+    const fmt = new Intl.NumberFormat(undefined, { style: 'currency', currency: p.currencyCode });
+    const digits = fmt.resolvedOptions().maximumFractionDigits ?? 2;
+    const f = 10 ** digits;
+    return fmt.format(Math.floor((p.price / 12) * f) / f);
+  } catch {
+    return null;
+  }
 }
 
 // Saving of a year on Yearly vs 12 months on Monthly, rounded down so it's never overstated
@@ -56,7 +67,8 @@ function yearlySaving(y: StorePrice, m: StorePrice): number | null {
   return pct >= 10 ? pct : null;
 }
 
-// What students typically spend elsewhere (approximate, US)
+// What students typically spend elsewhere (approximate, US dollars: shown only when the buyer's
+// store currency is USD, so the paywall never mixes currencies)
 const ALTERNATIVES = [
   { label: 'Registry review seminar', price: '$300+' },
   { label: 'Other question-bank apps', price: 'up to $399' },
@@ -76,7 +88,13 @@ export default function OfferPanel({
   const platform = storePlatform();
   const account = platform === 'ios' ? 'Apple ID' : platform === 'android' ? 'Google Play account' : 'Apple ID or Google Play account';
   const [selected, setSelected] = useState<PaidPlan>('yearly');
-  const [prices, setPrices] = useState<Record<PaidPlan, StorePrice>>({ monthly: fallback('monthly'), yearly: fallback('yearly'), lifetime: fallback('lifetime') });
+  // In the store apps prices stay empty until the store answers (no placeholder dollar amounts)
+  const [prices, setPrices] = useState<Partial<Record<PaidPlan, StorePrice>>>({});
+  const [pricesFailed, setPricesFailed] = useState(false);
+  const pricesReady = PLAN_ORDER.every((p) => prices[p]);
+  const shownPlans = PLAN_ORDER.filter((p) => prices[p]);
+  // US-dollar comparisons only for buyers whose store currency is US dollars
+  const showUsd = pricesReady && PLAN_ORDER.every((p) => prices[p]!.currencyCode === 'USD');
   // The value-stack reveal plays once, when the list scrolls into view; switching plans afterwards
   // just pops the new price
   const revealDone = useRef(false);
@@ -122,8 +140,23 @@ export default function OfferPanel({
   }, []);
 
   useEffect(() => {
-    getStorePrices().then((p) => setPrices((cur) => ({ ...cur, ...p })));
+    loadPrices();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  function loadPrices() {
+    if (!storeAvailable()) {
+      setPrices({ monthly: fallback('monthly'), yearly: fallback('yearly'), lifetime: fallback('lifetime') });
+      return;
+    }
+    setPricesFailed(false);
+    getStorePrices().then((p) => {
+      setPrices(p);
+      if (!Object.keys(p).length) setPricesFailed(true);
+      else if (!p[selected]) setSelected((PLAN_ORDER.find((x) => p[x]) ?? 'yearly') as PaidPlan);
+    });
+  }
+  const sel = prices[selected];
 
   const handleBuy = async () => {
     setBusy('buy');
@@ -190,13 +223,17 @@ export default function OfferPanel({
           <div key={v.label} className={cn('flex items-center gap-3 px-4 py-3', inView ? 'anim-row-in' : 'opacity-0')} style={{ animationDelay: `${i * 110}ms` }}>
             <GradientIcon icon={v.icon} gradient={v.gradient} size={36} />
             <span className="flex-1 text-[14.5px] font-bold text-ink leading-tight">{v.label}</span>
-            <span className={cn('text-[14px] font-semibold text-slate-400 strike-reveal', !inView && 'strike-wait')} style={{ animationDelay: `${300 + i * 140}ms` }}>${v.value}</span>
+            {showUsd ? (
+              <span className={cn('text-[14px] font-semibold text-slate-400 strike-reveal', !inView && 'strike-wait')} style={{ animationDelay: `${300 + i * 140}ms` }}>${v.value}</span>
+            ) : (
+              <Check size={16} strokeWidth={3} className="text-[#2ea873] shrink-0" />
+            )}
           </div>
         ))}
       </div>
 
       {/* What it costs elsewhere */}
-      <div className="mt-4 rounded-[20px] border border-slate-200 bg-white/60 px-4 py-3">
+      {showUsd && <div className="mt-4 rounded-[20px] border border-slate-200 bg-white/60 px-4 py-3">
         <p className="eyebrow mb-2">What students usually pay</p>
         {ALTERNATIVES.map((a) => (
           <div key={a.label} className="flex items-center justify-between py-1">
@@ -204,14 +241,26 @@ export default function OfferPanel({
             <span className="text-[13.5px] font-bold text-slate-500">{a.price}</span>
           </div>
         ))}
-      </div>
+      </div>}
 
       {/* Plans */}
+      {!pricesReady && shownPlans.length === 0 && (
+        <div className="mt-4 rounded-[20px] bg-white px-4 py-5 text-center" style={{ boxShadow: '0 10px 30px -18px rgba(14,23,38,0.35)' }}>
+          {pricesFailed ? (
+            <>
+              <p className="text-[14px] font-semibold text-slate-600">Couldn’t load prices from the {platform === 'ios' ? 'App Store' : 'Play Store'}. Check your connection.</p>
+              <button onClick={loadPrices} className="mt-2 text-[14px] font-bold text-[#2ea873]">Try again</button>
+            </>
+          ) : (
+            <p className="text-[14px] font-semibold text-slate-400">Loading prices…</p>
+          )}
+        </div>
+      )}
       <div className="mt-4 flex flex-col gap-2.5" role="radiogroup" aria-label="Choose a plan">
-        {PLAN_ORDER.map((plan) => {
-          const p = prices[plan];
+        {shownPlans.map((plan) => {
+          const p = prices[plan]!;
           const on = selected === plan;
-          const saving = plan === 'yearly' ? yearlySaving(prices.yearly, prices.monthly) : null;
+          const saving = plan === 'yearly' && prices.yearly && prices.monthly && prices.yearly.currencyCode === prices.monthly.currencyCode ? yearlySaving(prices.yearly, prices.monthly) : null;
           const pm = plan === 'yearly' ? perMonth(p) : null;
           return (
             <button
@@ -251,14 +300,14 @@ export default function OfferPanel({
 
       <button
         onClick={handleBuy}
-        disabled={busy !== null}
+        disabled={busy !== null || !sel}
         className="btn-primary w-full py-4 rounded-2xl text-[16px] font-bold mt-4 disabled:opacity-60 active:scale-[0.98] transition-transform"
       >
         {busy === 'buy'
           ? 'Opening…'
           : selected === 'lifetime'
             ? 'Unlock Lifetime Access'
-            : prices[selected].trialDays ? `Start ${prices[selected].trialDays}-day free trial` : `Start ${PLAN_TITLE[selected]}`}
+            : sel?.trialDays ? `Start ${sel.trialDays}-day free trial` : `Start ${PLAN_TITLE[selected]}`}
       </button>
 
       {onContinueFree && (
@@ -268,9 +317,11 @@ export default function OfferPanel({
       )}
 
       <p className="text-[11.5px] text-slate-400 text-center mt-4 leading-relaxed">
-        {isSubscription(selected)
-          ? `${prices[selected].trialDays ? `Free for ${prices[selected].trialDays} days, then ` : ''}${prices[selected].priceString} per ${selected === 'yearly' ? 'year' : 'month'}, charged to your ${account}. Renews automatically unless you cancel at least 24 hours before the end of the current period. Manage or cancel anytime in your ${account} settings.`
-          : `Lifetime is a single ${prices.lifetime.priceString} payment charged to your ${account}. No subscription, nothing renews.`}
+        {!sel
+          ? `Subscriptions renew automatically unless you cancel at least 24 hours before the end of the current period. Manage or cancel anytime in your ${account} settings.`
+          : isSubscription(selected)
+          ? `${sel.trialDays ? `Free for ${sel.trialDays} days, then ` : ''}${sel.priceString} per ${selected === 'yearly' ? 'year' : 'month'}, charged to your ${account}. Renews automatically unless you cancel at least 24 hours before the end of the current period. Manage or cancel anytime in your ${account} settings.`
+          : `Lifetime is a single ${sel.priceString} payment charged to your ${account}. No subscription, nothing renews.`}
       </p>
       <div className="flex items-center justify-center gap-4 mt-2 text-[12px] font-semibold text-slate-400">
         <button onClick={handleRestore} disabled={busy !== null}>{busy === 'restore' ? 'Restoring…' : 'Restore purchases'}</button>

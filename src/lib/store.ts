@@ -29,6 +29,7 @@ export interface StorePrice {
   priceString: string;
   price: number | null;
   currencySymbol: string | null;
+  currencyCode: string | null; // ISO code from the store, e.g. 'USD', 'PHP'
   trialDays: number | null; // free trial length, when the store offers one to this account
 }
 
@@ -91,13 +92,13 @@ export async function getStorePrices(): Promise<Partial<Record<PaidPlan, StorePr
     for (const plan of ['monthly', 'yearly', 'lifetime'] as PaidPlan[]) {
       const list = plan === 'lifetime' ? inapp.products : subs.products;
       const p = list.find((x) => x.identifier === PRODUCT_IDS[plan]) as
-        | { priceString: string; price?: number; currencySymbol?: string; introductoryPrice?: { price: number; numberOfPeriods: number; subscriptionPeriod?: { numberOfUnits: number; unitString?: string } } | null }
+        | { priceString: string; price?: number; currencySymbol?: string; currencyCode?: string; introductoryPrice?: { price: number; numberOfPeriods: number; subscriptionPeriod?: { numberOfUnits: number; unitString?: string } } | null }
         | undefined;
       if (!p) continue;
       const intro = p.introductoryPrice;
       const unitDays = { day: 1, week: 7, month: 30, year: 365 }[intro?.subscriptionPeriod?.unitString ?? ''] ?? 0;
       const trialDays = intro && intro.price === 0 && unitDays ? unitDays * (intro.subscriptionPeriod?.numberOfUnits ?? 1) * Math.max(1, intro.numberOfPeriods || 1) : null;
-      prices[plan] = { priceString: p.priceString, price: typeof p.price === 'number' ? p.price : null, currencySymbol: p.currencySymbol ?? null, trialDays };
+      prices[plan] = { priceString: p.priceString, price: typeof p.price === 'number' ? p.price : null, currencySymbol: p.currencySymbol ?? null, currencyCode: p.currencyCode || null, trialDays };
     }
     return prices;
   } catch {
