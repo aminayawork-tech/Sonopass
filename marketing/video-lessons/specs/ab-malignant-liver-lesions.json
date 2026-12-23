@@ -1,0 +1,167 @@
+{
+ "id": "ab-malignant-liver-lesions",
+ "crumb": "AB · Module 1 · Lesson 4",
+ "segments": [
+  {
+   "say": "Malignant liver lesions. Cirrhosis plus a rising AFP: think HCC. Multiple targets: think metastases.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Liver",
+    "title": "Malignant <br>*liver lesions*",
+    "points": [
+     "Metastases",
+     "Hepatocellular carcinoma",
+     "Tumor versus bland thrombus"
+    ]
+   }
+  },
+  {
+   "say": "Metastases are the most common malignant liver lesions, far outnumbering primary tumors. They're usually multiple, and their look hints at the primary. Bright ones suggest colon, renal cell, or carcinoid. Dark ones suggest breast, lung, or lymphoma. A target, or bull's-eye, with a dark halo is classic. Calcified ones suggest mucinous colon cancer, and cystic ones suggest necrosis or a cystic primary.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Metastases",
+    "title": "The *most common* malignancy",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Appearance",
+      "Think"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Hyperechoic",
+        "Colon, renal cell, carcinoid"
+       ]
+      },
+      {
+       "cells": [
+        "Hypoechoic",
+        "Breast, lung, lymphoma"
+       ]
+      },
+      {
+       "cells": [
+        "**Target / bull's-eye** (hypoechoic halo)",
+        "Classic metastasis"
+       ],
+       "hl": "#EEF9F3"
+      },
+      {
+       "cells": [
+        "Calcified",
+        "Mucinous colon cancer"
+       ]
+      },
+      {
+       "cells": [
+        "Cystic",
+        "Necrosis or a cystic primary"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Hepatocellular carcinoma is the most common primary liver cancer. It arises mostly in cirrhosis and chronic hepatitis B or C. It can be solitary, multifocal, or diffusely infiltrative, with variable echogenicity; small ones are often hypoechoic. Alpha-fetoprotein is often elevated. Fibrolamellar HCC is the exception: young adults, no cirrhosis, and a central scar.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Hepatocellular carcinoma",
+    "title": "HCC lives in *cirrhosis*",
+    "leftWidth": 860,
+    "items": [
+     {
+      "text": "**Most common primary** liver cancer"
+     },
+     {
+      "text": "Cirrhosis · chronic **hepatitis B or C**"
+     },
+     {
+      "text": "Solitary, multifocal or infiltrative"
+     },
+     {
+      "text": "**AFP** often elevated"
+     }
+    ],
+    "panel": {
+     "kind": "card",
+     "eyebrow": "The exception",
+     "text": "Fibrolamellar HCC",
+     "sub": "Young adults, no cirrhosis, central scar."
+    }
+   }
+  },
+  {
+   "say": "HCC likes to invade the portal vein. Tumor thrombus expands the vein, and Doppler finds arterial-type flow inside the thrombus. Bland thrombus has no internal flow. That's the single most testable Doppler fact in this lesson.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Portal vein thrombus",
+    "title": "Flow inside means *tumor*",
+    "panel": {
+     "kind": "stages",
+     "items": [
+      {
+       "label": "Inside the thrombus",
+       "wave": "hepatic-artery",
+       "title": "Tumor thrombus",
+       "sub": "Arterial flow · expanded vein",
+       "baseline": "low"
+      },
+      {
+       "label": "Inside the thrombus",
+       "wave": "none",
+       "title": "Bland thrombus",
+       "sub": "No internal flow",
+       "baseline": "mid"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "The traps. Reason from the history: a known primary plus multiple lesions means metastases. Cirrhosis or hepatitis B, plus a new nodule and a rising AFP, means HCC until proven otherwise. HCC can be bright and mimic a hemangioma. And a target in the liver means metastasis, while a target in the bowel usually means wall thickening.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "title": "Start with the *history*",
+    "leftWidth": 1500,
+    "items": [
+     {
+      "text": "Known primary + multiple lesions → **metastases**",
+      "n": "!"
+     },
+     {
+      "text": "Cirrhosis + new nodule + rising AFP → **HCC**",
+      "n": "!"
+     },
+     {
+      "text": "HCC can be **bright** and mimic hemangioma",
+      "n": "!"
+     },
+     {
+      "text": "Target in liver = metastasis; in bowel = **wall thickening**",
+      "n": "!"
+     }
+    ],
+    "tone": "amber"
+   }
+  },
+  {
+   "say": "Here's the line to remember. Metastases are the most common, and HCC lives in cirrhosis and invades the portal vein.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Metastases are most common.",
+     "HCC lives in cirrhosis and invades the portal vein."
+    ]
+   }
+  },
+  {
+   "say": "Next, read through the lesson cards, then try the three-question quick check.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "id": "ab-biliary-obstruction",
+ "crumb": "AB · Module 2 · Lesson 5",
+ "segments": [
+  {
+   "say": "Biliary obstruction. Find where the ducts stop dilating: that's where the problem lives.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Biliary system",
+    "title": "Biliary <br>*obstruction*",
+    "points": [
+     "Recognizing dilated ducts",
+     "Finding the level",
+     "The named patterns"
+    ]
+   }
+  },
+  {
+   "say": "Obstructive jaundice raises direct bilirubin, alkaline phosphatase, and GGT. Dilated intrahepatic ducts run beside the portal veins, giving the parallel channel, or shotgun, sign. Use color Doppler to tell ducts from vessels. The most common cause is a stone in the common duct. Distal stones may not shadow, and they're often hidden by duodenal gas.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Dilated ducts",
+    "title": "Two tubes, *side by side*",
+    "leftWidth": 860,
+    "items": [
+     {
+      "text": "↑ **direct bilirubin**, alkaline phosphatase, GGT"
+     },
+     {
+      "text": "**Parallel channel** (shotgun) sign"
+     },
+     {
+      "text": "Color Doppler: duct or vessel?"
+     },
+     {
+      "text": "Most common cause: **choledocholithiasis**"
+     }
+    ],
+    "panel": {
+     "kind": "card",
+     "eyebrow": "Distal duct stones",
+     "text": "May not shadow",
+     "sub": "Often hidden by duodenal gas."
+    }
+   }
+  },
+  {
+   "say": "The level is where dilated ducts meet normal ones. Dilated intrahepatic ducts with a normal common duct point to the hilum: think Klatskin tumor or {mih-RIT-see|Mirizzi} syndrome. A dilated common duct and pancreatic duct, the double-duct sign, points to the pancreatic head or ampulla.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Finding the level",
+    "title": "Where dilated meets *normal*",
+    "leftWidth": 600,
+    "items": [
+     {
+      "text": "Intrahepatics dilated, CBD normal → **hilum**"
+     },
+     {
+      "text": "CBD + pancreatic duct dilated → **head or ampulla**"
+     },
+     {
+      "text": "The double-duct sign"
+     }
+    ],
+    "panel": {
+     "kind": "svg",
+     "diagram": "obstruction",
+     "height": 640
+    }
+   }
+  },
+  {
+   "say": "Know the named patterns. The {koor-VWAH-zee-ay|Courvoisier} sign is a painless, palpable, nontender big gallbladder with jaundice, and it suggests cancer. A Klatskin tumor dilates intrahepatic ducts that don't join at the confluence. {mih-RIT-see|Mirizzi} syndrome is a stone in the cystic duct or neck squeezing the common hepatic duct. And a {koh-LED-oh-kul|choledochal} cyst, usually type one fusiform dilation, is a congenital cyst separate from the gallbladder, usually found in children.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Named patterns",
+    "title": "Put a *name* on it",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Pattern",
+      "Means"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "**Courvoisier** sign",
+        "Painless jaundice + big, nontender GB → malignancy"
+       ]
+      },
+      {
+       "cells": [
+        "**Klatskin** tumor",
+        "Hilar cholangiocarcinoma: ducts don't meet at the confluence"
+       ]
+      },
+      {
+       "cells": [
+        "**Mirizzi** syndrome",
+        "Stone in the cystic duct or neck compresses the CHD"
+       ]
+      },
+      {
+       "cells": [
+        "**Choledochal cyst**",
+        "Congenital, separate from the GB · usually type I · children"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "The traps. Painless jaundice with a big gallbladder suggests cancer. Painful jaundice with a small gallbladder suggests stones, because chronic inflammation stops it from distending. Dilated ducts can mimic vessels, so always use color. And show that a {koh-LED-oh-kul|choledochal} cyst connects to the ducts, or it can be mistaken for a duodenal or pancreatic cyst.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "title": "Read the *gallbladder size*",
+    "leftWidth": 1500,
+    "items": [
+     {
+      "text": "Painless + big GB → **cancer**",
+      "n": "!"
+     },
+     {
+      "text": "Painful + small GB → **stones**",
+      "n": "!"
+     },
+     {
+      "text": "Ducts can mimic vessels: **use color**",
+      "n": "!"
+     },
+     {
+      "text": "Choledochal cyst: show it **joins the ducts**",
+      "n": "!"
+     }
+    ],
+    "tone": "amber"
+   }
+  },
+  {
+   "say": "Here's the line to remember. Painless jaundice plus a big gallbladder is cancer until proven otherwise.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Painless jaundice + a big gallbladder",
+     "is cancer until proven otherwise."
+    ]
+   }
+  },
+  {
+   "say": "Next, read through the lesson cards, then try the three-question quick check.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "id": "ab-normal-biliary-anatomy",
+ "crumb": "AB · Module 2 · Lesson 1",
+ "segments": [
+  {
+   "say": "Normal biliary anatomy. Fast the patient for the gallbladder, and measure the duct from inner wall to inner wall.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Biliary system",
+    "title": "Normal <br>*biliary anatomy*",
+    "points": [
+     "The gallbladder and ducts",
+     "The Mickey Mouse sign",
+     "Normal measurements"
+    ]
+   }
+  },
+  {
+   "say": "After six to eight hours of fasting, the gallbladder is distended, anechoic, and pear shaped. It has a fundus, body, neck, and Hartmann pouch. The cystic duct, with its spiral valves of {HY-ster|Heister}, joins the common hepatic duct to form the common bile duct. That duct runs down through the pancreatic head.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "The biliary tree",
+    "title": "From the liver to the *duodenum*",
+    "leftWidth": 640,
+    "items": [
+     {
+      "text": "Fast **6–8 hours**"
+     },
+     {
+      "text": "Fundus · body · neck · **Hartmann pouch**"
+     },
+     {
+      "text": "Cystic duct + common hepatic duct → **CBD**"
+     },
+     {
+      "text": "CBD runs through the **pancreatic head**"
+     }
+    ],
+    "panel": {
+     "kind": "svg",
+     "diagram": "biliary",
+     "height": 640
+    }
+   }
+  },
+  {
+   "say": "At the porta hepatis, in transverse, the common duct sits anterior and lateral to the main portal vein. The hepatic artery sits anterior and medial. Together they make the Mickey Mouse sign.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Porta hepatis",
+    "title": "The *Mickey Mouse* sign",
+    "leftWidth": 640,
+    "items": [
+     {
+      "text": "Portal vein = **the face**"
+     },
+     {
+      "text": "CBD: **anterior + lateral**"
+     },
+     {
+      "text": "Hepatic artery: **anterior + medial**"
+     }
+    ],
+    "panel": {
+     "kind": "svg",
+     "diagram": "mickey",
+     "height": 640
+    }
+   }
+  },
+  {
+   "say": "Know the numbers. The gallbladder wall is three millimeters or less, measured on the anterior wall. The common duct is about six millimeters or less, allowing roughly one millimeter more per decade over sixty. After cholecystectomy, up to about ten is normal. Intrahepatic ducts are two millimeters or less, or under forty percent of the neighboring portal vein.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Normal values",
+    "title": "Your *yardstick*",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Structure",
+      "Normal"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Gallbladder wall (anterior)",
+        "**≤ 3 mm**"
+       ]
+      },
+      {
+       "cells": [
+        "Gallbladder size",
+        "Up to about 8–10 cm long, 4–5 cm wide"
+       ]
+      },
+      {
+       "cells": [
+        "Common bile duct",
+        "**≤ 6 mm**, plus about 1 mm per decade after 60"
+       ]
+      },
+      {
+       "cells": [
+        "After cholecystectomy",
+        "Up to about **10 mm**"
+       ]
+      },
+      {
+       "cells": [
+        "Intrahepatic ducts",
+        "**≤ 2 mm**, or < 40% of the portal vein"
+       ]
+      }
+     ],
+     "note": "Measure the duct inner wall to inner wall, at its widest point."
+    }
+   }
+  },
+  {
+   "say": "The traps. A patient who just ate has a contracted gallbladder with a falsely thick wall, so check the prep. A {FRIJ-ee-un|Phrygian} cap is a normal fold in the fundus, not a septum or mass. Scan in more than one position to move stones and unfold the gallbladder. And age and prior cholecystectomy raise the normal duct size.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "title": "Check the *prep* first",
+    "leftWidth": 1500,
+    "items": [
+     {
+      "text": "Just ate → contracted GB, **falsely thick wall**",
+      "n": "!"
+     },
+     {
+      "text": "**Phrygian cap** is a normal fold",
+      "n": "!"
+     },
+     {
+      "text": "Use **more than one position**",
+      "n": "!"
+     },
+     {
+      "text": "Age and cholecystectomy **raise** the duct limit",
+      "n": "!"
+     }
+    ],
+    "tone": "amber"
+   }
+  },
+  {
+   "say": "Here's the line to remember. Wall three millimeters, duct six, plus about one millimeter per decade after sixty.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Wall 3 mm. Duct 6 mm.",
+     "Plus about 1 mm per decade after 60."
+    ]
+   }
+  },
+  {
+   "say": "Next, read through the lesson cards, then try the three-question quick check.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

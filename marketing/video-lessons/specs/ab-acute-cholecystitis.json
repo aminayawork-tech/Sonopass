@@ -1,0 +1,163 @@
+{
+ "id": "ab-acute-cholecystitis",
+ "crumb": "AB · Module 2 · Lesson 3",
+ "segments": [
+  {
+   "say": "Acute cholecystitis. Gallstones plus a positive sonographic Murphy sign is the strongest combination you can find.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Biliary system",
+    "title": "Acute <br>*cholecystitis*",
+    "points": [
+     "The key findings",
+     "Complications",
+     "Acalculous and chronic"
+    ]
+   }
+  },
+  {
+   "say": "Acute cholecystitis usually starts with a stone blocking the gallbladder neck or cystic duct. Patients have right upper quadrant pain, fever, and a high white count. The two most predictive findings are gallstones and a positive sonographic Murphy sign. That means maximal tenderness when you press directly over the gallbladder. Together they carry a high positive predictive value.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Diagnosis",
+    "title": "Stones plus *Murphy*",
+    "leftWidth": 760,
+    "items": [
+     {
+      "text": "Cause: stone in the **neck or cystic duct**"
+     },
+     {
+      "text": "RUQ pain · fever · high white count"
+     },
+     {
+      "text": "**Gallstones** + **sonographic Murphy sign**"
+     }
+    ],
+    "panel": {
+     "kind": "card",
+     "eyebrow": "Strongest combination",
+     "text": "Stones + a focal Murphy sign",
+     "sub": "High positive predictive value.",
+     "bg": "#EEF9F3"
+    }
+   }
+  },
+  {
+   "say": "Supporting findings include a wall over three millimeters, often striated or layered. Look for fluid around the gallbladder, a distended gallbladder, and an impacted stone. And look for wall hyperemia on color.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Supporting findings",
+    "title": "The *backup* signs",
+    "leftWidth": 1500,
+    "items": [
+     {
+      "text": "Wall **> 3 mm**, striated or layered"
+     },
+     {
+      "text": "**Pericholecystic** fluid"
+     },
+     {
+      "text": "**Distended** gallbladder"
+     },
+     {
+      "text": "**Impacted** stone"
+     },
+     {
+      "text": "Wall **hyperemia** on color"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Watch for complications. Gangrenous cholecystitis has an asymmetric wall and membranes in the lumen, and the Murphy sign can vanish as nerves die. Emphysematous cholecystitis puts gas in the wall or lumen, with dirty shadowing or ring-down; it's more common in diabetics. Perforation shows a wall defect and an abscess. Acalculous cholecystitis hits critically ill patients, and chronic cholecystitis gives a small, thick-walled gallbladder with stones.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Complications and variants",
+    "title": "Know the *types*",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Type",
+      "Look for"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Gangrenous",
+        "Asymmetric wall, membranes · **Murphy may be absent**"
+       ]
+      },
+      {
+       "cells": [
+        "Emphysematous",
+        "**Gas**: dirty shadow, ring-down · diabetics"
+       ]
+      },
+      {
+       "cells": [
+        "Perforation",
+        "Wall defect, pericholecystic abscess"
+       ]
+      },
+      {
+       "cells": [
+        "Acalculous",
+        "Critically ill: ICU, trauma, burns"
+       ]
+      },
+      {
+       "cells": [
+        "Chronic",
+        "Small, contracted, thick wall, stones"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "The traps. A thick wall alone is nonspecific: hepatitis, ascites, heart failure, low albumin, and a recent meal all thicken it. Check the Murphy sign yourself before pain medication blunts it. A negative Murphy sign doesn't rule out a gangrenous gallbladder. And gas in the wall is a surgical emergency, not a porcelain gallbladder.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "title": "A thick wall is *not enough*",
+    "leftWidth": 1500,
+    "items": [
+     {
+      "text": "Thick wall: hepatitis, ascites, heart failure, **low albumin**, recent meal",
+      "n": "!"
+     },
+     {
+      "text": "Test Murphy **before** pain medication",
+      "n": "!"
+     },
+     {
+      "text": "Negative Murphy ≠ safe if **gangrenous**",
+      "n": "!"
+     },
+     {
+      "text": "Wall gas = **emergency**, not porcelain GB",
+      "n": "!"
+     }
+    ],
+    "tone": "amber"
+   }
+  },
+  {
+   "say": "Here's the line to remember. Stones plus a focal Murphy sign beat wall thickness alone.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Stones + a focal Murphy sign",
+     "beat wall thickness alone."
+    ]
+   }
+  },
+  {
+   "say": "Next, read through the lesson cards, then try the three-question quick check.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "id": "ab-benign-liver-masses",
+ "crumb": "AB · Module 1 · Lesson 3",
+ "segments": [
+  {
+   "say": "Benign liver masses. A bright hemangioma, a stealthy FNH with a scar, and an adenoma that bleeds.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Liver",
+    "title": "Benign <br>*liver masses*",
+    "points": [
+     "Hemangioma",
+     "FNH, adenoma and cysts",
+     "Abscesses and hydatid cysts"
+    ]
+   }
+  },
+  {
+   "say": "Hemangioma is the most common benign liver tumor. It's well defined and homogeneously hyperechoic, usually under three centimeters, and often subcapsular in the right lobe. It may show posterior enhancement, with little detectable color flow. On contrast imaging it enhances in peripheral nodules, then fills in toward the center.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Hemangioma",
+    "title": "The *bright* one",
+    "leftWidth": 900,
+    "items": [
+     {
+      "text": "**Most common** benign liver tumor"
+     },
+     {
+      "text": "Well-defined, **homogeneously hyperechoic**"
+     },
+     {
+      "text": "Usually **< 3 cm**, subcapsular, right lobe"
+     },
+     {
+      "text": "Little detectable color flow"
+     }
+    ],
+    "panel": {
+     "kind": "card",
+     "eyebrow": "Contrast hallmark",
+     "text": "Peripheral nodular enhancement, then centripetal fill-in",
+     "sub": "Larger hemangiomas become heterogeneous."
+    }
+   }
+  },
+  {
+   "say": "Focal nodular hyperplasia, usually in women, is often nearly isoechoic to liver: a stealth lesion. Look for a central scar and spoke-wheel arterial flow. Hepatic adenoma is linked to oral contraceptives, anabolic steroids, and glycogen storage disease. Its danger is bleeding and rare malignant change, so it's usually removed. A simple cyst is anechoic and thin walled, with posterior enhancement and no flow.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Know the hallmark",
+    "title": "Scar, bleed, *or fluid*",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Lesion",
+      "Clue",
+      "Hallmark"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "FNH",
+        "Women · near isoechoic (stealth)",
+        "**Central scar**, spoke-wheel flow"
+       ]
+      },
+      {
+       "cells": [
+        "Adenoma",
+        "Oral contraceptives, steroids, GSD type I",
+        "**Bleeds** → usually resected"
+       ]
+      },
+      {
+       "cells": [
+        "Simple cyst",
+        "Anechoic, thin wall",
+        "Posterior enhancement, **no flow**"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Infections have their own looks. A pyogenic abscess is complex, with debris and sometimes gas, in a patient with fever and a high white count. An amebic abscess is round, hypoechoic, and peripheral near the diaphragm, after travel. An {eh-KY-noh-KOK-ul|echinococcal}, or {hy-DAT-id|hydatid}, cyst shows daughter cysts or a floating membrane: the water lily sign.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Infections",
+    "title": "Context *matters*",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Infection",
+      "Look",
+      "Context"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Pyogenic abscess",
+        "Complex, debris, ± gas",
+        "Fever, high white count"
+       ]
+      },
+      {
+       "cells": [
+        "Amebic abscess",
+        "Round, hypoechoic, near the diaphragm",
+        "Travel"
+       ]
+      },
+      {
+       "cells": [
+        "Echinococcal (hydatid) cyst",
+        "Daughter cysts, **water lily** sign",
+        "Sheep and dogs"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "The traps. In a fatty liver, a hemangioma can look relatively dark, because the background is brighter. And with cirrhosis or a known cancer, a bright lesion can't be assumed to be a hemangioma. Some liver cancers and colon metastases are echogenic.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "title": "Context *changes* the answer",
+    "leftWidth": 1500,
+    "items": [
+     {
+      "text": "Fatty liver: hemangioma can look **relatively dark**",
+      "n": "!"
+     },
+     {
+      "text": "Cirrhosis or known cancer: a bright lesion is **not automatically** a hemangioma",
+      "n": "!"
+     },
+     {
+      "text": "Fever + high WBC → **abscess**; travel or sheep/dogs → **amebic or hydatid**",
+      "n": "!"
+     }
+    ],
+    "tone": "amber"
+   }
+  },
+  {
+   "say": "Here's the line to remember. Hemangioma is bright, FNH has a scar with a spoke wheel, and adenoma bleeds.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Hemangioma: bright.",
+     "FNH: scar and spoke wheel.",
+     "Adenoma: bleeds."
+    ]
+   }
+  },
+  {
+   "say": "Next, read through the lesson cards, then try the three-question quick check.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

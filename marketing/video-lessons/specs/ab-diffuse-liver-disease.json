@@ -1,0 +1,147 @@
+{
+ "id": "ab-diffuse-liver-disease",
+ "crumb": "AB · Module 1 · Lesson 2",
+ "segments": [
+  {
+   "say": "Diffuse liver disease. A bright liver, a dark liver, and a lumpy liver each tell a different story.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Liver",
+    "title": "Diffuse <br>*liver disease*",
+    "points": [
+     "Fatty liver and focal sparing",
+     "Acute hepatitis",
+     "Cirrhosis"
+    ]
+   }
+  },
+  {
+   "say": "Fatty infiltration makes the liver much brighter than the renal cortex. It attenuates the beam, so the deep liver and diaphragm fade, and it hides the portal vein walls. Acute hepatitis can look normal, or the liver turns dark, so the portal walls stand out: the starry sky. Cirrhosis gives a nodular surface and a coarse, uneven texture.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Three patterns",
+    "title": "Bright, dark, *lumpy*",
+    "panel": {
+     "kind": "svg",
+     "diagram": "liverdx",
+     "height": 640
+    }
+   }
+  },
+  {
+   "say": "Fat can be diffuse, focal, or diffuse with focal sparing. Spared areas and focal fat favor the gallbladder fossa, the area in front of the portal bifurcation, and the caudate lobe. They have geographic margins, no mass effect, and vessels run straight through them. Common causes are obesity, diabetes, alcohol, and steroids.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Focal fat and sparing",
+    "title": "Not a *mass*",
+    "leftWidth": 980,
+    "items": [
+     {
+      "text": "Favorite spots: **gallbladder fossa**, **front of the portal bifurcation**, **caudate**"
+     },
+     {
+      "text": "**Geographic** margins"
+     },
+     {
+      "text": "**No mass effect**"
+     },
+     {
+      "text": "Vessels run **through, undisplaced**"
+     }
+    ],
+    "panel": {
+     "kind": "card",
+     "eyebrow": "Common causes",
+     "text": "Obesity · diabetes · alcohol · steroids"
+    }
+   }
+  },
+  {
+   "say": "In cirrhosis, check the surface with a high-frequency linear probe for nodularity. The right lobe shrinks while the caudate and left lateral segments enlarge. The caudate to right lobe ratio rises above about point six five. Add the signs of portal hypertension. And the hepatic vein waveform can lose its triphasic pattern and go flat.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Cirrhosis",
+    "title": "A *lumpy* liver",
+    "leftWidth": 640,
+    "items": [
+     {
+      "text": "**Nodular** surface (linear probe)"
+     },
+     {
+      "text": "Caudate : right lobe **> ~0.65**"
+     },
+     {
+      "text": "Signs of **portal hypertension**"
+     },
+     {
+      "text": "Hepatic veins can go **flat**"
+     }
+    ],
+    "panel": {
+     "kind": "stages",
+     "items": [
+      {
+       "label": "Normal hepatic vein",
+       "wave": "hepatic-vein",
+       "title": "Triphasic",
+       "sub": "Normal",
+       "baseline": "mid"
+      },
+      {
+       "label": "Cirrhosis",
+       "wave": "hepatic-flat",
+       "title": "Flattened",
+       "sub": "Lost phasicity",
+       "baseline": "mid"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "The traps. A bright, poorly penetrated liver is fat until proven otherwise. But cirrhosis can be bright too, so check the surface, the caudate, and signs of portal hypertension. Don't mistake focal sparing for a mass. Starry sky belongs to acute hepatitis; fat does the opposite and hides the portal walls. And every cirrhotic liver is surveyed for hepatocellular carcinoma.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "title": "Pattern *recognition*",
+    "leftWidth": 1500,
+    "items": [
+     {
+      "text": "Bright liver: fat, but **cirrhosis can be bright too**",
+      "n": "!"
+     },
+     {
+      "text": "Focal sparing: typical spot, **no vessel displacement**",
+      "n": "!"
+     },
+     {
+      "text": "Starry sky = **acute hepatitis**, not fat",
+      "n": "!"
+     },
+     {
+      "text": "Cirrhosis: any new solid nodule → **think HCC**",
+      "n": "!"
+     }
+    ],
+    "tone": "amber"
+   }
+  },
+  {
+   "say": "Here's the line to remember. Fat hides the portal walls, hepatitis highlights them, and cirrhosis makes the surface lumpy.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Fat hides the portal walls.",
+     "Hepatitis highlights them.",
+     "Cirrhosis makes the surface lumpy."
+    ]
+   }
+  },
+  {
+   "say": "Next, read through the lesson cards, then try the three-question quick check.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

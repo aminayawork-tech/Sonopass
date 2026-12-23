@@ -1,0 +1,150 @@
+{
+ "id": "ab-acute-pancreatitis",
+ "crumb": "AB · Module 3 · Lesson 2",
+ "segments": [
+  {
+   "say": "Acute pancreatitis. Gallstones and alcohol light the fire, and lipase confirms it.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Pancreas",
+    "title": "Acute <br>*pancreatitis*",
+    "points": [
+     "Causes and labs",
+     "What you'll see",
+     "Collections and complications"
+    ]
+   }
+  },
+  {
+   "say": "Acute pancreatitis is most often caused by gallstones or alcohol. Other causes include high triglycerides, trauma, ERCP, drugs, and high calcium. Patients have severe epigastric pain radiating to the back, with nausea and vomiting. Amylase and lipase rise; lipase stays up longer and is more specific.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Causes and labs",
+    "title": "Stones and *alcohol*",
+    "leftWidth": 860,
+    "items": [
+     {
+      "text": "Top causes: **gallstones**, **alcohol**"
+     },
+     {
+      "text": "Also: triglycerides, trauma, ERCP, drugs, calcium"
+     },
+     {
+      "text": "Epigastric pain → **back**"
+     },
+     {
+      "text": "**Lipase**: lasts longer, more specific"
+     }
+    ],
+    "panel": {
+     "kind": "card",
+     "eyebrow": "Late presentation?",
+     "text": "Only lipase may still be high",
+     "sub": "Amylase rises and falls quickly."
+    }
+   }
+  },
+  {
+   "say": "In mild disease the pancreas can look normal. Otherwise it's enlarged and hypoechoic from edema, with fuzzy margins. Fluid collects around it, often in the lesser sac and anterior pararenal space. Focal pancreatitis can mimic a mass. Ultrasound's main job is to look for gallstones and duct dilation, because CT stages severity better.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Appearance",
+    "title": "Swollen and *dark*",
+    "leftWidth": 860,
+    "items": [
+     {
+      "text": "Can look **normal** when mild"
+     },
+     {
+      "text": "**Enlarged, hypoechoic**, fuzzy margins"
+     },
+     {
+      "text": "Fluid: **lesser sac**, anterior pararenal space"
+     },
+     {
+      "text": "Focal pancreatitis can **mimic a mass**"
+     }
+    ],
+    "panel": {
+     "kind": "card",
+     "eyebrow": "Ultrasound's main job",
+     "text": "Find the gallstones",
+     "sub": "CT stages severity.",
+     "bg": "#EEF9F3"
+    }
+   }
+  },
+  {
+   "say": "Under the revised Atlanta classification, early collections are acute peripancreatic fluid collections or acute necrotic collections. After about four weeks, they become a pseudocyst or walled-off necrosis. Watch for splenic vein thrombosis and splenic artery pseudoaneurysm. A pseudoaneurysm shows swirling yin-yang color flow inside what looks like a cyst.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Collections and complications",
+    "title": "Check every cyst with *color*",
+    "leftWidth": 640,
+    "items": [
+     {
+      "text": "Early: acute peripancreatic fluid or **necrotic** collection"
+     },
+     {
+      "text": "After **~4 weeks**: pseudocyst or walled-off necrosis"
+     },
+     {
+      "text": "Splenic vein **thrombosis**"
+     },
+     {
+      "text": "Splenic artery **pseudoaneurysm**: yin-yang flow"
+     }
+    ],
+    "panel": {
+     "kind": "svg",
+     "diagram": "yinyang",
+     "height": 640
+    }
+   }
+  },
+  {
+   "say": "The traps. A normal-looking pancreas doesn't exclude pancreatitis. Bowel gas from ileus often limits the exam. And never assume a cystic mass near an inflamed pancreas is a simple pseudocyst. Check it with color first. A pseudoaneurysm looks cystic in gray scale, and needling it would be dangerous.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "title": "Color *before* the needle",
+    "leftWidth": 1500,
+    "items": [
+     {
+      "text": "Normal pancreas **doesn't exclude** pancreatitis",
+      "n": "!"
+     },
+     {
+      "text": "Ileus gas often **limits** the exam",
+      "n": "!"
+     },
+     {
+      "text": "Cystic mass near the pancreas: **color Doppler first**",
+      "n": "!"
+     },
+     {
+      "text": "A pseudoaneurysm looks **cystic** in gray scale",
+      "n": "!"
+     }
+    ],
+    "tone": "amber"
+   }
+  },
+  {
+   "say": "Here's the line to remember. Enlarged and hypoechoic. Always look for stones, and check every cyst with color.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Enlarged and hypoechoic.",
+     "Look for stones. Color every cyst."
+    ]
+   }
+  },
+  {
+   "say": "Next, read through the lesson cards, then try the three-question quick check.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

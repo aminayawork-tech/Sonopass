@@ -1,0 +1,167 @@
+{
+ "id": "ab-pancreatic-anatomy",
+ "crumb": "AB · Module 3 · Lesson 1",
+ "segments": [
+  {
+   "say": "Pancreatic anatomy. Find the splenic vein, and you've found the back of the pancreas.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Pancreas",
+    "title": "Pancreatic <br>*anatomy*",
+    "points": [
+     "The vascular landmarks",
+     "Which part sits where",
+     "Size and echogenicity"
+    ]
+   }
+  },
+  {
+   "say": "The pancreas is retroperitoneal, in the anterior pararenal space, and you find it by its vessels. The splenic vein runs along the back of the body and tail. Behind the neck, it joins the superior mesenteric vein to form the portal confluence. The SMA sits behind that, wrapped in bright fat, with the aorta behind it. The head sits in the duodenal C-loop, in front of the IVC. And in the head, the gastroduodenal artery marks the front, and the common bile duct the back.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Landmarks",
+    "title": "Find it by its *vessels*",
+    "leftWidth": 600,
+    "items": [
+     {
+      "text": "Splenic vein: **behind body + tail**"
+     },
+     {
+      "text": "SMV + splenic → **portal confluence**"
+     },
+     {
+      "text": "SMA behind, then the **aorta**"
+     },
+     {
+      "text": "Head in front of the **IVC**"
+     },
+     {
+      "text": "**GDA anterior · CBD posterior**"
+     }
+    ],
+    "panel": {
+     "kind": "svg",
+     "diagram": "pancreas",
+     "height": 640
+    }
+   }
+  },
+  {
+   "say": "Know which part sits on which vessel. The neck lies in front of the SMV and portal confluence. The body lies in front of the SMA and aorta. The tail reaches toward the splenic hilum. And the {UN-sin-ate|uncinate} process tucks behind the SMV.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Parts and neighbors",
+    "title": "Which part, *which vessel*",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Part",
+      "Relationship"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Head",
+        "Right of the SMV, in front of the IVC, in the duodenal C-loop"
+       ]
+      },
+      {
+       "cells": [
+        "**Uncinate** process",
+        "Tucks **behind** the SMV"
+       ],
+       "hl": "#EEF9F3"
+      },
+      {
+       "cells": [
+        "Neck",
+        "In front of the SMV and portal confluence"
+       ]
+      },
+      {
+       "cells": [
+        "Body",
+        "In front of the SMA and aorta"
+       ]
+      },
+      {
+       "cells": [
+        "Tail",
+        "Toward the splenic hilum"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Approximate upper limits are three centimeters for the head and two and a half for the body and tail. The main duct, the duct of {VEER-sung|Wirsung}, is about three millimeters or less. Echogenicity rises with age as fat replaces tissue: relatively dark in children, equal to or brighter than the liver in adults.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Size and texture",
+    "title": "Brighter *with age*",
+    "leftWidth": 860,
+    "items": [
+     {
+      "text": "Head **≤ ~3 cm**"
+     },
+     {
+      "text": "Body and tail **≤ ~2.5 cm**"
+     },
+     {
+      "text": "Duct of Wirsung **≤ ~3 mm**"
+     },
+     {
+      "text": "Children darker · adults **≥ liver**"
+     }
+    ],
+    "panel": {
+     "kind": "card",
+     "eyebrow": "Scanning tip",
+     "text": "Water in the stomach improves the window"
+    }
+   }
+  },
+  {
+   "say": "The traps. The GDA is anterior and the CBD posterior in the head, an easy pair to flip under pressure. An echogenic pancreas in an older adult is usually normal fatty change, not chronic pancreatitis. And fluid in front of the pancreas, behind the stomach, is in the lesser sac.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "title": "Don't *flip* the pair",
+    "leftWidth": 1500,
+    "items": [
+     {
+      "text": "**GDA anterior**, **CBD posterior** in the head",
+      "n": "!"
+     },
+     {
+      "text": "Bright pancreas in older adults = usually **normal fat**",
+      "n": "!"
+     },
+     {
+      "text": "Fluid in front of the pancreas, behind the stomach → **lesser sac**",
+      "n": "!"
+     }
+    ],
+    "tone": "amber"
+   }
+  },
+  {
+   "say": "Here's the line to remember. GDA anterior, CBD posterior. The splenic vein runs behind the body and tail, and the {UN-sin-ate|uncinate} tucks behind the SMV.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "GDA anterior, CBD posterior.",
+     "Splenic vein behind the body and tail.",
+     "Uncinate tucks behind the SMV."
+    ]
+   }
+  },
+  {
+   "say": "Next, read through the lesson cards, then try the three-question quick check.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

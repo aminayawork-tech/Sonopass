@@ -1,0 +1,195 @@
+{
+ "id": "ab-portal-hypertension-and-tips",
+ "crumb": "AB · Module 1 · Lesson 5",
+ "segments": [
+  {
+   "say": "Portal hypertension and TIPS. When the liver blocks the road, flow slows, reverses, and finds collaterals.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Liver",
+    "title": "Portal hypertension <br>*and TIPS*",
+    "points": [
+     "Normal portal flow",
+     "Signs of portal hypertension",
+     "Checking a TIPS"
+    ]
+   }
+  },
+  {
+   "say": "Normal main portal vein flow is {hep-uh-TOP-uh-tul|hepatopetal}, toward the liver, and gently phasic with breathing. It runs at roughly fifteen to forty centimeters per second. The vein is usually thirteen millimeters or less.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Normal",
+    "title": "Toward the *liver*",
+    "leftWidth": 640,
+    "items": [
+     {
+      "text": "**Hepatopetal** (toward the liver)"
+     },
+     {
+      "text": "Gently **phasic** with respiration"
+     },
+     {
+      "text": "About **15–40 cm/s**"
+     },
+     {
+      "text": "Diameter **≤ 13 mm**"
+     }
+    ],
+    "panel": {
+     "kind": "wave",
+     "wave": "portal",
+     "label": "Main portal vein · PW Doppler",
+     "sub": "Hepatopetal",
+     "baseline": "low",
+     "height": 560,
+     "at": 0.08
+    }
+   }
+  },
+  {
+   "say": "In portal hypertension, most often from cirrhosis, the portal vein widens past thirteen millimeters and loses its respiratory variation. Flow slows, goes to and fro, and eventually turns {hep-uh-TOF-yuh-gul|hepatofugal}, away from the liver.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Portal hypertension",
+    "title": "Flow slows, then *reverses*",
+    "panel": {
+     "kind": "stages",
+     "items": [
+      {
+       "label": "Main portal vein",
+       "wave": "portal-toandfro",
+       "title": "To and fro",
+       "sub": "Slow, bidirectional",
+       "baseline": "mid"
+      },
+      {
+       "label": "Main portal vein",
+       "wave": "portal-fugal",
+       "title": "Hepatofugal",
+       "sub": "Away from the liver",
+       "baseline": "mid"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Other signs are splenomegaly, ascites, and collaterals. Look for the coronary vein toward esophageal varices, and a recanalized paraumbilical vein in the ligamentum teres. Splenorenal and short gastric collaterals form near the spleen. A web of collaterals replacing a chronically blocked portal vein is cavernous transformation.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Collaterals",
+    "title": "Pressure finds an *escape route*",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Sign",
+      "Where"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Coronary (left gastric) vein",
+        "Toward **esophageal varices**"
+       ]
+      },
+      {
+       "cells": [
+        "**Recanalized paraumbilical** vein",
+        "In the ligamentum teres"
+       ]
+      },
+      {
+       "cells": [
+        "Splenorenal, short gastric",
+        "Around the spleen"
+       ]
+      },
+      {
+       "cells": [
+        "**Cavernous transformation**",
+        "Collaterals replacing an occluded portal vein"
+       ]
+      }
+     ],
+     "note": "Plus splenomegaly and ascites."
+    }
+   }
+  },
+  {
+   "say": "A TIPS usually connects the right portal vein to the right hepatic vein. When it works, main portal velocity rises, and flow in the portal branches reverses toward the shunt. That's expected. Commonly cited shunt velocities are about ninety to one hundred ninety centimeters per second. Values outside that range suggest dysfunction. So does a change of more than fifty from baseline, or branch flow turning back toward the liver.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "TIPS",
+    "title": "Reversed branches are *normal*",
+    "leftWidth": 760,
+    "items": [
+     {
+      "text": "Right portal vein → right hepatic vein"
+     },
+     {
+      "text": "Main portal velocity **rises**"
+     },
+     {
+      "text": "Branch flow **reverses** (expected)"
+     },
+     {
+      "text": "Shunt about **90–190 cm/s**"
+     },
+     {
+      "text": "Warning: out of range, **> 50 cm/s change**, branches **hepatopetal again**"
+     }
+    ],
+    "panel": {
+     "kind": "svg",
+     "diagram": "tips",
+     "height": 640
+    }
+   }
+  },
+  {
+   "say": "The traps. Reversed flow in the portal branches after TIPS is healthy, not a complication. Branch flow turning back toward the liver is the warning sign. Exact TIPS thresholds vary by lab, so follow the trend from the baseline study. And absent flow in the shunt means occlusion.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "title": "Read TIPS by the *trend*",
+    "leftWidth": 1500,
+    "items": [
+     {
+      "text": "Reversed branch flow after TIPS = **working**",
+      "n": "!"
+     },
+     {
+      "text": "Branches hepatopetal again = **warning**",
+      "n": "!"
+     },
+     {
+      "text": "Thresholds vary: compare with **baseline**",
+      "n": "!"
+     },
+     {
+      "text": "No flow in the shunt = **occlusion**",
+      "n": "!"
+     }
+    ],
+    "tone": "amber"
+   }
+  },
+  {
+   "say": "Here's the line to remember. Hepatofugal flow plus collaterals means portal hypertension. Reversed branch flow after TIPS is normal.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Hepatofugal + collaterals = portal hypertension.",
+     "Reversed branch flow after TIPS is normal."
+    ]
+   }
+  },
+  {
+   "say": "Next, read through the lesson cards, then try the three-question quick check.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

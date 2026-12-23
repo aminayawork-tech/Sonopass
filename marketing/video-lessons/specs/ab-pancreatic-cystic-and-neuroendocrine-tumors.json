@@ -1,0 +1,169 @@
+{
+ "id": "ab-pancreatic-cystic-and-neuroendocrine-tumors",
+ "crumb": "AB · Module 3 · Lesson 5",
+ "segments": [
+  {
+   "say": "Cystic and neuroendocrine tumors of the pancreas. Grandmother serous, mother mucinous, daughter pseudopapillary, grandfather IPMN.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Pancreas",
+    "title": "Cystic and <br>*neuroendocrine tumors*",
+    "points": [
+     "The family mnemonic",
+     "IPMN",
+     "Neuroendocrine tumors"
+    ]
+   }
+  },
+  {
+   "say": "The mnemonic gives you age and sex. Serous cystadenoma is the grandmother: older women, usually the head. It has many tiny cysts like a honeycomb, often with a central scar that may calcify. It's benign. Mucinous cystic neoplasm is the mother: middle-aged women, body or tail, a few larger cysts with thick septa or nodules. It can turn malignant, so it's removed. Solid pseudopapillary neoplasm is the daughter: young women, a mixed solid and cystic mass, often with bleeding.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "The family mnemonic",
+    "title": "Age and sex *point the way*",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Tumor",
+      "Who",
+      "Look"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Serous cystadenoma",
+        "Grandmother",
+        "**Microcystic** honeycomb, central scar · head · benign"
+       ]
+      },
+      {
+       "cells": [
+        "Mucinous cystic neoplasm",
+        "Mother",
+        "**Macrocystic**, thick septa or nodules · body/tail · resected"
+       ]
+      },
+      {
+       "cells": [
+        "Solid pseudopapillary neoplasm",
+        "Daughter",
+        "Mixed solid and cystic, often hemorrhagic"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "IPMN is the grandfather: older men. Its defining feature is a connection to the pancreatic duct. Main-duct IPMN, with a markedly dilated main duct, carries the highest cancer risk. Branch-duct IPMN shows cysts connected to side branches.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "IPMN",
+    "title": "It *connects* to the duct",
+    "leftWidth": 860,
+    "items": [
+     {
+      "text": "Grandfather: **older men**"
+     },
+     {
+      "text": "**Communicates** with the pancreatic duct"
+     },
+     {
+      "text": "Main-duct: **highest malignant risk**"
+     },
+     {
+      "text": "Branch-duct: cysts on side branches"
+     }
+    ],
+    "panel": {
+     "kind": "card",
+     "eyebrow": "Defining feature",
+     "text": "Duct communication",
+     "bg": "#EEF9F3"
+    }
+   }
+  },
+  {
+   "say": "Neuroendocrine, or islet cell, tumors are well circumscribed, hypoechoic, and hypervascular. Insulinoma is the most common functioning type; it's usually small, and it causes low blood sugar. Gastrinoma causes {ZOL-in-jer|Zollinger}-Ellison syndrome and sits in the gastrinoma triangle. Multiple tumors suggest {M E N one|MEN 1}.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Neuroendocrine tumors",
+    "title": "Small, dark, and *hypervascular*",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Tumor",
+      "Clue"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Neuroendocrine (islet cell)",
+        "Well-circumscribed, hypoechoic, **hypervascular**"
+       ]
+      },
+      {
+       "cells": [
+        "**Insulinoma**",
+        "Most common functioning · small · hypoglycemia"
+       ]
+      },
+      {
+       "cells": [
+        "Gastrinoma",
+        "Zollinger-Ellison · gastrinoma triangle"
+       ]
+      },
+      {
+       "cells": [
+        "Multiple tumors",
+        "Think **MEN 1**"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "The traps. A pseudocyst is the most common pancreatic cyst overall, so history matters, but a septated cyst with nodules is not a pseudocyst. And neuroendocrine tumors are hypervascular, which helps separate them from the hypovascular adenocarcinoma.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "title": "Cyst or *tumor*?",
+    "leftWidth": 1500,
+    "items": [
+     {
+      "text": "Pseudocyst is the **most common** cyst: check the history",
+      "n": "!"
+     },
+     {
+      "text": "Septated cyst **with nodules** ≠ pseudocyst",
+      "n": "!"
+     },
+     {
+      "text": "Neuroendocrine = **hypervascular**; adenocarcinoma = hypovascular",
+      "n": "!"
+     }
+    ],
+    "tone": "amber"
+   }
+  },
+  {
+   "say": "Here's the line to remember. Microcystic with a scar is serous. Macrocystic in the tail is mucinous. A duct connection means IPMN.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Microcystic + scar: serous.",
+     "Macrocystic tail: mucinous.",
+     "Duct connection: IPMN."
+    ]
+   }
+  },
+  {
+   "say": "Next, read through the lesson cards, then try the three-question quick check.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

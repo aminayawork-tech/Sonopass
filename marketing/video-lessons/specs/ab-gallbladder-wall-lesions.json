@@ -1,0 +1,153 @@
+{
+ "id": "ab-gallbladder-wall-lesions",
+ "crumb": "AB · Module 2 · Lesson 4",
+ "segments": [
+  {
+   "say": "Gallbladder wall lesions. Comet tails mean {ad-en-oh-my-oh-muh-TOH-sis|adenomyomatosis}. Fixed, nonshadowing bumps are polyps.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Biliary system",
+    "title": "Gallbladder <br>*wall lesions*",
+    "points": [
+     "Adenomyomatosis",
+     "Polyps and follow-up",
+     "Gallbladder carcinoma"
+    ]
+   }
+  },
+  {
+   "say": "In {ad-en-oh-my-oh-muh-TOH-sis|adenomyomatosis}, mucosa pushes into a thickened muscular wall, forming {roh-kih-TAN-skee ASH-off|Rokitansky-Aschoff} sinuses. Cholesterol crystals there make bright foci with V-shaped comet-tail artifact, and often twinkling on color. It can be diffuse, segmental with an hourglass shape, or focal at the fundus. A polyp is different: a fixed, nonshadowing bump from the wall.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Adenomyomatosis",
+    "title": "Comet tails are *reassuring*",
+    "leftWidth": 640,
+    "items": [
+     {
+      "text": "**Rokitansky-Aschoff** sinuses"
+     },
+     {
+      "text": "V-shaped **comet-tail** artifact"
+     },
+     {
+      "text": "Often **twinkling** on color"
+     },
+     {
+      "text": "Diffuse · segmental (hourglass) · fundal"
+     }
+    ],
+    "panel": {
+     "kind": "svg",
+     "diagram": "comet",
+     "height": 640
+    }
+   }
+  },
+  {
+   "say": "Most polyps are cholesterol polyps, and size and shape drive management. The classic rule is surgical referral at ten millimeters. The twenty twenty-two consensus from the Society of Radiologists in Ultrasound adds shape. A pedunculated polyp is extremely low risk. It needs no follow-up up to nine millimeters, ultrasound follow-up from ten to fourteen, and surgical consultation at fifteen or more. A sessile polyp is low risk. It needs no follow-up up to six, and follow-up at twelve months for seven to nine. From ten to fourteen, it's follow-up or surgical consultation, and at fifteen or more, surgical consultation.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Polyps",
+    "title": "Size *and shape*",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Polyp shape",
+      "No follow-up",
+      "Follow-up",
+      "Surgical consult"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Pedunculated (extremely low risk)",
+        "**≤ 9 mm**",
+        "10–14 mm: at 6, 12, 24 months",
+        "**≥ 15 mm**"
+       ]
+      },
+      {
+       "cells": [
+        "Sessile / broad-based (low risk)",
+        "**≤ 6 mm**",
+        "7–9 mm: at 12 months · 10–14 mm: follow-up or consult",
+        "**≥ 15 mm**"
+       ]
+      }
+     ],
+     "note": "Classic rule: surgical referral at 10 mm. SRU 2022: adjacent wall thickening ≥ 4 mm, or growth ≥ 4 mm in 12 months, prompts surgical consultation."
+    }
+   }
+  },
+  {
+   "say": "Gallbladder carcinoma is associated with gallstones, chronic inflammation, and porcelain gallbladder. It can replace the lumen with a mass, cause focal or diffuse irregular wall thickening, or show an intraluminal mass with internal flow. It often invades the liver and blocks the ducts at the porta hepatis.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Gallbladder carcinoma",
+    "title": "When the wall is *cancer*",
+    "leftWidth": 1500,
+    "items": [
+     {
+      "text": "Risks: **stones**, chronic inflammation, **porcelain GB**"
+     },
+     {
+      "text": "Mass **replacing the lumen**"
+     },
+     {
+      "text": "Irregular wall thickening"
+     },
+     {
+      "text": "Intraluminal mass **with flow**"
+     },
+     {
+      "text": "Invades liver, blocks ducts at the porta"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The traps. Separate a polyp from a stone: fixed and nonshadowing versus mobile and shadowing. Separate a polyp from a sludge ball: internal flow and a fixed position versus no flow and shifting. Comet tails from the wall are reassuring. And a porcelain gallbladder can look like a stone-filled one, because the curved wall shadows.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "title": "Separate the *look-alikes*",
+    "leftWidth": 1500,
+    "items": [
+     {
+      "text": "Polyp vs stone: **fixed, no shadow** vs mobile, shadowing",
+      "n": "!"
+     },
+     {
+      "text": "Polyp vs sludge ball: **flow, fixed** vs no flow, shifting",
+      "n": "!"
+     },
+     {
+      "text": "Comet tails from the wall = **reassuring**",
+      "n": "!"
+     },
+     {
+      "text": "Porcelain GB can mimic a **stone-filled** GB",
+      "n": "!"
+     }
+    ],
+    "tone": "amber"
+   }
+  },
+  {
+   "say": "Here's the line to remember. Comet tails in the wall mean {ad-en-oh-my-oh-muh-TOH-sis|adenomyomatosis}, and ten millimeters is the classic surgical threshold for a polyp.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Comet tails in the wall: adenomyomatosis.",
+     "10 mm: the classic polyp threshold."
+    ]
+   }
+  },
+  {
+   "say": "Next, read through the lesson cards, then try the three-question quick check.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

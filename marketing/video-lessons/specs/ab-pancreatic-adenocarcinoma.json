@@ -1,0 +1,162 @@
+{
+ "id": "ab-pancreatic-adenocarcinoma",
+ "crumb": "AB · Module 3 · Lesson 4",
+ "segments": [
+  {
+   "say": "Pancreatic adenocarcinoma. Painless jaundice, a dark mass in the head, and two dilated ducts.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Pancreas",
+    "title": "Pancreatic <br>*adenocarcinoma*",
+    "points": [
+     "Who and where",
+     "The classic look",
+     "Staging the scan"
+    ]
+   }
+  },
+  {
+   "say": "Ductal adenocarcinoma is the most common pancreatic tumor, and the prognosis is poor. Risk factors include smoking, chronic pancreatitis, diabetes, and family history, and {C A nineteen nine|CA 19-9} is often raised. About two thirds arise in the head. Head tumors show up early, with painless jaundice and weight loss. Body and tail tumors show up late, with pain and spread.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Who and where",
+    "title": "Two thirds in the *head*",
+    "leftWidth": 860,
+    "items": [
+     {
+      "text": "**Most common** pancreatic tumor"
+     },
+     {
+      "text": "Smoking · chronic pancreatitis · diabetes · family history"
+     },
+     {
+      "text": "**CA 19-9** often raised"
+     },
+     {
+      "text": "**About 2/3 in the head**"
+     }
+    ],
+    "panel": {
+     "kind": "card",
+     "eyebrow": "Location sets the timing",
+     "text": "Head: early, painless jaundice",
+     "sub": "Body and tail: late, with pain and metastases."
+    }
+   }
+  },
+  {
+   "say": "The typical mass is ill-defined, hypoechoic, and solid, with little internal flow. A head mass blocks both the common bile duct and the pancreatic duct: the double-duct sign. It can also give a big, nontender gallbladder, the {koor-VWAH-zee-ay|Courvoisier} sign. And atrophy of the gland upstream, with a dilated duct, is a clue that a small mass is hiding.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "The classic look",
+    "title": "Dark mass, *two ducts*",
+    "leftWidth": 860,
+    "items": [
+     {
+      "text": "**Ill-defined, hypoechoic**, solid"
+     },
+     {
+      "text": "Little internal flow"
+     },
+     {
+      "text": "**Double-duct** sign"
+     },
+     {
+      "text": "**Courvoisier** gallbladder"
+     },
+     {
+      "text": "Upstream atrophy + dilated duct"
+     }
+    ],
+    "panel": {
+     "kind": "card",
+     "eyebrow": "Classic triad",
+     "text": "Hypoechoic head mass + double ducts + Courvoisier",
+     "bg": "#EEF9F3"
+    }
+   }
+  },
+  {
+   "say": "The scan also checks resectability and spread. Look for encasement or invasion of the SMA, SMV, portal vein, or celiac axis. Then check for liver metastases, lymph nodes around the pancreas and portal vein, and ascites. SMA encasement generally makes the tumor unresectable.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Staging",
+    "title": "Can it come *out*?",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Check",
+      "Why"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "**SMA**, SMV, portal vein, celiac axis",
+        "Encasement decides resectability · SMA encasement: generally unresectable"
+       ],
+       "hl": "#EEF9F3"
+      },
+      {
+       "cells": [
+        "Liver",
+        "Metastases"
+       ]
+      },
+      {
+       "cells": [
+        "Lymph nodes",
+        "Peripancreatic and periportal"
+       ]
+      },
+      {
+       "cells": [
+        "Peritoneum",
+        "Ascites"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "The traps. A dilated pancreatic duct with no obvious cause means search the head and {UN-sin-ate|uncinate} carefully. Focal pancreatitis can also make a dark head mass, so history and labs matter. And ampullary and distal bile duct tumors cause a double-duct sign too, so it points to a location, not one tumor.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "title": "A sign points to a *place*",
+    "leftWidth": 1500,
+    "items": [
+     {
+      "text": "Unexplained dilated duct → search **head and uncinate**",
+      "n": "!"
+     },
+     {
+      "text": "Focal pancreatitis can **mimic** a head mass",
+      "n": "!"
+     },
+     {
+      "text": "Double-duct = **location**, not one specific tumor",
+      "n": "!"
+     }
+    ],
+    "tone": "amber"
+   }
+  },
+  {
+   "say": "Here's the line to remember. A hypoechoic head mass, double ducts, and a {koor-VWAH-zee-ay|Courvoisier} gallbladder: the classic triad.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Hypoechoic head mass.",
+     "Double ducts. Courvoisier gallbladder."
+    ]
+   }
+  },
+  {
+   "say": "Next, read through the lesson cards, then try the three-question quick check.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

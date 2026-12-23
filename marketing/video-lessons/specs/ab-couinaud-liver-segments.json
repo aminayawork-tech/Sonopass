@@ -1,0 +1,178 @@
+{
+ "id": "ab-couinaud-liver-segments",
+ "crumb": "AB · Module 1 · Lesson 1",
+ "segments": [
+  {
+   "say": "{kwee-NO|Couinaud} liver segments. One rule maps the whole liver: hepatic veins split it side to side, and portal veins split it top from bottom.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Liver",
+    "title": "Couinaud <br>*liver segments*",
+    "points": [
+     "Veins between, veins within",
+     "Numbering the eight segments",
+     "Dividers and traps"
+    ]
+   }
+  },
+  {
+   "say": "The {kwee-NO|Couinaud} system divides the liver into eight segments, each with its own blood supply and drainage. The three hepatic veins run between segments and divide the liver vertically. The portal veins run within segments and divide it into upper and lower tiers. Segment one is the caudate lobe, which drains straight into the IVC.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Eight segments",
+    "title": "Between *and within*",
+    "leftWidth": 620,
+    "items": [
+     {
+      "text": "Hepatic veins run **between** segments"
+     },
+     {
+      "text": "Portal veins run **within** segments"
+     },
+     {
+      "text": "Segment **1** = caudate → IVC"
+     }
+    ],
+    "panel": {
+     "kind": "svg",
+     "diagram": "couinaud",
+     "height": 640
+    }
+   }
+  },
+  {
+   "say": "On the left, segments two and three form the left lateral section, with two on top. Segment four is the left medial section, split into four A above and four B below. On the right, eight and five form the anterior section, and seven and six the posterior section. In each section, the lower number sits lower in the liver.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Numbering",
+    "title": "Lower number, *lower in the liver*",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Section",
+      "Superior",
+      "Inferior"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Left lateral",
+        "**2**",
+        "**3**"
+       ]
+      },
+      {
+       "cells": [
+        "Left medial",
+        "**4a**",
+        "**4b**"
+       ]
+      },
+      {
+       "cells": [
+        "Right anterior",
+        "**8**",
+        "**5**"
+       ]
+      },
+      {
+       "cells": [
+        "Right posterior",
+        "**7**",
+        "**6**"
+       ]
+      }
+     ],
+     "note": "Numbering runs clockwise from the caudate, viewed from the front."
+    }
+   }
+  },
+  {
+   "say": "Know your dividers. The middle hepatic vein and the main lobar fissure, which points to the gallbladder fossa, separate the right and left lobes. The left hepatic vein and the ligamentum teres separate left medial from left lateral. The right hepatic vein splits the right anterior and posterior sections. A normal liver measures about fifteen and a half centimeters or less in the midclavicular line.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Landmarks",
+    "title": "What *separates* what",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Divider",
+      "Separates"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Middle hepatic vein + **main lobar fissure**",
+        "Right lobe from left lobe"
+       ],
+       "hl": "#EEF9F3"
+      },
+      {
+       "cells": [
+        "Left hepatic vein + **ligamentum teres**",
+        "Left medial (4) from left lateral (2, 3)"
+       ]
+      },
+      {
+       "cells": [
+        "Right hepatic vein",
+        "Right anterior (5, 8) from posterior (6, 7)"
+       ]
+      },
+      {
+       "cells": [
+        "Right and left **portal veins**",
+        "Superior from inferior segments"
+       ]
+      }
+     ],
+     "note": "Normal liver length: about 15.5 cm or less, midclavicular line."
+    }
+   }
+  },
+  {
+   "say": "The traps. Portal veins are intrasegmental, not intersegmental. The falciform ligament and ligamentum teres split the left lobe, not right from left. Because the caudate drains directly into the IVC, it's spared and enlarges in {bud kee-AR-ee|Budd-Chiari} and cirrhosis. And a {REE-del|Riedel} lobe is a normal tongue of the right lobe, not hepatomegaly.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "title": "Watch the *dividers*",
+    "leftWidth": 1500,
+    "items": [
+     {
+      "text": "Portal veins: **intrasegmental**, not intersegmental",
+      "n": "!"
+     },
+     {
+      "text": "Falciform / ligamentum teres split the **left lobe**",
+      "n": "!"
+     },
+     {
+      "text": "Caudate drains to IVC → spared and **enlarged** in Budd-Chiari, cirrhosis",
+      "n": "!"
+     },
+     {
+      "text": "**Riedel lobe** is a normal variant, not hepatomegaly",
+      "n": "!"
+     }
+    ],
+    "tone": "amber"
+   }
+  },
+  {
+   "say": "Here's the line to remember. Hepatic veins run between segments, portal veins within. And the caudate is segment one, draining straight into the IVC.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Hepatic veins between, portal veins within.",
+     "Caudate = segment 1, straight to the IVC."
+    ]
+   }
+  },
+  {
+   "say": "Next, read through the lesson cards, then try the three-question quick check.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "id": "ab-gallstones-and-sludge",
+ "crumb": "AB · Module 2 · Lesson 2",
+ "segments": [
+  {
+   "say": "Gallstones and sludge. Bright, mobile, and shadowing is a stone. Layering without a shadow is sludge.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Biliary system",
+    "title": "Gallstones <br>*and sludge*",
+    "points": [
+     "What makes a stone",
+     "Sludge and the WES sign",
+     "Two questions to ask"
+    ]
+   }
+  },
+  {
+   "say": "Gallstones are the most common gallbladder disease. Classic risk factors are female, fat, forty, and fertile, plus pregnancy, rapid weight loss, and hemolytic disorders. A typical stone is echogenic, casts a clean shadow, and rolls to the dependent wall when the patient moves.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Cholelithiasis",
+    "title": "The *classic* stone",
+    "leftWidth": 700,
+    "items": [
+     {
+      "text": "**Echogenic**"
+     },
+     {
+      "text": "**Clean** posterior shadow"
+     },
+     {
+      "text": "**Moves** with position"
+     }
+    ],
+    "panel": {
+     "kind": "card",
+     "eyebrow": "Risk factors",
+     "text": "Female, fat, forty, fertile",
+     "sub": "Plus pregnancy, rapid weight loss, hemolytic disorders."
+    }
+   }
+  },
+  {
+   "say": "Bring out the shadow by putting the focal zone at the stone, using a higher frequency, and turning on harmonics. Tiny stones may not shadow. Sludge is low-level echoes that layer dependently, with no shadow. And a gallbladder packed with stones gives the WES sign: wall, echo, shadow.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Three looks",
+    "title": "Stone, sludge, *WES*",
+    "panel": {
+     "kind": "svg",
+     "diagram": "gbfindings",
+     "height": 640
+    }
+   }
+  },
+  {
+   "say": "Ask two questions of any bright focus: does it move, and does it shadow? A stone does both. A polyp does neither. Sludge layers and moves slowly, without a shadow; it comes with fasting, IV nutrition, critical illness, and pregnancy. A sludge ball can mimic a polyp, but it has no internal flow and changes shape over time. And a stone stuck in the neck won't move.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Mobility and shadowing",
+    "title": "Does it move? *Does it shadow?*",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Focus",
+      "Moves?",
+      "Shadows?"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Stone",
+        "**Yes**",
+        "**Yes**"
+       ]
+      },
+      {
+       "cells": [
+        "Polyp",
+        "No",
+        "No"
+       ]
+      },
+      {
+       "cells": [
+        "Sludge",
+        "Slowly, layers",
+        "No"
+       ]
+      },
+      {
+       "cells": [
+        "Sludge ball",
+        "Changes over time",
+        "No (and no flow)"
+       ]
+      },
+      {
+       "cells": [
+        "Impacted stone",
+        "**No**",
+        "Yes"
+       ]
+      }
+     ],
+     "note": "Sludge: fasting, TPN, critical illness, pregnancy."
+    }
+   }
+  },
+  {
+   "say": "The traps. The WES sign can look like bowel gas in the gallbladder fossa; the wall echo in front of the shadow is the clue. Gas gives a dirty shadow, stones a clean one. A fold can cast a refraction shadow. And emphysematous cholecystitis and a porcelain gallbladder shadow from the wall itself.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "title": "Not every shadow is a *stone*",
+    "leftWidth": 1500,
+    "items": [
+     {
+      "text": "WES vs bowel gas: look for the **wall echo** in front",
+      "n": "!"
+     },
+     {
+      "text": "Gas = **dirty** shadow; stone = **clean** shadow",
+      "n": "!"
+     },
+     {
+      "text": "Folds cast **refraction** shadows",
+      "n": "!"
+     },
+     {
+      "text": "Wall gas or calcification shadows **from the wall**",
+      "n": "!"
+     }
+    ],
+    "tone": "amber"
+   }
+  },
+  {
+   "say": "Here's the line to remember. A stone is echogenic, shadows, and rolls. Sludge layers, with no shadow.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Stone: echogenic, shadows, rolls.",
+     "Sludge: layers, no shadow."
+    ]
+   }
+  },
+  {
+   "say": "Next, read through the lesson cards, then try the three-question quick check.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

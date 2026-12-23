@@ -1,0 +1,178 @@
+{
+ "id": "ab-liver-transplant-doppler",
+ "crumb": "AB · Module 1 · Lesson 6",
+ "segments": [
+  {
+   "say": "Liver transplant Doppler. In a new liver, the hepatic artery is the lifeline: lose it, and the bile ducts die.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Liver",
+    "title": "Liver transplant <br>*Doppler*",
+    "points": [
+     "Hepatic artery thrombosis",
+     "Hepatic artery stenosis",
+     "The other complications"
+    ]
+   }
+  },
+  {
+   "say": "After transplant, the bile ducts depend on the hepatic artery for their blood supply. So hepatic artery thrombosis is the most serious vascular complication. It's usually early, and it can lead to biliary necrosis, bile leak, and graft loss. Doppler shows no arterial flow at the porta hepatis or in the liver.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Thrombosis",
+    "title": "The artery feeds the *ducts*",
+    "leftWidth": 640,
+    "items": [
+     {
+      "text": "Bile ducts depend on the **hepatic artery**"
+     },
+     {
+      "text": "Thrombosis: **most serious**, usually early"
+     },
+     {
+      "text": "→ biliary necrosis, bile leak, graft loss"
+     },
+     {
+      "text": "Doppler: **no arterial flow**"
+     }
+    ],
+    "panel": {
+     "kind": "stages",
+     "items": [
+      {
+       "label": "Hepatic artery",
+       "wave": "hepatic-artery",
+       "title": "Normal",
+       "sub": "RI about 0.5–0.8",
+       "baseline": "low"
+      },
+      {
+       "label": "Hepatic artery",
+       "wave": "none",
+       "title": "Thrombosis",
+       "sub": "No arterial signal",
+       "baseline": "mid"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "Hepatic artery stenosis is usually at the anastomosis. You'll see a focal velocity jump, often above about two hundred centimeters per second, with turbulence. Downstream, the waveform turns tardus parvus. Expect a slow upstroke, an acceleration time over about point zero eight seconds, and a resistive index below point five.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Stenosis",
+    "title": "Slow and *small* downstream",
+    "leftWidth": 640,
+    "items": [
+     {
+      "text": "Focal velocity **> ~200 cm/s** at the anastomosis"
+     },
+     {
+      "text": "Downstream **tardus parvus**"
+     },
+     {
+      "text": "Acceleration time **> 0.08 s**"
+     },
+     {
+      "text": "Resistive index **< 0.5**"
+     }
+    ],
+    "panel": {
+     "kind": "wave",
+     "wave": "tardus",
+     "label": "Intrahepatic artery · PW Doppler",
+     "sub": "Tardus parvus",
+     "baseline": "low",
+     "height": 560,
+     "at": 0.08
+    }
+   }
+  },
+  {
+   "say": "The other complications: portal vein stenosis or thrombosis, and IVC or hepatic venous anastomotic stenosis. Fluid collections include hematoma, {by-LOH-muh|biloma}, seroma, and abscess. And rejection has no reliable ultrasound sign; it's diagnosed by biopsy.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Check every vessel",
+    "title": "Artery, portal vein, *veins*",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Check",
+      "Look for"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Portal vein",
+        "Stenosis or thrombosis"
+       ]
+      },
+      {
+       "cells": [
+        "IVC and hepatic veins",
+        "Anastomotic stenosis"
+       ]
+      },
+      {
+       "cells": [
+        "Collections",
+        "Hematoma, **biloma**, seroma, abscess"
+       ]
+      },
+      {
+       "cells": [
+        "Rejection",
+        "**No reliable ultrasound sign**: biopsy"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "The traps. A high resistive index in the first few days is common and usually resolves. A low resistive index with a slow upstroke is the worrying one. Collateral arteries after thrombosis can give a weak tardus parvus signal. So faint flow inside the liver doesn't exclude a thrombosed main artery. And don't expect ultrasound to diagnose rejection.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "title": "Low RI *worries* more",
+    "leftWidth": 1500,
+    "items": [
+     {
+      "text": "Early **high RI** is common and usually resolves",
+      "n": "!"
+     },
+     {
+      "text": "**Low RI + slow upstroke** = look upstream",
+      "n": "!"
+     },
+     {
+      "text": "Collaterals can fake faint intrahepatic flow",
+      "n": "!"
+     },
+     {
+      "text": "Rejection is a **biopsy** diagnosis",
+      "n": "!"
+     }
+    ],
+    "tone": "amber"
+   }
+  },
+  {
+   "say": "Here's the line to remember. A transplant hepatic artery with a resistive index below point five and a slow upstroke means look upstream for a stenosis.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "RI below 0.5 + slow upstroke:",
+     "look upstream for a stenosis."
+    ]
+   }
+  },
+  {
+   "say": "Next, read through the lesson cards, then try the three-question quick check.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

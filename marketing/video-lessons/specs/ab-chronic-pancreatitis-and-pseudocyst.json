@@ -1,0 +1,165 @@
+{
+ "id": "ab-chronic-pancreatitis-and-pseudocyst",
+ "crumb": "AB · Module 3 · Lesson 3",
+ "segments": [
+  {
+   "say": "Chronic pancreatitis and pseudocysts. Calcified, shrunken, and beaded: years of damage written in the gland.",
+   "scene": {
+    "type": "title",
+    "eyebrow": "Mini lesson · Pancreas",
+    "title": "Chronic pancreatitis <br>*and pseudocyst*",
+    "points": [
+     "The chronic gland",
+     "Pseudocysts",
+     "Aging versus disease"
+    ]
+   }
+  },
+  {
+   "say": "Chronic pancreatitis comes from repeated inflammation, most often from alcohol. It causes permanent fibrosis, with chronic pain, malabsorption and fatty stools, and diabetes. On ultrasound the gland is small, heterogeneous, and echogenic, with irregular margins. Calcifications are the most specific finding, and the main duct is dilated and beaded, sometimes with stones. It also raises the risk of pancreatic cancer.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Chronic pancreatitis",
+    "title": "Calcified and *beaded*",
+    "leftWidth": 860,
+    "items": [
+     {
+      "text": "Mostly **alcohol** · irreversible fibrosis"
+     },
+     {
+      "text": "Pain · steatorrhea · diabetes"
+     },
+     {
+      "text": "Small, echogenic, **irregular**"
+     },
+     {
+      "text": "Main duct **dilated and beaded**"
+     },
+     {
+      "text": "Raises adenocarcinoma risk"
+     }
+    ],
+    "panel": {
+     "kind": "card",
+     "eyebrow": "Most specific sign",
+     "text": "Calcifications",
+     "sub": "In the gland or the duct; they may shadow.",
+     "bg": "#EEF9F3"
+    }
+   }
+  },
+  {
+   "say": "A pseudocyst is pancreatic fluid enclosed by a fibrous wall with no epithelial lining. It takes about four weeks to form after acute pancreatitis. It's usually anechoic or has some debris, with a well-defined wall, and most often sits in the lesser sac. It can track into the mediastinum, the spleen, or the pelvis. Complications are infection, bleeding, rupture, and compression of the bile duct or stomach.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Pseudocyst",
+    "title": "A cyst with *no lining*",
+    "leftWidth": 1500,
+    "items": [
+     {
+      "text": "Fibrous wall, **no epithelial lining**"
+     },
+     {
+      "text": "Forms over **about 4 weeks**"
+     },
+     {
+      "text": "Most common site: **lesser sac**"
+     },
+     {
+      "text": "Can track to mediastinum, spleen, pelvis"
+     },
+     {
+      "text": "Infection · bleeding · rupture · compression"
+     }
+    ]
+   }
+  },
+  {
+   "say": "An echogenic gland is common with normal aging. What makes it chronic pancreatitis is calcifications and an irregular, dilated duct. Atrophy alone isn't enough.",
+   "scene": {
+    "type": "full",
+    "eyebrow": "Aging or disease?",
+    "title": "Look for *calcium and the duct*",
+    "panel": {
+     "kind": "table",
+     "cols": [
+      "Finding",
+      "Normal aging",
+      "Chronic pancreatitis"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "Echogenic gland",
+        "Yes",
+        "Yes"
+       ]
+      },
+      {
+       "cells": [
+        "**Calcifications**",
+        "No",
+        "**Yes**"
+       ],
+       "hl": "#EEF9F3"
+      },
+      {
+       "cells": [
+        "Main duct",
+        "Normal",
+        "**Dilated, beaded**"
+       ]
+      },
+      {
+       "cells": [
+        "Atrophy alone",
+        "Can occur",
+        "Not enough to call it"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "say": "The traps. A pseudocyst is named for its missing epithelial lining. Don't call a cystic mass a pseudocyst in a patient who never had pancreatitis, because it may be a cystic tumor. And bleeding or infection can fill a pseudocyst with echoes, so look for posterior enhancement and no internal flow.",
+   "scene": {
+    "type": "split",
+    "eyebrow": "Exam traps",
+    "title": "History *decides*",
+    "leftWidth": 1500,
+    "items": [
+     {
+      "text": "Pseudocyst = **no epithelial lining**",
+      "n": "!"
+     },
+     {
+      "text": "No pancreatitis history → consider a **cystic neoplasm**",
+      "n": "!"
+     },
+     {
+      "text": "Echoes inside? Check **enhancement and no flow**",
+      "n": "!"
+     }
+    ],
+    "tone": "amber"
+   }
+  },
+  {
+   "say": "Here's the line to remember. Calcifications plus a beaded duct is chronic pancreatitis. A pseudocyst has no epithelial lining.",
+   "scene": {
+    "type": "pearl",
+    "lines": [
+     "Calcifications + beaded duct = chronic pancreatitis.",
+     "A pseudocyst has no epithelial lining."
+    ]
+   }
+  },
+  {
+   "say": "Next, read through the lesson cards, then try the three-question quick check.",
+   "scene": {
+    "type": "outro"
+   }
+  }
+ ]
+}

@@ -53,6 +53,7 @@ table.t td:first-child { font-weight: 800; }
   <div class="cap" id="cap"></div>
   <div class="bar"><i id="bar"></i></div>
 </div>
+<script src="diagrams-abdomen.js"></script>
 <script>
 const SPEC = window.SPEC;
 document.getElementById('crumb').textContent = SPEC.crumb;
@@ -91,6 +92,14 @@ const WAVES = {
   'sma-fasting': (t) => 0.75 * gs(t, .1, .04) - 0.18 * gs(t, .2, .04) + 0.06 * gs(t, .3, .05) + 0.03,
   'sma-fed': (t) => 0.9 * gs(t, .12, .06) + 0.32 - 0.1 * t,
   renal: (t) => 0.3 + 0.5 * gs(t, .14, .07) + 0.08 * gs(t, .3, .06) - 0.08 * t,
+  // Abdomen (use baseline 'mid'): portal vein (respiratory phasicity), hepatic veins, hepatic artery
+  portal: (t) => 0.34 + 0.07 * Math.sin(t * Math.PI * 2),
+  'portal-fugal': (t) => -(0.3 + 0.06 * Math.sin(t * Math.PI * 2)),
+  'portal-toandfro': (t) => 0.3 * Math.sin(t * Math.PI * 2),
+  'hepatic-vein': (t) => 0.32 * gs(t, .06, .04) - 0.72 * gs(t, .27, .08) + 0.06 * gs(t, .46, .04) - 0.5 * gs(t, .66, .09) + 0.28 * gs(t, 1.04, .04),
+  'hepatic-flat': (t) => -(0.34 + 0.04 * Math.sin(t * Math.PI * 4)),
+  none: () => 0,
+  'hepatic-artery': (t) => 0.4 + 0.5 * gs(t, .12, .045) + 0.06 * gs(t, .3, .06) - 0.16 * t,
 };
 
 function waveSVG(key, opts = {}) {
@@ -287,6 +296,7 @@ const DIAGRAMS = {
       <g class="fx" data-at=".6"><circle cx="420" cy="590" r="24" fill="#2563eb"/><text x="80" y="640" font-size="26" font-weight="800" fill="#1d4ed8">Suboccipital</text><text x="80" y="668" font-size="21" font-weight="600" fill="#475569">Vertebral · basilar</text></g>
       <g class="fx" data-at=".8"><circle cx="560" cy="520" r="24" fill="#d97706"/><text x="610" y="560" font-size="26" font-weight="800" fill="#b45309">Submandibular</text><text x="610" y="590" font-size="21" font-weight="600" fill="#475569">Distal extracranial ICA</text></g>
     </svg>`,
+  ...(window.ABD_DIAGRAMS || {}),
 };
 
 // ---------- scenes ----------
@@ -315,7 +325,7 @@ function sceneHTML(sc) {
     case 'outro':
       return `<div style="margin-top:170px;text-align:center"><p class="eyebrow fx" data-at=".02">Up next</p>
         <h1 class="fx" data-at=".08" style="margin-top:20px">Quick check: <span class="g">3 questions</span></h1>
-        <p class="fx" data-at=".25" style="font-size:34px;color:#64748b;margin-top:26px">Right below this video</p></div>`;
+        <p class="fx" data-at=".25" style="font-size:34px;color:#64748b;margin-top:26px">At the end of this lesson</p></div>`;
   }
   return '';
 }

@@ -97,8 +97,22 @@ shown side by side so students learn to tell them apart.
 - **Exam traps in every lesson:** the wrong answers the registry likes to offer.
 - **Each video ends in a 3-question quick check.** Misses go into the review queue, so the video connects to spaced repetition.
 
-### Still to build before videos go in the app
+### In the app (version 3.1)
 
-- A video player on the lesson page (captions, 1×/1.25×/1.5×) and a ▶ badge on lessons with video.
-- Hosting: Supabase Storage bucket `lesson-videos` (720p, ~3–4 MB each).
+- The video card sits on the first screen of its mini lesson; lessons with a video get a ▶ Video tag in the course list.
+- MP4s and posters live in `public/lesson-videos/` and stream from the website; the store apps keep only the posters (`scripts/prune-mobile-out.js`). To add a video: copy the MP4 there, make a poster, and add its id and length to `src/lib/lessonVideos.ts`.
 - Founder review of each module before it goes live.
+
+## AB (Abdomen) coverage
+
+Scripts for Modules 1–3 are in `specs/ab-*.json` (16 lessons). The engine adds abdomen diagrams (`engine/diagrams-abdomen.js`) and portal, hepatic vein and hepatic artery waveforms.
+
+| Module | Lessons | Diagrams and waveforms |
+|---|---|---|
+| 1 Liver | Couinaud segments, diffuse disease, benign masses, malignant lesions, portal hypertension and TIPS, transplant Doppler | Couinaud map, fatty / hepatitis / cirrhosis patterns, TIPS flow, portal (hepatopetal, to-and-fro, hepatofugal), hepatic vein (triphasic vs flat), hepatic artery, tumor vs bland thrombus |
+| 2 Biliary | Normal anatomy, stones and sludge, acute cholecystitis, wall lesions, obstruction | Biliary tree, Mickey Mouse sign, stone / sludge / WES, comet tail vs polyp, level of obstruction |
+| 3 Pancreas | Anatomy, acute pancreatitis, chronic pancreatitis and pseudocyst, adenocarcinoma, cystic and neuroendocrine tumors | Transverse vascular landmarks, pseudocyst vs pseudoaneurysm |
+
+Still to script: Spleen, Urinary tract and adrenals, Vasculature and retroperitoneum, GI tract and abdominal wall, Superficial structures, Patient care and procedures (33 lessons).
+
+The outro now says the quick check is at the end of the lesson (the quiz follows the lesson cards, not the video).
