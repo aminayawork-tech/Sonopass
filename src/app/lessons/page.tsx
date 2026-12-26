@@ -10,7 +10,7 @@ import { useAuth } from '@/contexts/AuthContext';
 import { subscribeStats, getStats, type UserStats } from '@/lib/userStats';
 import { allLessons, isFreeLesson, lessonResults, loadCourse, nextLesson, type Course } from '@/lib/lessons';
 import { cn } from '@/lib/utils';
-import { hasVideo } from '@/lib/lessonVideos';
+import { hasVideo, videoIsFree } from '@/lib/lessonVideos';
 
 const GREEN = '#2ea873';
 
@@ -139,7 +139,7 @@ export default function LessonsPage() {
                                       <Clock size={11} /> {l.minutes} min{r ? ` · ${r.score}/${r.total} on the check` : li === 0 && !isPro ? ' · Free' : ''}
                                       {hasVideo(l.id) && (
                                         <span className="inline-flex items-center gap-0.5 ml-1 font-semibold" style={{ color: locked ? undefined : GREEN }}>
-                                          <PlayCircle size={11} /> Video
+                                          <PlayCircle size={11} /> Video{!isPro && !videoIsFree(m.id) ? ' · Pro' : ''}
                                         </span>
                                       )}
                                     </span>

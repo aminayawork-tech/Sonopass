@@ -38,7 +38,7 @@ const STUDY_MODES: { href: string; title: string; subtitle: string; icon: Lucide
   { href: '/exam/quick-10', title: 'Quick 10', subtitle: '~5 minutes', icon: Zap, gradient: 'emerald' },
   { href: '/practice', title: 'Study Mode', subtitle: 'By category', icon: BookOpen, gradient: 'blue' },
   { href: '/exam/mock-exams', title: 'Mock Exams', subtitle: 'Full length', icon: Timer, gradient: 'violet' },
-  { href: '/study-guide', title: 'Study Guide', subtitle: 'Flashcards', icon: BookMarked, gradient: 'amber' },
+  { href: '/study-guide', title: 'Flashcards', subtitle: 'Every topic', icon: BookMarked, gradient: 'amber' },
 ];
 
 function greetingFor(hour: number) {

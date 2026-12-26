@@ -923,9 +923,9 @@ export default function StudyGuidePage() {
     <AppLayout>
       <div className="min-h-screen" style={{ backgroundColor: '#F4F5F7' }}>
         <header className="px-5 pt-14 pb-5">
-          <h1 className="text-[30px] font-extrabold tracking-[-0.03em] text-ink leading-tight">Study Guide</h1>
+          <h1 className="text-[30px] font-extrabold tracking-[-0.03em] text-ink leading-tight">Flashcards</h1>
           <p className="text-slate-500 text-[15px] mt-1">
-            Flashcards for every {currentModality?.shortName ?? 'registry'} topic
+            Every {currentModality?.shortName ?? 'registry'} topic, card by card
           </p>
         </header>
 

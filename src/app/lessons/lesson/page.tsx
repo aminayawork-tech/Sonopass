@@ -13,7 +13,7 @@ import { isAnswerCorrect } from '@/lib/hotspot';
 import { allQuestions } from '@/lib/questions';
 import { trackEvent } from '@/lib/analytics';
 import { cn } from '@/lib/utils';
-import { lessonVideo } from '@/lib/lessonVideos';
+import { lessonVideo, videoIsFree } from '@/lib/lessonVideos';
 import { LessonVideoCard } from '@/components/lessons/LessonVideoCard';
 
 const GREEN = '#2ea873';
@@ -174,7 +174,7 @@ function LessonPlayer() {
           </div>
         )}
 
-        {stepIndex === 0 && video && <LessonVideoCard lessonId={lesson.id} video={video} />}
+        {stepIndex === 0 && video && <LessonVideoCard lessonId={lesson.id} video={video} locked={!isPro && !videoIsFree(found!.module.id)} />}
 
         {step?.type === 'card' && (() => {
           const s = CARD_STYLE[step.card.kind];
