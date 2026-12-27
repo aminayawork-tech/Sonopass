@@ -15,9 +15,14 @@ const VIDEOS: Record<string, number> = {
   'vasc-le-arteries': 112,
 };
 
-// The explainer remakes (720×1106, tall). They have their own file names because store apps already
+// The explainer videos (720×1106, tall). They have their own file names because store apps already
 // installed only know the 16:9 player: those keep playing the old files until they update.
 const TALL: Record<string, number> = {
+  'vasc-doppler-equation': 114,
+  'vasc-aliasing-prf': 106,
+  'vasc-spectral-broadening': 97,
+  'vasc-color-power-artifacts': 99,
+  'vasc-indices-safety': 115,
   'vasc-carotid-anatomy': 112,
   'vasc-carotid-protocol': 100,
   'vasc-carotid-stenosis': 126,
