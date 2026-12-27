@@ -68,11 +68,12 @@ const TALL: Record<string, number> = {
   'vasc-tardus-parvus': 121,
 };
 
-// Free members can watch the videos in these modules; every other video is Pro
-const FREE_VIDEO_MODULES = new Set(['vasc-cerebro']);
+// Free members can watch these videos; every other video is Pro. Each one is on a lesson that is
+// free too (the first of its module). The Doppler equation is the first step of the RVT study path.
+const FREE_VIDEOS = new Set(['vasc-doppler-equation', 'vasc-carotid-anatomy']);
 
-export function videoIsFree(moduleId: string): boolean {
-  return FREE_VIDEO_MODULES.has(moduleId);
+export function videoIsFree(lessonId: string): boolean {
+  return FREE_VIDEOS.has(lessonId);
 }
 
 export interface LessonVideo {
