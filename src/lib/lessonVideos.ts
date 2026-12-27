@@ -46,6 +46,12 @@ const TALL: Record<string, number> = {
   'vasc-graft-stent': 113,
   'vasc-ue-raynaud': 113,
   'vasc-nonathero': 117,
+  'vasc-deep-leg-veins': 111,
+  'vasc-superficial-veins': 109,
+  'vasc-perforators-arm-veins': 121,
+  'vasc-venous-doppler': 106,
+  'vasc-hydrostatic-calf-pump': 112,
+  'vasc-valves-reflux-timing': 99,
   'vasc-tardus-parvus': 121,
 };
 
