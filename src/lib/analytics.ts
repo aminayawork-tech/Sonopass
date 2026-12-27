@@ -28,6 +28,7 @@ type EventRow = {
   vw?: number;
   vh?: number;
   pro?: boolean;
+  country?: string;
   created_at: string;
   day: string;
 };
@@ -49,6 +50,25 @@ let memberPro: boolean | null = null;
 
 export function setAnalyticsMember(pro: boolean | null) {
   memberPro = pro;
+}
+
+// Country (2-letter code) for the dashboard's Top countries. This site is a
+// static export with no server of its own, so it asks sonobuddy.com, which
+// reads it from Vercel's edge (no IP or city). Looked up once a day and kept
+// on the device; events go without it until it's known.
+const COUNTRY_KEY = 'sonopass_analytics_country';
+const GEO_URL = 'https://www.sonobuddy.com/api/geo/';
+let country: string | undefined;
+async function loadCountry() {
+  try {
+    const saved = JSON.parse(safeGet(COUNTRY_KEY) || 'null') as { c: string | null; at: number } | null;
+    if (saved && Date.now() - saved.at < 24 * 60 * 60 * 1000) { country = saved.c ?? undefined; return; }
+    const res = await fetch(GEO_URL, { cache: 'no-store' });
+    if (!res.ok) return;
+    const { country: c } = (await res.json()) as { country: string | null };
+    country = c && /^[A-Z]{2}$/.test(c) ? c : undefined;
+    safeSet(COUNTRY_KEY, JSON.stringify({ c: country ?? null, at: Date.now() }));
+  } catch { /* offline: try again next launch */ }
 }
 
 function randomId() {
@@ -144,6 +164,7 @@ function push(row: Omit<EventRow, 'platform' | 'env' | 'install_id' | 'session_i
     created_at: now.toISOString(),
     day: now.toISOString().slice(0, 10),
     ...(memberPro === null ? {} : { pro: memberPro }),
+    ...(country ? { country } : {}),
     ...row,
   });
   if (queue.length > MAX_QUEUE) queue = queue.slice(-MAX_QUEUE);
@@ -241,11 +262,12 @@ async function flush() {
   const batch = queue.slice(0, 200);
   try {
     // Newer columns first; if the database hasn't been updated yet, retry without them (oldest last)
-    const withoutPro = batch.map(({ pro: _p, ...rest }) => rest);
+    const withoutCountry = batch.map(({ country: _k, ...rest }) => rest);
+    const withoutPro = withoutCountry.map(({ pro: _p, ...rest }) => rest);
     const noUtm = withoutPro.map(({ utm_source: _a, utm_medium: _b, utm_campaign: _c, utm_content: _e, ...rest }) => rest);
     const basic = noUtm.filter((e) => e.kind !== 'event').map(({ name: _n, detail: _d, ref: _r, ...rest }) => rest);
     let error: { message: string } | null = null;
-    for (const rows of [batch, withoutPro, noUtm, basic]) {
+    for (const rows of [batch, withoutCountry, withoutPro, noUtm, basic]) {
       ({ error } = rows.length ? await supabase.from('analytics_events').insert(rows) : { error: null });
       if (!error) break;
     }
@@ -268,6 +290,7 @@ export function startAnalytics() {
   if (started || typeof window === 'undefined') return;
   if (window.self !== window.top) return; // heatmap preview frame
   started = true;
+  void loadCountry();
   try {
     const saved = JSON.parse(safeGet(QUEUE_KEY) || '[]');
     if (Array.isArray(saved)) queue = saved.slice(-MAX_QUEUE);

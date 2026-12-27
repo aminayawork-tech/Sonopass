@@ -2,13 +2,13 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Home, BookOpen, Brain, TrendingUp, ClipboardList } from 'lucide-react';
+import { Home, BookOpen, Brain, TrendingUp, Layers } from 'lucide-react';
 
 const NAV_ITEMS = [
   { href: '/dashboard', label: 'Home', Icon: Home },
   { href: '/practice', label: 'Study', Icon: BookOpen },
   { href: '/exam/mock-exams', label: 'Exams', Icon: Brain },
-  { href: '/study-guide', label: 'Guide', Icon: ClipboardList },
+  { href: '/study-guide', label: 'Flashcards', Icon: Layers },
   { href: '/progress', label: 'Progress', Icon: TrendingUp },
 ];
 

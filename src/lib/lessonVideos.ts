@@ -32,6 +32,13 @@ const TALL: Record<string, number> = {
   'vasc-tardus-parvus': 121,
 };
 
+// Free members can watch the videos in these modules; every other video is Pro
+const FREE_VIDEO_MODULES = new Set(['vasc-cerebro']);
+
+export function videoIsFree(moduleId: string): boolean {
+  return FREE_VIDEO_MODULES.has(moduleId);
+}
+
 export interface LessonVideo {
   src: string;
   poster: string;
