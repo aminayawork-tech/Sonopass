@@ -32,6 +32,11 @@ const TALL: Record<string, number> = {
   'vasc-carotid-plaque': 126,
   'vasc-vertebral-steal': 120,
   'vasc-tcd': 131,
+  'vasc-energy-resistance': 102,
+  'vasc-flow-patterns': 109,
+  'vasc-resistance-beds': 108,
+  'vasc-waveform-phasicity': 114,
+  'vasc-stenosis-flow': 98,
   'vasc-tardus-parvus': 121,
 };
 
