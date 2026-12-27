@@ -28,13 +28,27 @@ export interface LessonModule {
   description: string;
   icon: string;
   color: string;
+  step?: string; // what this module does in its part, e.g. "How blood flows" (study paths only)
   lessons: Lesson[];
+}
+
+// A stage of a registry's study path: a few modules, then a checkpoint quiz (scripts/build-lessons.py)
+export interface CoursePart {
+  id: string;
+  title: string;
+  why: string;
+  modules: string[];
+  quiz: string[]; // question pool; each try draws CHECKPOINT_SIZE
 }
 
 export interface Course {
   registry: string;
   modules: LessonModule[];
+  parts?: CoursePart[];
 }
+
+export const CHECKPOINT_SIZE = 10;
+export const CHECKPOINT_PASS = 0.8;
 
 export interface LessonResult {
   done: string; // local YYYY-MM-DD
@@ -89,6 +103,64 @@ export function lessonAfter(course: Course, lessonId: string): Lesson | null {
   const list = allLessons(course);
   const i = list.findIndex((l) => l.id === lessonId);
   return i >= 0 ? list[i + 1] ?? null : null;
+}
+
+// Study path helpers. Checkpoint results are stored beside lesson results under their own key, so
+// they sync with the account the same way and never count as lessons.
+export function checkpointKey(partId: string): string {
+  return `checkpoint:${partId}`;
+}
+
+export function partModules(course: Course, part: CoursePart): LessonModule[] {
+  return part.modules.map((id) => course.modules.find((m) => m.id === id)).filter(Boolean) as LessonModule[];
+}
+
+export function partLessons(course: Course, part: CoursePart): Lesson[] {
+  return partModules(course, part).flatMap((m) => m.lessons);
+}
+
+export function partOf(course: Course, lessonId: string): { part: CoursePart; index: number; lessonNumber: number; lessonCount: number } | null {
+  const parts = course.parts ?? [];
+  for (let i = 0; i < parts.length; i++) {
+    const list = partLessons(course, parts[i]);
+    const at = list.findIndex((l) => l.id === lessonId);
+    if (at >= 0) return { part: parts[i], index: i, lessonNumber: at + 1, lessonCount: list.length };
+  }
+  return null;
+}
+
+export function checkpointPassed(r?: LessonResult): boolean {
+  return !!r && r.total > 0 && r.score / r.total >= CHECKPOINT_PASS;
+}
+
+export type PathStep = { kind: 'lesson'; lesson: Lesson } | { kind: 'checkpoint'; part: CoursePart };
+
+export function pathHref(step: PathStep): string {
+  return step.kind === 'lesson'
+    ? `/lessons/lesson?id=${encodeURIComponent(step.lesson.id)}`
+    : `/lessons/checkpoint?part=${encodeURIComponent(step.part.id)}`;
+}
+
+// The next thing on the path: the first lesson not done, or a part's checkpoint once its lessons are.
+// Checkpoints are Pro, like the lessons they cover. Courses without parts just walk the lessons.
+export function nextStep(course: Course, stats: UserStats | null, isPro: boolean): PathStep | null {
+  const done = lessonResults(stats, course.registry);
+  for (const part of course.parts ?? []) {
+    const lesson = partLessons(course, part).find((l) => !done[l.id] && (isPro || isFreeLesson(course, l.id)));
+    if (lesson) return { kind: 'lesson', lesson };
+    if (isPro && !done[checkpointKey(part.id)]) return { kind: 'checkpoint', part };
+  }
+  if (course.parts) return null;
+  const lesson = nextLesson(course, stats, isPro);
+  return lesson && { kind: 'lesson', lesson };
+}
+
+// What follows a lesson: the next lesson, or the checkpoint at the end of a part
+export function stepAfter(course: Course, lessonId: string): PathStep | null {
+  const at = partOf(course, lessonId);
+  if (at && at.lessonNumber === at.lessonCount) return { kind: 'checkpoint', part: at.part };
+  const lesson = lessonAfter(course, lessonId);
+  return lesson && { kind: 'lesson', lesson };
 }
 
 export function completeLesson(registry: string, lessonId: string, score: number, total: number): UserStats {

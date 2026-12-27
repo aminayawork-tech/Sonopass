@@ -34,6 +34,9 @@ Lessons that need a new anatomy diagram take longer. Most lessons can be built f
 
 ## Order
 
+RVT follows the study path in `scripts/build-lessons.py` (PATHS): Doppler basics, Arteries, Neck and brain, Veins,
+Abdomen and dialysis, Final review. Make the videos in that order.
+
 | Phase | Registry | Lessons | Why |
 |---|---|---|---|
 | 1 | RVT | 48 | Largest question bank; sample already done |

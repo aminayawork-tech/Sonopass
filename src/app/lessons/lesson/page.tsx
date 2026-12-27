@@ -6,7 +6,7 @@ import { ArrowLeft, Check, X, BookOpen, Target, AlertTriangle, Lightbulb, Trophy
 import { ProPaywall } from '@/components/AccessGuard';
 import { useModality } from '@/contexts/ModalityContext';
 import { useAuth } from '@/contexts/AuthContext';
-import { completeLesson, findLesson, isFreeLesson, lessonAfter, loadCourse, type Course, type LessonCard } from '@/lib/lessons';
+import { completeLesson, findLesson, isFreeLesson, loadCourse, partOf, pathHref, stepAfter, type Course, type LessonCard } from '@/lib/lessons';
 import { recordAnswer } from '@/lib/userStats';
 import { shuffleQuestions } from '@/lib/shuffle';
 import { isAnswerCorrect } from '@/lib/hotspot';
@@ -15,17 +15,9 @@ import { trackEvent } from '@/lib/analytics';
 import { cn } from '@/lib/utils';
 import { lessonVideo } from '@/lib/lessonVideos';
 import { LessonVideoCard } from '@/components/lessons/LessonVideoCard';
+import QuizCard, { type QuizQuestion } from '@/components/lessons/QuizCard';
 
 const GREEN = '#2ea873';
-
-interface QuizQuestion {
-  id: string;
-  question: string;
-  category: string;
-  options: { letter: string; text: string }[];
-  correctAnswer: string | null;
-  explanation: string | null;
-}
 
 type Step =
   | { type: 'card'; card: LessonCard; n: number }
@@ -140,8 +132,9 @@ function LessonPlayer() {
 
   const video = lessonVideo(lesson.id);
   const answered = step?.type === 'quiz' ? answers[step.q.id] : undefined;
-  const after = lessonAfter(course, lesson.id);
-  const afterOpen = after && (isPro || isFreeLesson(course, after.id));
+  const at = partOf(course, lesson.id);
+  const after = stepAfter(course, lesson.id);
+  const afterOpen = after && (isPro || (after.kind === 'lesson' && isFreeLesson(course, after.lesson.id)));
   const progress = steps.length > 1 ? Math.min(1, stepIndex / (steps.length - 1)) : 0;
 
   const answer = (letter: string) => {
@@ -168,7 +161,11 @@ function LessonPlayer() {
       <div className="flex-1 px-5 pt-6 pb-6 max-w-lg w-full mx-auto">
         {stepIndex === 0 && (
           <div className="mb-5">
-            <p className="eyebrow">Module {found!.moduleIndex + 1} · {found!.module.title}</p>
+            <p className="eyebrow">
+              {at
+                ? `Part ${at.index + 1} · ${at.part.title} · Lesson ${at.lessonNumber} of ${at.lessonCount}`
+                : `Module ${found!.moduleIndex + 1} · ${found!.module.title}`}
+            </p>
             <h1 className="text-[27px] font-extrabold tracking-[-0.03em] text-ink leading-[1.12] mt-1.5">{lesson.title}</h1>
             {lesson.hook && <p className="text-[15px] text-slate-500 italic mt-2 leading-snug">“{lesson.hook}”</p>}
           </div>
@@ -218,39 +215,7 @@ function LessonPlayer() {
         )}
 
         {step?.type === 'quiz' && (
-          <div key={stepIndex} className="slide-up">
-            <p className="eyebrow">Quick check · {step.n} of {questions.length}</p>
-            <p className="text-[18.5px] font-extrabold text-ink tracking-[-0.02em] leading-snug mt-2">{step.q.question}</p>
-            <div className="mt-4 flex flex-col gap-2.5">
-              {step.q.options.map((o) => {
-                const chosen = answered === o.letter;
-                const right = o.letter === step.q.correctAnswer;
-                const show = !!answered;
-                return (
-                  <button
-                    key={o.letter}
-                    onClick={() => answer(o.letter)}
-                    disabled={show}
-                    className={cn(
-                      'rounded-2xl p-3.5 flex items-start gap-3 text-left border-2 text-[14.5px] font-semibold leading-snug text-ink',
-                      show && right ? 'border-[#2ea873] bg-[#EEF9F3]' : show && chosen ? 'border-rose-400 bg-rose-50' : 'bg-white surface border-transparent'
-                    )}
-                  >
-                    <span
-                      className={cn('w-7 h-7 rounded-lg flex items-center justify-center text-[13px] font-extrabold shrink-0', show && right ? 'text-white' : show && chosen ? 'bg-rose-500 text-white' : 'bg-slate-100 text-slate-600')}
-                      style={show && right ? { backgroundColor: GREEN } : undefined}
-                    >
-                      {show && right ? <Check size={14} strokeWidth={3} /> : show && chosen ? <X size={14} strokeWidth={3} /> : o.letter}
-                    </span>
-                    <span className="pt-0.5">{o.text}</span>
-                  </button>
-                );
-              })}
-            </div>
-            {answered && step.q.explanation && (
-              <p className="text-[13.5px] text-slate-600 leading-relaxed bg-white surface rounded-2xl p-3.5 mt-3">{step.q.explanation}</p>
-            )}
-          </div>
+          <QuizCard key={stepIndex} label={`Quick check · ${step.n} of ${questions.length}`} q={step.q} answered={answered} onAnswer={answer} />
         )}
 
         {step?.type === 'done' && (
@@ -268,8 +233,10 @@ function LessonPlayer() {
             {after && (
               <div className="surface rounded-[22px] p-4 mt-7 text-left">
                 <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wide">Up next</p>
-                <p className="text-[15.5px] font-bold text-ink mt-0.5">{after.title}</p>
-                <p className="text-[12.5px] text-slate-400 mt-0.5">{after.minutes} min{afterOpen ? '' : ' · Pro'}</p>
+                <p className="text-[15.5px] font-bold text-ink mt-0.5">{after.kind === 'lesson' ? after.lesson.title : `${after.part.title} checkpoint`}</p>
+                <p className="text-[12.5px] text-slate-400 mt-0.5">
+                  {after.kind === 'lesson' ? `${after.lesson.minutes} min` : 'A short quiz on this whole part'}{afterOpen ? '' : ' · Pro'}
+                </p>
               </div>
             )}
           </div>
@@ -284,10 +251,10 @@ function LessonPlayer() {
               <button onClick={() => router.push('/lessons')} className="btn-secondary flex-1 h-12 rounded-2xl text-[15px] font-bold">All lessons</button>
               {after && (
                 <button
-                  onClick={() => router.push(afterOpen ? `/lessons/lesson?id=${encodeURIComponent(after.id)}` : '/subscription')}
+                  onClick={() => router.push(afterOpen ? pathHref(after) : '/subscription')}
                   className="btn-primary flex-[1.4] h-12 rounded-2xl text-[15px] font-bold"
                 >
-                  {afterOpen ? 'Next lesson' : 'Unlock with Pro'}
+                  {!afterOpen ? 'Unlock with Pro' : after.kind === 'lesson' ? 'Next lesson' : 'Take the checkpoint'}
                 </button>
               )}
             </>
