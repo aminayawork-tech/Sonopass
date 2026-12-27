@@ -37,6 +37,15 @@ const TALL: Record<string, number> = {
   'vasc-resistance-beds': 108,
   'vasc-waveform-phasicity': 114,
   'vasc-stenosis-flow': 98,
+  'vasc-pad-claudication': 114,
+  'vasc-abi-tbi': 115,
+  'vasc-segmental-pvr': 120,
+  'vasc-exercise-hyperemia': 117,
+  'vasc-acute-ischemia': 113,
+  'vasc-aneurysm-pseudo': 111,
+  'vasc-graft-stent': 113,
+  'vasc-ue-raynaud': 113,
+  'vasc-nonathero': 117,
   'vasc-tardus-parvus': 121,
 };
 
