@@ -3,23 +3,33 @@
 // download stays small, and the apps stream them from WEB_ORIGIN. Posters ship in the app.
 import { WEB_ORIGIN, isNativeApp } from './platform';
 
-// Lesson id → length in seconds
+// Lesson id → length in seconds, for the first set (16:9)
 const VIDEOS: Record<string, number> = {
-  'vasc-carotid-anatomy': 160,
-  'vasc-carotid-protocol': 132,
-  'vasc-carotid-stenosis': 142,
-  'vasc-carotid-plaque': 137,
-  'vasc-vertebral-steal': 135,
-  'vasc-tcd': 155,
   'vasc-energy-resistance': 104,
   'vasc-flow-patterns': 100,
   'vasc-waveform-phasicity': 100,
-  'vasc-tardus-parvus': 94,
   'vasc-resistance-beds': 124,
   'vasc-stenosis-flow': 111,
   'vasc-arch-ue-arteries': 115,
   'vasc-abd-aorta-branches': 109,
   'vasc-le-arteries': 112,
+};
+
+// The explainer videos (720×1106, tall). They have their own file names because store apps already
+// installed only know the 16:9 player: those keep playing the old files until they update.
+const TALL: Record<string, number> = {
+  'vasc-doppler-equation': 114,
+  'vasc-aliasing-prf': 106,
+  'vasc-spectral-broadening': 97,
+  'vasc-color-power-artifacts': 99,
+  'vasc-indices-safety': 115,
+  'vasc-carotid-anatomy': 112,
+  'vasc-carotid-protocol': 100,
+  'vasc-carotid-stenosis': 126,
+  'vasc-carotid-plaque': 126,
+  'vasc-vertebral-steal': 120,
+  'vasc-tcd': 131,
+  'vasc-tardus-parvus': 121,
 };
 
 // Free members can watch the videos in these modules; every other video is Pro
@@ -33,20 +43,24 @@ export interface LessonVideo {
   src: string;
   poster: string;
   seconds: number;
+  tall: boolean;
 }
 
 export function hasVideo(lessonId: string): boolean {
-  return lessonId in VIDEOS;
+  return lessonId in TALL || lessonId in VIDEOS;
 }
 
 export function lessonVideo(lessonId: string): LessonVideo | null {
-  const seconds = VIDEOS[lessonId];
+  const tall = lessonId in TALL;
+  const seconds = tall ? TALL[lessonId] : VIDEOS[lessonId];
   if (!seconds) return null;
+  const file = tall ? `${lessonId}-tall` : lessonId;
   const origin = isNativeApp() ? WEB_ORIGIN : '';
   return {
-    src: `${origin}/lesson-videos/${lessonId}.mp4`,
-    poster: `/lesson-videos/${lessonId}.jpg`,
+    src: `${origin}/lesson-videos/${file}.mp4`,
+    poster: `/lesson-videos/${file}.jpg`,
     seconds,
+    tall,
   };
 }
 

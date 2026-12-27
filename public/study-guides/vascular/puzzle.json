@@ -76,7 +76,7 @@
           "registryApplication": "Questions ask for the correct Doppler angle, which segments must be sampled, how to find the peak velocity in a stenosis, and how to fix aliasing or missed slow flow.",
           "checkpoint": {
             "pearl": "Sixty or less, parallel to the jet, walk the gate.",
-            "reflection": "Your ICA velocity jumps from 180 to 260 cm/s when you change the angle from 50 to 70 degrees. Which value do you trust and why?"
+            "reflection": "Your ICA velocity jumps from 180 to 340 cm/s when you change the angle from 50 to 70 degrees. Which value do you trust and why?"
           },
           "keyTerms": [
             "Linear transducer",

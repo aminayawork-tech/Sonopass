@@ -8,7 +8,8 @@ import ModuleIcon from '@/components/lessons/LessonIcon';
 import { useModality } from '@/contexts/ModalityContext';
 import { useAuth } from '@/contexts/AuthContext';
 import { subscribeStats, getStats, type UserStats } from '@/lib/userStats';
-import { allLessons, isFreeLesson, lessonResults, loadCourse, nextLesson, type Course } from '@/lib/lessons';
+import { allLessons, isFreeLesson, lessonResults, loadCourse, nextStep, partOf, pathHref, type Course } from '@/lib/lessons';
+import StudyPath from '@/components/lessons/StudyPath';
 import { cn } from '@/lib/utils';
 import { hasVideo, videoIsFree } from '@/lib/lessonVideos';
 
@@ -23,7 +24,10 @@ export default function LessonsPage() {
   const [stats, setStats] = useState<UserStats | null>(null);
   const [open, setOpen] = useState<string | null>(null);
 
-  useEffect(() => subscribeStats(() => setStats(getStats())), []);
+  useEffect(() => {
+    setStats(getStats());
+    return subscribeStats(() => setStats(getStats()));
+  }, []);
   useEffect(() => {
     if (!currentModality) return;
     setCourse(null);
@@ -32,13 +36,18 @@ export default function LessonsPage() {
   }, [currentModality]);
 
   const done = useMemo(() => (course ? lessonResults(stats, course.registry) : {}), [course, stats]);
-  const up = course ? nextLesson(course, stats, isPro) : null;
-  // Open the module holding the next lesson by default
+  const up = course ? nextStep(course, stats, isPro) : null;
+  const parts = course?.parts;
+  // Open the part (or module) holding the next step by default
   useEffect(() => {
-    if (!course || open !== null) return;
-    const m = course.modules.find((mod) => mod.lessons.some((l) => l.id === up?.id)) ?? course.modules[0];
+    if (!course || !stats || open !== null) return;
+    if (course.parts) {
+      setOpen((up?.kind === 'checkpoint' ? up.part : up && partOf(course, up.lesson.id)?.part)?.id ?? course.parts[0].id);
+      return;
+    }
+    const m = course.modules.find((mod) => up?.kind === 'lesson' && mod.lessons.some((l) => l.id === up.lesson.id)) ?? course.modules[0];
     setOpen(m?.id ?? null);
-  }, [course, up, open]);
+  }, [course, stats, up, open]);
 
   const lessons = course ? allLessons(course) : [];
   const doneCount = lessons.filter((l) => done[l.id]).length;
@@ -54,11 +63,11 @@ export default function LessonsPage() {
         </button>
         <p className="eyebrow mt-5">Mini lessons</p>
         <h1 className="text-[30px] font-extrabold tracking-[-0.03em] text-ink leading-[1.1] mt-1">
-          {currentModality?.shortName ?? ''} course
+          {currentModality?.shortName ?? ''} {parts ? 'study path' : 'course'}
         </h1>
         {course && (
           <p className="text-slate-500 text-[15px] mt-1.5">
-            {course.modules.length} modules · {lessons.length} lessons · about {Math.round(totalMin / 60)} hours, a few minutes at a time
+            {parts ? `${parts.length} parts` : `${course.modules.length} modules`} · {lessons.length} lessons · about {Math.round(totalMin / 60)} hours, a few minutes at a time
           </p>
         )}
 
@@ -77,9 +86,9 @@ export default function LessonsPage() {
                 <div className="h-full rounded-full transition-all" style={{ width: `${pct}%`, backgroundColor: GREEN }} />
               </div>
               {up ? (
-                <button onClick={() => go(up.id)} className="btn-primary w-full h-12 rounded-2xl text-[15px] font-bold mt-4 flex items-center justify-center gap-2 px-4">
+                <button onClick={() => router.push(pathHref(up))} className="btn-primary w-full h-12 rounded-2xl text-[15px] font-bold mt-4 flex items-center justify-center gap-2 px-4">
                   <PlayCircle size={18} className="shrink-0" />
-                  <span className="truncate">{doneCount ? 'Continue' : 'Start'}: {up.title}</span>
+                  <span className="truncate">{doneCount ? 'Continue' : 'Start'}: {up.kind === 'lesson' ? up.lesson.title : `${up.part.title} checkpoint`}</span>
                 </button>
               ) : !isPro ? (
                 <button onClick={() => router.push('/subscription')} className="btn-primary w-full h-12 rounded-2xl text-[15px] font-bold mt-4">
@@ -89,12 +98,14 @@ export default function LessonsPage() {
                 <p className="text-[14px] font-semibold text-ink mt-4">You’ve finished the whole course. 🎉</p>
               )}
               {!isPro && (
-                <p className="text-[12.5px] text-slate-400 mt-3 leading-snug">Free: the first lesson of every module. Pro: all {lessons.length}.</p>
+                <p className="text-[12.5px] text-slate-400 mt-3 leading-snug">Free: the first lesson of every {parts ? 'section' : 'module'}. Pro: all {lessons.length}.</p>
               )}
             </div>
 
-            {/* Modules */}
-            <div className="mt-6 space-y-3">
+            {parts && <StudyPath course={course} done={done} up={up} isPro={isPro} open={open} onToggle={setOpen} />}
+
+            {/* Modules (registries without a study path yet) */}
+            {!parts && <div className="mt-6 space-y-3">
               {course.modules.map((m, mi) => {
                 const mDone = m.lessons.filter((l) => done[l.id]).length;
                 const expanded = open === m.id;
@@ -155,7 +166,7 @@ export default function LessonsPage() {
                   </div>
                 );
               })}
-            </div>
+            </div>}
           </>
         )}
       </div>
