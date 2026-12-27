@@ -52,6 +52,12 @@ const TALL: Record<string, number> = {
   'vasc-venous-doppler': 106,
   'vasc-hydrostatic-calf-pump': 112,
   'vasc-valves-reflux-timing': 99,
+  'vasc-dvt-compression': 104,
+  'vasc-acute-chronic-thrombus': 103,
+  'vasc-calf-superficial-thrombosis': 104,
+  'vasc-ue-central-dvt': 105,
+  'vasc-cvi-ceap': 102,
+  'vasc-vein-mapping-ablation': 111,
   'vasc-tardus-parvus': 121,
 };
 
