@@ -58,6 +58,13 @@ const TALL: Record<string, number> = {
   'vasc-ue-central-dvt': 105,
   'vasc-cvi-ceap': 102,
   'vasc-vein-mapping-ablation': 111,
+  'vasc-renal-duplex': 119,
+  'vasc-mesenteric': 113,
+  'vasc-aorta-evar-endoleak': 109,
+  'vasc-hepatic-portal': 106,
+  'vasc-dialysis-access': 103,
+  'vasc-key-criteria': 111,
+  'vasc-critical-findings': 113,
   'vasc-tardus-parvus': 121,
 };
 
