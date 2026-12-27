@@ -150,7 +150,7 @@ export default function LessonsPage() {
                                       <Clock size={11} /> {l.minutes} min{r ? ` · ${r.score}/${r.total} on the check` : li === 0 && !isPro ? ' · Free' : ''}
                                       {hasVideo(l.id) && (
                                         <span className="inline-flex items-center gap-0.5 ml-1 font-semibold" style={{ color: locked ? undefined : GREEN }}>
-                                          <PlayCircle size={11} /> Video{!isPro && !videoIsFree(m.id) ? ' · Pro' : ''}
+                                          <PlayCircle size={11} /> Video{!isPro && !videoIsFree(l.id) ? ' · Pro' : ''}
                                         </span>
                                       )}
                                     </span>

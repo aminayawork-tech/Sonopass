@@ -171,7 +171,7 @@ function LessonPlayer() {
           </div>
         )}
 
-        {stepIndex === 0 && video && <LessonVideoCard lessonId={lesson.id} video={video} locked={!isPro && !videoIsFree(found!.module.id)} />}
+        {stepIndex === 0 && video && <LessonVideoCard lessonId={lesson.id} video={video} locked={!isPro && !videoIsFree(lesson.id)} />}
 
         {step?.type === 'card' && (() => {
           const s = CARD_STYLE[step.card.kind];
