@@ -112,12 +112,61 @@ const TALL: Record<string, number> = {
   'spi-alara-acoustic-intensities': 82,
   'spi-quality-assurance-phantoms': 79,
   'spi-sensitivity-specificity-predictive-values': 93,
+  'ab-couinaud-liver-segments': 101,
+  'ab-diffuse-liver-disease': 90,
+  'ab-benign-liver-masses': 97,
+  'ab-malignant-liver-lesions': 96,
+  'ab-portal-hypertension-and-tips': 91,
+  'ab-liver-transplant-doppler': 93,
+  'ab-normal-biliary-anatomy': 88,
+  'ab-gallstones-and-sludge': 88,
+  'ab-acute-cholecystitis': 92,
+  'ab-gallbladder-wall-lesions': 87,
+  'ab-biliary-obstruction': 95,
+  'ab-pancreatic-anatomy': 88,
+  'ab-acute-pancreatitis': 87,
+  'ab-chronic-pancreatitis-and-pseudocyst': 90,
+  'ab-pancreatic-adenocarcinoma': 78,
+  'ab-pancreatic-cystic-and-neuroendocrine-tumors': 91,
+  'ab-normal-spleen-and-variants': 83,
+  'ab-splenomegaly': 81,
+  'ab-splenic-infarct-and-trauma': 83,
+  'ab-focal-splenic-lesions': 74,
+  'ab-normal-kidney-and-congenital-variants': 87,
+  'ab-renal-cysts-and-bosniak': 80,
+  'ab-hydronephrosis-and-urolithiasis': 80,
+  'ab-medical-renal-disease': 78,
+  'ab-solid-renal-masses': 80,
+  'ab-renal-transplant-complications': 88,
+  'ab-bladder-and-adrenal-masses': 85,
+  'ab-aorta-and-visceral-branches': 96,
+  'ab-aortic-aneurysm-and-dissection': 91,
+  'ab-ivc-and-hepatic-veins': 89,
+  'ab-renal-artery-stenosis-doppler': 84,
+  'ab-retroperitoneal-masses-and-fibrosis': 84,
+  'ab-bowel-wall-layers-and-ibd': 86,
+  'ab-acute-appendicitis': 80,
+  'ab-hypertrophic-pyloric-stenosis': 89,
+  'ab-intussusception': 83,
+  'ab-ascites-and-abscess': 81,
+  'ab-abdominal-wall-hernias-and-masses': 95,
+  'ab-thyroid-anatomy-and-thyroiditis': 86,
+  'ab-thyroid-nodules-and-ti-rads': 82,
+  'ab-parathyroid-neck-nodes-and-salivary-glands': 86,
+  'ab-acute-scrotum': 83,
+  'ab-testicular-masses-and-varicocele': 94,
+  'ab-prostate-basics': 85,
+  'ab-patient-preparation-and-infection-control': 95,
+  'ab-ultrasound-guided-biopsy-and-paracentesis': 85,
+  'ab-contrast-enhanced-ultrasound-basics': 80,
+  'ab-scanning-protocols-and-measurement-technique': 90,
+  'ab-critical-findings-communication': 81,
 };
 
 // Free members can watch these videos; every other video is Pro. Each one is on a lesson that is
 // free too (the first of its module). The Doppler equation is the first step of the RVT
-// study path, and sound wave basics the first step of the SPI one.
-const FREE_VIDEOS = new Set(['vasc-doppler-equation', 'vasc-carotid-anatomy', 'spi-sound-wave-basics']);
+// study path, sound wave basics the first step of the SPI one, and liver segments of the Abdomen one.
+const FREE_VIDEOS = new Set(['vasc-doppler-equation', 'vasc-carotid-anatomy', 'spi-sound-wave-basics', 'ab-couinaud-liver-segments']);
 
 export function videoIsFree(lessonId: string): boolean {
   return FREE_VIDEOS.has(lessonId);
