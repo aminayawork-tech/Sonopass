@@ -66,11 +66,58 @@ const TALL: Record<string, number> = {
   'vasc-key-criteria': 111,
   'vasc-critical-findings': 113,
   'vasc-tardus-parvus': 121,
+  'spi-sound-wave-basics': 112,
+  'spi-frequency-period-wavelength': 100,
+  'spi-propagation-speed': 98,
+  'spi-amplitude-power-intensity': 97,
+  'spi-attenuation': 95,
+  'spi-reflection-impedance-refraction': 111,
+  'spi-pulse-duration-spatial-pulse-length': 91,
+  'spi-prf-prp': 90,
+  'spi-duty-factor': 87,
+  'spi-range-equation': 80,
+  'spi-axial-resolution': 77,
+  'spi-piezoelectric-effect': 87,
+  'spi-matching-layer-backing-material': 82,
+  'spi-bandwidth-quality-factor': 76,
+  'spi-beam-anatomy-focusing': 77,
+  'spi-lateral-elevational-resolution': 78,
+  'spi-transducer-arrays-steering': 88,
+  'spi-receiver-functions': 82,
+  'spi-output-power-vs-receiver-gain': 75,
+  'spi-temporal-resolution-frame-rate': 76,
+  'spi-dynamic-range-compression': 79,
+  'spi-preprocessing-vs-postprocessing': 76,
+  'spi-harmonic-imaging-contrast-agents': 76,
+  'spi-advanced-imaging-modes': 78,
+  'spi-reverberation-comet-tail-ring-down': 86,
+  'spi-mirror-image': 79,
+  'spi-shadowing-enhancement': 85,
+  'spi-side-lobe-grating-lobe-slice-thickness': 80,
+  'spi-refraction-propagation-speed-error': 77,
+  'spi-range-ambiguity': 77,
+  'spi-color-spectral-doppler-artifacts': 80,
+  'spi-doppler-equation-angle': 85,
+  'spi-continuous-wave-vs-pulsed-wave': 80,
+  'spi-aliasing-the-nyquist-limit': 85,
+  'spi-spectral-analysis': 82,
+  'spi-color-doppler': 78,
+  'spi-power-doppler': 76,
+  'spi-pressure-flow-resistance': 89,
+  'spi-laminar-vs-turbulent-flow': 82,
+  'spi-bernoulli-continuity': 82,
+  'spi-venous-hemodynamics': 79,
+  'spi-thermal-bioeffects-ti': 84,
+  'spi-mechanical-bioeffects-mi': 81,
+  'spi-alara-acoustic-intensities': 82,
+  'spi-quality-assurance-phantoms': 79,
+  'spi-sensitivity-specificity-predictive-values': 93,
 };
 
 // Free members can watch these videos; every other video is Pro. Each one is on a lesson that is
-// free too (the first of its module). The Doppler equation is the first step of the RVT study path.
-const FREE_VIDEOS = new Set(['vasc-doppler-equation', 'vasc-carotid-anatomy']);
+// free too (the first of its module). The Doppler equation is the first step of the RVT
+// study path, and sound wave basics the first step of the SPI one.
+const FREE_VIDEOS = new Set(['vasc-doppler-equation', 'vasc-carotid-anatomy', 'spi-sound-wave-basics']);
 
 export function videoIsFree(lessonId: string): boolean {
   return FREE_VIDEOS.has(lessonId);
