@@ -87,10 +87,74 @@ PATHS = {
             ('spi-safety', 'Safe scanning', None),
         ]),
     ],
+    # Organ by organ, in the order of a full abdominal exam, then the small parts and patient care
+    'abdomen': [
+        ('liver', 'Liver', 'The biggest organ, and your window to the rest. Start here.', [
+            ('ab-liver', 'Learn it, then find disease', None),
+        ]),
+        ('gallbladder', 'Gallbladder and ducts', 'It hangs under the liver and drains it, so it comes next.', [
+            ('ab-biliary-system', 'Learn it, then find disease', None),
+        ]),
+        ('pancreas', 'Pancreas', 'The bile duct runs right through its head. One often blocks the other.', [
+            ('ab-pancreas', 'Learn it, then find disease', None),
+        ]),
+        ('spleen', 'Spleen', 'The tail of the pancreas points to it. A big one often starts with the liver.', [
+            ('ab-spleen', 'Learn it, then find disease', None),
+        ]),
+        ('kidneys', 'Kidneys and bladder', 'Compare them to the liver and spleen, which you now know.', [
+            ('ab-urinary-tract-adrenals', 'Learn it, then find disease', None),
+        ]),
+        ('vessels', 'Big vessels', 'The aorta and IVC feed and drain every organ so far.', [
+            ('ab-abdominal-vasculature-retroperitoneum', 'Learn it, then find disease', None),
+        ]),
+        ('bowel', 'Bowel and belly wall', 'What fills the space around the organs, and what holds it in.', [
+            ('ab-gi-tract-peritoneum-abdominal-wall', 'Learn it, then find disease', None),
+        ]),
+        ('small-parts', 'Small parts', 'Thyroid, neck, scrotum and prostate. They are on this exam too.', [
+            ('ab-superficial-structures', 'Learn it, then find disease', None),
+        ]),
+        ('patient-care', 'Patient care', 'Prep, needles, measuring, and what to do in an emergency.', [
+            ('ab-patient-care-procedures-contrast', 'Do it safely', None),
+        ]),
+    ],
 }
 # Checkpoint questions chosen by hand, for registries whose bank categories are too broad to sort by.
 # Where the bank is thin (SPI blood flow, artifacts, safety) some repeat a question from the lessons.
 CHECKPOINTS = {
+    'abdomen': {
+        'liver': '''
+            ab-m1-001 ab-m1-004 ab-m1-006 ab-m2-017 ab-m1-011 ab-m2-016 ab-m1-012 ab-m1-015 ab-m2-003
+            ab-x-005 ab-m2-004 ab-m2-006 ab-m2-009 ab-m2-010 ab-m2-011 ab-x-001 ab-x-004'''.split(),
+        'gallbladder': '''
+            ab-m1-019 ab-m2-018 ab-m1-030 ab-m2-027 ab-x-010 ab-m2-019 ab-m2-022 ab-m2-026 ab-m2-029
+            ab-x-006 ab-m2-034 ab-m1-031 ab-m2-028 ab-x-007 ab-m2-025 ab-m2-023 ab-m2-033 ab-m2-031
+            ab-m2-032 ab-x-008'''.split(),
+        'pancreas': '''
+            ab-m1-035 ab-m1-037 ab-m1-038 ab-m1-039 ab-m1-040 ab-m1-046 ab-m2-040 ab-m2-044 ab-m2-045
+            ab-m2-048 ab-m2-051 ab-x-011 ab-x-014 ab-m2-039 ab-m2-047 ab-m1-041 ab-m2-038 ab-m2-042
+            ab-m2-049 ab-x-013'''.split(),
+        'spleen': '''
+            ab-m1-051 ab-m1-052 ab-m1-058 ab-m1-059 ab-m1-060 ab-m1-061 ab-m1-062 ab-m1-065 ab-x-016
+            ab-x-018 ab-m2-053 ab-m2-055 ab-m2-058 ab-m2-059 ab-m2-063 ab-m2-065 ab-m2-062 ab-m2-067
+            ab-x-017 ab-m1-063'''.split(),
+        'kidneys': '''
+            ab-m1-070 ab-m1-072 ab-m1-082 ab-x-019 ab-m2-069 ab-m2-076 ab-m2-078 ab-m2-082 ab-m2-084
+            ab-m2-083 ab-m2-079 ab-x-022 ab-m2-085'''.split(),
+        'vessels': '''
+            ab-m1-085 ab-m1-089 ab-m1-090 ab-m1-092 ab-m1-096 ab-x-024 ab-x-025 ab-x-026 ab-m2-089
+            ab-m2-090 ab-m2-091 ab-m2-094 ab-m2-095 ab-m2-097 ab-m2-098 ab-m2-102'''.split(),
+        'bowel': '''
+            ab-m1-108 ab-m1-114 ab-m1-115 ab-m1-116 ab-x-029 ab-x-030 ab-x-031 ab-x-032 ab-m2-105
+            ab-m2-108 ab-m2-109 ab-m2-110 ab-m2-111 ab-m2-112 ab-m2-115 ab-m2-116 ab-m2-117'''.split(),
+        'small-parts': '''
+            ab-m1-117 ab-m1-120 ab-m1-121 ab-m1-126 ab-m1-128 ab-m1-132 ab-x-034 ab-x-036 ab-m2-120
+            ab-m2-121 ab-m2-122 ab-m2-123 ab-m2-124 ab-m2-125 ab-m2-126 ab-m2-128 ab-m2-130 ab-m2-133
+            ab-x-033 ab-x-035'''.split(),
+        'patient-care': '''
+            ab-m1-134 ab-m1-137 ab-m1-138 ab-m1-140 ab-m1-141 ab-m1-142 ab-m1-143 ab-m1-144 ab-m1-146
+            ab-m1-148 ab-m1-150 ab-x-038 ab-x-040 ab-m2-135 ab-m2-136 ab-m2-139 ab-m2-141 ab-m2-145
+            ab-m2-148 ab-m2-150'''.split(),
+    },
     'spi': {
         'sound': '''
             spi-mock23-104 spi-001 spi-010 spi-013 spi-2024-070 spi-mock23-019 spi-2024-010 spi-2024-044
@@ -125,6 +189,17 @@ CHECKPOINTS = {
             spi-mock23-051 spi-2024-015 spi-review-029 spi-review-049 spi-mock23-094 spi-review-059
             spi-x-014'''.split(),
     },
+}
+# Lesson quizzes chosen by hand, where matching by key term picked a question from another lesson
+LESSON_QUIZ = {
+    'ab-diffuse-liver-disease': ['ab-m1-007', 'ab-m1-005', 'ab-m2-012'],
+    'ab-malignant-liver-lesions': ['ab-m1-014', 'ab-m2-007', 'ab-m1-013'],
+    'ab-gallstones-and-sludge': ['ab-x-009', 'ab-m1-028', 'ab-m1-018'],
+    'ab-chronic-pancreatitis-and-pseudocyst': ['ab-m1-042', 'ab-m1-043', 'ab-m2-037'],
+    'ab-splenic-infarct-and-trauma': ['ab-m1-055', 'ab-m1-056', 'ab-m2-057'],
+    'ab-focal-splenic-lesions': ['ab-m2-061', 'ab-m2-054', 'ab-m1-057'],
+    'ab-prostate-basics': ['ab-m1-133', 'ab-m2-134', 'ab-x-020'],
+    'ab-critical-findings-communication': ['ab-m1-147', 'ab-x-037', 'ab-x-039'],
 }
 CHECKPOINT_POOL = 20  # questions kept per part; each try draws CHECKPOINT_SIZE of them (src/lib/lessons.ts)
 
@@ -234,6 +309,8 @@ def build(reg):
                         break
                     if q['category'] in qcats and q['id'] not in quiz and q['id'] not in used:
                         quiz.append(q['id'])
+            quiz = LESSON_QUIZ.get(t['id'], quiz)
+            assert set(quiz) <= set(qtext), f"{t['id']}: bad quiz question"
             used.update(quiz)
             cards = [{'kind': 'learn', 'text': c} for c in chunk(t['corePiece'])]
             if t.get('registryApplication'):
