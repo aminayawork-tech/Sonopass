@@ -17,7 +17,10 @@ const PLAN_SUB = {
 } as const;
 
 export default function SubscriptionPage() {
-  const { plan, notify, refreshPro } = useAuth();
+  const { plan, gift, notify, refreshPro } = useAuth();
+  const giftUntil = gift?.until
+    ? new Date(gift.until).toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' })
+    : null;
   const [busy, setBusy] = useState(false);
 
   const handleRestore = async () => {
@@ -37,8 +40,13 @@ export default function SubscriptionPage() {
           <GradientIcon icon={plan === 'free' ? Crown : Sparkles} gradient={plan === 'free' ? 'blue' : 'emerald'} size={44} />
           <div className="min-w-0">
             <p className="eyebrow">Current plan</p>
-            <p className="text-[18px] font-extrabold text-ink mt-0.5">{PLAN_NAME[plan]}</p>
-            <p className="text-[13px] text-slate-500 mt-0.5 leading-snug">{PLAN_SUB[plan]}</p>
+            <p className="text-[18px] font-extrabold text-ink mt-0.5">{gift ? 'Gifted Pro' : PLAN_NAME[plan]}</p>
+            <p className="text-[13px] text-slate-500 mt-0.5 leading-snug">{gift
+                ? giftUntil
+                  ? `Every registry, lesson and mock exam is unlocked until ${giftUntil}. Nothing is billed.`
+                  : 'Every registry, lesson and mock exam is unlocked. Nothing is billed.'
+                : PLAN_SUB[plan]}
+            </p>
           </div>
         </div>
 
@@ -52,7 +60,7 @@ export default function SubscriptionPage() {
 
         {plan !== 'free' && storeAvailable() && (
           <div className="flex flex-col gap-3 mt-6">
-            {(plan === 'monthly' || plan === 'yearly') && (
+            {!gift && (plan === 'monthly' || plan === 'yearly') && (
               <button onClick={() => manageSubscriptions()} className="btn-secondary h-12 rounded-2xl text-[15px] font-bold">
                 Manage subscription
               </button>

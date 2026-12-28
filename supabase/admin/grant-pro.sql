@@ -2,6 +2,8 @@
 -- Works in the iPhone app, the Android app and on the website, as long as they are signed in.
 --
 -- 1. Your friend installs the app and signs up (or signs in) with their email.
+--    If they used "Continue with Apple" and hid their email, use the address shown on their Account
+--    screen (it ends in @privaterelay.appleid.com).
 -- 2. Put their emails in the list below (keep the quotes) and set how long Pro lasts.
 -- 3. Paste into Supabase → SQL Editor and Run. They get Pro the next time they open the app.
 
@@ -15,7 +17,10 @@ select u.id, 'lifetime', 'active', now() + interval '3 months', 'gift', now()
 from auth.users u
 join friends f on u.email = lower(f.email)
 on conflict (user_id) do update
-  set plan = 'lifetime', status = 'active', expires_at = excluded.expires_at, source = 'gift', updated_at = now();
+  set plan = 'lifetime', status = 'active', expires_at = excluded.expires_at, source = 'gift', updated_at = now()
+  -- never replace a plan someone paid for, or an admin's
+  where entitlements.source = 'gift' or entitlements.plan = 'free' or entitlements.status <> 'active'
+    or entitlements.expires_at < now();
 -- For Pro with no end date, change  now() + interval '3 months'  to  null.
 
 -- Check who has a gift (an email missing from this list hasn't signed up yet):

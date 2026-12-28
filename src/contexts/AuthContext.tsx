@@ -25,6 +25,7 @@ interface AuthValue {
   user: User | null;
   plan: Plan;
   isPro: boolean;
+  gift: { until: string | null } | null; // Pro given free from the account (supabase/admin/grant-pro.sql)
   isAdmin: boolean;        // owner/test account: everything unlocked, no device limit          // Pro from the account (Supabase) or from an App Store / Google Play purchase
   proReady: boolean;       // the store purchase check has finished (always true on the web)
   refreshPro: () => Promise<boolean>;
@@ -66,7 +67,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<User | null>(null);
   const [ready, setReady] = useState(!supabase);
   const [syncing, setSyncing] = useState(false);
-  const [plan, setPlan] = useState<Plan>('free');
+  const [plan, setPlanState] = useState<Plan>('free');
+  const [gift, setGift] = useState<{ until: string | null } | null>(null);
+  const setPlan = useCallback((p: Plan, g: { until: string | null } | null = null) => {
+    setPlanState(p);
+    setGift(g);
+  }, []);
   const [isAdmin, setIsAdmin] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
   const [storePlan, setStorePlan] = useState<PaidPlan | null>(() =>
@@ -87,7 +93,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     setPlan('free');
     setIsAdmin(false);
     setNotice(REVOKED_MESSAGE);
-  }, [supabase]);
+  }, [supabase, setPlan]);
 
   const pushNow = useCallback(async (uid: string) => {
     if (!supabase) return;
@@ -103,14 +109,14 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   // Plan from the account (Supabase entitlements, e.g. a website purchase) and admin status
   const loadAccountPlan = useCallback(async (uid: string): Promise<Plan> => {
     if (!supabase) return 'free';
-    const { data: ent } = await supabase.from('entitlements').select('plan, status, expires_at').eq('user_id', uid).maybeSingle();
+    const { data: ent } = await supabase.from('entitlements').select('plan, status, expires_at, source').eq('user_id', uid).maybeSingle();
     const active = ent && ent.status === 'active' && (!ent.expires_at || new Date(ent.expires_at) > new Date());
     const accountPlan: Plan = active ? (ent.plan as Plan) : 'free';
-    setPlan(accountPlan);
+    setPlan(accountPlan, active && ent.source === 'gift' ? { until: ent.expires_at ?? null } : null);
     const { data: admin } = await supabase.from('admins').select('user_id').eq('user_id', uid).maybeSingle();
     setIsAdmin(Boolean(admin));
     return Boolean(admin) ? 'lifetime' : accountPlan;
-  }, [supabase]);
+  }, [supabase, setPlan]);
 
   const syncForUser = useCallback(async (u: User) => {
     if (!supabase || syncedFor.current === u.id) return;
@@ -214,7 +220,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       cancelled = true;
       sub.subscription.unsubscribe();
     };
-  }, [supabase, syncForUser]);
+  }, [supabase, syncForUser, setPlan]);
 
   // Push local changes shortly after they happen, and right away when the app goes to the background
   useEffect(() => {
@@ -324,7 +330,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     setUser(null);
     setPlan('free');
     setIsAdmin(false);
-  }, [supabase, pushNow]);
+  }, [supabase, pushNow, setPlan]);
 
   // Re-check Pro: the account plan (website purchases) and, in the store app, what this Apple ID /
   // Google account has bought. Runs at start, whenever the app comes back, and after a purchase.
@@ -348,7 +354,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return () => document.removeEventListener('visibilitychange', onVisible);
   }, [refreshPro]);
 
-  const realPlan: Plan = plan !== 'free' ? plan : storePlan ?? 'free';
+  // A gift never hides a store purchase: someone who also pays needs to see that plan and manage it
+  const realPlan: Plan = gift && storePlan ? storePlan : plan !== 'free' ? plan : storePlan ?? 'free';
 
   // Admin heatmap preview only (a screen shown in a frame with ?heatmap=1&as=free|pro): show the screen
   // the way a free or a Pro member sees it, whatever the admin's own plan is.
@@ -375,11 +382,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     setPlan('free');
     setIsAdmin(false);
     return null;
-  }, [supabase]);
+  }, [supabase, setPlan]);
 
   return (
     <AuthContext.Provider value={{
       configured: isSupabaseConfigured(), ready, syncing, user, plan: effectivePlan, isPro: effectiveIsPro, isAdmin,
+      gift: previewAs || storePlan ? null : gift,
       proReady, refreshPro, signOut, deleteAccount, notify: setNotice,
     }}>
       {children}

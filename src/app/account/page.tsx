@@ -30,7 +30,7 @@ function lastSeen(iso: string) {
 
 export default function AccountPage() {
   const router = useRouter();
-  const { configured, user, plan, isAdmin, signOut, deleteAccount, notify } = useAuth();
+  const { configured, user, plan, gift, isAdmin, signOut, deleteAccount, notify } = useAuth();
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [deleteError, setDeleteError] = useState<string | null>(null);
   const supabase = getSupabase();
@@ -109,7 +109,7 @@ export default function AccountPage() {
               <div className="flex items-center justify-between mt-4 pt-4 border-t border-slate-100">
                 <span className="flex items-center gap-2 text-[14px] font-semibold text-ink">
                   <Crown size={16} className={plan === 'free' ? 'text-slate-300' : 'text-amber-500'} />
-                  {PLAN_LABEL[plan]}
+                  {gift ? 'Pro · Gifted' : PLAN_LABEL[plan]}
                   {isAdmin && (
                     <span className="px-2 py-0.5 rounded-full bg-slate-900 text-white text-[10.5px] font-extrabold tracking-wide">ADMIN</span>
                   )}
