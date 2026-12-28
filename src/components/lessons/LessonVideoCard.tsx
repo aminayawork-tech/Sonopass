@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation';
 import { Lock, Play, WifiOff } from 'lucide-react';
 import { formatLength, type LessonVideo } from '@/lib/lessonVideos';
 import { trackEvent } from '@/lib/analytics';
+import { cn } from '@/lib/utils';
 
 // Poster first; the video only loads (and streams) once tapped. Locked: the poster leads to Pro.
 export function LessonVideoCard({ lessonId, video, locked = false }: { lessonId: string; video: LessonVideo; locked?: boolean }) {
@@ -14,7 +15,7 @@ export function LessonVideoCard({ lessonId, video, locked = false }: { lessonId:
 
   return (
     <div className="surface rounded-[22px] overflow-hidden bg-white mb-4">
-      <div className="relative aspect-video bg-slate-900">
+      <div className={cn('relative bg-slate-900', video.tall ? 'aspect-[720/1106] max-h-[72dvh] mx-auto' : 'aspect-video')}>
         {playing && !failed ? (
           <video
             src={video.src}

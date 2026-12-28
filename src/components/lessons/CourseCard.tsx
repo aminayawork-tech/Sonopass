@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { ArrowUpRight, GraduationCap } from 'lucide-react';
 import GradientIcon from '@/components/GradientIcon';
-import { allLessons, lessonResults, loadCourse, nextLesson, type Course } from '@/lib/lessons';
+import { allLessons, lessonResults, loadCourse, nextStep, type Course } from '@/lib/lessons';
 import type { UserStats } from '@/lib/userStats';
 
 // Dashboard entry to the registry's mini-lesson course
@@ -19,7 +19,8 @@ export default function CourseCard({ modality, shortName, stats, isPro }: { moda
 
   const lessons = allLessons(course);
   const done = lessons.filter((l) => lessonResults(stats, modality)[l.id]).length;
-  const up = nextLesson(course, stats, isPro);
+  const up = nextStep(course, stats, isPro);
+  const upTitle = up && (up.kind === 'lesson' ? `${up.lesson.title} · ${up.lesson.minutes} min` : `${up.part.title} checkpoint`);
   const pct = Math.round((done / lessons.length) * 100);
 
   return (
@@ -27,9 +28,9 @@ export default function CourseCard({ modality, shortName, stats, isPro }: { moda
       <div className="flex items-center gap-3.5">
         <GradientIcon icon={GraduationCap} gradient="indigo" size={44} />
         <div className="flex-1 min-w-0">
-          <p className="text-[15.5px] font-bold text-ink leading-tight">{shortName} mini lessons</p>
+          <p className="text-[15.5px] font-bold text-ink leading-tight">{shortName} {course.parts ? 'study path' : 'mini lessons'}</p>
           <p className="text-[12.5px] text-slate-400 font-medium mt-0.5 truncate">
-            {up ? `${done ? 'Next' : 'Start'}: ${up.title} · ${up.minutes} min` : `${course.modules.length} modules · ${lessons.length} lessons`}
+            {up ? `${done ? 'Next' : 'Start'}: ${upTitle}` : `${course.parts?.length ?? course.modules.length} ${course.parts ? 'parts' : 'modules'} · ${lessons.length} lessons`}
           </p>
         </div>
         <ArrowUpRight size={16} className="text-slate-300 shrink-0" />
