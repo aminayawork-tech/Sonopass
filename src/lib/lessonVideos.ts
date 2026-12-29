@@ -161,12 +161,60 @@ const TALL: Record<string, number> = {
   'ab-contrast-enhanced-ultrasound-basics': 80,
   'ab-scanning-protocols-and-measurement-technique': 90,
   'ab-critical-findings-communication': 81,
+  'br-breast-zones-and-layers': 79,
+  'br-cooper-ligaments': 73,
+  'br-terminal-ductal-lobular-unit': 78,
+  'br-lymphatic-drainage': 81,
+  'br-physiologic-changes-across-life': 82,
+  'br-normal-variants-and-mimics': 81,
+  'br-patient-positioning': 72,
+  'br-clock-face-labeling': 75,
+  'br-radial-and-antiradial-scanning': 74,
+  'br-transducer-and-focal-zone-optimization': 74,
+  'br-spatial-compounding-and-harmonics': 73,
+  'br-breast-elastography': 78,
+  'br-breast-doppler-settings': 72,
+  'br-simple-cyst': 70,
+  'br-complicated-and-complex-cystic-masses': 80,
+  'br-fibroadenoma': 75,
+  'br-fibrocystic-change': 70,
+  'br-intraductal-papilloma': 71,
+  'br-mastitis-abscess-and-galactocele': 75,
+  'br-fat-necrosis-and-lipoma': 76,
+  'br-gynecomastia': 76,
+  'br-suspicious-sonographic-features': 71,
+  'br-invasive-ductal-carcinoma': 71,
+  'br-invasive-lobular-carcinoma': 74,
+  'br-ductal-carcinoma-in-situ': 70,
+  'br-inflammatory-breast-cancer': 77,
+  'br-circumscribed-carcinomas': 74,
+  'br-staging-basics': 73,
+  'br-bi-rads-mass-descriptors': 79,
+  'br-associated-features-and-special-cases': 73,
+  'br-bi-rads-assessment-categories': 69,
+  'br-mammographic-correlation': 80,
+  'br-mri-correlation-and-second-look-ultrasound': 77,
+  'br-reporting-and-follow-up': 77,
+  'br-normal-lymph-node': 68,
+  'br-abnormal-lymph-node-features': 74,
+  'br-axillary-levels': 71,
+  'br-breast-implant-types': 77,
+  'br-intracapsular-rupture': 67,
+  'br-extracapsular-rupture': 71,
+  'br-core-and-vacuum-assisted-biopsy': 78,
+  'br-fine-needle-aspiration': 62,
+  'br-cyst-aspiration': 71,
+  'br-clip-and-marker-placement': 72,
+  'br-preoperative-localization': 74,
+  'br-procedure-complications': 77,
+  'br-informed-consent-and-communication': 76,
 };
 
 // Free members can watch these videos; every other video is Pro. Each one is on a lesson that is
 // free too (the first of its module). The Doppler equation is the first step of the RVT
-// study path, sound wave basics the first step of the SPI one, and liver segments of the Abdomen one.
-const FREE_VIDEOS = new Set(['vasc-doppler-equation', 'vasc-carotid-anatomy', 'spi-sound-wave-basics', 'ab-couinaud-liver-segments']);
+// study path, sound wave basics the first step of the SPI one, liver
+// segments of the Abdomen one, and breast zones of the Breast one.
+const FREE_VIDEOS = new Set(['vasc-doppler-equation', 'vasc-carotid-anatomy', 'spi-sound-wave-basics', 'ab-couinaud-liver-segments', 'br-breast-zones-and-layers']);
 
 export function videoIsFree(lessonId: string): boolean {
   return FREE_VIDEOS.has(lessonId);

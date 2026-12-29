@@ -5,6 +5,14 @@
 import { getStats, saveStats, type UserStats } from './userStats';
 import { localDay } from './review';
 
+// Course titles use a plain word where the short name is a two-letter exam code ("BR study path")
+const COURSE_NAMES: Record<string, string> = {
+  AB: 'Abdomen', AE: 'Adult Echo', BR: 'Breast', PS: 'Pediatric', FE: 'Fetal Echo',
+};
+export function courseName(shortName: string): string {
+  return COURSE_NAMES[shortName] ?? shortName;
+}
+
 export interface LessonCard {
   kind: 'learn' | 'exam' | 'traps';
   text: string;

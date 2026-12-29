@@ -8,7 +8,7 @@ import ModuleIcon from '@/components/lessons/LessonIcon';
 import { useModality } from '@/contexts/ModalityContext';
 import { useAuth } from '@/contexts/AuthContext';
 import { subscribeStats, getStats, type UserStats } from '@/lib/userStats';
-import { allLessons, isFreeLesson, lessonResults, loadCourse, nextStep, partOf, pathHref, type Course } from '@/lib/lessons';
+import { courseName, allLessons, isFreeLesson, lessonResults, loadCourse, nextStep, partOf, pathHref, type Course } from '@/lib/lessons';
 import StudyPath from '@/components/lessons/StudyPath';
 import { cn } from '@/lib/utils';
 import { hasVideo, videoIsFree } from '@/lib/lessonVideos';
@@ -63,7 +63,7 @@ export default function LessonsPage() {
         </button>
         <p className="eyebrow mt-5">Mini lessons</p>
         <h1 className="text-[30px] font-extrabold tracking-[-0.03em] text-ink leading-[1.1] mt-1">
-          {currentModality?.shortName ?? ''} {parts ? 'study path' : 'course'}
+          {courseName(currentModality?.shortName ?? '')} {parts ? 'study path' : 'course'}
         </h1>
         {course && (
           <p className="text-slate-500 text-[15px] mt-1.5">
