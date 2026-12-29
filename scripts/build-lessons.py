@@ -117,10 +117,63 @@ PATHS = {
             ('ab-patient-care-procedures-contrast', 'Do it safely', None),
         ]),
     ],
+    # The normal breast and how to scan it, then what you find, how it is graded, and what happens next
+    'breast': [
+        ('anatomy', 'Anatomy', 'You have to know normal before you can spot what is not. Start here.', [
+            ('br-anatomy-physiology', 'Learn the breast', None),
+        ]),
+        ('scanning', 'Scanning', 'Now find your way around it, label it right, and set the machine.', [
+            ('br-scanning-technique-instrumentation', 'Get a good picture', None),
+        ]),
+        ('benign', 'Harmless findings', 'Most lumps are harmless. Learn how those look first.', [
+            ('br-benign-breast-disease', 'Know the harmless ones', None),
+        ]),
+        ('cancer', 'Cancer', 'Next to the harmless ones, the worrying signs stand out.', [
+            ('br-malignant-breast-disease', 'Know the warning signs', None),
+        ]),
+        ('bi-rads', 'BI-RADS', 'Now put it all in the words and numbers every report uses.', [
+            ('br-bi-rads-correlation', 'Describe it, then grade it', None),
+        ]),
+        ('armpit-implants', 'Armpit and implants', 'The nodes tell you if cancer has spread. Implants have their own rules.', [
+            ('br-axilla-lymph-nodes-implants', 'Nodes, then implants', None),
+        ]),
+        ('procedures', 'Procedures', 'What happens after a worrying finding, and your part in it.', [
+            ('br-interventional-procedures-patient-care', 'Do it safely', None),
+        ]),
+    ],
 }
 # Checkpoint questions chosen by hand, for registries whose bank categories are too broad to sort by.
 # Where the bank is thin (SPI blood flow, artifacts, safety) some repeat a question from the lessons.
 CHECKPOINTS = {
+    'breast': {
+        'anatomy': '''
+            br-m1-008 br-m1-043 br-m1-057 br-m1-078 br-m1-113 br-m1-120 br-m1-127 br-m1-134
+            br-m1-141 br-m1-064 br-m1-092 br-x-003 br-m2-066 br-m2-088 br-m2-103 br-m2-114
+            br-m2-140 br-m2-050 br-m2-135'''.split(),
+        'scanning': '''
+            br-m1-009 br-m1-051 br-m1-072 br-m1-114 br-m1-121 br-m1-128 br-m1-100 br-m2-018
+            br-m2-029 br-m2-034 br-m2-040 br-m2-101 br-m2-111 br-m2-120 br-m2-122 br-m2-145
+            br-m2-150 br-m2-087 br-x-012'''.split(),
+        'benign': '''
+            br-m1-038 br-m1-045 br-m1-087 br-m1-115 br-m1-136 br-m1-143 br-m2-105 br-m2-063
+            br-m2-072 br-m2-100 br-m2-102 br-m2-131 br-m2-138 br-m2-142 br-m2-052'''.split(),
+        'cancer': '''
+            br-m1-018 br-m1-060 br-m1-067 br-m1-081 br-m1-109 br-m1-130 br-m1-137 br-m1-144
+            br-m1-116 br-m2-035 br-m2-054 br-m2-073 br-m2-086 br-m2-092 br-m2-095 br-m2-110
+            br-m2-116 br-m2-125 br-x-020 br-x-024'''.split(),
+        'bi-rads': '''
+            br-m1-019 br-m1-026 br-m1-040 br-m1-068 br-m1-089 br-m1-096 br-m1-138 br-m1-145
+            br-x-026 br-x-028 br-m2-007 br-m2-021 br-m2-022 br-m2-026 br-m2-045 br-m2-056
+            br-m1-075 br-m2-090 br-m2-112 br-m2-144'''.split(),
+        'armpit-implants': '''
+            br-m1-020 br-m1-027 br-m1-041 br-m1-048 br-m1-090 br-m1-104 br-m1-111 br-m1-118
+            br-m1-125 br-m1-139 br-m1-146 br-x-032 br-x-033 br-m2-028 br-m2-062 br-m2-096
+            br-m2-108 br-m2-117'''.split(),
+        'procedures': '''
+            br-m1-035 br-m1-070 br-m1-112 br-m1-126 br-x-037 br-x-038 br-x-040 br-m2-009
+            br-m2-010 br-m2-016 br-m2-024 br-m2-033 br-m2-059 br-m2-068 br-m2-069 br-m2-091
+            br-m2-094 br-m2-106 br-m2-113 br-m1-133'''.split(),
+    },
     'abdomen': {
         'liver': '''
             ab-m1-001 ab-m1-004 ab-m1-006 ab-m2-017 ab-m1-011 ab-m2-016 ab-m1-012 ab-m1-015 ab-m2-003
@@ -192,6 +245,43 @@ CHECKPOINTS = {
 }
 # Lesson quizzes chosen by hand, where matching by key term picked a question from another lesson
 LESSON_QUIZ = {
+    'br-cooper-ligaments': ['br-m1-015', 'br-m2-071', 'br-m1-107'],
+    'br-terminal-ductal-lobular-unit': ['br-m1-022', 'br-m1-029', 'br-m2-003'],
+    'br-lymphatic-drainage': ['br-m1-036', 'br-m2-047', 'br-m1-148'],
+    'br-physiologic-changes-across-life': ['br-m1-099', 'br-m2-078', 'br-m1-071'],
+    'br-normal-variants-and-mimics': ['br-m1-085', 'br-m2-128', 'br-x-004'],
+    'br-patient-positioning': ['br-m1-002', 'br-m2-070', 'br-x-010'],
+    'br-clock-face-labeling': ['br-m1-023', 'br-m2-057', 'br-m1-016'],
+    'br-radial-and-antiradial-scanning': ['br-m1-030', 'br-m2-058', 'br-m1-135'],
+    'br-transducer-and-focal-zone-optimization': ['br-m1-037', 'br-m1-044', 'br-x-011'],
+    'br-spatial-compounding-and-harmonics': ['br-m1-058', 'br-m1-065', 'br-m2-037'],
+    'br-breast-elastography': ['br-m1-079', 'br-m1-086', 'br-m1-093'],
+    'br-breast-doppler-settings': ['br-m2-124', 'br-m1-142', 'br-m1-149'],
+    'br-simple-cyst': ['br-m1-003', 'br-m2-030', 'br-x-009'],
+    'br-complicated-and-complex-cystic-masses': ['br-m1-017', 'br-m1-010', 'br-m1-082'],
+    'br-fibroadenoma': ['br-m1-024', 'br-m1-031', 'br-m2-130'],
+    'br-fibrocystic-change': ['br-m1-129', 'br-m2-064', 'br-x-014'],
+    'br-mastitis-abscess-and-galactocele': ['br-m1-066', 'br-m2-036', 'br-m1-080'],
+    'br-fat-necrosis-and-lipoma': ['br-m1-094', 'br-m2-097', 'br-m1-101'],
+    'br-suspicious-sonographic-features': ['br-m1-011', 'br-m1-032', 'br-m1-025'],
+    'br-invasive-ductal-carcinoma': ['br-m1-004', 'br-m2-115', 'br-m1-123'],
+    'br-invasive-lobular-carcinoma': ['br-m1-039', 'br-m2-098', 'br-m2-020'],
+    'br-ductal-carcinoma-in-situ': ['br-m1-046', 'br-m1-102', 'br-m2-084'],
+    'br-staging-basics': ['br-m1-095', 'br-m1-088', 'br-m2-089'],
+    'br-bi-rads-mass-descriptors': ['br-m1-047', 'br-m1-054', 'br-m1-061'],
+    'br-associated-features-and-special-cases': ['br-m2-118', 'br-m2-019', 'br-x-027'],
+    'br-bi-rads-assessment-categories': ['br-m1-005', 'br-m1-033', 'br-x-030'],
+    'br-mammographic-correlation': ['br-m2-049', 'br-m1-103', 'br-m1-110'],
+    'br-mri-correlation-and-second-look-ultrasound': ['br-m1-117', 'br-m2-017', 'br-m1-076'],
+    'br-reporting-and-follow-up': ['br-m1-012', 'br-x-029', 'br-m2-042'],
+    'br-axillary-levels': ['br-m1-034', 'br-m2-025', 'br-m2-032'],
+    'br-breast-implant-types': ['br-m1-055', 'br-m2-008', 'br-m1-097'],
+    'br-intracapsular-rupture': ['br-m1-062', 'br-m2-015', 'br-m1-083'],
+    'br-core-and-vacuum-assisted-biopsy': ['br-m1-014', 'br-m1-021', 'br-m1-007'],
+    'br-fine-needle-aspiration': ['br-m1-028', 'br-m1-140', 'br-m2-082'],
+    'br-cyst-aspiration': ['br-m1-077', 'br-m1-084', 'br-m2-074'],
+    'br-clip-and-marker-placement': ['br-m1-049', 'br-m1-056', 'br-m2-075'],
+    'br-informed-consent-and-communication': ['br-m1-098', 'br-m2-012', 'br-m2-104'],
     'ab-diffuse-liver-disease': ['ab-m1-007', 'ab-m1-005', 'ab-m2-012'],
     'ab-malignant-liver-lesions': ['ab-m1-014', 'ab-m2-007', 'ab-m1-013'],
     'ab-gallstones-and-sludge': ['ab-x-009', 'ab-m1-028', 'ab-m1-018'],
