@@ -33,17 +33,34 @@ export interface StorePrice {
   trialDays: number | null; // free trial length, when the store offers one to this account
 }
 
+// Finds a plan in the store's product list. The purchase plugin labels things differently per
+// store: on iPhone, and for one-time purchases on Android, `identifier` is the product ID. For an
+// Android subscription `identifier` is the base plan ("yearly") and `planIdentifier` is the product
+// ID. Checking only `identifier` hid Monthly and Yearly from every Android buyer.
+type StoreProduct = { identifier: string; planIdentifier?: string };
+export function findPlan<T extends StoreProduct>(products: T[], plan: PaidPlan): T | undefined {
+  const id = PRODUCT_IDS[plan];
+  const basePlan = ANDROID_BASE_PLAN[plan];
+  return (
+    products.find((p) => p.identifier === id) ??
+    // Same choice the plugin makes at checkout: the first offer of our base plan, else the first offer
+    products.find((p) => p.planIdentifier === id && p.identifier === basePlan) ??
+    products.find((p) => p.planIdentifier === id)
+  );
+}
+
 const CACHE_KEY = 'sonopass_store_pro';
 
 // Records a completed purchase (with its store price) for the admin dashboard. Never throws.
-async function recordPurchase(productId: string, kind: 'subs' | 'inapp') {
+async function recordPurchase(plan: PaidPlan) {
+  const productId = PRODUCT_IDS[plan];
   try {
     const { NativePurchases, PURCHASE_TYPE } = await plugin();
     const { products } = await NativePurchases.getProducts({
       productIdentifiers: [productId],
-      productType: kind === 'subs' ? PURCHASE_TYPE.SUBS : PURCHASE_TYPE.INAPP,
+      productType: isSubscription(plan) ? PURCHASE_TYPE.SUBS : PURCHASE_TYPE.INAPP,
     });
-    const p = products.find((x) => x.identifier === productId) as { price?: number; currencyCode?: string } | undefined;
+    const p = findPlan(products, plan) as { price?: number; currencyCode?: string } | undefined;
     await logPurchase(productId, typeof p?.price === 'number' ? p.price : null, p?.currencyCode ?? null);
   } catch {
     await logPurchase(productId, null, null);
@@ -84,14 +101,16 @@ export async function getStorePrices(): Promise<Partial<Record<PaidPlan, StorePr
   if (!storeAvailable()) return {};
   try {
     const { NativePurchases, PURCHASE_TYPE } = await plugin();
-    const [subs, inapp] = await Promise.all([
+    // Each lookup stands alone: Android fails a whole lookup when it finds nothing, and that must
+    // not hide the plans the other one did find.
+    const [subs, inapp] = await Promise.allSettled([
       NativePurchases.getProducts({ productIdentifiers: [PRODUCT_IDS.monthly, PRODUCT_IDS.yearly], productType: PURCHASE_TYPE.SUBS }),
       NativePurchases.getProducts({ productIdentifiers: [PRODUCT_IDS.lifetime], productType: PURCHASE_TYPE.INAPP }),
     ]);
     const prices: Partial<Record<PaidPlan, StorePrice>> = {};
     for (const plan of ['monthly', 'yearly', 'lifetime'] as PaidPlan[]) {
-      const list = plan === 'lifetime' ? inapp.products : subs.products;
-      const p = list.find((x) => x.identifier === PRODUCT_IDS[plan]) as
+      const found = plan === 'lifetime' ? inapp : subs;
+      const p = (found.status === 'fulfilled' ? findPlan(found.value.products, plan) : undefined) as
         | { priceString: string; price?: number; currencySymbol?: string; currencyCode?: string; introductoryPrice?: { price: number; numberOfPeriods: number; subscriptionPeriod?: { numberOfUnits: number; unitString?: string } } | null }
         | undefined;
       if (!p) continue;
@@ -150,7 +169,7 @@ export async function buy(plan: PaidPlan): Promise<BuyResult> {
     });
     const owned = await getStorePlan();
     if (!owned) return { ok: false, cancelled: false, message: 'The purchase is pending. Pro unlocks as soon as it completes.' };
-    void recordPurchase(PRODUCT_IDS[plan], isSubscription(plan) ? 'subs' : 'inapp');
+    void recordPurchase(plan);
     return { ok: true };
   } catch (err) {
     const message = (err as Error)?.message ?? 'Purchase failed';
