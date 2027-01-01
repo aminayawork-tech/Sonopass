@@ -18,6 +18,7 @@ import { trackEvent } from '@/lib/analytics';
 import { styleFor } from '@/components/ModalitySelector';
 import GradientIcon from '@/components/GradientIcon';
 import OfferPanel from '@/components/OfferPanel';
+import { TryFreeFirst } from '@/components/FreeStart';
 import { OAuthButtons } from '@/components/auth/AuthShell';
 import { cn } from '@/lib/utils';
 
@@ -439,7 +440,8 @@ export default function OnboardingPage() {
             <h1 className="text-[32px] font-extrabold tracking-[-0.035em] text-ink leading-[1.08] mt-3">
               {weakTopic ? <>Fix {weakTopic} <Accent>faster.</Accent></> : <>Unlock <Accent>everything.</Accent></>}
             </h1>
-            <p className="text-slate-500 text-[15px] mt-1.5 mb-5">Your free Quick 10 is ready today. Pro opens everything else.</p>
+            <p className="text-slate-500 text-[15px] mt-1.5 mb-5">Start with something free, or open everything with Pro.</p>
+            <TryFreeFirst modality={examFocus} quickTen from="onboarding" onLeave={persist} />
             <OfferPanel onPurchased={next} onContinueFree={next} continueFreeLabel="Continue with free (1 Quick 10 a day)" />
           </div>
         )}

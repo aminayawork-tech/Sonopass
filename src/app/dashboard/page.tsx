@@ -27,6 +27,7 @@ import GradientIcon, { type GradientName } from '@/components/GradientIcon';
 import AppFooter from '@/components/Disclaimer';
 import SonoBuddyPromo from '@/components/SonoBuddyPromo';
 import TodayCard from '@/components/TodayCard';
+import { FreeLessonCard } from '@/components/FreeStart';
 import CourseCard from '@/components/lessons/CourseCard';
 import { ReminderPrompt } from '@/components/ReminderCards';
 import { useAuth } from '@/contexts/AuthContext';
@@ -54,7 +55,7 @@ export default function DashboardPage() {
   const [greeting, setGreeting] = useState('Welcome back');
   const [examDays, setExamDays] = useState<number | null>(null);
   const { currentModality } = useModality();
-  const { ready, syncing, user, isPro } = useAuth();
+  const { ready, syncing, user, isPro, proReady } = useAuth();
   const [quickTenFree, setQuickTenFree] = useState<boolean | null>(null);
 
   // Keep hints, XP and streak current (app resumed, new day, other screens or devices)
@@ -152,6 +153,7 @@ export default function DashboardPage() {
         {/* Today: one clear next step */}
         {currentModality && (
           <div className="px-5 mb-7 space-y-3">
+            {stats && proReady && !isPro && <FreeLessonCard modality={currentModality.id} />}
             <TodayCard stats={stats} modality={currentModality.id} isPro={isPro} quickTenFree={quickTenFree} />
             <ReminderPrompt stats={stats} />
             <CourseCard modality={currentModality.id} shortName={currentModality.shortName} stats={stats} isPro={isPro} />
