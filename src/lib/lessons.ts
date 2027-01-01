@@ -84,6 +84,14 @@ export function isFreeLesson(course: Course, lessonId: string): boolean {
   return course.modules.some((m) => m.lessons[0]?.id === lessonId);
 }
 
+// The free lesson to start with: the first one (in path order) whose video is free too, otherwise
+// simply the first free lesson
+export function firstFreeLesson(course: Course, videoIsFree: (id: string) => boolean): Lesson | null {
+  const ordered = course.parts ? course.parts.flatMap((p) => partLessons(course, p)) : allLessons(course);
+  const free = ordered.filter((l) => isFreeLesson(course, l.id));
+  return free.find((l) => videoIsFree(l.id)) ?? free[0] ?? null;
+}
+
 export function findLesson(course: Course, lessonId: string): { module: LessonModule; moduleIndex: number; lesson: Lesson; index: number } | null {
   for (let mi = 0; mi < course.modules.length; mi++) {
     const m = course.modules[mi];

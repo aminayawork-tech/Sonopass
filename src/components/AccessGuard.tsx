@@ -5,6 +5,7 @@ import { usePathname, useRouter } from 'next/navigation';
 import { Lock, Zap } from 'lucide-react';
 import AppLayout from '@/components/layout/AppLayout';
 import OfferPanel from '@/components/OfferPanel';
+import { TryFreeFirst } from '@/components/FreeStart';
 import { useAuth } from '@/contexts/AuthContext';
 import { useModality } from '@/contexts/ModalityContext';
 import { quickTenAccess } from '@/lib/freeQuota';
@@ -38,6 +39,7 @@ export function ProPaywall({ title = 'Unlock SonoBuddy Pro', message }: { title?
         <p className="text-slate-500 text-[15px] mt-2 leading-relaxed mb-5">
           {message ?? 'Mock exams, study mode, flashcards and every question for all 9 registries are part of Pro. Free members get one Quick 10 a day.'}
         </p>
+        <TryFreeFirst modality={currentModality?.id} quickTen={!!free?.allowed} from="paywall" />
         <OfferPanel
           onContinueFree={free?.allowed ? () => router.push('/exam/quick-10') : () => router.push('/dashboard')}
           continueFreeLabel={free?.allowed ? 'Do today’s free Quick 10 instead' : 'Back to Home'}
