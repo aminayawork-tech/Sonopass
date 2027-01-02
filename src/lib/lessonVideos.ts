@@ -208,13 +208,62 @@ const TALL: Record<string, number> = {
   'br-preoperative-localization': 74,
   'br-procedure-complications': 77,
   'br-informed-consent-and-communication': 76,
+  'ae-cardiac-chambers-valves': 101,
+  'ae-coronary-artery-anatomy': 98,
+  'ae-cardiac-cycle-ecg-timing': 102,
+  'ae-normal-intracardiac-pressures': 98,
+  'ae-standard-tte-views-windows': 97,
+  'ae-lv-size-ejection-fraction': 93,
+  'ae-stroke-volume-cardiac-output': 91,
+  'ae-bernoulli-equation-rvsp': 88,
+  'ae-continuity-equation-pisa': 91,
+  'ae-diastolic-function': 98,
+  'ae-aortic-stenosis-grading': 96,
+  'ae-bicuspid-aortic-valve': 84,
+  'ae-mitral-stenosis': 90,
+  'ae-rheumatic-heart-disease': 83,
+  'ae-pulmonic-tricuspid-stenosis': 84,
+  'ae-mitral-regurgitation': 77,
+  'ae-aortic-regurgitation': 82,
+  'ae-tricuspid-pulmonic-regurgitation': 77,
+  'ae-mitral-valve-prolapse': 78,
+  'ae-infective-endocarditis': 80,
+  'ae-prosthetic-valves': 93,
+  'ae-dilated-cardiomyopathy-heart-failure': 82,
+  'ae-hypertrophic-cardiomyopathy': 81,
+  'ae-restrictive-cardiomyopathy-amyloidosis': 84,
+  'ae-takotsubo-cardiomyopathy': 80,
+  'ae-rv-function-pulmonary-hypertension': 81,
+  'ae-17-segment-model-wall-motion-scoring': 86,
+  'ae-coronary-territories': 67,
+  'ae-mechanical-complications-of-mi': 78,
+  'ae-lv-aneurysm-vs-pseudoaneurysm': 77,
+  'ae-stress-echocardiography': 82,
+  'ae-pericardial-vs-pleural-effusion': 65,
+  'ae-cardiac-tamponade': 69,
+  'ae-constrictive-pericarditis': 69,
+  'ae-cardiac-myxoma': 64,
+  'ae-thrombus-metastatic-tumors': 69,
+  'ae-normal-variants-pseudomasses': 73,
+  'ae-atrial-septal-defects': 76,
+  'ae-vsd-pda': 88,
+  'ae-coarctation-of-the-aorta': 69,
+  'ae-ebstein-anomaly': 69,
+  'ae-repaired-tetralogy-of-fallot': 78,
+  'ae-marfan-syndrome-aortic-root-dilation': 81,
+  'ae-aortic-dissection': 79,
+  'ae-doppler-modes-in-echo': 88,
+  'ae-m-mode-tissue-doppler': 76,
+  'ae-harmonics-artifacts-alara': 71,
+  'ae-contrast-agitated-saline': 76,
+  'ae-tee-indications-views': 87,
 };
 
 // Free members can watch these videos; every other video is Pro. Each one is on a lesson that is
 // free too (the first of its module). The Doppler equation is the first step of the RVT
 // study path, sound wave basics the first step of the SPI one, liver
-// segments of the Abdomen one, and breast zones of the Breast one.
-const FREE_VIDEOS = new Set(['vasc-doppler-equation', 'vasc-carotid-anatomy', 'spi-sound-wave-basics', 'ab-couinaud-liver-segments', 'br-breast-zones-and-layers']);
+// segments of the Abdomen one, breast zones of the Breast one, and cardiac chambers of the Adult Echo one.
+const FREE_VIDEOS = new Set(['vasc-doppler-equation', 'vasc-carotid-anatomy', 'spi-sound-wave-basics', 'ab-couinaud-liver-segments', 'br-breast-zones-and-layers', 'ae-cardiac-chambers-valves']);
 
 export function videoIsFree(lessonId: string): boolean {
   return FREE_VIDEOS.has(lessonId);
