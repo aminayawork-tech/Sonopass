@@ -141,10 +141,77 @@ PATHS = {
             ('br-interventional-procedures-patient-care', 'Do it safely', None),
         ]),
     ],
+    # Know the heart and measure it, then valves, muscle, arteries, what surrounds it, and the tools
+    'cardiac': [
+        ('heart-basics', 'Heart basics', 'Know the rooms, the doors and the views first. Everything else builds on them.', [
+            ('ae-anatomy-physiology', 'Learn the heart', None),
+        ]),
+        ('measuring', 'Measuring the heart', 'How big is it, how well does it pump, and what are the pressures?', [
+            ('ae-measurements-hemodynamics', 'Get the numbers', None),
+        ]),
+        ('tight-valves', 'Tight valves', 'Now use those numbers on valves that will not open.', [
+            ('ae-valvular-stenosis', 'Grade a tight valve', None),
+        ]),
+        ('leaking-valves', 'Leaking valves', 'Then valves that will not close, and the man-made ones.', [
+            ('ae-valvular-regurgitation-prosthetic-valves', 'Grade a leak', None),
+        ]),
+        ('heart-muscle', 'Heart muscle', 'Too big, too thick or too stiff. Each one has its own look.', [
+            ('ae-cardiomyopathies-ventricular-function', 'Know the muscle', None),
+        ]),
+        ('blocked-arteries', 'Blocked arteries', 'When an artery closes, the wall it feeds stops moving.', [
+            ('ae-coronary-artery-disease', 'Match the wall to the artery', None),
+        ]),
+        ('fluid-lumps', 'Fluid and lumps', 'Fluid around the heart, lumps inside it, and what only looks like one.', [
+            ('ae-pericardial-disease-masses', 'Real or not, and how bad', None),
+        ]),
+        ('holes-aorta', 'Holes and the aorta', 'Hearts that were built differently, and the big pipe that leaves them.', [
+            ('ae-adult-congenital-aortic-disease', 'Follow the blood', None),
+        ]),
+        ('machine-tee', 'The machine and TEE', 'Last, the tools: Doppler, bubbles, and looking from behind.', [
+            ('ae-instrumentation-tee-contrast', 'Pick the right tool', None),
+        ]),
+    ],
 }
 # Checkpoint questions chosen by hand, for registries whose bank categories are too broad to sort by.
 # Where the bank is thin (SPI blood flow, artifacts, safety) some repeat a question from the lessons.
 CHECKPOINTS = {
+    'cardiac': {
+        'heart-basics': '''
+            ae-m1-010 ae-m1-013 ae-m1-014 ae-m1-015 ae-m2-035 ae-m2-017 ae-m2-003 ae-m2-020
+            ae-m2-071 ae-m2-107 ae-m2-143 ae-m2-146 ae-x-001 ae-x-003 ae-m2-061 ae-m2-074
+            ae-m2-063 ae-m2-038 ae-x-004 ae-m2-033'''.split(),
+        'measuring': '''
+            ae-m1-020 ae-m1-025 ae-m1-029 ae-m1-031 ae-m2-016 ae-m2-025 ae-m2-036 ae-m2-070
+            ae-m2-073 ae-m2-076 ae-m2-095 ae-m2-112 ae-m2-129 ae-m2-133 ae-m2-141 ae-x-005
+            ae-x-006 ae-x-007 ae-x-009 ae-m2-013'''.split(),
+        'tight-valves': '''
+            ae-m1-036 ae-m1-037 ae-m1-043 ae-m1-044 ae-m1-046 ae-m1-050 ae-m1-051 ae-m2-037
+            ae-m2-042 ae-m2-045 ae-m2-047 ae-m2-050 ae-m2-051 ae-m2-072 ae-m2-078 ae-m2-085
+            ae-m2-097 ae-m2-099 ae-m2-117 ae-m2-120'''.split(),
+        'leaking-valves': '''
+            ae-m1-065 ae-m1-067 ae-m2-002 ae-m2-043 ae-m2-056 ae-m2-058 ae-m2-066 ae-m2-096
+            ae-m2-100 ae-m2-102 ae-m2-123 ae-m2-125 ae-m2-126 ae-m2-130 ae-m2-134 ae-m2-150
+            ae-x-016 ae-x-017 ae-x-018 ae-x-019'''.split(),
+        'heart-muscle': '''
+            ae-m1-071 ae-m1-074 ae-m1-075 ae-m1-078 ae-m1-081 ae-m1-084 ae-m1-085 ae-m2-004
+            ae-m2-009 ae-m2-024 ae-m2-031 ae-m2-077 ae-m2-079 ae-m2-119 ae-m2-127 ae-m2-131
+            ae-m2-132 ae-x-020 ae-x-022 ae-x-023'''.split(),
+        'blocked-arteries': '''
+            ae-m1-096 ae-m1-100 ae-m1-101 ae-m1-102 ae-m2-005 ae-m2-006 ae-m2-007 ae-m2-014
+            ae-m2-021 ae-m2-046 ae-m2-075 ae-m2-091 ae-m2-092 ae-m2-104 ae-m2-113 ae-m2-139
+            ae-m2-144 ae-x-025 ae-x-026 ae-x-028'''.split(),
+        'fluid-lumps': '''
+            ae-m1-116 ae-m1-118 ae-m2-012 ae-m2-026 ae-m2-028 ae-m2-034 ae-m2-044 ae-m2-055
+            ae-m2-067 ae-m2-084 ae-m2-087 ae-m2-098 ae-m2-105 ae-m2-137 ae-x-029 ae-x-030
+            ae-x-031 ae-x-032'''.split(),
+        'holes-aorta': '''
+            ae-m1-121 ae-m1-134 ae-m2-018 ae-m2-019 ae-m2-023 ae-m2-027 ae-m2-039 ae-m2-041
+            ae-m2-088 ae-m2-090 ae-m2-106 ae-m2-121 ae-m2-135 ae-x-033 ae-x-034 ae-x-035'''.split(),
+        'machine-tee': '''
+            ae-m1-138 ae-m1-147 ae-m1-150 ae-m2-029 ae-m2-053 ae-m2-054 ae-m2-057 ae-m2-060
+            ae-m2-064 ae-m2-082 ae-m2-083 ae-m2-089 ae-m2-101 ae-m2-103 ae-m2-114 ae-m2-115
+            ae-m2-122 ae-x-037 ae-x-038 ae-x-039'''.split(),
+    },
     'breast': {
         'anatomy': '''
             br-m1-008 br-m1-043 br-m1-057 br-m1-078 br-m1-113 br-m1-120 br-m1-127 br-m1-134
@@ -245,6 +312,55 @@ CHECKPOINTS = {
 }
 # Lesson quizzes chosen by hand, where matching by key term picked a question from another lesson
 LESSON_QUIZ = {
+    'ae-cardiac-chambers-valves': ['ae-m1-002', 'ae-m1-003', 'ae-m1-007'],
+    'ae-coronary-artery-anatomy': ['ae-m1-001', 'ae-m2-069', 'ae-m1-012'],
+    'ae-cardiac-cycle-ecg-timing': ['ae-m1-005', 'ae-m1-016', 'ae-m1-004'],
+    'ae-normal-intracardiac-pressures': ['ae-m1-006', 'ae-m1-017', 'ae-x-002'],
+    'ae-standard-tte-views-windows': ['ae-m1-008', 'ae-m1-009', 'ae-m1-011'],
+    'ae-lv-size-ejection-fraction': ['ae-m1-024', 'ae-m1-026', 'ae-m1-033'],
+    'ae-stroke-volume-cardiac-output': ['ae-m1-021', 'ae-m1-022', 'ae-m2-094'],
+    'ae-bernoulli-equation-rvsp': ['ae-m1-018', 'ae-m1-019', 'ae-m2-065'],
+    'ae-continuity-equation-pisa': ['ae-m1-023', 'ae-m1-027', 'ae-x-015'],
+    'ae-diastolic-function': ['ae-m1-028', 'ae-m1-030', 'ae-m1-032'],
+    'ae-aortic-stenosis-grading': ['ae-m1-035', 'ae-x-011', 'ae-x-010'],
+    'ae-bicuspid-aortic-valve': ['ae-m1-038', 'ae-m1-039', 'ae-m2-136'],
+    'ae-mitral-stenosis': ['ae-m1-040', 'ae-m1-042', 'ae-m1-041'],
+    'ae-rheumatic-heart-disease': ['ae-m2-010', 'ae-m2-022', 'ae-m1-045'],
+    'ae-pulmonic-tricuspid-stenosis': ['ae-m1-047', 'ae-m1-048', 'ae-m1-049'],
+    'ae-mitral-regurgitation': ['ae-m1-052', 'ae-m1-057', 'ae-m1-056'],
+    'ae-aortic-regurgitation': ['ae-m1-053', 'ae-m1-054', 'ae-m1-055'],
+    'ae-tricuspid-pulmonic-regurgitation': ['ae-m1-058', 'ae-m1-068', 'ae-m2-032'],
+    'ae-mitral-valve-prolapse': ['ae-m2-118', 'ae-m1-059', 'ae-m1-060'],
+    'ae-infective-endocarditis': ['ae-m1-061', 'ae-m1-062', 'ae-m2-145'],
+    'ae-prosthetic-valves': ['ae-m1-063', 'ae-m1-064', 'ae-m1-066'],
+    'ae-dilated-cardiomyopathy-heart-failure': ['ae-m1-069', 'ae-m2-030', 'ae-m2-128'],
+    'ae-hypertrophic-cardiomyopathy': ['ae-m1-070', 'ae-m1-072', 'ae-m1-073'],
+    'ae-restrictive-cardiomyopathy-amyloidosis': ['ae-m1-076', 'ae-m1-077', 'ae-m2-068'],
+    'ae-takotsubo-cardiomyopathy': ['ae-m1-079', 'ae-m2-049', 'ae-m2-108'],
+    'ae-rv-function-pulmonary-hypertension': ['ae-m1-080', 'ae-m1-082', 'ae-m1-083'],
+    'ae-17-segment-model-wall-motion-scoring': ['ae-m1-086', 'ae-m1-087', 'ae-m1-088'],
+    'ae-coronary-territories': ['ae-m1-089', 'ae-m1-090', 'ae-m1-091'],
+    'ae-mechanical-complications-of-mi': ['ae-m2-148', 'ae-m1-094', 'ae-m1-095'],
+    'ae-lv-aneurysm-vs-pseudoaneurysm': ['ae-m1-092', 'ae-m1-093', 'ae-m2-015'],
+    'ae-stress-echocardiography': ['ae-m1-097', 'ae-m1-098', 'ae-m1-099'],
+    'ae-pericardial-vs-pleural-effusion': ['ae-m1-103', 'ae-m1-109', 'ae-m2-140'],
+    'ae-cardiac-tamponade': ['ae-m1-104', 'ae-m1-105', 'ae-m1-106'],
+    'ae-constrictive-pericarditis': ['ae-m2-124', 'ae-m1-107', 'ae-m1-108'],
+    'ae-cardiac-myxoma': ['ae-m1-110', 'ae-m2-011', 'ae-m1-111'],
+    'ae-thrombus-metastatic-tumors': ['ae-m1-115', 'ae-m1-112', 'ae-m2-059'],
+    'ae-normal-variants-pseudomasses': ['ae-m1-113', 'ae-m1-114', 'ae-m1-117'],
+    'ae-atrial-septal-defects': ['ae-m1-119', 'ae-m1-123', 'ae-m1-120'],
+    'ae-vsd-pda': ['ae-m1-122', 'ae-m1-124', 'ae-m2-111'],
+    'ae-coarctation-of-the-aorta': ['ae-m1-125', 'ae-m2-080', 'ae-x-036'],
+    'ae-ebstein-anomaly': ['ae-m2-086', 'ae-m1-126', 'ae-m1-127'],
+    'ae-repaired-tetralogy-of-fallot': ['ae-m1-128', 'ae-m1-129', 'ae-m2-147'],
+    'ae-marfan-syndrome-aortic-root-dilation': ['ae-m1-130', 'ae-m1-131', 'ae-m2-109'],
+    'ae-aortic-dissection': ['ae-m1-132', 'ae-m2-062', 'ae-m1-133'],
+    'ae-doppler-modes-in-echo': ['ae-m1-135', 'ae-m1-136', 'ae-m1-137'],
+    'ae-m-mode-tissue-doppler': ['ae-m1-139', 'ae-m1-140', 'ae-m2-048'],
+    'ae-harmonics-artifacts-alara': ['ae-m1-148', 'ae-m1-149', 'ae-m1-141'],
+    'ae-contrast-agitated-saline': ['ae-m1-142', 'ae-m1-143', 'ae-m1-144'],
+    'ae-tee-indications-views': ['ae-m1-145', 'ae-m1-146', 'ae-x-040'],
     'br-cooper-ligaments': ['br-m1-015', 'br-m2-071', 'br-m1-107'],
     'br-terminal-ductal-lobular-unit': ['br-m1-022', 'br-m1-029', 'br-m2-003'],
     'br-lymphatic-drainage': ['br-m1-036', 'br-m2-047', 'br-m1-148'],
